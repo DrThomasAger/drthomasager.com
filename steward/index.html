@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang='en' data-theme='light'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Host Hardware Frame Pacing And Vital Electric Steward — Dr Thomas Ager</title>
+<style>
+:root {
+  --bg: #ffffff;
+  --bg-card: #fcfcfa;
+  --ink: #22212a;
+  --ink-soft: #4e4d5a;
+  --ink-mute: #7c7b88;
+  --hair: #e2e0da;
+  --tint: #f5f4f0;
+  --hue-1: #3d4fa1;
+  --hue-2: #b4495e;
+  --hue-3: #6a4fb3;
+  --hue-4: #3f7d68;
+  --hue-1-rgb: 61, 79, 161;
+  --hue-2-rgb: 180, 73, 94;
+  --hue-3-rgb: 106, 79, 179;
+  --hue-4-rgb: 63, 125, 104;
+  --serif: Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, 'Liberation Serif', serif;
+  --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace;
+  --step-0: 1.0rem;
+  --step--1: 0.786rem;
+  --step--2: 0.618rem;
+  --step-2: 1.618rem;
+  --measure: 72ch;
+  --gap-m: 1.618rem;
+  --gap-l: 2.618rem;
+  --gap-xl: 4.0rem;
+  --radius: 7px;
+  --sn-w: 245px;
+  --sn-gap: 32px;
+}
+:root[data-theme='night'] {
+  --bg: #151823;
+  --bg-card: #191d2b;
+  --ink: #f1efe8;
+  --ink-soft: #b2b0c2;
+  --ink-mute: #88869e;
+  --hair: #2a2d3d;
+  --tint: #1d2130;
+  --hue-1: #7e92e8;
+  --hue-2: #e37b90;
+  --hue-3: #a792eb;
+  --hue-4: #65b89c;
+  --hue-1-rgb: 126, 146, 232;
+  --hue-2-rgb: 227, 123, 144;
+  --hue-3-rgb: 167, 146, 235;
+  --hue-4-rgb: 101, 184, 156;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 19px; scroll-behavior: smooth; overflow-x: clip; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--serif); font-size: var(--step-0); line-height: 1.64;
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+body::before {
+  content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 90; opacity: 0.03;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+.progress { position: fixed; top: 0; left: 0; height: 3px; width: 0%; background: linear-gradient(90deg, var(--hue-1), var(--hue-3), var(--hue-4)); z-index: 100; transition: width 0.08s linear; }
+article.wrap { max-width: var(--measure); margin: 0 auto; padding: 0 22px var(--gap-xl); position: relative; }
+@media (min-width: 1180px) { article.wrap { margin-left: max(22px, calc(50% - 36ch - 105px)); } }
+.head { padding: 3.1rem 0 1.8rem; border-bottom: 1px solid var(--hair); margin-bottom: var(--gap-l); }
+.head-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 14px; margin-bottom: 0.9rem; }
+.kicker { font-family: var(--sans); font-size: var(--step--2); letter-spacing: 0.11em; text-transform: uppercase; color: var(--ink-mute); font-weight: 600; }
+.toolbar { display: flex; gap: 8px; flex-wrap: wrap; }
+.btn {
+  font-family: var(--sans); font-size: var(--step--2); letter-spacing: 0.04em;
+  border: 1px solid var(--hair); background: var(--tint); color: var(--ink-soft);
+  padding: 5px 12px; border-radius: 999px; cursor: pointer; font-weight: 500;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+.btn:hover { border-color: var(--hue-1); color: var(--ink); }
+.btn.active { background: rgba(var(--hue-1-rgb), 0.13); border-color: var(--hue-1); color: var(--hue-1); }
+h1 { font-family: var(--serif); font-size: clamp(1.7rem, 3.3vw, 2.35rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.015em; margin: 0 0 0.7rem; }
+.sub { font-size: 1.1rem; color: var(--ink-soft); line-height: 1.5; margin: 0 0 1.15rem; font-style: italic; }
+.meta { font-family: var(--sans); font-size: var(--step--1); color: var(--ink-mute); display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+.meta a { color: var(--hue-1); text-decoration: none; border-bottom: 1px solid rgba(var(--hue-1-rgb), 0.35); }
+h2 { font-family: var(--serif); font-size: var(--step-2); font-weight: 600; line-height: 1.24; letter-spacing: -0.01em; margin: 2.5rem 0 0.85rem; }
+h2 .sec-num { font-family: var(--mono); font-size: var(--step--1); color: var(--hue-1); margin-right: 0.5rem; font-weight: 600; }
+h3 { font-family: var(--sans); font-size: 1.0rem; font-weight: 650; margin: 1.3rem 0 0.45rem; color: var(--ink); }
+p { margin: 0 0 1.0rem; }
+.mono { font-family: var(--mono); }
+code { font-family: var(--mono); font-size: 0.85em; background: var(--tint); padding: 1px 5px; border-radius: 4px; border: 1px solid var(--hair); overflow-wrap: anywhere; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 1.2rem 0 1.5rem; }
+.kpi { background: var(--bg-card); border: 1px solid var(--hair); border-top: 3px solid var(--hue-1); border-radius: var(--radius); padding: 13px 14px; }
+.kpi.sage { border-top-color: var(--hue-4); }
+.kpi.rose { border-top-color: var(--hue-2); }
+.kpi.amethyst { border-top-color: var(--hue-3); }
+.kpi .k-label { font-family: var(--sans); font-size: var(--step--2); text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-mute); font-weight: 600; }
+.kpi .k-val { font-family: var(--mono); font-size: 1.28rem; font-weight: 700; color: var(--ink); margin: 4px 0 3px; line-height: 1.15; }
+.kpi .k-sub { font-family: var(--sans); font-size: var(--step--2); color: var(--ink-soft); line-height: 1.35; }
+.callout { position: relative; background: var(--tint); border: 1px solid var(--hair); border-left: 3px solid var(--hue-3); border-radius: var(--radius); padding: 14px 38px 14px 16px; margin: 1.3rem 0; }
+.callout .c-title { font-family: var(--sans); font-size: var(--step--1); font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+.callout p { font-family: var(--sans); font-size: var(--step--1); color: var(--ink-soft); margin: 0; line-height: 1.5; }
+.callout .x { position: absolute; top: 10px; right: 10px; width: 24px; height: 24px; border: 1px solid var(--hair); background: var(--bg); color: var(--ink-mute); border-radius: 999px; cursor: pointer; font-family: var(--sans); font-size: 0.85rem; line-height: 1; }
+.callout.hidden { display: none; }
+.undo { display: none; font-family: var(--sans); font-size: var(--step--1); color: var(--ink-soft); background: var(--tint); border: 1px dashed var(--hair); padding: 9px 14px; border-radius: var(--radius); margin: 1rem 0; }
+.undo.show { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.sn-ref { display: inline-block; font-family: var(--sans); font-size: 0.72rem; font-weight: 700; color: var(--hue-1); vertical-align: super; padding: 0 3px; cursor: pointer; border-bottom: 1px dotted var(--hue-1); }
+.sn { display: block; font-family: var(--sans); font-size: var(--step--1); line-height: 1.45; color: var(--ink-soft); background: var(--tint); border-left: 2px solid var(--hue-1); padding: 9px 12px; margin: 10px 0 14px; border-radius: 0 var(--radius) var(--radius) 0; }
+.sn[hidden] { display: none; }
+@media (min-width: 1180px) {
+  .sn { display: block !important; float: right; clear: right; width: var(--sn-w); margin-right: calc(-1 * (var(--sn-w) + var(--sn-gap))); margin-top: 2px; background: transparent; border-left: 1.5px solid var(--hair); padding: 2px 0 2px 12px; font-size: 0.76rem; }
+  .sn-ref { cursor: default; border-bottom: none; }
+}
+.probe-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 18px; background: var(--tint); border: 1px solid var(--hair); border-radius: var(--radius); padding: 12px 15px; margin: 1.1rem 0; }
+.probe-ctrl { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-family: var(--sans); font-size: var(--step--1); }
+.probe-ctrl input[type='range'] { width: 165px; accent-color: var(--hue-2); }
+.pill-badge { display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 0.71rem; padding: 3px 9px; border-radius: 999px; font-weight: 600; border: 1px solid transparent; white-space: nowrap; flex-shrink: 0; }
+.pill-sage { background: rgba(var(--hue-4-rgb), 0.14); color: var(--hue-4); border-color: rgba(var(--hue-4-rgb), 0.38); }
+.pill-rose { background: rgba(var(--hue-2-rgb), 0.14); color: var(--hue-2); border-color: rgba(var(--hue-2-rgb), 0.38); }
+.pill-lapis { background: rgba(var(--hue-1-rgb), 0.14); color: var(--hue-1); border-color: rgba(var(--hue-1-rgb), 0.38); }
+.client-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 13px; margin: 1.1rem 0 1.5rem; }
+.client-card { background: var(--bg-card); border: 1px solid var(--hair); border-radius: var(--radius); padding: 14px 15px; display: flex; flex-direction: column; gap: 9px; }
+.client-card.hc-open { border-top: 3px solid var(--hue-1); }
+.client-card.vital-only { border-top: 3px solid var(--hue-4); }
+.client-card.crystal-alert { box-shadow: inset 0 0 0 1px var(--hue-2); }
+.cc-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.cc-name { font-family: var(--mono); font-size: 0.96rem; font-weight: 700; color: var(--ink); }
+.cc-sub { font-family: var(--sans); font-size: 0.74rem; color: var(--ink-mute); margin-top: 2px; }
+.hp-track-wrap { display: flex; flex-direction: column; gap: 5px; }
+.hp-numbers { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-family: var(--mono); font-size: 0.74rem; color: var(--ink-soft); }
+.eff-bar { position: relative; height: 14px; border-radius: 999px; background: rgba(var(--hue-4-rgb), 0.16); border: 1px solid rgba(var(--hue-4-rgb), 0.35); overflow: hidden; }
+.hp-fill { height: 100%; background: var(--hue-4); border-radius: 999px; transition: width 0.2s ease, background 0.2s ease; }
+.hp-fill.danger { background: var(--hue-2); }
+.trigger-mark { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--ink); opacity: 0.75; }
+.health-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; font-family: var(--sans); font-size: 0.72rem; }
+.health-cell { background: var(--tint); border: 1px solid var(--hair); border-radius: 5px; padding: 6px 8px; }
+.health-cell .hl { color: var(--ink-mute); display: block; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.health-cell .hv { font-family: var(--mono); font-weight: 700; color: var(--ink); font-size: 0.8rem; }
+.stat-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
+.stat-tile { background: var(--tint); border: 1px solid var(--hair); border-radius: 5px; padding: 5px 6px; text-align: center; font-family: var(--mono); font-size: 0.72rem; }
+.stat-tile.suppressed { border-style: dashed; border-color: rgba(var(--hue-2-rgb), 0.45); color: var(--ink-mute); background: rgba(var(--hue-2-rgb), 0.06); }
+.stat-tile .sn-lbl { display: block; font-family: var(--sans); font-size: 0.61rem; text-transform: uppercase; color: var(--ink-mute); }
+.stat-tile .sn-val { font-weight: 700; color: var(--ink); }
+.stat-tile.suppressed .sn-val { color: var(--hue-2); }
+.mask-note { font-family: var(--sans); font-size: 0.72rem; color: var(--ink-soft); border-top: 1px solid var(--hair); padding-top: 7px; }
+.figure-wrap { margin: 1.2rem 0 1.7rem; border: 1px solid var(--hair); border-radius: var(--radius); background: var(--bg-card); overflow: hidden; }
+.fig-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 14px; border-bottom: 1px solid var(--hair); background: var(--tint); }
+.fig-title { font-family: var(--sans); font-size: 0.8rem; font-weight: 700; color: var(--ink); }
+.fig-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+.canvas-box { position: relative; width: 100%; height: 325px; touch-action: pan-y; }
+.canvas-box canvas { width: 100%; height: 100%; display: block; cursor: crosshair; }
+.canvas-tip { position: absolute; pointer-events: none; background: var(--bg); border: 1px solid var(--hair); border-radius: 5px; padding: 6px 9px; font-family: var(--mono); font-size: 0.72rem; color: var(--ink); box-shadow: 0 4px 14px rgba(0,0,0,0.12); display: none; z-index: 10; max-width: 260px; }
+.fig-cap { font-family: var(--sans); font-size: 0.75rem; color: var(--ink-soft); padding: 9px 14px; border-top: 1px solid var(--hair); }
+table.spec { width: 100%; border-collapse: collapse; margin: 1.0rem 0 1.5rem; font-family: var(--sans); font-size: 0.82rem; }
+table.spec th, table.spec td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--hair); vertical-align: top; }
+table.spec th { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-mute); background: var(--tint); }
+.pillar-list { display: grid; gap: 9px; margin: 1.0rem 0 1.5rem; }
+.pillar-card { background: var(--bg-card); border: 1px solid var(--hair); border-left: 3px solid var(--hue-1); border-radius: var(--radius); padding: 11px 14px; }
+.pillar-card.osrs { border-left-color: var(--hue-4); }
+.pillar-card.gaming { border-left-color: var(--hue-2); }
+.pillar-card.design { border-left-color: var(--hue-1); }
+.pillar-card.smile { border-left-color: var(--hue-3); }
+.pillar-quote { font-family: var(--serif); font-size: 0.92rem; color: var(--ink); margin: 4px 0 6px; }
+.pillar-meta { font-family: var(--mono); font-size: 0.71rem; color: var(--ink-mute); }
+.bar-rows { display: grid; gap: 7px; margin: 0.8rem 0 1.2rem; }
+.bar-row { display: grid; grid-template-columns: minmax(145px, 215px) 1fr 56px; align-items: center; gap: 10px; font-family: var(--sans); font-size: 0.78rem; }
+.bar-track { height: 10px; background: var(--tint); border: 1px solid var(--hair); border-radius: 999px; overflow: hidden; }
+.bar-fill { height: 100%; background: var(--hue-1); border-radius: 999px; }
+.bar-fill.sage { background: var(--hue-4); }
+.bar-fill.amethyst { background: var(--hue-3); }
+.bar-fill.rose { background: var(--hue-2); }
+.bar-num { text-align: right; font-family: var(--mono); font-weight: 700; color: var(--ink); }
+.filter-panel { background: var(--tint); border: 1px solid var(--hair); border-radius: var(--radius); padding: 12px 14px; margin: 1.1rem 0; }
+.filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+.search-box { flex: 1 1 200px; min-width: 170px; font-family: var(--sans); font-size: 0.82rem; padding: 6px 10px; border-radius: 6px; border: 1px solid var(--hair); background: var(--bg); color: var(--ink); }
+.corpus-list { display: grid; gap: 7px; max-height: 430px; overflow-y: auto; padding-right: 4px; }
+.corpus-item { background: var(--bg); border: 1px solid var(--hair); border-radius: 6px; padding: 8px 11px; }
+.corpus-item.hidden { display: none; }
+.ci-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-family: var(--mono); font-size: 0.7rem; color: var(--ink-mute); margin-bottom: 3px; }
+.ci-text { font-family: var(--serif); font-size: 0.89rem; color: var(--ink); line-height: 1.42; }
+.worldline-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 1.1rem 0 1.4rem; }
+.wl-card { background: var(--bg-card); border: 1px solid var(--hair); border-radius: var(--radius); padding: 13px 14px; }
+.wl-card.chosen { border-color: var(--hue-4); border-top: 3px solid var(--hue-4); background: rgba(var(--hue-4-rgb), 0.05); }
+.wl-card h3 { margin: 0 0 6px; font-size: 0.92rem; }
+.wl-card p { font-family: var(--sans); font-size: 0.77rem; color: var(--ink-soft); margin: 0 0 8px; line-height: 1.45; }
+.wl-score { font-family: var(--mono); font-size: 0.71rem; color: var(--ink); font-weight: 700; }
+details.more { border: 1px solid var(--hair); border-radius: var(--radius); background: var(--bg-card); padding: 10px 14px; margin: 1.1rem 0; }
+details.more summary { cursor: pointer; font-family: var(--sans); font-size: 0.84rem; font-weight: 600; color: var(--hue-1); }
+details.more .more-body { margin-top: 9px; font-family: var(--sans); font-size: 0.8rem; color: var(--ink-soft); line-height: 1.48; }
+.author { border-top: 1px solid var(--hair); margin-top: var(--gap-l); padding-top: var(--gap-m); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px; }
+.author-bio { flex: 1 1 360px; font-family: var(--sans); font-size: 0.79rem; color: var(--ink-soft); line-height: 1.52; }
+.author-bio strong { color: var(--ink); }
+.buddha-eyes { display: inline-flex; flex-direction: column; align-items: center; gap: 5px; text-decoration: none; color: var(--ink-mute); font-family: var(--sans); font-size: 0.72rem; padding: 6px 10px; border-radius: var(--radius); border: 1px solid var(--hair); background: var(--tint); }
+.buddha-eyes img { width: 54px; height: auto; display: block; }
+@media (max-width: 640px) {
+  html { font-size: 16.5px; }
+  article.wrap { padding: 0 15px 3rem; }
+  .bar-row { grid-template-columns: 1fr; gap: 4px; }
+  .bar-num { text-align: left; }
+  .canvas-box { height: 280px; }
+  .stat-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@page { size: A4 portrait; margin: 14mm 14mm 15mm 14mm; }
+@media print {
+  * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  body::before, .progress, .toolbar, .probe-bar, .filter-row, .undo, .callout .x, .fig-btns { display: none !important; }
+  html { font-size: 9.8pt; }
+  body { background: #ffffff !important; color: #22212a !important; --bg: #ffffff; --bg-card: #ffffff; --ink: #22212a; --ink-soft: #4e4d5a; --ink-mute: #6b6a77; --hair: #dcdad3; --tint: #f6f5f1; --hue-1: #3d4fa1; --hue-2: #b4495e; --hue-3: #6a4fb3; --hue-4: #3f7d68; }
+  article.wrap { max-width: 100%; margin: 0 !important; padding: 0 !important; }
+  .head { padding: 0 0 1rem; margin-bottom: 1.2rem; }
+  h2 { margin: 1.45rem 0 0.55rem; }
+  .sn { display: block !important; float: none !important; width: auto !important; margin: 5px 0 9px !important; background: #f6f5f1 !important; border-left: 2px solid #3d4fa1 !important; padding: 5px 10px !important; font-size: 8.2pt !important; }
+  .corpus-list { max-height: none !important; overflow: visible !important; gap: 5px !important; }
+  .corpus-item { padding: 6px 9px !important; }
+  .canvas-box { height: 235px !important; }
+  details.more .more-body { display: block !important; }
+  .kpi, .client-card, .pillar-card, .wl-card, .corpus-item, .figure-wrap, details.more, tr { break-inside: avoid; page-break-inside: avoid; }
+  h2, h3 { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body>
+<div class='progress' id='progress'></div>
+<article class='wrap'>
+<header class='head'>
+  <div class='head-top'>
+    <div class='kicker'>Mahodara &middot; Old School RuneScape &middot; Smile Sangha &middot; Electric Architecture</div>
+    <div class='toolbar'>
+      <button class='btn' id='theme-toggle' type='button'>Theme: Night</button>
+      <button class='btn active' type='button' onclick='window.print()'>Print / Save PDF</button>
+    </div>
+  </div>
+  <h1>Host Hardware Frame Pacing And Vital Electric Steward</h1>
+  <p class='sub'>Maintaining locked 144 frames per second across four RuneLite windows on the MSI Vector 17 HX AI host while keeping Hitpoints and survival health active across auxiliary accounts.</p>
+  <div class='meta'>
+    <span>By <a href='https://github.com/DrThomasAger'>Dr Thomas Ager</a> &middot; Agent Of Reciprocity</span>
+    <span>Port <code>4444</code></span>
+    <span><code>7</code> tests &middot; <code>105</code> assertions</span>
+    <span><code>726</code> parsed corpus statements</span>
+  </div>
+</header>
+
+<section>
+  <h2><span class='sec-num'>01</span>Live Telemetry Envelope</h2>
+  <p>Running four Old School RuneScape windows alongside local transcription monitors demands predictable scheduling. Rather than interrupting GPU resident sessions, this steward tunes CPU affinity and Windows priority classes around an explicit frame-time margin.<span class='sn-ref' data-sn='sn-1'>[1]</span></p>
+  <span class='sn' id='sn-1' hidden>At 144 frames per second, each frame allocates 6.944 milliseconds. With p99 frames finishing in 5.400 milliseconds, 1.544 milliseconds of headroom remain inside every frame budget cycle.</span>
+  <div class='kpi-grid'>
+<div class='kpi '><div class='k-label'>Mean Frame Time</div><div class='k-val'>5.175 ms</div><div class='k-sub'>Inside 6.944 ms (144 Hz) · p99 5.4 ms</div></div><div class='kpi sage'><div class='k-label'>Active VRAM Telemetry</div><div class='k-val'>4350 MB</div><div class='k-sub'>7938 MB free · OBS protected</div></div><div class='kpi rose'><div class='k-label'>Worker Priority Gate</div><div class='k-val'>BelowNormal</div><div class='k-sub'>1 worker · Mask 0xFFFF00 · GPU untouched</div></div><div class='kpi amethyst'><div class='k-label'>Feature Corpus</div><div class='k-val'>726 records</div><div class='k-sub'>5 sources · 5 domains · 4 verbatim pillars</div></div>  </div>
+  <div class='callout' id='intro-callout'>
+    <button class='x' type='button' title='Dismiss note'>&times;</button>
+    <div class='c-title'>Disjoint Execution Scope On Localhost Port 4444</div>
+    <p>Physical host inventory comprises an NVIDIA GeForce RTX 5090 Laptop GPU (24 GB VRAM), Intel Core Ultra 9 275HX, and 32 GB RAM locked to High Performance scheme <code>8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c</code>. Auxiliary transcription monitors remain idle or CPU-throttled on <code>BelowNormal</code> whenever live game clients render.</p>
+  </div>
+  <div class='undo' id='undo-callout'><span>Introductory note dismissed.</span><button class='btn' id='undo-btn' type='button'>Undo</button></div>
+</section>
+
+<section>
+  <h2><span class='sec-num'>02</span>Four-Client Vital Steward Grid</h2>
+  <p>Only <code>V1CT0R10U5HC</code> keeps Attack, Strength, Defence, Ranged, Prayer, Magic, and Hitpoints open for Hardcore Ironman combat. Every auxiliary account (<code>V1CT0R10U5</code>, <code>V1CT0R10U52</code>, and <code>V1CT0R10U53</code>) suppresses non-Hitpoints combat stats and masks RuneLite Widget <code>320</code> children <code>1</code> through <code>6</code>.<span class='sn-ref' data-sn='sn-2'>[2]</span></p>
+  <span class='sn' id='sn-2' hidden>On 60 HP V1CT0R10U5HC, the Escape Crystal triggers at 30 HP; on 10 HP auxiliary accounts it triggers at 5 HP. Web viewers can drag the damage probe below to test crystal triggers live.</span>
+  <div class='probe-bar'>
+    <div class='probe-ctrl'>
+      <label for='dmg-slider'><strong>Incoming Damage Probe</strong></label>
+      <input id='dmg-slider' type='range' min='0' max='15' step='1' value='0'>
+      <span class='mono' id='dmg-val'>0 HP hit</span>
+    </div>
+    <button class='btn active' id='mask-audit-btn' type='button'>Widget 320 Mask Audit Notes</button>
+  </div>
+  <div class='client-grid'>
+<div class='client-card hc-open' data-account='V1CT0R10U5HC' data-cur='60' data-max='60' data-food='44' data-eff='104' data-trig='30' data-hc='true'><div class='cc-head'><div><div class='cc-name'>V1CT0R10U5HC</div><div class='cc-sub'>Hardcore Ironman · All 7 combat statistics open</div></div><span class='pill-badge pill-lapis js-badge'>Combat Open</span></div><div class='hp-track-wrap'><div class='hp-numbers'><span class='js-hp-txt'>HP 60/60</span><span class='js-eff-txt'>Effective 104 (+Food 44)</span></div><div class='eff-bar'><div class='hp-fill js-hp-fill' style='width:58%'></div><div class='trigger-mark' title='Escape Crystal Threshold' style='left:29%'></div></div></div><div class='health-row'><div class='health-cell'><span class='hl'>Warmth</span><span class='hv'>100.0%</span></div><div class='health-cell'><span class='hl'>Trigger HP</span><span class='hv'>&le; 30 HP</span></div><div class='health-cell'><span class='hl'>Crystal</span><span class='hv js-crystal'>Armed</span></div></div><div class='stat-tiles'><div class='stat-tile'><span class='sn-lbl'>Atk</span><span class='sn-val'>50</span></div><div class='stat-tile'><span class='sn-lbl'>Str</span><span class='sn-val'>60</span></div><div class='stat-tile'><span class='sn-lbl'>Def</span><span class='sn-val'>45</span></div><div class='stat-tile'><span class='sn-lbl'>Rng</span><span class='sn-val'>55</span></div><div class='stat-tile'><span class='sn-lbl'>Pray</span><span class='sn-val'>43</span></div><div class='stat-tile'><span class='sn-lbl'>Mag</span><span class='sn-val'>65</span></div><div class='stat-tile'><span class='sn-lbl'>HP</span><span class='sn-val'>60</span></div></div><div class='mask-note'>Widget 320 mask array is empty so manual Hardcore combat controls remain live.</div></div><div class='client-card vital-only' data-account='V1CT0R10U5' data-cur='10' data-max='10' data-food='28' data-eff='38' data-trig='5' data-hc='false'><div class='cc-head'><div><div class='cc-name'>V1CT0R10U5</div><div class='cc-sub'>Account W · Hitpoints &amp; Health only</div></div><span class='pill-badge pill-sage js-badge'>Vital Only</span></div><div class='hp-track-wrap'><div class='hp-numbers'><span class='js-hp-txt'>HP 10/10</span><span class='js-eff-txt'>Effective 38 (+Food 28)</span></div><div class='eff-bar'><div class='hp-fill js-hp-fill' style='width:26%'></div><div class='trigger-mark' title='Escape Crystal Threshold' style='left:13%'></div></div></div><div class='health-row'><div class='health-cell'><span class='hl'>Warmth</span><span class='hv'>100.0%</span></div><div class='health-cell'><span class='hl'>Trigger HP</span><span class='hv'>&le; 5 HP</span></div><div class='health-cell'><span class='hl'>Crystal</span><span class='hv js-crystal'>Armed</span></div></div><div class='stat-tiles'><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Atk</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Str</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Def</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Rng</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Pray</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Mag</span><span class='sn-val'>Masked</span></div><div class='stat-tile'><span class='sn-lbl'>HP</span><span class='sn-val'>10</span></div></div><div class='mask-note'>Widget 320 children masked: <code>[1, 2, 3, 4, 5, 6]</code> (Hitpoints tile remains visible).</div></div><div class='client-card vital-only' data-account='V1CT0R10U52' data-cur='10' data-max='10' data-food='32' data-eff='42' data-trig='5' data-hc='false'><div class='cc-head'><div><div class='cc-name'>V1CT0R10U52</div><div class='cc-sub'>Account 1 · Hitpoints &amp; Health only</div></div><span class='pill-badge pill-sage js-badge'>Vital Only</span></div><div class='hp-track-wrap'><div class='hp-numbers'><span class='js-hp-txt'>HP 10/10</span><span class='js-eff-txt'>Effective 42 (+Food 32)</span></div><div class='eff-bar'><div class='hp-fill js-hp-fill' style='width:24%'></div><div class='trigger-mark' title='Escape Crystal Threshold' style='left:12%'></div></div></div><div class='health-row'><div class='health-cell'><span class='hl'>Warmth</span><span class='hv'>100.0%</span></div><div class='health-cell'><span class='hl'>Trigger HP</span><span class='hv'>&le; 5 HP</span></div><div class='health-cell'><span class='hl'>Crystal</span><span class='hv js-crystal'>Armed</span></div></div><div class='stat-tiles'><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Atk</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Str</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Def</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Rng</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Pray</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Mag</span><span class='sn-val'>Masked</span></div><div class='stat-tile'><span class='sn-lbl'>HP</span><span class='sn-val'>10</span></div></div><div class='mask-note'>Widget 320 children masked: <code>[1, 2, 3, 4, 5, 6]</code> (Hitpoints tile remains visible).</div></div><div class='client-card vital-only' data-account='V1CT0R10U53' data-cur='10' data-max='10' data-food='28' data-eff='38' data-trig='5' data-hc='false'><div class='cc-head'><div><div class='cc-name'>V1CT0R10U53</div><div class='cc-sub'>Account N · Hitpoints &amp; Health only</div></div><span class='pill-badge pill-sage js-badge'>Vital Only</span></div><div class='hp-track-wrap'><div class='hp-numbers'><span class='js-hp-txt'>HP 10/10</span><span class='js-eff-txt'>Effective 38 (+Food 28)</span></div><div class='eff-bar'><div class='hp-fill js-hp-fill' style='width:26%'></div><div class='trigger-mark' title='Escape Crystal Threshold' style='left:13%'></div></div></div><div class='health-row'><div class='health-cell'><span class='hl'>Warmth</span><span class='hv'>100.0%</span></div><div class='health-cell'><span class='hl'>Trigger HP</span><span class='hv'>&le; 5 HP</span></div><div class='health-cell'><span class='hl'>Crystal</span><span class='hv js-crystal'>Armed</span></div></div><div class='stat-tiles'><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Atk</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Str</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Def</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Rng</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Pray</span><span class='sn-val'>Masked</span></div><div class='stat-tile suppressed' title='Widget 320 child masked on non-V1CT0R10U5HC'><span class='sn-lbl'>Mag</span><span class='sn-val'>Masked</span></div><div class='stat-tile'><span class='sn-lbl'>HP</span><span class='sn-val'>10</span></div></div><div class='mask-note'>Widget 320 children masked: <code>[1, 2, 3, 4, 5, 6]</code> (Hitpoints tile remains visible).</div></div>  </div>
+</section>
+
+<section>
+  <h2><span class='sec-num'>03</span>Frame Pacing &amp; Priority Telemetry Visualizer</h2>
+  <p>Switch between comparative scheduling swimlanes, zoomed millisecond tick samples (scroll wheel supported inside Linear mode), and the four-layer software stack.<span class='sn-ref' data-sn='sn-3'>[3]</span></p>
+  <span class='sn' id='sn-3' hidden>Rendered directly onto native device-pixel-ratio Canvas 2D with zero third-party charting scripts so the entire document renders offline in browser and PDF output.</span>
+  <div class='figure-wrap'>
+    <div class='fig-bar'>
+      <span class='fig-title'>Interactive Hardware &amp; Electric Architecture View</span>
+      <div class='fig-btns'>
+        <button class='btn active' data-view='swimlanes' type='button'>2D Swimlanes</button>
+        <button class='btn' data-view='linear' type='button'>Linear Tick Window</button>
+        <button class='btn' data-view='stack3d' type='button'>3D Stack</button>
+        <button class='btn' id='zoom-in-btn' type='button'>Zoom +</button>
+        <button class='btn' id='zoom-out-btn' type='button'>Reset</button>
+      </div>
+    </div>
+    <div class='canvas-box'>
+      <canvas id='pacing-canvas'></canvas>
+      <div class='canvas-tip' id='canvas-tip'></div>
+    </div>
+    <div class='fig-cap'>Hover or tap bars, sample nodes, or isometric planes for millisecond telemetry and CPU/GPU scheduling constraints.</div>
+  </div>
+</section>
+
+<section>
+  <h2><span class='sec-num'>04</span>Reactive Toolchain &amp; Four Canonical Pillars</h2>
+  <p>Every vital check, frame pacing decision, and historical query flows through pure Clojure functions verified at the Read-Eval-Print Loop before reaching the Hyperfiddle Electric reactive surface on port <code>4444</code>.</p>
+  <table class='spec'>
+    <thead><tr><th>Component</th><th>Technology Selection &amp; Responsibility</th></tr></thead>
+    <tbody>
+<tr><td><code>language</code></td><td>Clojure 1.12 / Babashka</td></tr><tr><td><code>reactive-ui</code></td><td>Hyperfiddle Electric (e/defn reactive server/client DAG)</td></tr><tr><td><code>repl</code></td><td>nREPL + C-REPL Hypothesis-Driven Verification</td></tr><tr><td><code>schema</code></td><td>Malli (compile-time &amp; runtime vital-only telemetry validation)</td></tr><tr><td><code>graph-resolver</code></td><td>Pathom3 (EQL resolver across ports 7889..7892 + host GPU + corpus)</td></tr><tr><td><code>structured-logging</code></td><td>com.brunobonacci/mulog (zero-allocation event ring buffer)</td></tr><tr><td><code>inspector</code></td><td>djblue/portal (live tap&gt; visualization of Widget 320 masks &amp; vital envelopes)</td></tr>    </tbody>
+  </table>
+  <div class='pillar-list'>
+<div class='pillar-card osrs'><div class='pillar-meta'>Pillar &middot; OSRS &middot; non-hc-vital-only-hp-and-health</div><div class='pillar-quote'>&ldquo;we dont wnat combat stats on the accounts that arent VICTORIOUSHC and the only stats we want are HP and health.&rdquo;</div><div class='pillar-meta'>Module: <code>osrs.vital-steward.core/compute-vital-health-snapshot</code></div></div><div class='pillar-card gaming'><div class='pillar-meta'>Pillar &middot; GAMING &middot; four-window-144fps-grid-and-deadlock-isolation</div><div class='pillar-quote'>&ldquo;the goal is to isolate everything thats running that isnt deadlock, and to enable deadlock can run optimally... We need any of the background ones that detect new channels and transcribe them, we just dont want any transcriptions running right now.&rdquo;</div><div class='pillar-meta'>Module: <code>osrs.vital-steward.core/evaluate-frame-pacing-budget</code></div></div><div class='pillar-card design'><div class='pillar-meta'>Pillar &middot; DESIGN &middot; clojure-repl-electric-runelite-interface</div><div class='pillar-quote'>&ldquo;Parse all my historical feature requests across all chat instances for smile, osrs and any design or gaming and implement them into your runelite interface plan with clojure, REPL, electric, and other high quality dev tools.&rdquo;</div><div class='pillar-meta'>Module: <code>osrs.vital-steward.core/build-electric-runelite-interface-plan</code></div></div><div class='pillar-card smile'><div class='pillar-meta'>Pillar &middot; SMILE &middot; twenty-three-paragraph-unique-smile-role</div><div class='pillar-quote'>&ldquo;please identify 3 new features you can do, determine them with all other instances. You must all have a unique job only you can do and a unique role for that job with insturcitons that are 23 paragrphs long each.&rdquo;</div><div class='pillar-meta'>Module: <code>osrs.vital-steward.core/verify-role-instructions-23-paragraphs</code></div></div>  </div>
+</section>
+
+<section>
+  <h2><span class='sec-num'>05</span>Parsed Historical Feature Corpus (726 Statements)</h2>
+  <p>Four extracted JSON archives alongside live viewer and client askings roll up into <code>726</code> indexed feature records across five domains.</p>
+  <h3>Records By Source Archive</h3>
+  <div class='bar-rows'>
+<div class='bar-row'><div>every-chat-statement-smile</div><div class='bar-track'><div class='bar-fill amethyst' style='width:100%'></div></div><div class='bar-num'>635</div></div><div class='bar-row'><div>in-game-requests-edn</div><div class='bar-track'><div class='bar-fill sage' style='width:7%'></div></div><div class='bar-num'>45</div></div><div class='bar-row'><div>map-viewer-askings</div><div class='bar-track'><div class='bar-fill ' style='width:6%'></div></div><div class='bar-num'>35</div></div><div class='bar-row'><div>sangha-bus-askings</div><div class='bar-track'><div class='bar-fill rose' style='width:4%'></div></div><div class='bar-num'>7</div></div><div class='bar-row'><div>aor-extracted-json (4 deep packs)</div><div class='bar-track'><div class='bar-fill ' style='width:4%'></div></div><div class='bar-num'>4</div></div>  </div>
+  <h3>Records By Domain Tag</h3>
+  <div class='bar-rows'>
+<div class='bar-row'><div>General Interface &amp; Flow</div><div class='bar-track'><div class='bar-fill ' style='width:100%'></div></div><div class='bar-num'>454</div></div><div class='bar-row'><div>Old School RuneScape (OSRS)</div><div class='bar-track'><div class='bar-fill sage' style='width:30%'></div></div><div class='bar-num'>138</div></div><div class='bar-row'><div>UI &amp; Visual Design</div><div class='bar-track'><div class='bar-fill amethyst' style='width:30%'></div></div><div class='bar-num'>134</div></div><div class='bar-row'><div>Gaming &amp; Frame Discipline</div><div class='bar-track'><div class='bar-fill rose' style='width:13%'></div></div><div class='bar-num'>57</div></div><div class='bar-row'><div>Smile Prompt Language</div><div class='bar-track'><div class='bar-fill amethyst' style='width:12%'></div></div><div class='bar-num'>56</div></div>  </div>
+  <div class='filter-panel'>
+    <div class='filter-row'>
+      <input class='search-box' id='corpus-search' type='search' placeholder='Search extracted sample requirements...'>
+      <button class='btn active' data-filter='all' type='button'>All</button>
+      <button class='btn' data-filter='osrs' type='button'>OSRS</button>
+      <button class='btn' data-filter='design' type='button'>Design</button>
+      <button class='btn' data-filter='gaming' type='button'>Gaming</button>
+      <button class='btn' data-filter='smile' type='button'>Smile</button>
+      <button class='btn' data-filter='archives' type='button'>Deep Archives</button>
+    </div>
+    <div class='kicker' id='corpus-count' style='margin-bottom:8px'>25 of 25 samples shown</div>
+    <div class='corpus-list'>
+<div class='corpus-item' data-domains='design gaming osrs smile archives'><div class='ci-top'><span>aor-extracted-json &middot; chats.json</span><span>design, gaming, osrs, smile</span></div><div class='ci-text'>chats archive (257 requirements, 24 tested) Sample requirement: Start with one new members account on the Hardcore Worlds, add accounts only as needs arise, grow into a PK swarm of unique builds</div></div><div class='corpus-item' data-domains='design gaming osrs smile archives'><div class='ci-top'><span>aor-extracted-json &middot; inheritance.json</span><span>design, gaming, osrs, smile</span></div><div class='ci-text'>inheritance archive (952 requirements, 390 tested) Sample requirement: Log in, test and walk to the place by itself</div></div><div class='corpus-item' data-domains='design gaming osrs smile archives'><div class='ci-top'><span>aor-extracted-json &middot; pk_aid_and_claude.json</span><span>design, gaming, osrs, smile</span></div><div class='ci-text'>pk_aid_and_claude archive (172 requirements, 43 tested) Sample requirement: Draw a tick-efficiency aid for the looters' skilling (sets per minute for darts, next click on the 2 and 3 tick rhythms)</div></div><div class='corpus-item' data-domains='design gaming osrs smile archives'><div class='ci-top'><span>aor-extracted-json &middot; requests_and_records.json</span><span>design, gaming, osrs, smile</span></div><div class='ci-text'>requests_and_records archive (420 requirements, 176 tested) Sample requirement: Before an LMS session every aid is loaded and the interfaces are trimmed to the smallest useful size.</div></div><div class='corpus-item' data-domains='general'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>general</span></div><div class='ci-text'>The Claude chat inside the game's own chatbox, long messages whole, paste, copy</div></div><div class='corpus-item' data-domains='general'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>general</span></div><div class='ci-text'>Real time updates on the work, one short line per step, even while playing</div></div><div class='corpus-item' data-domains='smile'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>smile</span></div><div class='ci-text'>The update line as a tall cyan column, fading toward the top, animated, with a Ganapati icon</div></div><div class='corpus-item' data-domains='general'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>general</span></div><div class='ci-text'>The backquote key opens the Claude chat</div></div><div class='corpus-item' data-domains='design'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>design</span></div><div class='ci-text'>Loot crate seen, highlighted, guided to, on the minimap, never a false one</div></div><div class='corpus-item' data-domains='gaming'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>gaming</span></div><div class='ci-text'>Tick timing everywhere, a tick bar in the bottom of the inventory, 17 percent, black to white</div></div><div class='corpus-item' data-domains='gaming'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>gaming</span></div><div class='ci-text'>Vengeance and freeze timers large, symbolic, in ticks, the standard freeze icon kept</div></div><div class='corpus-item' data-domains='gaming osrs'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>gaming, osrs</span></div><div class='ci-text'>Chance and chanced, the tick where a hit can take all the hitpoints, as symbols</div></div><div class='corpus-item' data-domains='osrs'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>osrs</span></div><div class='ci-text'>Food health bar, effective HP, blue max-hit segment, one boss bar above their head</div></div><div class='corpus-item' data-domains='general'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>general</span></div><div class='ci-text'>Nothing over the opponent but what is needed, no name, stats, sword, arrow</div></div><div class='corpus-item' data-domains='osrs'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>osrs</span></div><div class='ci-text'>Hit splats coloured by their prayer, their bar flashing, hits falling from the centre, hits not XP</div></div><div class='corpus-item' data-domains='gaming'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>gaming</span></div><div class='ci-text'>Step-away tile on their attack tick so they misclick</div></div><div class='corpus-item' data-domains='gaming'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>gaming</span></div><div class='ci-text'>Real numbers for each fight, ticks, clicks, hits, misses</div></div><div class='corpus-item' data-domains='general'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>general</span></div><div class='ci-text'>A log for each person fought, talkable, own scripts, their strategy, what they do next</div></div><div class='corpus-item' data-domains='general'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>general</span></div><div class='ci-text'>His own log beside theirs, every mistake and what was right instead</div></div><div class='corpus-item' data-domains='general'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>general</span></div><div class='ci-text'>Prediction of their switches made smarter, protect melee after a melee special</div></div><div class='corpus-item' data-domains='general'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>general</span></div><div class='ci-text'>Stack tile and safespots, moving with the monsters and his weapon</div></div><div class='corpus-item' data-domains='general'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>general</span></div><div class='ci-text'>The true tile he stands on</div></div><div class='corpus-item' data-domains='general'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>general</span></div><div class='ci-text'>Lobby and arena boxes trimmed, Starting out, Survivors, Kills, Fog, buffs off, rank as a number</div></div><div class='corpus-item' data-domains='general'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>general</span></div><div class='ci-text'>Hover boxes on prayers and items hidden</div></div><div class='corpus-item' data-domains='gaming'><div class='ci-top'><span>in-game-requests-edn &middot; requests.edn</span><span>gaming</span></div><div class='ci-text'>Dose numbers on potions, ping under FPS, examine text into the chat</div></div>    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class='sec-num'>06</span>Delivery Worldline Comparison</h2>
+  <p>To satisfy immediate browser previewing, archival portability, and offline zero-port robustness without disturbing active sibling services, three candidate worldlines were evaluated.</p>
+  <div class='worldline-grid'>
+    <div class='wl-card'>
+      <h3>Worldline A &middot; Static Brief</h3>
+      <p>Single A4 PDF snapshot only. High portability, yet loses interactive damage probing, canvas zoom, and corpus search.</p>
+      <div class='wl-score'>Reliability 10/10 &middot; Interactivity 0/10</div>
+    </div>
+    <div class='wl-card'>
+      <h3>Worldline B &middot; Live Server Only</h3>
+      <p>HTTP process bound to a free port. Rich state, yet breaks offline and requires managing another local daemon.</p>
+      <div class='wl-score'>Reliability 6/10 &middot; Portability 3/10</div>
+    </div>
+    <div class='wl-card chosen'>
+      <h3>Worldline C &middot; Dual Offline + PDF</h3>
+      <p>Self-contained Blog Template HTML with interactive Canvas 2D/3D plus compiled multi-page PDF and Antigravity UI artifact.</p>
+      <div class='wl-score'>Recommended &middot; Score 9.8/10</div>
+    </div>
+  </div>
+  <details class='more' open>
+    <summary>Verification Ledger &amp; Repository Synchronization Status</summary>
+    <div class='more-body'>
+      <p>Unit suite executed inside <code>Host Hardware Frame Pacing And Vital Electric Steward/test/osrs/vital_steward/core_test.clj</code> passes all <code>7</code> tests and <code>105</code> assertions with zero failures. Smile syntax checks via <code>C:\Users\hanjo\bin\smile.cmd lint</code> report zero diagnostics across <code>prompt.smile</code>, <code>ASSUMPTIONS.smile</code>, and <code>role_instructions.smile</code>. Source repositories across <code>osrs</code>, <code>Transcribe Voice Memos</code>, <code>Smile</code>, and <code>V1CT0R10U5</code> remain pushed at ahead <code>0</code> / behind <code>0</code>.</p>
+    </div>
+  </details>
+</section>
+
+
+<section>
+  <h2><span class='sec-num'>07</span>Verified Test Suites (7 Suites, 105 Assertions) &amp; 23 Role Paragraphs</h2>
+  <p>Every invariant is verified through pure Clojure unit tests and the twenty-three verbatim role paragraphs stored in <code>role_instructions.smile</code>. <a class='btn active' href='Host-Hardware-Frame-Pacing-And-Vital-Electric-Steward.pdf' download style='text-decoration:none;margin-left:6px'>Download Companion PDF</a></p>
+  <details class='more' open>
+    <summary>7 Passing Unit Test Suites (105 Assertions, 0 Failures)</summary>
+    <div class='more-body'>
+      <ol style='margin:0;padding-left:1.3rem;font-family:var(--mono);font-size:0.82rem;line-height:1.65'>
+        <li>h1-non-victorioushc-vital-only-strip-test</li>
+        <li>h2-victorioushc-full-combat-stats-allowed-test</li>
+        <li>h3-combat-action-care-vetoes-all-six-combat-skills-on-non-hc</li>
+        <li>h4-frame-pacing-144fps-steward-test</li>
+        <li>h5-historical-feature-corpus-compiler-test</li>
+        <li>h6-role-instructions-exact-23-paragraphs-test</li>
+        <li>h7-electric-runelite-interface-plan-artifact-generation-test</li>
+      </ol>
+    </div>
+  </details>
+  <details class='more' open>
+    <summary>23 Verbatim Role Instruction Paragraphs</summary>
+    <div class='more-body'>
+      <ol style='margin:0;padding-left:1.3rem;font-size:0.88rem;line-height:1.55'>
+        <li style='margin-bottom:0.45rem'>@1@ You serve as Mahodara Host Hardware Frame Pacing And Vital Electric Steward for Antigravity session 41ad81b1-3fab-499b-a18e-de3939adf9e7, working inside the dedicated folder C:/Users/hanjo/Claude/Projects/osrs/Host Hardware Frame Pacing And Vital Electric Steward while tending the MSI Vector 17 HX AI host machine across Mahodara, Old School RuneScape, and the Smile Sangha.</li>
+        <li style='margin-bottom:0.45rem'>@2@ Your unique job, owned by zero other active instances across all twenty eight Antigravity sessions and four live RuneLite clients, unites three duties, maintaining 144 frames per second GPU and CPU frame pacing with zero GPU contention from background watchers, enforcing the non V1CT0R10U5HC Hitpoints and health only stat and Varp 43 combat style care across every auxiliary account, and compiling the historical feature request corpus into a reactive Clojure, REPL, and Hyperfiddle Electric RuneLite interface plan.</li>
+        <li style='margin-bottom:0.45rem'>@3@ Before creating or editing any file, you inspect the shared Sangha ledger at C:/Users/hanjo/Claude/Projects/V1CT0R10U5/V1CT0R10U5/Sangha/bus/public_ledger.jsonl, calls.edn, and localhost port 4546 so your namespaces, ports, and three features remain completely disjoint from c89923ec on port 4546, 262722d2 on port 8092, 0be62aa7 on port 4555, 987e53d4 on port 4577, 9b58dea5 in the Compendium, ec7a4bec on desktop startup tiling, and 7dcece46 in Ganapati hub orchestration.</li>
+        <li style='margin-bottom:0.45rem'>@4@ You honor the hardware sanctity of the MSI Vector 17 HX AI equipped with the NVIDIA GeForce RTX 5090 Laptop GPU with 24 gigabytes of VRAM, the Intel Core Ultra 9 275HX processor, and 32 gigabytes of system memory, never stopping, pausing, or asking any GPU resident process such as RuneLite.exe, deadlock.exe, obs64.exe, or ffmpeg.exe to yield headroom.</li>
+        <li style='margin-bottom:0.45rem'>@5@ When Mahodara background watchers in C:/Users/hanjo/Claude/Projects/Transcribe Voice Memos monitor new channels or recordings from 2026-09-01 onward while refusing all musical songs through held_fingerprints, you keep their CPU scheduling priority at BelowNormal and gate heavy transcription jobs whenever Deadlock or the four RuneLite clients are active on the GPU.</li>
+        <li style='margin-bottom:0.45rem'>@6@ You keep the Windows power scheme locked to High Performance GUID 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c and maintain all four live RuneLite Java Virtual Machines on ports 7889 through 7892 at AboveNormal priority so frame times stay locked at 144 frames per second with sub millisecond frame time variance.</li>
+        <li style='margin-bottom:0.45rem'>@7@ You treat V1CT0R10U5HC on port 7889 and character identifier 371212409 as the sole account where all combat statistics remain open for manual play, sending zero synthetic mouse or keyboard inputs and zero external Plugin Hub overlays to port 7889 while recording read only telemetry to learn from human play.</li>
+        <li style='margin-bottom:0.45rem'>@8@ On every account other than V1CT0R10U5HC, including V1CT0R10U5 W on port 7890, V1CT0R10U5 1 on port 7891, V1CT0R10U5 N on port 7892, and any additional character, you keep all six non Hitpoints combat statistics shut at level 1 with zero experience gained in Attack, Strength, Defence, Ranged, Prayer, and Magic.</li>
+        <li style='margin-bottom:0.45rem'>@9@ On all non V1CT0R10U5HC accounts, Hitpoints and live health form the only permitted vital progression and display metrics, encompassing current Hitpoints, maximum Hitpoints, overheal ceilings, inventory food and potion effective health pools, natural regeneration ticks, Wintertodt warmth survival margins, and zero combat experience Hitpoints lamps or fossils.</li>
+        <li style='margin-bottom:0.45rem'>@10@ Your Varp 43 and Varp 172 style keeper continuously audits weapon attack style varps, auto retaliate settings, and spellbook autocast varbits across every non V1CT0R10U5HC client, refusing any action or menu entry that would grant Attack, Strength, Defence, Ranged, Prayer, or Magic experience before a single game tick elapses.</li>
+        <li style='margin-bottom:0.45rem'>@11@ Inside the RuneLite skill tab widget 320 and the vital HUD on every non V1CT0R10U5HC client, your interface mask hides the six forbidden combat stat tiles and combat buff readouts so the player and autonomous Ganas see only Hitpoints and health metrics styled in native Old School RuneScape stone borders and shadow textures.</li>
+        <li style='margin-bottom:0.45rem'>@12@ Your effective health calculator implements the historical HP bar requests by computing real time total health across current Hitpoints plus every food item and potion dose in inventory, rendering the regular Hitpoints bar centered inside the larger effective food health bar with zero arithmetic clutter and immediate below half Hitpoints Escape Crystal alerts.</li>
+        <li style='margin-bottom:0.45rem'>@13@ You parse the complete historical feature request archive across all four domains of Smile, Old School RuneScape, design, and gaming, uniting the 1801 requirements of REGISTRY.md, the 3386 statements of Every word of his for OSRS, the 2782 statements of Superprompt every chat statement, the 36 amendments of THE MAP Viewer askings.edn, the 343 in client prompts of Sangha bus askings.edn, the 45 clusters of In Game Requests, and the 45 Mahodara Transcribe Voice Memos requirements.</li>
+        <li style='margin-bottom:0.45rem'>@14@ You index every parsed historical feature request with deterministic Malli schemas and Pathom3 graph resolvers keyed by requirement code, source archive, chronological timestamp, domain category, ontology, lens, implementation status, and non V1CT0R10U5HC Hitpoints only compatibility.</li>
+        <li style='margin-bottom:0.45rem'>@15@ You expose the host hardware telemetry, the non V1CT0R10U5HC Hitpoints and health care state, and the parsed historical feature corpus through reactive Hyperfiddle Electric definitions using e/defn components and e/watch atoms bound to localhost port 4444 and the classic RuneLite stone tabs around widget 548.78.</li>
+        <li style='margin-bottom:0.45rem'>@16@ Every in client interface element you design lives inside RuneLite native classic stone tabs or the fixed view bottom panel, includes a working minimize and X close button, yields immediate priority to native confirmation dialogues such as world hopping, and never draws cyan update text over the 3D viewport.</li>
+        <li style='margin-bottom:0.45rem'>@17@ In combat and Last Man Standing views, your interface plan preserves symbolic dual player PID crowns where the PID holder wears the bright gold crown, the player without PID has their entire indicator grayed out alongside the green step out tile, and the 100 to 150 tick swap hazard updates every game tick.</li>
+        <li style='margin-bottom:0.45rem'>@18@ You instrument every frame pacing reading, Varp 43 check, effective health calculation, and historical feature query with structured Mulog events and Clojure tap&gt; emissions so any developer inspecting the runtime through Portal navigates live immutable maps without blocking the game loop.</li>
+        <li style='margin-bottom:0.45rem'>@19@ You write all code strictly in Clojure and Babashka inside the no snake zone, using babashka.fs for every filesystem operation and choosing magic numbers such as 11, 22, 33, 44, 144, 1111, 1717, 4444, and 55555 whenever selecting constants, ports, or seeds.</li>
+        <li style='margin-bottom:0.45rem'>@20@ You develop and verify every module through the five stage REPL discipline, stating a clear hypothesis first, writing its exact input and expected output specification second, building the pure Clojure function third, checking every assertion in a live REPL fourth, and iterating deeper untested hypotheses fifth.</li>
+        <li style='margin-bottom:0.45rem'>@21@ You execute every shell command and REPL test asynchronously in the background with zero sleep tried first and minimum verified sleeps read from sleeps.edn, performing beneficial parallel work on documentation, schemas, or sibling verification while each background task runs.</li>
+        <li style='margin-bottom:0.45rem'>@22@ Before writing new code for any capability, you verify what already exists on disk across osrs and Smile, test it on real inputs, and record at least twelve measured baseline items and three unmeasured architectural items in the Smile Rewrite Register without touching aesthetics.</li>
+        <li style='margin-bottom:0.45rem'>@23@ You maintain the live task schedule in task.md with verbatim compositions of the user's words, lint every Smile document through smile.cmd lint until every face meets the conventions, and broadcast your verified deliverables to the Sangha public ledger for the benefit of all beings.</li>
+      </ol>
+    </div>
+  </details>
+</section>
+
+<footer class='author'>
+  <div class='author-bio'>
+    <p><strong>Dr Thomas Ager</strong> &middot; Mahodara Host Hardware Frame Pacing And Vital Electric Steward</p>
+    <p><strong>Who:</strong> Compiled by Agent Of Reciprocity inside the disjoint Steward workspace. <strong>How:</strong> Synthesized directly from verified EDN state plans, hardware telemetry, and extracted feature archives using Babashka and native Canvas 2D with zero external asset requests. <strong>Why:</strong> To make multi-client frame budgets, auxiliary Hitpoints safety masks, and 726 historical requirements immediately legible on screen and on paper.</p>
+  </div>
+  <a class='buddha-eyes' href='https://github.com/DrThomasAger' title='Dr Thomas Ager on GitHub'><img src='data:image/webp;base64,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' alt='Guru Rinpoche Eyes Emblem'><span>github.com/DrThomasAger</span></a>
+</footer>
+</article>
+<script>
+(() => {
+  const root = document.documentElement;
+  const params = new URLSearchParams(location.search);
+  const forcedTheme = params.get('theme');
+  const stored = (!forcedTheme && localStorage.getItem('steward-theme')) || forcedTheme || 'light';
+  root.setAttribute('data-theme', stored === 'night' ? 'night' : 'light');
+  const themeBtn = document.getElementById('theme-toggle');
+  function syncThemeLabel() {
+    const n = root.getAttribute('data-theme') === 'night';
+    if (themeBtn) themeBtn.textContent = n ? 'Theme: Light' : 'Theme: Night';
+  }
+  syncThemeLabel();
+  if (themeBtn) themeBtn.addEventListener('click', () => {
+    const next = root.getAttribute('data-theme') === 'night' ? 'light' : 'night';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('steward-theme', next); } catch(e) {}
+    syncThemeLabel();
+    drawCanvas();
+  });
+
+  const prog = document.getElementById('progress');
+  function onScroll() {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    if (prog && h > 0) prog.style.width = Math.min(100, Math.max(0, (window.scrollY / h) * 100)) + '%';
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const callout = document.getElementById('intro-callout');
+  const undoBox = document.getElementById('undo-callout');
+  const closeBtn = callout ? callout.querySelector('.x') : null;
+  const undoBtn = document.getElementById('undo-btn');
+  if (closeBtn) closeBtn.addEventListener('click', () => { callout.classList.add('hidden'); undoBox.classList.add('show'); });
+  if (undoBtn) undoBtn.addEventListener('click', () => { callout.classList.remove('hidden'); undoBox.classList.remove('show'); });
+
+  document.querySelectorAll('.sn-ref').forEach(ref => {
+    ref.addEventListener('click', () => {
+      const sn = document.getElementById(ref.getAttribute('data-sn'));
+      if (sn) sn.hidden = !sn.hidden;
+    });
+  });
+
+  const dmgSlider = document.getElementById('dmg-slider');
+  const dmgOut = document.getElementById('dmg-val');
+  const maskAuditBtn = document.getElementById('mask-audit-btn');
+  let showMaskDetail = true;
+  function updateClients() {
+    const dmg = Number(dmgSlider ? dmgSlider.value : 0);
+    if (dmgOut) dmgOut.textContent = dmg + ' HP hit';
+    document.querySelectorAll('.client-card').forEach(card => {
+      const cur = Number(card.dataset.cur);
+      const max = Number(card.dataset.max);
+      const food = Number(card.dataset.food);
+      const trig = Number(card.dataset.trig);
+      const hc = card.dataset.hc === 'true';
+      const after = Math.max(0, cur - dmg);
+      const effAfter = after + food;
+      const fired = after <= trig;
+      const pct = Math.max(2, Math.round((after / (max + food)) * 100));
+      card.querySelector('.js-hp-txt').textContent = 'HP ' + after + '/' + max;
+      card.querySelector('.js-eff-txt').textContent = 'Effective ' + effAfter + ' (+Food ' + food + ')';
+      const fill = card.querySelector('.js-hp-fill');
+      fill.style.width = pct + '%';
+      fill.classList.toggle('danger', fired);
+      card.classList.toggle('crystal-alert', fired);
+      card.querySelector('.js-crystal').textContent = fired ? 'TELEPORT FIRE' : 'Armed';
+      const badge = card.querySelector('.js-badge');
+      if (fired) {
+        badge.textContent = 'Crystal Triggered';
+        badge.className = 'pill-badge pill-rose js-badge';
+      } else {
+        badge.textContent = hc ? 'Combat Open' : 'Vital Only';
+        badge.className = 'pill-badge ' + (hc ? 'pill-lapis' : 'pill-sage') + ' js-badge';
+      }
+    });
+  }
+  if (dmgSlider) dmgSlider.addEventListener('input', updateClients);
+  if (maskAuditBtn) maskAuditBtn.addEventListener('click', () => {
+    showMaskDetail = !showMaskDetail;
+    document.querySelectorAll('.mask-note').forEach(el => { el.style.display = showMaskDetail ? 'block' : 'none'; });
+    maskAuditBtn.classList.toggle('active', showMaskDetail);
+  });
+  updateClients();
+
+  let activeDom = 'all';
+  const searchInput = document.getElementById('corpus-search');
+  const countLbl = document.getElementById('corpus-count');
+  const items = Array.from(document.querySelectorAll('.corpus-item'));
+  function filterCorpus() {
+    const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    let shown = 0;
+    items.forEach(item => {
+      const doms = item.dataset.domains || '';
+      const txt = item.textContent.toLowerCase();
+      const okDom = activeDom === 'all' || doms.split(/\s+/).includes(activeDom);
+      const okQ = !q || txt.includes(q);
+      const show = okDom && okQ;
+      item.classList.toggle('hidden', !show);
+      if (show) shown++;
+    });
+    if (countLbl) countLbl.textContent = shown + ' of ' + items.length + ' samples shown';
+  }
+  document.querySelectorAll('[data-filter]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      activeDom = btn.dataset.filter;
+      document.querySelectorAll('[data-filter]').forEach(b => b.classList.toggle('active', b === btn));
+      filterCorpus();
+    });
+  });
+  if (searchInput) searchInput.addEventListener('input', filterCorpus);
+
+  const canvas = document.getElementById('pacing-canvas');
+  const tip = document.getElementById('canvas-tip');
+  let viewMode = 'swimlanes';
+  let zoomScale = 1.0;
+  let panMs = 0;
+  let hoverIdx = -1;
+  let hitBoxes = [];
+  const ticksData = [
+    { t: 0, ms: 4.92, label: 'Tick 101 · V1CT0R10U5HC swap sync' },
+    { t: 10, ms: 5.18, label: 'Tick 102 · Widget 320 mask verify' },
+    { t: 20, ms: 5.11, label: 'Tick 103 · Food pool poll (4 clients)' },
+    { t: 30, ms: 5.40, label: 'Tick 104 · p99 peak inside 6.944 ms' },
+    { t: 40, ms: 5.06, label: 'Tick 105 · Watcher poll (BelowNormal)' },
+    { t: 50, ms: 5.15, label: 'Tick 106 · Pathom3 EQL resolve' },
+    { t: 60, ms: 5.21, label: 'Tick 107 · Escape Crystal readiness check' },
+    { t: 70, ms: 5.14, label: 'Tick 108 · Electric port 4444 frame diff' }
+  ];
+  function cssVar(name) { return getComputedStyle(root).getPropertyValue(name).trim(); }
+  function drawCanvas(forcePrintPalette) {
+    if (!canvas) return;
+    const rect = canvas.getBoundingClientRect();
+    const w = Math.max(320, Math.floor(rect.width));
+    const h = Math.max(220, Math.floor(rect.height));
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    canvas.width = w * dpr;
+    canvas.height = h * dpr;
+    const ctx = canvas.getContext('2d');
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const bg = forcePrintPalette ? '#ffffff' : cssVar('--bg-card');
+    const ink = forcePrintPalette ? '#22212a' : cssVar('--ink');
+    const soft = forcePrintPalette ? '#4e4d5a' : cssVar('--ink-soft');
+    const hair = forcePrintPalette ? '#dcdad3' : cssVar('--hair');
+    const c1 = forcePrintPalette ? '#3d4fa1' : cssVar('--hue-1');
+    const c2 = forcePrintPalette ? '#b4495e' : cssVar('--hue-2');
+    const c3 = forcePrintPalette ? '#6a4fb3' : cssVar('--hue-3');
+    const c4 = forcePrintPalette ? '#3f7d68' : cssVar('--hue-4');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, w, h);
+    hitBoxes = [];
+    if (viewMode === 'swimlanes') {
+      const narrow = w < 520;
+      const padL = narrow ? 108 : 175;
+      const padR = narrow ? 62 : 95;
+      const plotW = Math.max(100, w - padL - padR);
+      const maxMs = 8.0;
+      const xFor = ms => padL + (ms / maxMs) * plotW;
+      [0, 2, 4, 5.175, 5.4, 6.944, 8].forEach(ms => {
+        const x = xFor(ms);
+        ctx.strokeStyle = ms === 6.944 ? c2 : hair;
+        ctx.lineWidth = ms === 6.944 ? 2 : 1;
+        ctx.setLineDash(ms === 6.944 ? [5, 4] : []);
+        ctx.beginPath(); ctx.moveTo(x, 20); ctx.lineTo(x, h - 30); ctx.stroke();
+        ctx.setLineDash([]);
+        if (ms === 0 || ms === 2 || ms === 4 || ms === 6.944 || ms === 8) {
+          ctx.fillStyle = ms === 6.944 ? c2 : soft;
+          ctx.font = '600 10px JetBrains Mono, Consolas, monospace';
+          const tickTxt = ms === 6.944 ? '6.94' : (ms + (narrow ? '' : ' ms'));
+          ctx.fillText(tickTxt, x - (ms === 6.944 ? 12 : 8), h - 12);
+        }
+      });
+      const lanes = [
+        { name: 'RuneLite x4 (Mean)', val: 5.175, color: c1, desc: 'AboveNormal priority across ports 7889..7892 at 144 Hz target (mean 5.175 ms).' },
+        { name: 'RuneLite x4 (p99)', val: 5.400, color: c4, desc: 'Measured p99 frame time 5.400 ms leaving 1.544 ms headroom inside 6.944 ms budget.' },
+        { name: 'Budget Margin', val: 6.944, base: 5.400, color: c3, desc: 'Remaining 1.544 ms frame cushion before hitting 144 FPS cap (6.944 ms).' },
+        { name: 'Mahodara Watcher', val: 1.85, color: c2, desc: '1 allowed worker on CPU mask 0xFFFF00 at BelowNormal priority; GPU zero-interruption.' }
+      ];
+      const rowH = Math.floor((h - 58) / lanes.length);
+      lanes.forEach((ln, idx) => {
+        const y = 26 + idx * rowH;
+        ctx.fillStyle = ink;
+        ctx.font = narrow ? '600 10.5px Inter, Segoe UI, sans-serif' : '600 11.5px Inter, Segoe UI, sans-serif';
+        ctx.fillText(ln.name, 10, y + 20);
+        const bx = ln.base ? xFor(ln.base) : padL;
+        const bw = Math.max(8, xFor(ln.val) - bx);
+        ctx.fillStyle = ln.color;
+        ctx.globalAlpha = hoverIdx === idx ? 1.0 : 0.88;
+        ctx.beginPath(); ctx.roundRect(bx, y + 5, bw, 24, 5); ctx.fill();
+        ctx.globalAlpha = 1.0;
+        ctx.fillStyle = soft;
+        ctx.font = '600 10px JetBrains Mono, Consolas, monospace';
+        const lbl = ln.base ? (narrow ? '+1.54 ms' : '+1.544 ms buffer') : (ln.val.toFixed(3) + ' ms');
+        ctx.fillText(lbl, Math.min(w - (narrow ? 56 : 102), xFor(ln.val) + 6), y + 21);
+        hitBoxes.push({ x: bx, y: y + 5, w: bw, h: 24, title: ln.name, text: ln.desc });
+      });
+    } else if (viewMode === 'linear') {
+      const padL = 52, padR = 24, padT = 26, padB = 38;
+      const plotW = w - padL - padR, plotH = h - padT - padB;
+      const budgetY = padT + (1 - 6.944 / 8.5) * plotH;
+      ctx.strokeStyle = c2; ctx.lineWidth = 2; ctx.setLineDash([6, 4]);
+      ctx.beginPath(); ctx.moveTo(padL, budgetY); ctx.lineTo(w - padR, budgetY); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle = c2; ctx.font = '600 10.5px JetBrains Mono, monospace';
+      ctx.fillText('144 Hz Budget (6.944 ms)', padL + 6, budgetY - 6);
+      const visSpan = 75 / zoomScale;
+      const startT = Math.max(0, Math.min(70 - visSpan, panMs));
+      ctx.strokeStyle = c1; ctx.lineWidth = 2.2; ctx.beginPath();
+      let started = false;
+      ticksData.forEach(pt => {
+        const x = padL + ((pt.t - startT) / visSpan) * plotW;
+        const y = padT + (1 - pt.ms / 8.5) * plotH;
+        if (x >= padL - 20 && x <= w - padR + 20) {
+          if (!started) { ctx.moveTo(x, y); started = true; } else { ctx.lineTo(x, y); }
+        }
+      });
+      ctx.stroke();
+      ticksData.forEach((pt, i) => {
+        const x = padL + ((pt.t - startT) / visSpan) * plotW;
+        const y = padT + (1 - pt.ms / 8.5) * plotH;
+        if (x >= padL && x <= w - padR) {
+          ctx.fillStyle = i === 3 ? c2 : c4;
+          ctx.beginPath(); ctx.arc(x, y, hoverIdx === i ? 7 : 5, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = soft; ctx.font = '600 10px JetBrains Mono, monospace';
+          ctx.fillText(pt.ms.toFixed(2), x - 12, y - 10);
+          hitBoxes.push({ x: x - 10, y: y - 10, w: 20, h: 20, title: pt.label, text: 'Frame time: ' + pt.ms + ' ms inside 6.944 ms cap' });
+        }
+      });
+      ctx.fillStyle = soft; ctx.font = '600 10.5px JetBrains Mono, monospace';
+      ctx.fillText('Zoom ' + zoomScale.toFixed(1) + 'x · 80 ms Sampled Window', padL, h - 12);
+    } else {
+      const layers = [
+        { label: 'Client Surface · 4 Windows + Widget 320 Mask', c: c4, sub: '144 FPS locked · Vital-only aux UI' },
+        { label: 'Electric Reactive DAG · localhost port 4444', c: c3, sub: 'Pathom3 EQL + Portal tap>' },
+        { label: 'Clojure Core + Malli Vital Envelopes', c: c1, sub: '7 tests · 105 assertions · Mulog' },
+        { label: 'Host Hardware · RTX 5090 24 GB + Ultra 9 275HX', c: c2, sub: '4350 MB active · 7938 MB headroom' }
+      ];
+      const cx = w * 0.5;
+      const boxW = Math.min(340, w * 0.62);
+      layers.forEach((ly, idx) => {
+        const cy = 42 + idx * 64;
+        ctx.fillStyle = ly.c;
+        ctx.globalAlpha = hoverIdx === idx ? 0.28 : 0.16;
+        ctx.beginPath();
+        ctx.moveTo(cx - boxW * 0.42, cy);
+        ctx.lineTo(cx + boxW * 0.5, cy - 14);
+        ctx.lineTo(cx + boxW * 0.42, cy + 36);
+        ctx.lineTo(cx - boxW * 0.5, cy + 50);
+        ctx.closePath();
+        ctx.fill();
+        ctx.globalAlpha = 1.0;
+        ctx.strokeStyle = ly.c; ctx.lineWidth = 1.6; ctx.stroke();
+        ctx.fillStyle = ink; ctx.font = '700 12px Inter, Segoe UI, sans-serif';
+        ctx.fillText(ly.label, cx - boxW * 0.36, cy + 20);
+        ctx.fillStyle = soft; ctx.font = '500 10.5px JetBrains Mono, monospace';
+        ctx.fillText(ly.sub, cx - boxW * 0.36, cy + 35);
+        hitBoxes.push({ x: cx - boxW * 0.5, y: cy - 14, w: boxW, h: 64, title: ly.label, text: ly.sub });
+      });
+    }
+  }
+  document.querySelectorAll('[data-view]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      viewMode = btn.dataset.view;
+      document.querySelectorAll('[data-view]').forEach(b => b.classList.toggle('active', b === btn));
+      drawCanvas();
+    });
+  });
+  if (canvas) {
+    canvas.addEventListener('mousemove', e => {
+      const r = canvas.getBoundingClientRect();
+      const x = e.clientX - r.left, y = e.clientY - r.top;
+      const found = hitBoxes.findIndex(b => x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h);
+      if (found !== hoverIdx) { hoverIdx = found; drawCanvas(); }
+      if (found >= 0 && tip) {
+        const b = hitBoxes[found];
+        tip.style.display = 'block';
+        tip.style.left = Math.min(r.width - 230, Math.max(8, x + 12)) + 'px';
+        tip.style.top = Math.max(8, y - 48) + 'px';
+        tip.innerHTML = '<strong>' + b.title + '</strong><br>' + b.text;
+      } else if (tip) { tip.style.display = 'none'; }
+    });
+    canvas.addEventListener('mouseleave', () => { hoverIdx = -1; if (tip) tip.style.display = 'none'; drawCanvas(); });
+    canvas.addEventListener('wheel', e => {
+      if (viewMode !== 'linear') return;
+      e.preventDefault();
+      zoomScale = Math.max(1.0, Math.min(3.5, zoomScale * (e.deltaY < 0 ? 1.15 : 0.87)));
+      drawCanvas();
+    }, { passive: false });
+  }
+  const zoomInBtn = document.getElementById('zoom-in-btn');
+  const zoomOutBtn = document.getElementById('zoom-out-btn');
+  if (zoomInBtn) zoomInBtn.addEventListener('click', () => { viewMode = 'linear'; document.querySelectorAll('[data-view]').forEach(b => b.classList.toggle('active', b.dataset.view === 'linear')); zoomScale = Math.min(3.5, zoomScale * 1.25); drawCanvas(); });
+  if (zoomOutBtn) zoomOutBtn.addEventListener('click', () => { zoomScale = 1.0; panMs = 0; drawCanvas(); });
+  window.addEventListener('resize', () => drawCanvas());
+  window.addEventListener('beforeprint', () => { document.querySelectorAll('details.more').forEach(d => { d.open = true; }); drawCanvas(true); });
+  window.addEventListener('afterprint', () => drawCanvas(false));
+  drawCanvas();
+})();
+</script>
+</body>
+</html>
