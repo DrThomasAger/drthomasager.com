@@ -1,0 +1,56 @@
+/* Smile — the aesthetic derived entirely from the (: logo.
+   Pure black ink on pure white, round geometry from the logo's
+   perfect-circle eyes, generous emptiness like the logo's field,
+   heavy rounded type echoing the drawn stroke of the mouth. */
+.theme-smilemark {
+  --font-head: "Segoe UI", "Arial Rounded MT Bold", system-ui, sans-serif;
+  --font-body: "Segoe UI", system-ui, sans-serif;
+  --page-bg: #ffffff;
+  --ink: #111111;
+  --deep-bg: #111111;
+  --deep-ink: #ffffff;
+  --accent: #111111;
+  --accent-ink: #ffffff;
+  --link: #111111;
+  --line: #111111;
+  --card-bg: #ffffff;
+  --card-art-bg: #ffffff;
+  --card-art-ink: #111111;
+  --card-art-border: 2px solid #111111;
+  --card-radius: 26px;
+  --btn-radius: 999px;
+  --field-radius: 999px;
+  --btn-shadow: none;
+  --card-shadow: none;
+  --callout-bg: #ffffff;
+  --callout-ink: #111111;
+  --callout-border: 2px solid #111111;
+  --wave-display: none;
+  --flourish-display: none;
+  --ornament-display: none;
+}
+.theme-smilemark h1, .theme-smilemark h2, .theme-smilemark h3 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.theme-smilemark .brand-mark,
+.theme-smilemark .hero-art span,
+.theme-smilemark .popup-art span,
+.theme-smilemark .midband-art span,
+.theme-smilemark .foot-cta-art {
+  font-weight: 700;
+}
+.theme-smilemark .planes { opacity: 0.14; }
+
+/* The Smile logo font: typing :) or (: renders the logo itself. */
+@font-face {
+  font-family: "SmileLogo";
+  src: url("SmileLogo.ttf") format("truetype");
+  font-display: swap;
+}
+.theme-smilemark h1, .theme-smilemark h2,
+.theme-smilemark .brand-mark, .theme-smilemark .hero-art span,
+.theme-smilemark .midband-art span, .theme-smilemark .foot-cta-art {
+  font-family: "SmileLogo", "Segoe UI", system-ui, sans-serif;
+  font-feature-settings: "liga" 1;
+}

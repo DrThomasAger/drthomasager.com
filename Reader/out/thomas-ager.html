@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Thomas Ager | Dr Thomas Ager</title>
+<meta name="description" content="Dr Thomas Ager holds a Ph.D in Artificial Intelligence and writes on AI agents, prompt engineering and spirituality. His current research is the Smile Prompt Language. He is first author of the paper What is an Agent? A Concise Definition for Practical Agentic LLM Use.">
+<link rel="canonical" href="https://drthomasager.github.io/drthomasager.com/thomas-ager.html">
+<link rel="alternate" type="application/atom+xml" href="https://drthomasager.github.io/drthomasager.com/feed.xml" title="Dr Thomas Ager">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Dr. Thomas Ager | Dr Thomas Ager">
+<meta property="og:description" content="Dr Thomas Ager holds a Ph.D in Artificial Intelligence and writes on AI agents, prompt engineering and spirituality. His current research is the Smile Prompt Language. He is first author of the paper What is an Agent? A Concise Definition for Practical Agentic LLM Use.">
+<meta property="og:url" content="https://drthomasager.github.io/drthomasager.com/thomas-ager.html">
+<meta property="og:site_name" content="Dr Thomas Ager">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="assets/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* The reading page of DrThomasAger.com.
+   Literata is a reading face drawn for long text on screens, with an
+   optical size axis, so its letterforms open up at small sizes and
+   tighten at display sizes by themselves. Headings keep the site's
+   Cascadia Mono. Every value below is chosen for sustained reading. */
+
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url(assets/fonts/literata-latin-opsz-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Literata";
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url(assets/fonts/literata-latin-opsz-italic.woff2) format("woff2");
+}
+/* Georgia, metrically tuned toward Literata, so the swap moves nothing. */
+@font-face {
+  font-family: "Literata Fallback";
+  src: local("Georgia");
+  size-adjust: 104%;
+  ascent-override: 92%;
+  descent-override: 25%;
+  line-gap-override: 0%;
+}
+
+:root {
+  --paper: #fbf8f1;
+  --ink: #1f1d1a;
+  --ink-soft: #5b564e;
+  --rule: #e4ddcf;
+  --accent: #2a5db0;
+  --lit: #f6dc8c;
+  --lit-ink: #1f1d1a;
+  --read: Literata, "Literata Fallback", Georgia, serif;
+  --mono: "Cascadia Mono", Consolas, "Courier New", monospace;
+  --text: clamp(1.125rem, 1.02rem + 0.45vw, 1.3125rem);
+  --lead: 1.62;
+  --track: 0;
+  --gap: 0.045em;
+  --measure: 66ch;
+  --hyphens: auto;
+  --body-weight: 400;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #16161a; --ink: #e9e5dc; --ink-soft: #a7a196;
+    --rule: #2e2d33; --accent: #8db4ff; --lit: #7d6620; --lit-ink: #fff8e6;
+    --body-weight: 370;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #16161a; --ink: #e9e5dc; --ink-soft: #a7a196;
+  --rule: #2e2d33; --accent: #8db4ff; --lit: #7d6620; --lit-ink: #fff8e6;
+  --body-weight: 370;
+}
+/* Reading profiles, chosen in the reader's drawer and remembered.
+   Spacious is the WCAG 1.4.12 text spacing. Dyslexia adds the word and
+   letter spacing that reduce crowding, a shorter line, no hyphenation
+   and upright emphasis. Low vision is larger with a shorter line. */
+:root[data-profile="spacious"] { --lead: 1.8; --track: 0.12em; --gap: 0.16em; }
+:root[data-profile="dyslexia"] {
+  --text: calc(clamp(1.125rem, 1.02rem + 0.45vw, 1.3125rem) * 1.1);
+  --lead: 1.8; --track: 0.06em; --gap: 0.35em; --measure: 56ch; --hyphens: manual;
+}
+:root[data-profile="dyslexia"] .post-body em { font-style: normal; text-decoration: underline; text-underline-offset: 0.2em; }
+:root[data-profile="low-vision"] {
+  --text: calc(clamp(1.125rem, 1.02rem + 0.45vw, 1.3125rem) * 1.3);
+  --lead: 1.7; --track: 0.02em; --gap: 0.1em; --measure: 52ch; --hyphens: manual;
+}
+:root[data-profile="spacious"] .w.lit, :root[data-profile="dyslexia"] .w.lit { box-shadow: 0 0 0 0.04em var(--lit); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--read);
+  font-size: var(--text);
+  line-height: var(--lead);
+  letter-spacing: var(--track);
+  word-spacing: var(--gap);
+  font-weight: var(--body-weight);
+  font-kerning: normal;
+  font-optical-sizing: auto;
+  font-variant-ligatures: common-ligatures contextual;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  hanging-punctuation: first;
+}
+
+.top {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 1rem; max-width: 72rem; margin: 0 auto; padding: 1rem 16px;
+  font-family: var(--mono); font-size: 0.95rem; letter-spacing: 0;
+  word-spacing: 0;
+}
+.top a { color: var(--ink); text-decoration: none; font-weight: 700; }
+
+main { padding: 0 16px 4rem; }
+article, .feed { max-width: var(--measure); margin: 0 auto; }
+
+h1, h2, h3 {
+  font-family: var(--mono);
+  letter-spacing: -0.01em;
+  word-spacing: 0;
+  line-height: 1.2;
+  text-wrap: balance;
+  font-kerning: normal;
+}
+h1 { font-size: clamp(1.9rem, 1.4rem + 2.2vw, 2.8rem); margin: 1.5rem 0 0.9rem; }
+h2 { font-size: 1.3em; margin: 2.2em 0 0.6em; }
+h3 { font-size: 1.1em; margin: 1.8em 0 0.5em; }
+
+.post-body p, .post-body li {
+  hyphens: var(--hyphens);
+  -webkit-hyphens: var(--hyphens);
+  hyphenate-limit-chars: 7 3 3;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+.post-body p { margin: 0 0 1.1em; }
+.post-body .lede { font-size: 1.08em; }
+.post-body ul, .post-body ol { padding-left: 1.3em; margin: 0 0 1.2em; }
+.post-body img { display: block; max-width: 100%; height: auto; border-radius: 0.5rem; margin: 1.6em 0; }
+.post-body video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 0.5rem; margin: 0 0 1.6em; background: #12100e; }
+.post-body li { margin: 0.35em 0; }
+.post-body a { color: var(--accent); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+.post-body strong { font-weight: 650; }
+.post-body code { font-family: var(--mono); font-size: 0.86em; letter-spacing: 0; }
+
+.table-wrap { overflow-x: auto; margin: 0 0 1.4em; }
+table { border-collapse: collapse; font-size: 0.88em; line-height: 1.45; width: 100%; }
+th, td { text-align: left; padding: 0.5em 0.7em; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 650; }
+
+.byline, .making {
+  margin: 0; color: var(--ink-soft);
+  font-size: 0.86em; line-height: 1.5;
+  hyphens: manual;
+}
+.byline { color: var(--ink); font-size: 0.95em; }
+.byline a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.making code { font-family: var(--mono); font-size: 0.9em; letter-spacing: 0; }
+.making a { color: var(--ink-soft); }
+
+/* The reader, after Mahodara's player. One row of controls, a drawer
+   under the cog, and a note whose height is kept from the first paint so
+   the page never moves when the controls arrive. */
+.reader {
+  margin: 1.2rem 0 1.8rem;
+  padding: 0.55rem 0 0.5rem;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  letter-spacing: 0; word-spacing: 0;
+  background: var(--paper);
+}
+.reader-in { min-height: 46px; }
+.reader-in[hidden] { display: block; visibility: hidden; }
+.bar-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.6rem; }
+.reader button {
+  font: inherit; color: var(--ink); background: transparent;
+  border: 1px solid var(--rule); border-radius: 999px;
+  min-height: 44px; cursor: pointer;
+}
+.reader button:focus-visible, .reader input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.reader .wb, .reader .wide { padding: 0.45rem 0.95rem; }
+.reader .wb[aria-pressed="true"], .reader .wide[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* THE PLAY BUTTON. A circle before it is pressed. Pressed, it fills at
+   once, and a moment later it is the pause, with nothing in between. */
+.pp { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0 0.95rem 0 0.25rem; }
+.pp .ring {
+  display: inline-grid; place-items: center;
+  width: 36px; height: 36px; border-radius: 50%;
+  border: 1.5px solid var(--ink); color: var(--ink);
+}
+.pp svg { width: 20px; height: 20px; }
+.pp .i-play { transform: translateX(1.5px); }
+.pp .i-pause { display: none; }
+.pp[aria-pressed="true"] .i-play { display: none; }
+.pp[aria-pressed="true"] .i-pause { display: block; }
+.pp.pressing .ring { background: var(--ink); color: var(--paper); }
+.reader .cog { width: 44px; padding: 0; display: inline-grid; place-items: center; margin-left: auto; }
+.reader .cog[aria-expanded="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* The drawer under the cog. The slider and the five paces are one thing. */
+.reader-drawer { display: grid; gap: 0.55rem; padding: 0.8rem 0 0.3rem; }
+.reader-drawer[hidden] { display: none; }
+.pace-label { color: var(--ink-soft); }
+.pace-label output { color: var(--ink); font-variant-numeric: tabular-nums; }
+#pace { width: 100%; accent-color: var(--ink); margin: 0; }
+.choices { display: flex; justify-content: space-between; gap: 0.3rem; }
+.reader .choices button { min-height: 34px; padding: 0.15rem 0.65rem; font-variant-numeric: tabular-nums; }
+.reader .choices button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.profiles { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.reader .profiles button { min-height: 34px; padding: 0.15rem 0.75rem; }
+.reader .profiles button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.profile-label { color: var(--ink-soft); margin-top: 0.3rem; }
+/* the natural pace carries a small dot */
+.reader .choices .natural::after { content: ""; display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: currentColor; margin-left: 0.35em; vertical-align: middle; }
+.pace-note { margin: 0.45rem 0 0; min-height: 2.7em; color: var(--ink-soft); font-size: 0.78rem; line-height: 1.35; }
+
+.w { border-radius: 0.2em; transition: background-color 90ms linear; }
+.w.lit {
+  background: var(--lit); color: var(--lit-ink);
+  box-shadow: 0 0 0 0.08em var(--lit);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+/* the place an article was left at */
+.w.place { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 0.22em; }
+/* ONE BREATH, rising out of the word's own colour into soft blue and back */
+.w.found { animation: found 1.15s cubic-bezier(.4, 0, .2, 1) 1; }
+@keyframes found {
+  0%, 100% { box-shadow: 0 0 0 0 transparent; }
+  45% { background: color-mix(in srgb, #8ab8ea 55%, transparent); box-shadow: 0 0 0 4px color-mix(in srgb, #cfe2f7 45%, transparent); }
+}
+.reading .w { cursor: pointer; }
+
+/* GUIDE, a soft band under the line being read, moved by the reader. */
+#guide-band {
+  position: absolute; display: none; pointer-events: none; z-index: 1;
+  background: var(--lit); opacity: 0.38; border-radius: 0.3em;
+  mix-blend-mode: multiply;
+  transition: top 160ms ease-out, height 160ms ease-out;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #guide-band { mix-blend-mode: screen; } }
+:root[data-theme="dark"] #guide-band { mix-blend-mode: screen; }
+.wb .short { display: none; }
+
+/* While reading, the bar comes along at the top. On a phone it is a slim
+   bar at the foot, where the thumb is, and its drawer opens upward. */
+.reading .reader { position: sticky; top: 0; z-index: 5; }
+
+aside { margin: 2.2rem 0; padding: 1.2rem 1.3rem; border: 1px solid var(--rule); border-radius: 0.6rem; font-size: 0.92em; }
+aside h2 { margin-top: 0; font-size: 1.05em; }
+.signup { display: grid; gap: 0.6rem; max-width: 26rem; }
+.signup input { font: inherit; font-size: 1rem; padding: 0.7rem 0.8rem; border: 1px solid var(--rule); border-radius: 0.4rem; background: var(--paper); color: var(--ink); }
+.btn { display: inline-block; font-family: var(--mono); font-size: 0.95rem; padding: 0.7rem 1.3rem; border-radius: 999px; background: var(--ink); color: var(--paper); border: 0; text-decoration: none; cursor: pointer; }
+.post-body a.btn { color: var(--paper); text-decoration: none; }
+.reassure { font-size: 0.8em; color: var(--ink-soft); margin: 0; }
+
+/* Photo posts */
+.photo { max-width: 40rem; margin: 1rem auto 0; }
+.photo img { display: block; width: 100%; height: auto; border-radius: 0.5rem; }
+.photo figcaption { margin-top: 0.9rem; font-size: 1.05em; }
+.feed-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1rem; align-items: start; }
+.card { display: block; color: var(--ink); text-decoration: none; border: 1px solid var(--rule); border-radius: 0.5rem; overflow: hidden; }
+.card img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+.card span { display: block; padding: 0.8rem; font-size: 0.95em; line-height: 1.4; }
+.card small { display: block; color: var(--ink-soft); font-family: var(--mono); font-size: 0.75rem; margin-top: 0.3rem; }
+
+footer a { color: var(--accent); }
+footer { max-width: var(--measure); margin: 3rem auto 0; padding: 1.5rem 16px; border-top: 1px solid var(--rule); color: var(--ink-soft); font-size: 0.85em; }
+
+@media (prefers-reduced-motion: reduce) {
+  #guide-band { transition: none; }
+  .w { transition: none; }
+  .w.found { animation: none; }
+  html { scroll-behavior: auto; }
+}
+@media print {
+  .reader, aside, .top { display: none; }
+}
+
+@media (max-width: 34rem) {
+  .reader .wb { padding: 0.4rem 0.8rem; }
+  .wb .long, .pp .pp-word { display: none; }
+  .wb .short { display: inline; }
+  .pp { padding: 0 0.25rem; }
+  .reading .reader-in {
+    position: fixed; top: auto; bottom: 0; left: 0; right: 0;
+    padding: 0.45rem 16px calc(0.45rem + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--rule);
+    background: var(--paper);
+    box-shadow: 0 -6px 18px rgba(0, 0, 0, 0.08);
+    display: flex; flex-direction: column-reverse;
+  }
+  .reading .reader { position: static; }
+  .reading main { padding-bottom: 6rem; }
+}
+
+/* ---------------------------------------------------------------- the Prompt Doctor
+   avatar.cljs. A post asks for him with avatar: prompt-doctor. His oval is the
+   oval his portrait is masked to (Prompt Plateaus, lipsync.clj), 113 123 414 514
+   on 640. Three wrappers move him, sway, breath and the lean towards the pointer,
+   so each animation keeps its own transform. */
+.pd { position: fixed; right: 18px; bottom: 18px; width: 176px; height: 176px; z-index: 40;
+      cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none;
+      perspective: 600px; opacity: 0; transition: opacity .6s; }
+.pd.ready { opacity: 1; }
+.pd.dragging { cursor: grabbing; }
+.pd:focus-visible { outline: 3px solid #d9a441; outline-offset: 6px; border-radius: 50%; }
+.pd-sway { position: absolute; inset: 0; }
+.pd-breathe { position: absolute; inset: 0; }
+.pd-tilt { position: absolute; inset: 0; transform-origin: 50% 88%; transform-style: preserve-3d; will-change: transform; }
+.pd-fig { position: absolute; inset: 0; transform-origin: 50% 85%; }
+.pd-ring { position: absolute; left: 17.6%; top: 19.2%; width: 64.7%; height: 80.3%; border-radius: 50%;
+           background: radial-gradient(ellipse at 50% 35%, #2a241d, #12100e 70%);
+           border: 3px solid #d9a441; box-shadow: 0 10px 28px rgba(0,0,0,.35), 0 0 0 6px rgba(217,164,65,.12); }
+.pd.talking .pd-ring { box-shadow: 0 10px 28px rgba(0,0,0,.35), 0 0 0 7px rgba(217,164,65,.28), 0 0 30px rgba(217,164,65,.35); }
+.pd-m { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; -webkit-user-drag: none; transition: opacity 70ms linear; }
+.pd-m.on { opacity: 1; }
+.pd-bubble { position: absolute; right: 70%; bottom: 82%; width: max-content; max-width: 17rem; min-width: 9rem;
+             padding: .5rem .75rem; border-radius: 1rem 1rem .25rem 1rem; background: #fbf7ef; color: #1b1814;
+             font: 600 .82rem/1.35 ui-monospace, Consolas, monospace; box-shadow: 0 6px 18px rgba(0,0,0,.18);
+             border: 2px solid #d9a441; opacity: 0; transform: translateY(6px) scale(.96); transition: opacity .25s, transform .25s;
+             pointer-events: none; white-space: normal; }
+.pd.talking .pd-bubble:not(:empty) { opacity: 1; transform: none; }
+.pd-fx { position: absolute; left: 50%; top: 40%; width: 0; height: 0; pointer-events: none; }
+.pd-spark { position: absolute; left: 0; top: 0; color: #c98f22; font: 700 1.25rem/1 ui-monospace, Consolas, monospace;
+            text-shadow: 0 1px 0 #12100e; animation: pd-spark 1.05s cubic-bezier(.15,.8,.3,1) forwards; }
+.pd-fig.boing { animation: pd-boing .65s cubic-bezier(.3,1.6,.5,1); }
+.pd-fig.spin { animation: pd-spin .9s cubic-bezier(.5,0,.3,1); }
+.pd-fig.wave { animation: pd-wave 1.3s ease-in-out; }
+@keyframes pd-sway { 0%,100% { transform: rotate(-1.6deg) translateX(-3px); } 50% { transform: rotate(1.6deg) translateX(3px); } }
+@keyframes pd-breathe { 0%,100% { transform: translateY(2px) scale(1); } 50% { transform: translateY(-3px) scale(1.012); } }
+@keyframes pd-boing { 0% { transform: scale(1,1); } 25% { transform: scale(1.14,.84); } 50% { transform: scale(.9,1.12) translateY(-14px); }
+                      75% { transform: scale(1.04,.97); } 100% { transform: scale(1,1); } }
+@keyframes pd-spin { 0% { transform: rotateY(0) translateY(0); } 50% { transform: rotateY(180deg) translateY(-22px); } 100% { transform: rotateY(360deg) translateY(0); } }
+@keyframes pd-wave { 0%,100% { transform: rotate(0); } 20% { transform: rotate(-9deg); } 40% { transform: rotate(8deg); } 60% { transform: rotate(-6deg); } 80% { transform: rotate(4deg); } }
+@keyframes pd-spark { 0% { transform: translate(-50%,-50%) scale(.4); opacity: 0; } 15% { opacity: 1; }
+                      100% { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) rotate(var(--r)) scale(1.1); opacity: 0; } }
+@media (max-width: 40rem) { .pd { width: 128px; height: 128px; right: 10px; bottom: 10px; } .pd-bubble { max-width: 11rem; } }
+@media (prefers-reduced-motion: reduce) { .pd-sway, .pd-breathe, .pd-fig { animation: none !important; } .pd-tilt { transition: none; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://drthomasager.github.io/drthomasager.com/thomas-ager.html","mainEntity":{"@type":"Person","@id":"https://drthomasager.github.io/drthomasager.com/thomas-ager.html#person","name":"Dr. Thomas Ager","url":"https://drthomasager.github.io/drthomasager.com/thomas-ager.html","description":"Dr Thomas Ager holds a Ph.D in Artificial Intelligence and writes on AI agents, prompt engineering and spirituality. His current research is the Smile Prompt Language. He is first author of the paper What is an Agent? A Concise Definition for Practical Agentic LLM Use.","knowsAbout":["Artificial intelligence","AI agents","Prompt engineering","Smile Prompt Language","Buddhism"],"sameAs":["https://github.com/DrThomasAger"]}}</script>
+</head>
+<body>
+<header class="top"><a href="index.html">Dr Thomas Ager</a><a href="https://drthomasager.github.io/drthomasager.com/">The site</a></header>
+<main><article><h1 class="post-title">Dr. Thomas Ager</h1><div class="post-body"><p class="lede">Dr Thomas Ager holds a Ph.D in Artificial Intelligence and writes on AI agents, prompt engineering and spirituality. His current research is the Smile Prompt Language. He is first author of the paper What is an Agent? A Concise Definition for Practical Agentic LLM Use.</p><h2>Writing</h2><ul><li><a href="an-introduction-to-24-7-insight-contemplation-into-the-nature-of-reality-are-you-already-doing-this-ancient-lost-secret-technique.html">An Introduction to 24/7 Insight Contemplation Into The Nature Of Reality; Are you Already Doing This Ancient Lost Secret Technique?</a></li><li><a href="at-the-low-table.html">At the low table</a></li><li><a href="agent-harness-vs-scaffolding.html">Agent harness vs scaffolding</a></li><li><a href="ai-agent-vs-subagent.html">AI agent vs subagent</a></li><li><a href="are-ai-agents-just-prompts.html">Are AI agents just prompts?</a></li><li><a href="do-ai-agents-die-when-the-session-ends.html">Do AI agents die when the session ends?</a></li><li><a href="do-ai-agents-have-agency.html">Do AI agents have agency?</a></li><li><a href="do-ai-agents-have-memory.html">Do AI agents have memory?</a></li><li><a href="what-is-agentiality.html">What is agentiality?</a></li><li><a href="what-is-an-ai-agent-agentic-llm-definition.html">What is an AI agent? A definition you can build with</a></li></ul><h2>Elsewhere</h2><ul><li><a href="https://github.com/DrThomasAger" rel="me">https://github.com/DrThomasAger</a></li></ul></div></article></main>
+<footer><p>Written by Dr Thomas Ager. Every page has its markdown beside it for agents, and <a href="llms.txt">llms.txt</a> lists them all.</p></footer>
+</body>
+</html>

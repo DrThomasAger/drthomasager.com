@@ -75,6 +75,14 @@ INHERITANCE.md it lives.
 - **Finding an earlier chat** ("Finding an earlier chat of his"), one
   file with every prompt Hanjo has typed in Claude Code, by project and
   session.
+- **Ganesha Notes timeline, pure Hitpoints Chronicle, and PDF companion**,
+  `C:\Users\hanjo\Claude\Projects\Ganesha Notes\social-media-timeline-harmonization\sangha-runelite-chronicle\`
+  (`975` cross-platform timeline posts reconciled with `177` arranged
+  paragraphs in `timeline.edn`, pure Hitpoints-and-health blog proofs in
+  `blog-chronicle-export\`, four-page editorial PDF guide
+  `lambodara-chronicle-visual-guide.pdf`, and non-video mobile portal
+  with `208` personal videos kept offline on local drive storage).
+  Full index in `C:\Users\hanjo\Claude\Projects\Ganesha Notes\CONNECTION.md`.
 
 (-: The ontology, for any project writing a post (-:
 

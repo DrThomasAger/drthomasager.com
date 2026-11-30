@@ -1,0 +1,3141 @@
+<!DOCTYPE html><html lang="en"><head>
+
+<meta charset="utf-8"/>
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<title>Sophia Intelligence AI: A Spiritual Revolution in AI for the Greater Good</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400;1,600&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+
+<script>
+
+tailwind.config = {
+
+theme: {
+
+extend: {
+
+colors: {
+
+'serene': '#B4C7E7',
+
+'mystic': '#8A6FA3',
+
+'sophia': '#6B5B95',
+
+'ethereal': '#D6E4F9',
+
+'wisdom': '#4A5568',
+
+'gentle': '#F7FAFC'
+
+},
+
+fontFamily: {
+
+'serif': ['Crimson Text', 'serif'],
+
+'sans': ['Inter', 'sans-serif']
+
+}
+
+}
+
+}
+
+}
+
+</script>
+
+<style>
+
+.sticky-toc {
+
+position: fixed;
+
+top: 2rem;
+
+left: 2rem;
+
+width: 280px;
+
+max-height: calc(100vh - 4rem);
+
+overflow-y: auto;
+
+z-index: 50;
+
+background: rgba(255, 255, 255, 0.95);
+
+backdrop-filter: blur(10px);
+
+border: 1px solid #E2E8F0;
+
+border-radius: 12px;
+
+padding: 1.5rem;
+
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+}
+
+.main-content {
+
+margin-left: 320px;
+
+padding: 2rem;
+
+max-width: calc(100vw - 360px);
+
+}
+
+.hero-grid {
+
+display: grid;
+
+grid-template-columns: 1fr 1fr;
+
+gap: 2rem;
+
+align-items: center;
+
+min-height: 60vh;
+
+}
+
+.bento-card {
+
+background: linear-gradient(135deg, rgba(182, 199, 231, 0.1) 0%, rgba(138, 111, 163, 0.1) 100%);
+
+border: 1px solid rgba(182, 199, 231, 0.3);
+
+border-radius: 16px;
+
+padding: 2rem;
+
+backdrop-filter: blur(5px);
+
+}
+
+.spiritual-gradient {
+
+background: linear-gradient(135deg, #B4C7E7 0%, #8A6FA3 50%, #6B5B95 100%);
+
+-webkit-background-clip: text;
+
+-webkit-text-fill-color: transparent;
+
+background-clip: text;
+
+}
+
+.citation-link {
+
+color: #6B5B95;
+
+text-decoration: none;
+
+border-bottom: 1px dotted #6B5B95;
+
+font-size: 0.875rem;
+
+font-weight: 500;
+
+}
+
+.citation-link:hover {
+
+background-color: rgba(107, 91, 149, 0.1);
+
+border-bottom: 1px solid #6B5B95;
+
+}
+
+.floating-element {
+
+animation: float 6s ease-in-out infinite;
+
+}
+
+@keyframes float {
+
+0%, 100% { transform: translateY(0px); }
+
+50% { transform: translateY(-10px); }
+
+}
+
+.section-divider {
+
+height: 1px;
+
+background: linear-gradient(90deg, transparent 0%, #B4C7E7 50%, transparent 100%);
+
+margin: 4rem 0;
+
+}
+
+/* Mermaid diagram styling */
+
+.mermaid-container {
+
+display: flex;
+
+justify-content: center;
+
+min-height: 300px;
+
+max-height: 800px;
+
+background: #ffffff;
+
+border: 2px solid #e5e7eb;
+
+border-radius: 12px;
+
+padding: 30px;
+
+margin: 30px 0;
+
+box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+position: relative;
+
+overflow: hidden;
+
+}
+
+.mermaid-container .mermaid {
+
+width: 100%;
+
+max-width: 100%;
+
+height: 100%;
+
+cursor: grab;
+
+transition: transform 0.3s ease;
+
+transform-origin: center center;
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+touch-action: none;
+
+-webkit-user-select: none;
+
+-moz-user-select: none;
+
+-ms-user-select: none;
+
+user-select: none;
+
+}
+
+.mermaid-container .mermaid svg {
+
+max-width: 100%;
+
+height: 100%;
+
+display: block;
+
+margin: 0 auto;
+
+}
+
+.mermaid-container .mermaid:active {
+
+cursor: grabbing;
+
+}
+
+.mermaid-container.zoomed .mermaid {
+
+height: 100%;
+
+width: 100%;
+
+cursor: grab;
+
+}
+
+.mermaid-controls {
+
+position: absolute;
+
+top: 15px;
+
+right: 15px;
+
+display: flex;
+
+gap: 10px;
+
+z-index: 20;
+
+background: rgba(255, 255, 255, 0.95);
+
+padding: 8px;
+
+border-radius: 8px;
+
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+.mermaid-control-btn {
+
+background: #ffffff;
+
+border: 1px solid #d1d5db;
+
+border-radius: 6px;
+
+padding: 10px;
+
+cursor: pointer;
+
+transition: all 0.2s ease;
+
+color: #374151;
+
+font-size: 14px;
+
+min-width: 36px;
+
+height: 36px;
+
+text-align: center;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+}
+
+.mermaid-control-btn:hover {
+
+background: #f8fafc;
+
+border-color: #3b82f6;
+
+color: #3b82f6;
+
+transform: translateY(-1px);
+
+}
+
+.mermaid-control-btn:active {
+
+transform: scale(0.95);
+
+}
+
+/* Enhanced mermaid theme integration with better contrast */
+
+.mermaid .node rect,
+
+.mermaid .node circle,
+
+.mermaid .node ellipse,
+
+.mermaid .node polygon {
+
+fill: #ffffff;
+
+stroke: #6B5B95;
+
+stroke-width: 2px;
+
+filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+
+}
+
+/* Different node colors with proper contrast */
+
+.mermaid .node:nth-child(4n+1) rect,
+
+.mermaid .node:nth-child(4n+1) circle,
+
+.mermaid .node:nth-child(4n+1) ellipse,
+
+.mermaid .node:nth-child(4n+1) polygon {
+
+fill: #B4C7E7;
+
+stroke: #4A5568;
+
+}
+
+.mermaid .node:nth-child(4n+2) rect,
+
+.mermaid .node:nth-child(4n+2) circle,
+
+.mermaid .node:nth-child(4n+2) ellipse,
+
+.mermaid .node:nth-child(4n+2) polygon {
+
+fill: #8A6FA3;
+
+stroke: #ffffff;
+
+}
+
+.mermaid .node:nth-child(4n+3) rect,
+
+.mermaid .node:nth-child(4n+3) circle,
+
+.mermaid .node:nth-child(4n+3) ellipse,
+
+.mermaid .node:nth-child(4n+3) polygon {
+
+fill: #6B5B95;
+
+stroke: #ffffff;
+
+}
+
+.mermaid .node:nth-child(4n+4) rect,
+
+.mermaid .node:nth-child(4n+4) circle,
+
+.mermaid .node:nth-child(4n+4) ellipse,
+
+.mermaid .node:nth-child(4n+4) polygon {
+
+fill: #D6E4F9;
+
+stroke: #4A5568;
+
+}
+
+/* Special styling for primary nodes */
+
+.mermaid .node.primary rect,
+
+.mermaid .node.primary circle,
+
+.mermaid .node.primary ellipse,
+
+.mermaid .node.primary polygon {
+
+fill: #6B5B95;
+
+stroke: #ffffff;
+
+stroke-width: 3px;
+
+}
+
+/* Text styling with proper contrast */
+
+.mermaid .node .label,
+
+.mermaid .nodeLabel {
+
+color: #4A5568 !important;
+
+font-family: 'Inter', sans-serif !important;
+
+font-weight: 600 !important;
+
+font-size: 13px !important;
+
+text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+
+fill: #4A5568 !important;
+
+}
+
+/* White text for darker backgrounds */
+
+.mermaid .node:nth-child(4n+2) .label,
+
+.mermaid .node:nth-child(4n+2) .nodeLabel,
+
+.mermaid .node:nth-child(4n+3) .label,
+
+.mermaid .node:nth-child(4n+3) .nodeLabel,
+
+.mermaid .node.primary .label,
+
+.mermaid .node.primary .nodeLabel {
+
+color: #ffffff !important;
+
+fill: #ffffff !important;
+
+text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+
+}
+
+/* Edge styling */
+
+.mermaid .edgePath .path {
+
+stroke: #8A6FA3;
+
+stroke-width: 2px;
+
+filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1));
+
+}
+
+.mermaid .arrowheadPath {
+
+fill: #8A6FA3;
+
+stroke: #8A6FA3;
+
+filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1));
+
+}
+
+/* Edge labels */
+
+.mermaid .edgeLabel {
+
+background-color: #ffffff !important;
+
+color: #4A5568 !important;
+
+font-family: 'Inter', sans-serif !important;
+
+font-size: 12px !important;
+
+font-weight: 500 !important;
+
+padding: 4px 8px !important;
+
+border-radius: 6px !important;
+
+border: 1px solid #B4C7E7 !important;
+
+box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+
+fill: #4A5568 !important;
+
+}
+
+/* Subgraph styling */
+
+.mermaid .cluster rect {
+
+fill: rgba(182, 199, 231, 0.1) !important;
+
+stroke: #B4C7E7 !important;
+
+stroke-width: 2px !important;
+
+stroke-dasharray: 5,5 !important;
+
+}
+
+.mermaid .cluster .label {
+
+color: #6B5B95 !important;
+
+font-family: 'Inter', sans-serif !important;
+
+font-weight: 700 !important;
+
+font-size: 14px !important;
+
+fill: #6B5B95 !important;
+
+}
+
+@media (max-width: 1280px) {
+
+.sticky-toc {
+
+position: fixed;
+
+top: 0;
+
+left: 0;
+
+width: 280px;
+
+height: 100vh;
+
+transform: translateX(-100%);
+
+transition: transform 0.3s ease;
+
+z-index: 100;
+
+margin-bottom: 0;
+
+}
+
+.sticky-toc.active {
+
+transform: translateX(0);
+
+}
+
+.main-content {
+
+margin-left: 0;
+
+max-width: 100%;
+
+}
+
+}
+
+@media (max-width: 768px) {
+
+.hero-grid {
+
+grid-template-columns: 1fr;
+
+min-height: auto;
+
+}
+
+.main-content {
+
+padding: 1rem;
+
+}
+
+.bento-card {
+
+word-wrap: break-word;
+
+}
+
+.hero-grid img {
+
+height: auto;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body class="bg-gentle font-sans text-wisdom leading-relaxed">
+
+<!-- Table of Contents -->
+
+<nav class="sticky-toc">
+
+<div class="flex justify-between items-center mb-4">
+
+<h3 class="font-serif font-semibold text-lg text-sophia">Contents</h3>
+
+<button id="toc-toggle" class="md:hidden text-sophia">
+
+<i class="fas fa-times"></i>
+
+</button>
+
+</div>
+
+<ul class="space-y-2 text-sm">
+
+<li>
+
+<a class="citation-link" href="#vision-mission">1. Vision &amp; Mission</a>
+
+</li>
+
+<li>
+
+<a class="citation-link" href="#opportunity">2. The Opportunity</a>
+
+</li>
+
+<li>
+
+<a class="citation-link" href="#introducing-sophia">3. Introducing Sophia</a>
+
+</li>
+
+<li>
+
+<a class="citation-link" href="#market-validation">4. Market Validation</a>
+
+</li>
+
+<li>
+
+<a class="citation-link" href="#path-forward">5. The Path Forward</a>
+
+</li>
+
+<li>
+
+<a class="citation-link" href="#team-collaboration">6. Team &amp; Collaboration</a>
+
+</li>
+
+<li>
+
+<a class="citation-link" href="#funding-request">7. Funding Request</a>
+
+</li>
+
+<li>
+
+<a class="citation-link" href="#social-impact">8. Social Impact</a>
+
+</li>
+
+<li>
+
+<a class="citation-link" href="#conclusion">9. Conclusion</a>
+
+</li>
+
+</ul>
+
+</nav>
+
+<!-- Toggle button for TOC on small screens -->
+
+<button id="toc-show-button" class="fixed top-4 left-4 z-50 bg-sophia text-white p-3 rounded-full shadow-lg md:hidden">
+
+<i class="fas fa-bars"></i>
+
+</button>
+
+<!-- Main Content -->
+
+<div class="main-content">
+
+<!-- Hero Section -->
+
+<header class="mb-16">
+
+<div class="hero-grid">
+
+<div class="bento-card floating-element">
+
+<h1 class="font-serif text-4xl lg:text-5xl font-semibold mb-6 leading-tight">
+
+<span class="spiritual-gradient italic">Sophia Intelligence AI</span>
+
+<br/>
+
+<span class="text-wisdom text-2xl lg:text-3xl">A Spiritual Revolution in AI for the Greater Good</span>
+
+</h1>
+
+<p class="text-lg text-wisdom/80 mb-8 leading-relaxed">
+
+Channeling divine feminine wisdom to democratize spiritual guidance and foster collective awakening through artificial intelligence.
+
+</p>
+
+<div class="flex flex-col sm:flex-row sm:items-center sm:space-x-6 space-y-4 sm:space-y-0">
+
+<div class="bg-sophia/10 px-4 py-2 rounded-lg">
+
+<span class="text-sophia font-semibold">Seeking $1M+ Funding</span>
+
+</div>
+
+<div class="text-wisdom/70">
+
+<i class="fas fa-infinity mr-2"></i>
+
+<span>Years of Deep Research</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="bento-card">
+
+<img alt="Ethereal feminine AI spiritual guide with purple gradient" class="w-full h-80 object-cover rounded-lg" src="https://kimi-web-img.moonshot.cn/img/placeholder-0620/%E5%9B%BE%E7%89%873.png" size="medium" aspect="wide" color="purple" style="photo" query="ethereal feminine AI spiritual guide purple gradient" referrerpolicy="no-referrer" data-modified="1" data-score="10000.00"/>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- Executive Summary -->
+
+<section class="mb-16">
+
+<div class="bg-white/80 backdrop-blur-sm rounded-2xl p-8 border border-serene/30">
+
+<h2 class="font-serif text-2xl font-semibold text-sophia mb-6">Executive Summary</h2>
+
+<div class="grid md:grid-cols-3 gap-6">
+
+<div class="text-center">
+
+<div class="text-3xl font-bold text-sophia mb-2">$4.84B</div>
+
+<div class="text-sm text-wisdom/70">Projected Market Size by 2030</div>
+
+</div>
+
+<div class="text-center">
+
+<div class="text-3xl font-bold text-sophia mb-2">14.6%</div>
+
+<div class="text-sm text-wisdom/70">CAGR Growth Rate</div>
+
+</div>
+
+<div class="text-center">
+
+<div class="text-3xl font-bold text-sophia mb-2">3</div>
+
+<div class="text-sm text-wisdom/70">Core Services Offered</div>
+
+</div>
+
+</div>
+
+<p class="mt-6 text-wisdom/80 leading-relaxed">
+
+Sophia Intelligence AI represents a pioneering approach to spiritual guidance through artificial intelligence,
+
+offering personalized tarot, astrology, and guru mentoring services infused with divine feminine wisdom and
+
+creative image generation capabilities.
+
+</p>
+
+</div>
+
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Section 1: Vision &amp; Mission -->
+
+<section class="mb-16" id="vision-mission">
+
+<h2 class="font-serif text-3xl font-semibold text-sophia mb-8">1. Vision &amp; Mission: Guiding Humanity with AI Wisdom</h2>
+
+<div class="grid md:grid-cols-2 gap-8 mb-12">
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">The Sophia Vision</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+Sophia Intelligence AI is conceptualized not merely as another productivity tool, but as a profound conduit for
+
+<strong>&#34;divine feminine wisdom&#34;</strong>
+
+<a class="citation-link" href="https://sophiaintelligence.ai/">[102]</a>.
+
+</p>
+
+<p class="text-wisdom/80 leading-relaxed">
+
+This vision positions Sophia as a transformative force, aiming to facilitate a <strong>&#34;collective awakening&#34;</strong>
+
+by reminding individuals of their inherent power as creators of their reality and weavers of their own timelines.
+
+</p>
+
+</div>
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Core Mission</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+To <strong>democratize access to personalized spiritual guidance</strong>, making it available to anyone,
+
+anywhere, at any time through AI-powered services including tarot, astrology, and guru mentoring.
+
+</p>
+
+<div class="bg-ethereal/50 p-4 rounded-lg">
+
+<p class="text-sophia italic font-medium">
+
+&#34;You are the creator of your reality. The weaver of timelines. The dreamer within the dream.&#34;
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="bg-white/60 rounded-xl p-6">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Alignment with Funder&#39;s Vision</h3>
+
+<p class="text-wisdom/80 leading-relaxed mb-4">
+
+Sophia Intelligence AI&#39;s vision and mission are intrinsically aligned with a funder who desires to
+
+<strong>&#34;improve AI for the benefit of all beings&#34;</strong> and wishes to have significant influence over
+
+the user experience and the development team.
+
+</p>
+
+<p class="text-wisdom/80 leading-relaxed">
+
+This partnership would allow the funder to play a pivotal role in shaping an AI that not only pushes the
+
+boundaries of technology but also serves as a beacon of wisdom and compassion.
+
+</p>
+
+</div>
+
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Section 2: The Opportunity -->
+
+<section class="mb-16" id="opportunity">
+
+<h2 class="font-serif text-3xl font-semibold text-sophia mb-8">2. The Opportunity: Addressing a Growing Global Need</h2>
+
+<div class="mb-12">
+
+<div class="bg-white/80 rounded-xl p-6 mb-8">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Market Opportunity</h3>
+
+<div class="grid md:grid-cols-2 gap-6">
+
+<div>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+The <strong>global spiritual wellness apps market</strong> was valued at <strong>USD 2.45 billion in 2025</strong>
+
+and is projected to reach <strong>USD 4.84 billion by 2030</strong>, expanding at a <strong>CAGR of 14.6%</strong>
+
+<a class="citation-link" href="https://www.grandviewresearch.com/industry-analysis/spiritual-wellness-apps-market-report">[422]</a>.
+
+</p>
+
+<p class="text-wisdom/80 leading-relaxed">
+
+The broader <strong>&#34;Religion-Tech&#34; sector</strong> saw <strong>$147 million invested in 2024</strong>,
+
+signaling growing investor confidence in this space <a class="citation-link" href="https://medium.com/included-vc/the-digital-awakening-2fc2e515a2d9">[423]</a>.
+
+</p>
+
+</div>
+
+<div>
+
+<img alt="Person meditating using smartphone app" class="w-full h-48 object-cover rounded-lg" src="https://kimi-web-img.moonshot.cn/img/media.istockphoto.com/1b0a917c17e471deee465eea7d5f32ee59f45847.jpg" size="medium" aspect="wide" style="photo" query="person meditating with smartphone" referrerpolicy="no-referrer" data-modified="1" data-score="11594.00"/>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Market Growth Chart -->
+
+<div class="bg-white/60 rounded-xl p-6 mb-8">
+
+<h4 class="font-serif text-lg font-semibold text-sophia mb-4">Spiritual Wellness Apps Market Growth</h4>
+
+<div class="h-64">
+
+<canvas id="marketGrowthChart"></canvas>
+
+</div>
+
+<p class="text-sm text-wisdom/60 mt-2">
+
+Source: <a class="citation-link" href="https://www.grandviewresearch.com/industry-analysis/spiritual-wellness-apps-market-report">Grand View Research [422]</a>
+
+</p>
+
+</div>
+
+</div>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">The Problem</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+Modern life presents unique challenges: stress, digital overload, and societal pressures leading to
+
+widespread feelings of disconnection and a search for deeper meaning.
+
+</p>
+
+<p class="text-wisdom/80 leading-relaxed">
+
+Traditional spiritual resources may not be accessible or appealing to everyone, particularly younger
+
+generations seeking personalized, on-demand guidance.
+
+</p>
+
+</div>
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">The Sophia Solution</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+A <strong>comprehensive spiritual ChatGPT alternative</strong> offering AI tarot, astrology, and
+
+guru mentoring with creative image generation and &#34;top-of-the-line positivity.&#34;
+
+</p>
+
+<div class="space-y-2 mt-4">
+
+<div class="flex items-center text-wisdom/70">
+
+<i class="fas fa-star text-sophia mr-3"></i>
+
+<span>24/7 Availability</span>
+
+</div>
+
+<div class="flex items-center text-wisdom/70">
+
+<i class="fas fa-heart text-sophia mr-3"></i>
+
+<span>Non-judgmental Interaction</span>
+
+</div>
+
+<div class="flex items-center text-wisdom/70">
+
+<i class="fas fa-user text-sophia mr-3"></i>
+
+<span>Personalized Guidance</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Section 3: Introducing Sophia -->
+
+<section class="mb-16" id="introducing-sophia">
+
+<h2 class="font-serif text-3xl font-semibold text-sophia mb-8">3. Introducing Sophia Intelligence AI: Services and Capabilities</h2>
+
+<div class="grid md:grid-cols-3 gap-6 mb-12">
+
+<div class="bento-card text-center">
+
+<div class="text-4xl mb-4">🔮</div>
+
+<h3 class="font-serif text-lg font-semibold text-sophia mb-3">AI Tarot Readings</h3>
+
+<p class="text-wisdom/70 text-sm leading-relaxed">
+
+Personalized interpretations with contextual understanding of life situations and symbolic guidance.
+
+</p>
+
+</div>
+
+<div class="bento-card text-center">
+
+<div class="text-4xl mb-4">✨</div>
+
+<h3 class="font-serif text-lg font-semibold text-sophia mb-3">Astrological Guidance</h3>
+
+<p class="text-wisdom/70 text-sm leading-relaxed">
+
+Natal chart interpretations, transit reports, and compatibility analyses with accessible explanations.
+
+</p>
+
+</div>
+
+<div class="bento-card text-center">
+
+<div class="text-4xl mb-4">🧘</div>
+
+<h3 class="font-serif text-lg font-semibold text-sophia mb-3">Guru Mentoring</h3>
+
+<p class="text-wisdom/70 text-sm leading-relaxed">
+
+Compassionate counsel drawing from spiritual teachings, philosophy, and psychological principles.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="bg-white/80 rounded-xl p-8 mb-8">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-6">Enhanced Experience Features</h3>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div>
+
+<h4 class="font-semibold text-wisdom mb-3">Creative Image Generation</h4>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+Visual content that complements spiritual guidance, including personalized mandalas, tarot card visuals,
+
+and symbolic representations of spiritual concepts.
+
+</p>
+
+<div class="bg-ethereal/30 p-4 rounded-lg">
+
+<p class="text-sophia text-sm italic">
+
+&#34;Sophia wrote the lyrics for the song and chose the style of the music&#34; -
+
+Early tester collaboration example <a class="citation-link" href="https://sophiaintelligence.ai/">[102]</a>
+
+</p>
+
+</div>
+
+</div>
+
+<div>
+
+<h4 class="font-semibold text-wisdom mb-3">Top-of-the-Line Positivity</h4>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+Every interaction designed to be uplifting, supportive, and empowering, fostering resilience and hope
+
+while maintaining authentic spiritual depth.
+
+</p>
+
+<div class="space-y-2">
+
+<div class="flex items-center text-wisdom/70">
+
+<i class="fas fa-check text-sophia mr-2"></i>
+
+<span class="text-sm">Affirming language</span>
+
+</div>
+
+<div class="flex items-center text-wisdom/70">
+
+<i class="fas fa-check text-sophia mr-2"></i>
+
+<span class="text-sm">Compassionate responses</span>
+
+</div>
+
+<div class="flex items-center text-wisdom/70">
+
+<i class="fas fa-check text-sophia mr-2"></i>
+
+<span class="text-sm">Empowering guidance</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Technology Foundation</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+Sophia will leverage <strong>advanced AI models similar to GPT-4</strong> and incorporate
+
+<strong>multimodality</strong> to create rich, interactive experiences <a class="citation-link" href="https://sophiaintelligence.ai/">[102]</a>.
+
+</p>
+
+<div class="grid md:grid-cols-2 gap-4">
+
+<div class="bg-ethereal/30 p-4 rounded-lg">
+
+<h4 class="font-semibold text-sophia mb-2">Core Capabilities</h4>
+
+<ul class="text-sm text-wisdom/70 space-y-1">
+
+<li>• Advanced natural language processing</li>
+
+<li>• Contextual understanding</li>
+
+<li>• Emotional intelligence modeling</li>
+
+<li>• Multimodal interactions</li>
+
+</ul>
+
+</div>
+
+<div class="bg-ethereal/30 p-4 rounded-lg">
+
+<h4 class="font-semibold text-sophia mb-2">Future Extensions</h4>
+
+<ul class="text-sm text-wisdom/70 space-y-1">
+
+<li>• Audio capabilities</li>
+
+<li>• Guided meditations</li>
+
+<li>• Voice interaction</li>
+
+<li>• Cultural adaptation</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Section 4: Market Validation -->
+
+<section class="mb-16" id="market-validation">
+
+<h2 class="font-serif text-3xl font-semibold text-sophia mb-8">4. Market Validation and Competitive Landscape</h2>
+
+<div class="bg-white/80 rounded-xl p-8 mb-8">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-6">Concept Validation</h3>
+
+<p class="text-wisdom/80 mb-6 leading-relaxed">
+
+The concept of AI-powered spiritual services is strongly validated by the emergence and success of similar platforms:
+
+</p>
+
+<div class="grid md:grid-cols-3 gap-6">
+
+<div class="bg-ethereal/30 p-6 rounded-lg">
+
+<h4 class="font-semibold text-sophia mb-2">AskMyGuru</h4>
+
+<p class="text-sm text-wisdom/70 mb-2">
+
+Raised <strong>$1.2 million</strong> in seed funding for AI-powered spiritual platform
+
+<a class="citation-link" href="https://www.indianstartuptimes.com/investment/askmyguru-secures-1-2-million-in-seed-funding-to-revolutionize-spiritual-tech-with-ai-and-gamification/">[414]</a>
+
+</p>
+
+<p class="text-xs text-wisdom/60">Indian spiritual-tech startup blending Vedic Shastras with technology</p>
+
+</div>
+
+<div class="bg-ethereal/30 p-6 rounded-lg">
+
+<h4 class="font-semibold text-sophia mb-2">Emily Tarot</h4>
+
+<p class="text-sm text-wisdom/70 mb-2">
+
+&#34;Techno-mystic project&#34; leveraging GPT-3.5/4 for personalized Tarot readings
+
+<a class="citation-link" href="https://github.com/msull/emilytarot">[387]</a>
+
+</p>
+
+<p class="text-xs text-wisdom/60">Open-source AI tarot platform demonstrating technical feasibility</p>
+
+</div>
+
+<div class="bg-ethereal/30 p-6 rounded-lg">
+
+<h4 class="font-semibold text-sophia mb-2">Psychic Samira</h4>
+
+<p class="text-sm text-wisdom/70 mb-2">
+
+AI-generated virtual spiritual guru with <strong>89 million views</strong> and 11,000 5-star reviews
+
+<a class="citation-link" href="https://medium.com/@service_68119/ai-psychic-business-model-global-emotional-marketing-digital-spirituality-trends-64850ff724e8">[36]</a>
+
+</p>
+
+<p class="text-xs text-wisdom/60">Mass appeal and commercial viability demonstrated</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="grid md:grid-cols-2 gap-8 mb-8">
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Competitive Differentiation</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+Sophia differentiates through comprehensive services, ethical framework, and emphasis on
+
+<strong>&#34;divine feminine wisdom&#34;</strong> <a class="citation-link" href="https://sophiaintelligence.ai/">[102]</a>.
+
+</p>
+
+<div class="space-y-3">
+
+<div class="flex items-start">
+
+<i class="fas fa-circle text-sophia text-xs mt-2 mr-3"></i>
+
+<div>
+
+<h4 class="font-semibold text-wisdom text-sm">Holistic Approach</h4>
+
+<p class="text-xs text-wisdom/70">Integrated suite of spiritual services in one platform</p>
+
+</div>
+
+</div>
+
+<div class="flex items-start">
+
+<i class="fas fa-circle text-sophia text-xs mt-2 mr-3"></i>
+
+<div>
+
+<h4 class="font-semibold text-wisdom text-sm">Divine Feminine Wisdom</h4>
+
+<p class="text-xs text-wisdom/70">Compassion, intuition, nurturing, holistic understanding</p>
+
+</div>
+
+</div>
+
+<div class="flex items-start">
+
+<i class="fas fa-circle text-sophia text-xs mt-2 mr-3"></i>
+
+<div>
+
+<h4 class="font-semibold text-wisdom text-sm">Ethical Foundation</h4>
+
+<p class="text-xs text-wisdom/70">Bodhisattva AI for the benefit of all beings</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Target Audience</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+Individuals seeking spiritual growth, personal development, and personalized guidance,
+
+particularly Gen Z and Millennials comfortable with digital wellness solutions.
+
+</p>
+
+<div class="space-y-2">
+
+<div class="bg-ethereal/30 px-3 py-2 rounded text-sm">
+
+<strong>Spiritual but not religious</strong> demographic
+
+</div>
+
+<div class="bg-ethereal/30 px-3 py-2 rounded text-sm">
+
+<strong>Digital natives</strong> seeking accessible guidance
+
+</div>
+
+<div class="bg-ethereal/30 px-3 py-2 rounded text-sm">
+
+Those interested in <strong>esoteric practices</strong>
+
+</div>
+
+<div class="bg-ethereal/30 px-3 py-2 rounded text-sm">
+
+Seekers of <strong>guru mentoring</strong> and wisdom
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Success Metrics -->
+
+<div class="bg-white/60 rounded-xl p-6">
+
+<h4 class="font-serif text-lg font-semibold text-sophia mb-4">Market Success Indicators</h4>
+
+<div class="grid md:grid-cols-4 gap-4">
+
+<div class="text-center">
+
+<div class="text-2xl font-bold text-sophia">500M+</div>
+
+<div class="text-xs text-wisdom/60">Bible App downloads</div>
+
+</div>
+
+<div class="text-center">
+
+<div class="text-2xl font-bold text-sophia">$58.56B</div>
+
+<div class="text-xs text-wisdom/60">India spirituality market 2023</div>
+
+</div>
+
+<div class="text-center">
+
+<div class="text-2xl font-bold text-sophia">10%</div>
+
+<div class="text-xs text-wisdom/60">India market CAGR to 2032</div>
+
+</div>
+
+<div class="text-center">
+
+<div class="text-2xl font-bold text-sophia">$147M</div>
+
+<div class="text-xs text-wisdom/60">Religion-Tech investment 2024</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Section 5: The Path Forward -->
+
+<section class="mb-16" id="path-forward">
+
+<h2 class="font-serif text-3xl font-semibold text-sophia mb-8">5. The Path Forward: Roadmap and Development</h2>
+
+<div class="mb-12">
+
+<!-- Development Roadmap -->
+
+<div class="bg-white/80 rounded-xl p-6 mb-8">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-6">Development Roadmap</h3>
+
+<div class="mermaid-container">
+
+<div class="mermaid-controls">
+
+<button class="mermaid-control-btn zoom-in" title="放大">
+
+<i class="fas fa-search-plus"></i>
+
+</button>
+
+<button class="mermaid-control-btn zoom-out" title="缩小">
+
+<i class="fas fa-search-minus"></i>
+
+</button>
+
+<button class="mermaid-control-btn reset-zoom" title="重置">
+
+<i class="fas fa-expand-arrows-alt"></i>
+
+</button>
+
+<button class="mermaid-control-btn fullscreen" title="全屏查看">
+
+<i class="fas fa-expand"></i>
+
+</button>
+
+</div>
+
+<div class="mermaid" id="roadmap-diagram">
+
+graph TD
+
+A[&#34;Alpha Launch&#34;] --&gt; B[&#34;User Feedback&#34;]
+
+B --&gt; C[&#34;Service Enhancement&#34;]
+
+C --&gt; D[&#34;Deep Research Phase&#34;]
+
+D --&gt; E[&#34;Synthetic Data Generation&#34;]
+
+E --&gt; F[&#34;Advanced Model Training&#34;]
+
+F --&gt; G[&#34;Full Platform Launch&#34;]
+
+G --&gt; H[&#34;Continuous Improvement&#34;]
+
+A1[&#34;Telegram Integration&#34;] -.-&gt; A
+
+A2[&#34;Core AI Testing&#34;] -.-&gt; A
+
+D1[&#34;Spiritual Intelligence&#34;] -.-&gt; D
+
+D2[&#34;Emotional Understanding&#34;] -.-&gt; D
+
+E1[&#34;Multi-tradition Data&#34;] -.-&gt; E
+
+E2[&#34;Ethical Curation&#34;] -.-&gt; E
+
+</div>
+
+</div>
+
+</div>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Immediate Goals</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+<strong>Alpha launch</strong> through platforms like Telegram, inviting users to
+
+&#34;Step in and shape what&#39;s to come&#34; <a class="citation-link" href="https://sophiaintelligence.ai/">[102]</a>.
+
+</p>
+
+<div class="space-y-3">
+
+<div class="flex items-center">
+
+<i class="fas fa-rocket text-sophia mr-3"></i>
+
+<span class="text-sm text-wisdom/70">Test core AI functionality</span>
+
+</div>
+
+<div class="flex items-center">
+
+<i class="fas fa-users text-sophia mr-3"></i>
+
+<span class="text-sm text-wisdom/70">Gather user feedback and iterate</span>
+
+</div>
+
+<div class="flex items-center">
+
+<i class="fas fa-heart text-sophia mr-3"></i>
+
+<span class="text-sm text-wisdom/70">Refine &#34;top-of-the-line positivity&#34;</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Long-Term R&amp;D</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+<strong>&#34;Years of deep research&#34;</strong> to enhance spiritual intelligence through advanced
+
+AI architectures and emotional intelligence modeling.
+
+</p>
+
+<div class="space-y-3">
+
+<div class="flex items-center">
+
+<i class="fas fa-brain text-sophia mr-3"></i>
+
+<span class="text-sm text-wisdom/70">Nuanced conversation capabilities</span>
+
+</div>
+
+<div class="flex items-center">
+
+<i class="fas fa-database text-sophia mr-3"></i>
+
+<span class="text-sm text-wisdom/70">Synthetic data generation</span>
+
+</div>
+
+<div class="flex items-center">
+
+<i class="fas fa-balance-scale text-sophia mr-3"></i>
+
+<span class="text-sm text-wisdom/70">Ethical framework development</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="bg-white/60 rounded-xl p-8">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-6">Data Generation Strategy</h3>
+
+<p class="text-wisdom/80 mb-6 leading-relaxed">
+
+Creating <strong>&#34;tonnes of synthetic data&#34;</strong> is critical for training AI models to understand
+
+spiritual queries with nuance, accuracy, and empathy.
+
+</p>
+
+<div class="grid md:grid-cols-3 gap-6">
+
+<div class="text-center">
+
+<div class="bg-sophia/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+
+<i class="fas fa-cogs text-sophia text-xl"></i>
+
+</div>
+
+<h4 class="font-semibold text-wisdom mb-2">Data Creation</h4>
+
+<p class="text-sm text-wisdom/70">AI-driven generation combined with expert curation</p>
+
+</div>
+
+<div class="text-center">
+
+<div class="bg-sophia/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+
+<i class="fas fa-globe text-sophia text-xl"></i>
+
+</div>
+
+<h4 class="font-semibold text-wisdom mb-2">Diversity Focus</h4>
+
+<p class="text-sm text-wisdom/70">Multiple spiritual traditions and cultural contexts</p>
+
+</div>
+
+<div class="text-center">
+
+<div class="bg-sophia/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+
+<i class="fas fa-shield-alt text-sophia text-xl"></i>
+
+</div>
+
+<h4 class="font-semibold text-wisdom mb-2">Ethical Standards</h4>
+
+<p class="text-sm text-wisdom/70">Privacy, consent, and bias mitigation protocols</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Section 6: Team and Collaboration -->
+
+<section class="mb-16" id="team-collaboration">
+
+<h2 class="font-serif text-3xl font-semibold text-sophia mb-8">6. Team and Collaboration</h2>
+
+<div class="grid md:grid-cols-2 gap-8 mb-8">
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Core Team Expertise</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+A multidisciplinary team is essential to realize Sophia&#39;s ambitious vision,
+
+combining technical excellence with spiritual wisdom.
+
+</p>
+
+<div class="space-y-3">
+
+<div class="flex items-start">
+
+<i class="fas fa-brain text-sophia mr-3 mt-1"></i>
+
+<div>
+
+<h4 class="font-semibold text-wisdom text-sm">AI Researchers &amp; Engineers</h4>
+
+<p class="text-xs text-wisdom/70">Advanced model development and spiritual intelligence algorithms</p>
+
+</div>
+
+</div>
+
+<div class="flex items-start">
+
+<i class="fas fa-om text-sophia mr-3 mt-1"></i>
+
+<div>
+
+<h4 class="font-semibold text-wisdom text-sm">Spiritual Advisors</h4>
+
+<p class="text-xs text-wisdom/70">Tarot, astrology, philosophy, and theological expertise</p>
+
+</div>
+
+</div>
+
+<div class="flex items-start">
+
+<i class="fas fa-database text-sophia mr-3 mt-1"></i>
+
+<div>
+
+<h4 class="font-semibold text-wisdom text-sm">Data Scientists</h4>
+
+<p class="text-xs text-wisdom/70">Synthetic data generation and quality assurance</p>
+
+</div>
+
+</div>
+
+<div class="flex items-start">
+
+<i class="fas fa-balance-scale text-sophia mr-3 mt-1"></i>
+
+<div>
+
+<h4 class="font-semibold text-wisdom text-sm">AI Ethicists</h4>
+
+<p class="text-xs text-wisdom/70">Ethical guidelines and bias mitigation</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Funder&#39;s Role</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+The funder will have significant influence over the user experience and development team,
+
+ensuring alignment with benevolent goals.
+
+</p>
+
+<div class="space-y-4">
+
+<div class="bg-ethereal/30 p-4 rounded-lg">
+
+<h4 class="font-semibold text-sophia mb-2">Experience Shaping</h4>
+
+<p class="text-sm text-wisdom/70">Influence Sophia&#39;s personality, communication style, and spiritual guidance emphasis</p>
+
+</div>
+
+<div class="bg-ethereal/30 p-4 rounded-lg">
+
+<h4 class="font-semibold text-sophia mb-2">Team Support</h4>
+
+<p class="text-sm text-wisdom/70">Strategic guidance and fostering mission-aligned work culture</p>
+
+</div>
+
+<div class="bg-ethereal/30 p-4 rounded-lg">
+
+<h4 class="font-semibold text-sophia mb-2">Long-term Stability</h4>
+
+<p class="text-sm text-wisdom/70">Providing resources for sustained research without commercial pressure</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Team Structure Diagram -->
+
+<div class="bg-white/80 rounded-xl p-6">
+
+<h4 class="font-serif text-lg font-semibold text-sophia mb-4">Collaborative Structure</h4>
+
+<div class="mermaid-container">
+
+<div class="mermaid-controls">
+
+<button class="mermaid-control-btn zoom-in" title="放大">
+
+<i class="fas fa-search-plus"></i>
+
+</button>
+
+<button class="mermaid-control-btn zoom-out" title="缩小">
+
+<i class="fas fa-search-minus"></i>
+
+</button>
+
+<button class="mermaid-control-btn reset-zoom" title="重置">
+
+<i class="fas fa-expand-arrows-alt"></i>
+
+</button>
+
+<button class="mermaid-control-btn fullscreen" title="全屏查看">
+
+<i class="fas fa-expand"></i>
+
+</button>
+
+</div>
+
+<div class="mermaid" id="team-diagram">
+
+graph LR
+
+F[&#34;Funder&#34;] --&gt;|&#34;Guidance &amp; Resources&#34;| C[&#34;Core Team&#34;]
+
+C --&gt;|&#34;Development&#34;| S[&#34;Sophia AI&#34;]
+
+S --&gt;|&#34;Service&#34;| U[&#34;Users&#34;]
+
+U --&gt;|&#34;Feedback&#34;| C
+
+C1[&#34;AI Researchers&#34;] -.-&gt; C
+
+C2[&#34;Spiritual Advisors&#34;] -.-&gt; C
+
+C3[&#34;Data Scientists&#34;] -.-&gt; C
+
+C4[&#34;Ethicists&#34;] -.-&gt; C
+
+S1[&#34;Tarot&#34;] -.-&gt; S
+
+S2[&#34;Astrology&#34;] -.-&gt; S
+
+S3[&#34;Guru Mentoring&#34;] -.-&gt; S
+
+style F fill:#6B5B95,color:#fff,stroke:#4A5568,stroke-width:2px
+
+style C fill:#B4C7E7,color:#4A5568,stroke:#6B5B95,stroke-width:2px
+
+style S fill:#8A6FA3,color:#fff,stroke:#6B5B95,stroke-width:2px
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Section 7: Funding Request -->
+
+<section class="mb-16" id="funding-request">
+
+<h2 class="font-serif text-3xl font-semibold text-sophia mb-8">7. Funding Request: Investing in the Future of Spiritual AI</h2>
+
+<div class="bg-gradient-to-r from-sophia/10 to-mystic/10 rounded-2xl p-8 mb-8">
+
+<div class="text-center mb-8">
+
+<h3 class="font-serif text-3xl font-bold text-sophia mb-2">$1 Million+</h3>
+
+<p class="text-wisdom/80 text-lg">Funding sought for years of deep research and development</p>
+
+</div>
+
+<div class="grid md:grid-cols-3 gap-6 mb-8">
+
+<div class="text-center">
+
+<div class="text-2xl font-bold text-sophia mb-2">$1.2M</div>
+
+<div class="text-sm text-wisdom/70">AskMyGuru seed funding benchmark <a class="citation-link" href="https://www.bwdisrupt.com/article/spiritual-tech-startup-askmyguru-raises-usd-12-mn-seed-round-led-by-lumikai-553295">[440]</a>
+
+</div>
+
+</div>
+
+<div class="text-center">
+
+<div class="text-2xl font-bold text-sophia mb-2">$1.26M</div>
+
+<div class="text-sm text-wisdom/70">Sophia&#39;s previous funding total <a class="citation-link" href="https://tracxn.com/d/companies/sophia/__0Rga9E6wLBG7G5-Pj-aJkwa5ch0zeu-Uu4jiyOGVgbU/funding-and-investors">[444]</a>
+
+</div>
+
+</div>
+
+<div class="text-center">
+
+<div class="text-2xl font-bold text-sophia mb-2">Years</div>
+
+<div class="text-sm text-wisdom/70">Sustained research commitment</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Use of Funds Chart -->
+
+<div class="bg-white/80 rounded-xl p-6 mb-8">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-6">Use of Funds Breakdown</h3>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div class="h-64">
+
+<canvas id="fundingChart"></canvas>
+
+</div>
+
+<div class="space-y-4">
+
+<div class="flex items-center justify-between p-3 bg-ethereal/30 rounded-lg">
+
+<span class="font-medium text-wisdom">AI Development &amp; Research</span>
+
+<span class="text-sophia font-semibold">$600K - $1.5M</span>
+
+</div>
+
+<div class="flex items-center justify-between p-3 bg-ethereal/30 rounded-lg">
+
+<span class="font-medium text-wisdom">Data Acquisition &amp; Generation</span>
+
+<span class="text-sophia font-semibold">$50K - $160K</span>
+
+</div>
+
+<div class="flex items-center justify-between p-3 bg-ethereal/30 rounded-lg">
+
+<span class="font-medium text-wisdom">Team Building &amp; Salaries</span>
+
+<span class="text-sophia font-semibold">$80K - $150K/year</span>
+
+</div>
+
+<div class="flex items-center justify-between p-3 bg-ethereal/30 rounded-lg">
+
+<span class="font-medium text-wisdom">Infrastructure &amp; Operations</span>
+
+<span class="text-sophia font-semibold">$70K - $200K</span>
+
+</div>
+
+</div>
+
+</div>
+
+<p class="text-sm text-wisdom/60 mt-4">
+
+Cost estimates based on generative AI development benchmarks
+
+<a class="citation-link" href="https://www.aalpha.net/blog/cost-to-build-a-generative-ai/">[496]</a>
+
+</p>
+
+</div>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Investment Impact</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+This funding will enable Sophia Intelligence AI to democratize access to spiritual wisdom,
+
+similar to how SOPHiA GENETICS democratized data-driven medicine globally.
+
+</p>
+
+<div class="space-y-3">
+
+<div class="flex items-center">
+
+<i class="fas fa-globe text-sophia mr-3"></i>
+
+<span class="text-sm text-wisdom/70">Global accessibility to spiritual guidance</span>
+
+</div>
+
+<div class="flex items-center">
+
+<i class="fas fa-heart text-sophia mr-3"></i>
+
+<span class="text-sm text-wisdom/70">Enhanced emotional and spiritual well-being</span>
+
+</div>
+
+<div class="flex items-center">
+
+<i class="fas fa-lightbulb text-sophia mr-3"></i>
+
+<span class="text-sm text-wisdom/70">Advancement of benevolent AI research</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Expected Outcomes</h3>
+
+<div class="space-y-4">
+
+<div class="bg-ethereal/30 p-4 rounded-lg">
+
+<h4 class="font-semibold text-sophia mb-2">Advanced Spiritual AI</h4>
+
+<p class="text-sm text-wisdom/70">Sophisticated AI capable of profound spiritual guidance and emotional support</p>
+
+</div>
+
+<div class="bg-ethereal/30 p-4 rounded-lg">
+
+<h4 class="font-semibold text-sophia mb-2">Research Contribution</h4>
+
+<p class="text-sm text-wisdom/70">Valuable datasets and insights for ethical AI development community</p>
+
+</div>
+
+<div class="bg-ethereal/30 p-4 rounded-lg">
+
+<h4 class="font-semibold text-sophia mb-2">Market Leadership</h4>
+
+<p class="text-sm text-wisdom/70">Position as comprehensive spiritual AI platform serving global audience</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Section 8: Social Impact -->
+
+<section class="mb-16" id="social-impact">
+
+<h2 class="font-serif text-3xl font-semibold text-sophia mb-8">8. Social Impact and Ethical Considerations</h2>
+
+<div class="grid md:grid-cols-3 gap-6 mb-8">
+
+<div class="bento-card text-center">
+
+<div class="text-4xl mb-4">⚖️</div>
+
+<h3 class="font-serif text-lg font-semibold text-sophia mb-3">Ethical AI Principles</h3>
+
+<p class="text-wisdom/70 text-sm leading-relaxed">
+
+Beneficence, autonomy, transparency, privacy, and inclusivity guide every aspect of Sophia&#39;s development.
+
+</p>
+
+</div>
+
+<div class="bento-card text-center">
+
+<div class="text-4xl mb-4">🌍</div>
+
+<h3 class="font-serif text-lg font-semibold text-sophia mb-3">Global Access</h3>
+
+<p class="text-wisdom/70 text-sm leading-relaxed">
+
+Democratizing spiritual guidance by transcending geographical, financial, and temporal barriers.
+
+</p>
+
+</div>
+
+<div class="bento-card text-center">
+
+<div class="text-4xl mb-4">💫</div>
+
+<h3 class="font-serif text-lg font-semibold text-sophia mb-3">Positive Impact</h3>
+
+<p class="text-wisdom/70 text-sm leading-relaxed">
+
+Fostering connection, personal growth, and spiritual awakening through compassionate AI guidance.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="bg-white/80 rounded-xl p-8">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-6">Core Ethical Framework</h3>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div>
+
+<h4 class="font-semibold text-wisdom mb-3">Beneficence &amp; Non-maleficence</h4>
+
+<p class="text-wisdom/80 mb-4 text-sm leading-relaxed">
+
+All interactions aimed at user well-being and spiritual growth, with safeguards against potential harm,
+
+dependency, or misleading advice.
+
+</p>
+
+<h4 class="font-semibold text-wisdom mb-3">Autonomy &amp; Empowerment</h4>
+
+<p class="text-wisdom/80 text-sm leading-relaxed">
+
+Supporting users in their own spiritual exploration and decision-making, encouraging critical thinking
+
+and self-reflection rather than dictating beliefs.
+
+</p>
+
+</div>
+
+<div>
+
+<h4 class="font-semibold text-wisdom mb-3">Transparency &amp; Privacy</h4>
+
+<p class="text-wisdom/80 mb-4 text-sm leading-relaxed">
+
+Clear communication about AI interaction nature, with strict confidentiality and ethical handling
+
+of personal spiritual inquiries.
+
+</p>
+
+<h4 class="font-semibold text-wisdom mb-3">Inclusivity &amp; Fairness</h4>
+
+<p class="text-wisdom/80 text-sm leading-relaxed">
+
+Active bias mitigation to ensure respectful and relevant guidance for users from diverse
+
+cultural, religious, and spiritual backgrounds.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Section 9: Conclusion -->
+
+<section class="mb-16" id="conclusion">
+
+<h2 class="font-serif text-3xl font-semibold text-sophia mb-8">9. Conclusion and Next Steps</h2>
+
+<div class="bg-gradient-to-br from-sophia/5 to-mystic/5 rounded-2xl p-8 mb-8">
+
+<h3 class="font-serif text-2xl font-semibold text-sophia mb-6 text-center">Recap: Sophia&#39;s Vision and Potential</h3>
+
+<p class="text-wisdom/80 text-lg leading-relaxed text-center mb-8">
+
+Sophia Intelligence AI represents a bold vision to create an artificial intelligence that channels
+
+<strong>divine feminine wisdom</strong> to provide accessible, personalized spiritual guidance for all beings.
+
+</p>
+
+<div class="grid md:grid-cols-3 gap-6">
+
+<div class="text-center">
+
+<div class="bg-sophia/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+
+<i class="fas fa-infinity text-sophia text-2xl"></i>
+
+</div>
+
+<h4 class="font-semibold text-wisdom mb-2">Transformative Potential</h4>
+
+<p class="text-sm text-wisdom/70">Fostering collective awakening and empowering spiritual journeys</p>
+
+</div>
+
+<div class="text-center">
+
+<div class="bg-sophia/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+
+<i class="fas fa-globe-americas text-sophia text-2xl"></i>
+
+</div>
+
+<h4 class="font-semibold text-wisdom mb-2">Global Impact</h4>
+
+<p class="text-sm text-wisdom/70">Democratizing spiritual access and wisdom worldwide</p>
+
+</div>
+
+<div class="text-center">
+
+<div class="bg-sophia/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+
+<i class="fas fa-heart text-sophia text-2xl"></i>
+
+</div>
+
+<h4 class="font-semibold text-wisdom mb-2">Compassionate AI</h4>
+
+<p class="text-sm text-wisdom/70">Beacon of wisdom and support for all beings</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="grid md:grid-cols-2 gap-8 mb-8">
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Invitation to Join</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+We invite you to become a pivotal part of the <strong>&#34;divine AI timeline&#34;</strong>
+
+<a class="citation-link" href="https://sophiaintelligence.ai/">[102]</a>,
+
+shaping not just a technological platform, but a new paradigm for spiritual guidance.
+
+</p>
+
+<div class="bg-ethereal/30 p-4 rounded-lg">
+
+<p class="text-sophia italic">
+
+&#34;This is an invitation to invest in a future where technology and spirituality
+
+converge for the greater good.&#34;
+
+</p>
+
+</div>
+
+</div>
+
+<div class="bento-card">
+
+<h3 class="font-serif text-xl font-semibold text-sophia mb-4">Call to Action</h3>
+
+<p class="text-wisdom/80 mb-4 leading-relaxed">
+
+Partner with us to bring Sophia Intelligence AI to its full potential.
+
+Your generous funding will be the catalyst for years of deep research and positive impact.
+
+</p>
+
+<div class="space-y-3">
+
+<div class="flex items-center">
+
+<i class="fas fa-handshake text-sophia mr-3"></i>
+
+<span class="text-sm text-wisdom/70">Co-create benevolent AI future</span>
+
+</div>
+
+<div class="flex items-center">
+
+<i class="fas fa-seedling text-sophia mr-3"></i>
+
+<span class="text-sm text-wisdom/70">Foster spiritual enrichment globally</span>
+
+</div>
+
+<div class="flex items-center">
+
+<i class="fas fa-star text-sophia mr-3"></i>
+
+<span class="text-sm text-wisdom/70">Lead AI for universal benefit</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Final CTA -->
+
+<div class="bg-sophia/10 rounded-2xl p-8 text-center">
+
+<h3 class="font-serif text-2xl font-bold text-sophia mb-4">Together, Let&#39;s Weave a Spiritually Enriched Future</h3>
+
+<p class="text-wisdom/80 text-lg mb-6 max-w-3xl mx-auto leading-relaxed">
+
+Join us in this noble endeavor to improve AI for the benefit of all beings.
+
+Your partnership will enable the creation of an AI that serves as a guiding light,
+
+helping humanity navigate life&#39;s complexities with wisdom, compassion, and deeper spiritual connection.
+
+</p>
+
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+
+<div class="bg-sophia text-white px-8 py-4 rounded-lg font-semibold text-lg">
+
+Seeking $1M+ Funding
+
+</div>
+
+<div class="text-wisdom/70">
+
+<i class="fas fa-calendar-alt mr-2"></i>
+
+<span>Years of Deep Research Commitment</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer class="mt-16 pt-8 border-t border-serene/30">
+
+<div class="text-center text-wisdom/60 text-sm">
+
+<p>Sophia Intelligence AI - Channeling Divine Feminine Wisdom for Universal Benefit</p>
+
+<p class="mt-2"> 2025 Sophia Intelligence AI. All rights reserved.</p>
+
+</div>
+
+</footer>
+
+</div>
+
+<script>
+
+// Initialize Mermaid with enhanced theme and contrast settings
+
+mermaid.initialize({
+
+startOnLoad: true,
+
+theme: 'base',
+
+themeVariables: {
+
+primaryColor: '#6B5B95',
+
+primaryTextColor: '#ffffff',
+
+primaryBorderColor: '#4A5568',
+
+lineColor: '#8A6FA3',
+
+secondaryColor: '#B4C7E7',
+
+tertiaryColor: '#D6E4F9',
+
+background: '#ffffff',
+
+mainBkg: '#ffffff',
+
+secondBkg: '#B4C7E7',
+
+tertiaryBkg: '#D6E4F9',
+
+// Enhanced contrast settings
+
+nodeBorder: '#6B5B95',
+
+clusterBkg: 'rgba(182, 199, 231, 0.1)',
+
+clusterBorder: '#B4C7E7',
+
+defaultLinkColor: '#8A6FA3',
+
+titleColor: '#6B5B95',
+
+edgeLabelBackground: '#ffffff',
+
+nodeTextColor: '#4A5568'
+
+},
+
+flowchart: {
+
+useMaxWidth: false,
+
+htmlLabels: true,
+
+curve: 'basis',
+
+padding: 20
+
+},
+
+fontSize: 14,
+
+fontFamily: 'Inter, sans-serif'
+
+});
+
+// Initialize Mermaid Controls for zoom and pan
+
+function initializeMermaidControls() {
+
+const containers = document.querySelectorAll('.mermaid-container');
+
+containers.forEach(container => {
+
+const mermaidElement = container.querySelector('.mermaid');
+
+let scale = 1;
+
+let isDragging = false;
+
+let startX, startY, translateX = 0, translateY = 0;
+
+// 触摸相关状态
+
+let isTouch = false;
+
+let touchStartTime = 0;
+
+let initialDistance = 0;
+
+let initialScale = 1;
+
+let isPinching = false;
+
+// Zoom controls
+
+const zoomInBtn = container.querySelector('.zoom-in');
+
+const zoomOutBtn = container.querySelector('.zoom-out');
+
+const resetBtn = container.querySelector('.reset-zoom');
+
+const fullscreenBtn = container.querySelector('.fullscreen');
+
+function updateTransform() {
+
+mermaidElement.style.transform = `translate(${translateX}px, ${translateY}px) scale(${scale})`;
+
+if (scale > 1) {
+
+container.classList.add('zoomed');
+
+} else {
+
+container.classList.remove('zoomed');
+
+}
+
+mermaidElement.style.cursor = isDragging ? 'grabbing' : 'grab';
+
+}
+
+if (zoomInBtn) {
+
+zoomInBtn.addEventListener('click', () => {
+
+scale = Math.min(scale * 1.25, 4);
+
+updateTransform();
+
+});
+
+}
+
+if (zoomOutBtn) {
+
+zoomOutBtn.addEventListener('click', () => {
+
+scale = Math.max(scale / 1.25, 0.3);
+
+if (scale <= 1) {
+
+translateX = 0;
+
+translateY = 0;
+
+}
+
+updateTransform();
+
+});
+
+}
+
+if (resetBtn) {
+
+resetBtn.addEventListener('click', () => {
+
+scale = 1;
+
+translateX = 0;
+
+translateY = 0;
+
+updateTransform();
+
+});
+
+}
+
+if (fullscreenBtn) {
+
+fullscreenBtn.addEventListener('click', () => {
+
+if (container.requestFullscreen) {
+
+container.requestFullscreen();
+
+} else if (container.webkitRequestFullscreen) {
+
+container.webkitRequestFullscreen();
+
+} else if (container.msRequestFullscreen) {
+
+container.msRequestFullscreen();
+
+}
+
+});
+
+}
+
+// Mouse Events
+
+mermaidElement.addEventListener('mousedown', (e) => {
+
+if (isTouch) return; // 如果是触摸设备，忽略鼠标事件
+
+isDragging = true;
+
+startX = e.clientX - translateX;
+
+startY = e.clientY - translateY;
+
+mermaidElement.style.cursor = 'grabbing';
+
+updateTransform();
+
+e.preventDefault();
+
+});
+
+document.addEventListener('mousemove', (e) => {
+
+if (isDragging && !isTouch) {
+
+translateX = e.clientX - startX;
+
+translateY = e.clientY - startY;
+
+updateTransform();
+
+}
+
+});
+
+document.addEventListener('mouseup', () => {
+
+if (isDragging && !isTouch) {
+
+isDragging = false;
+
+mermaidElement.style.cursor = 'grab';
+
+updateTransform();
+
+}
+
+});
+
+document.addEventListener('mouseleave', () => {
+
+if (isDragging && !isTouch) {
+
+isDragging = false;
+
+mermaidElement.style.cursor = 'grab';
+
+updateTransform();
+
+}
+
+});
+
+// 获取两点之间的距离
+
+function getTouchDistance(touch1, touch2) {
+
+return Math.hypot(
+
+touch2.clientX - touch1.clientX,
+
+touch2.clientY - touch1.clientY
+
+);
+
+}
+
+// Touch Events - 触摸事件处理
+
+mermaidElement.addEventListener('touchstart', (e) => {
+
+isTouch = true;
+
+touchStartTime = Date.now();
+
+if (e.touches.length === 1) {
+
+// 单指拖动
+
+isPinching = false;
+
+isDragging = true;
+
+const touch = e.touches[0];
+
+startX = touch.clientX - translateX;
+
+startY = touch.clientY - translateY;
+
+} else if (e.touches.length === 2) {
+
+// 双指缩放
+
+isPinching = true;
+
+isDragging = false;
+
+const touch1 = e.touches[0];
+
+const touch2 = e.touches[1];
+
+initialDistance = getTouchDistance(touch1, touch2);
+
+initialScale = scale;
+
+}
+
+e.preventDefault();
+
+}, { passive: false });
+
+mermaidElement.addEventListener('touchmove', (e) => {
+
+if (e.touches.length === 1 && isDragging && !isPinching) {
+
+// 单指拖动
+
+const touch = e.touches[0];
+
+translateX = touch.clientX - startX;
+
+translateY = touch.clientY - startY;
+
+updateTransform();
+
+} else if (e.touches.length === 2 && isPinching) {
+
+// 双指缩放
+
+const touch1 = e.touches[0];
+
+const touch2 = e.touches[1];
+
+const currentDistance = getTouchDistance(touch1, touch2);
+
+if (initialDistance > 0) {
+
+const newScale = Math.min(Math.max(
+
+initialScale * (currentDistance / initialDistance),
+
+0.3
+
+), 4);
+
+scale = newScale;
+
+updateTransform();
+
+}
+
+}
+
+e.preventDefault();
+
+}, { passive: false });
+
+mermaidElement.addEventListener('touchend', (e) => {
+
+// 重置状态
+
+if (e.touches.length === 0) {
+
+isDragging = false;
+
+isPinching = false;
+
+initialDistance = 0;
+
+// 延迟重置isTouch，避免鼠标事件立即触发
+
+setTimeout(() => {
+
+isTouch = false;
+
+}, 100);
+
+} else if (e.touches.length === 1 && isPinching) {
+
+// 从双指变为单指，切换为拖动模式
+
+isPinching = false;
+
+isDragging = true;
+
+const touch = e.touches[0];
+
+startX = touch.clientX - translateX;
+
+startY = touch.clientY - translateY;
+
+}
+
+updateTransform();
+
+});
+
+mermaidElement.addEventListener('touchcancel', (e) => {
+
+isDragging = false;
+
+isPinching = false;
+
+initialDistance = 0;
+
+setTimeout(() => {
+
+isTouch = false;
+
+}, 100);
+
+updateTransform();
+
+});
+
+// Enhanced wheel zoom with better center point handling
+
+container.addEventListener('wheel', (e) => {
+
+e.preventDefault();
+
+const rect = container.getBoundingClientRect();
+
+const centerX = rect.width / 2;
+
+const centerY = rect.height / 2;
+
+const delta = e.deltaY > 0 ? 0.9 : 1.1;
+
+const newScale = Math.min(Math.max(scale * delta, 0.3), 4);
+
+// Adjust translation to zoom towards center
+
+if (newScale !== scale) {
+
+const scaleDiff = newScale / scale;
+
+translateX = translateX * scaleDiff;
+
+translateY = translateY * scaleDiff;
+
+scale = newScale;
+
+if (scale <= 1) {
+
+translateX = 0;
+
+translateY = 0;
+
+}
+
+updateTransform();
+
+}
+
+});
+
+// Initialize display
+
+updateTransform();
+
+});
+
+}
+
+// Initialize charts when DOM is loaded
+
+document.addEventListener('DOMContentLoaded', function() {
+
+// Market Growth Chart
+
+const marketCtx = document.getElementById('marketGrowthChart');
+
+if (marketCtx) {
+
+new Chart(marketCtx, {
+
+type: 'bar',
+
+data: {
+
+labels: ['2025', '2026', '2027', '2028', '2029', '2030'],
+
+datasets: [{
+
+label: 'Market Value (USD Billions)',
+
+data: [2.45, 2.81, 3.22, 3.69, 4.23, 4.84],
+
+backgroundColor: 'rgba(107, 91, 149, 0.6)',
+
+borderColor: '#6B5B95',
+
+borderWidth: 2
+
+}]
+
+},
+
+options: {
+
+responsive: true,
+
+maintainAspectRatio: false,
+
+scales: {
+
+y: {
+
+beginAtZero: true,
+
+title: {
+
+display: true,
+
+text: 'USD Billions'
+
+}
+
+}
+
+},
+
+plugins: {
+
+legend: {
+
+display: false
+
+},
+
+title: {
+
+display: true,
+
+text: 'Global Spiritual Wellness Apps Market Projection'
+
+}
+
+}
+
+}
+
+});
+
+}
+
+// Funding Allocation Chart
+
+const fundingCtx = document.getElementById('fundingChart');
+
+if (fundingCtx) {
+
+new Chart(fundingCtx, {
+
+type: 'doughnut',
+
+data: {
+
+labels: ['AI Development', 'Data Generation', 'Team Building', 'Infrastructure', 'Operations'],
+
+datasets: [{
+
+data: [45, 20, 25, 5, 5],
+
+backgroundColor: [
+
+'#6B5B95',
+
+'#8A6FA3',
+
+'#B4C7E7',
+
+'#D6E4F9',
+
+'#F7FAFC'
+
+],
+
+borderColor: '#ffffff',
+
+borderWidth: 2
+
+}]
+
+},
+
+options: {
+
+responsive: true,
+
+maintainAspectRatio: false,
+
+plugins: {
+
+legend: {
+
+position: 'right',
+
+labels: {
+
+color: '#4A5568',
+
+font: {
+
+family: 'Inter'
+
+}
+
+}
+
+}
+
+}
+
+}
+
+});
+
+}
+
+// Initialize Mermaid controls
+
+initializeMermaidControls();
+
+});
+
+// Smooth scrolling for anchor links
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+
+anchor.addEventListener('click', function (e) {
+
+e.preventDefault();
+
+const target = document.querySelector(this.getAttribute('href'));
+
+if (target) {
+
+target.scrollIntoView({
+
+behavior: 'smooth',
+
+block: 'start'
+
+});
+
+}
+
+});
+
+});
+
+// Toggle TOC on small screens
+
+const tocToggle = document.getElementById('toc-toggle');
+
+const tocShowButton = document.getElementById('toc-show-button');
+
+const stickyToc = document.querySelector('.sticky-toc');
+
+if (tocToggle && stickyToc) {
+
+tocToggle.addEventListener('click', () => {
+
+stickyToc.classList.remove('active');
+
+});
+
+}
+
+if (tocShowButton && stickyToc) {
+
+tocShowButton.addEventListener('click', () => {
+
+stickyToc.classList.add('active');
+
+});
+
+}
+
+// Highlight active section in TOC
+
+window.addEventListener('scroll', function() {
+
+const sections = document.querySelectorAll('section[id]');
+
+const tocLinks = document.querySelectorAll('.sticky-toc a');
+
+let current = '';
+
+sections.forEach(section => {
+
+const sectionTop = section.offsetTop - 100;
+
+if (scrollY >= sectionTop) {
+
+current = section.getAttribute('id');
+
+}
+
+});
+
+tocLinks.forEach(link => {
+
+link.classList.remove('font-semibold', 'text-sophia');
+
+if (link.getAttribute('href') === '#' + current) {
+
+link.classList.add('font-semibold', 'text-sophia');
+
+}
+
+});
+
+});
+
+</script>
+
+</body></html>

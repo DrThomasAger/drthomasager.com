@@ -1,0 +1,28 @@
+;; Babashka tasks for the Reader. Run from this folder.
+;;   bb workshop      one JVM, -Xmx512m, pages on 5577, reader settings on
+;;                    4466 and an nREPL on 7895 (reader.dev/go and halt)
+;;   bb build         every page into out\, speech as already rendered
+;;   bb speak <slug>  render that article's speech too, then build
+;;   bb serve         serve out\ on http://127.0.0.1:5577/
+;;   bb prefs         reader settings kept with accounts, port 4466
+;;   bb live          the live REPL into the page. Open a page with ?repl
+;;                    and connect an editor's nREPL to port 1339.
+{:deps {io.github.babashka/sci.nrepl {:mvn/version "0.0.2"}
+        org.babashka/http-server {:mvn/version "0.1.14"}}
+ :tasks
+ {workshop {:doc "One JVM serving pages 5577, settings 4466, nREPL 7895"
+           :task (shell "clojure -J-Xmx512m -M -m reader.dev")}
+  build {:doc "Build every page into out"
+         :task (shell "clojure -M -m reader.build")}
+  speak {:doc "Render the speech of the named articles and build"
+         :task (apply shell "clojure -M -m reader.build" *command-line-args*)}
+  serve {:doc "Serve out on port 5577"
+         :requires ([babashka.http-server :as server])
+         :task (do (server/exec {:port 5577 :dir "out"}) (deref (promise)))}
+  prefs {:doc "The account store of reader settings on 127.0.0.1:4466"
+         :task (shell "clojure -M -m reader.prefs")}
+  live {:doc "nREPL 1339 into the browser page through websocket 1340"
+        :requires ([sci.nrepl.browser-server :as bs])
+        :task (do (bs/start! {:nrepl-port 1339 :websocket-port 1340})
+                  (println "Open a reader page with ?repl, then connect to nREPL port 1339")
+                  (deref (promise)))}}}

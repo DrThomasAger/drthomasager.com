@@ -1,0 +1,1556 @@
+
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: https://ogp.me/ns#">
+<head><meta charset="UTF-8" /><script type="23e7222e2e6e3eb91ba3d897-text/javascript">if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script type="23e7222e2e6e3eb91ba3d897-text/javascript">(()=>{class RocketLazyLoadScripts{constructor(){this.v="2.0.5",this.userEvents=["keydown","keyup","mousedown","mouseup","mousemove","mouseover","mouseout","touchmove","touchstart","touchend","touchcancel","wheel","click","dblclick","input"],this.attributeEvents=["onblur","onclick","oncontextmenu","ondblclick","onfocus","onmousedown","onmouseenter","onmouseleave","onmousemove","onmouseout","onmouseover","onmouseup","onmousewheel","onscroll","onsubmit"]}async t(){this.i(),this.o(),/iP(ad|hone)/.test(navigator.userAgent)&&this.h(),this.u(),this.l(this),this.m(),this.k(this),this.p(this),this._(),await Promise.all([this.R(),this.L()]),this.lastBreath=Date.now(),this.S(this),this.P(),this.D(),this.O(),this.M(),await this.C(this.delayedScripts.normal),await this.C(this.delayedScripts.defer),await this.C(this.delayedScripts.async),await this.T(),await this.F(),await this.j(),await this.A(),window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this.everythingLoaded=!0,this.lastTouchEnd&&await new Promise(t=>setTimeout(t,500-Date.now()+this.lastTouchEnd)),this.I(),this.H(),this.U(),this.W()}i(){this.CSPIssue=sessionStorage.getItem("rocketCSPIssue"),document.addEventListener("securitypolicyviolation",t=>{this.CSPIssue||"script-src-elem"!==t.violatedDirective||"data"!==t.blockedURI||(this.CSPIssue=!0,sessionStorage.setItem("rocketCSPIssue",!0))},{isRocket:!0})}o(){window.addEventListener("pageshow",t=>{this.persisted=t.persisted,this.realWindowLoadedFired=!0},{isRocket:!0}),window.addEventListener("pagehide",()=>{this.onFirstUserAction=null},{isRocket:!0})}h(){let t;function e(e){t=e}window.addEventListener("touchstart",e,{isRocket:!0}),window.addEventListener("touchend",function i(o){o.changedTouches[0]&&t.changedTouches[0]&&Math.abs(o.changedTouches[0].pageX-t.changedTouches[0].pageX)<10&&Math.abs(o.changedTouches[0].pageY-t.changedTouches[0].pageY)<10&&o.timeStamp-t.timeStamp<200&&(window.removeEventListener("touchstart",e,{isRocket:!0}),window.removeEventListener("touchend",i,{isRocket:!0}),"INPUT"===o.target.tagName&&"text"===o.target.type||(o.target.dispatchEvent(new TouchEvent("touchend",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new MouseEvent("mouseover",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new PointerEvent("click",{target:o.target,bubbles:!0,cancelable:!0,detail:1,clientX:o.changedTouches[0].clientX,clientY:o.changedTouches[0].clientY})),event.preventDefault()))},{isRocket:!0})}q(t){this.userActionTriggered||("mousemove"!==t.type||this.firstMousemoveIgnored?"keyup"===t.type||"mouseover"===t.type||"mouseout"===t.type||(this.userActionTriggered=!0,this.onFirstUserAction&&this.onFirstUserAction()):this.firstMousemoveIgnored=!0),"click"===t.type&&t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),"touchstart"===this.lastEvent&&"touchend"===t.type&&(this.lastTouchEnd=Date.now()),"click"===t.type&&(this.lastTouchEnd=0),this.lastEvent=t.type,t.composedPath&&t.composedPath()[0].getRootNode()instanceof ShadowRoot&&(t.rocketTarget=t.composedPath()[0]),this.savedUserEvents.push(t)}u(){this.savedUserEvents=[],this.userEventHandler=this.q.bind(this),this.userEvents.forEach(t=>window.addEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.addEventListener("visibilitychange",this.userEventHandler,{isRocket:!0})}U(){this.userEvents.forEach(t=>window.removeEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.removeEventListener("visibilitychange",this.userEventHandler,{isRocket:!0}),this.savedUserEvents.forEach(t=>{(t.rocketTarget||t.target).dispatchEvent(new window[t.constructor.name](t.type,t))})}m(){const t="return false",e=Array.from(this.attributeEvents,t=>"data-rocket-"+t),i="["+this.attributeEvents.join("],[")+"]",o="[data-rocket-"+this.attributeEvents.join("],[data-rocket-")+"]",s=(e,i,o)=>{o&&o!==t&&(e.setAttribute("data-rocket-"+i,o),e["rocket"+i]=new Function("event",o),e.setAttribute(i,t))};new MutationObserver(t=>{for(const n of t)"attributes"===n.type&&(n.attributeName.startsWith("data-rocket-")||this.everythingLoaded?n.attributeName.startsWith("data-rocket-")&&this.everythingLoaded&&this.N(n.target,n.attributeName.substring(12)):s(n.target,n.attributeName,n.target.getAttribute(n.attributeName))),"childList"===n.type&&n.addedNodes.forEach(t=>{if(t.nodeType===Node.ELEMENT_NODE)if(this.everythingLoaded)for(const i of[t,...t.querySelectorAll(o)])for(const t of i.getAttributeNames())e.includes(t)&&this.N(i,t.substring(12));else for(const e of[t,...t.querySelectorAll(i)])for(const t of e.getAttributeNames())this.attributeEvents.includes(t)&&s(e,t,e.getAttribute(t))})}).observe(document,{subtree:!0,childList:!0,attributeFilter:[...this.attributeEvents,...e]})}I(){this.attributeEvents.forEach(t=>{document.querySelectorAll("[data-rocket-"+t+"]").forEach(e=>{this.N(e,t)})})}N(t,e){const i=t.getAttribute("data-rocket-"+e);i&&(t.setAttribute(e,i),t.removeAttribute("data-rocket-"+e))}k(t){Object.defineProperty(HTMLElement.prototype,"onclick",{get(){return this.rocketonclick||null},set(e){this.rocketonclick=e,this.setAttribute(t.everythingLoaded?"onclick":"data-rocket-onclick","this.rocketonclick(event)")}})}S(t){function e(e,i){let o=e[i];e[i]=null,Object.defineProperty(e,i,{get:()=>o,set(s){t.everythingLoaded?o=s:e["rocket"+i]=o=s}})}e(document,"onreadystatechange"),e(window,"onload"),e(window,"onpageshow");try{Object.defineProperty(document,"readyState",{get:()=>t.rocketReadyState,set(e){t.rocketReadyState=e},configurable:!0}),document.readyState="loading"}catch(t){console.log("WPRocket DJE readyState conflict, bypassing")}}l(t){this.originalAddEventListener=EventTarget.prototype.addEventListener,this.originalRemoveEventListener=EventTarget.prototype.removeEventListener,this.savedEventListeners=[],EventTarget.prototype.addEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalAddEventListener.call(this,e,i,o):(t.savedEventListeners.push({target:this,remove:!1,type:e,func:i,options:o}),"mouseenter"!==e&&"mouseleave"!==e||t.originalAddEventListener.call(this,e,t.savedUserEvents.push,o))},EventTarget.prototype.removeEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalRemoveEventListener.call(this,e,i,o):t.savedEventListeners.push({target:this,remove:!0,type:e,func:i,options:o})}}J(t,e){this.savedEventListeners=this.savedEventListeners.filter(i=>{let o=i.type,s=i.target||window;return e!==o||t!==s||(this.B(o,s)&&(i.type="rocket-"+o),this.$(i),!1)})}H(){EventTarget.prototype.addEventListener=this.originalAddEventListener,EventTarget.prototype.removeEventListener=this.originalRemoveEventListener,this.savedEventListeners.forEach(t=>this.$(t))}$(t){t.remove?this.originalRemoveEventListener.call(t.target,t.type,t.func,t.options):this.originalAddEventListener.call(t.target,t.type,t.func,t.options)}p(t){let e;function i(e){return t.everythingLoaded?e:e.split(" ").map(t=>"load"===t||t.startsWith("load.")?"rocket-jquery-load":t).join(" ")}function o(o){function s(e){const s=o.fn[e];o.fn[e]=o.fn.init.prototype[e]=function(){return this[0]===window&&t.userActionTriggered&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=i(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach(t=>{const e=arguments[0][t];delete arguments[0][t],arguments[0][i(t)]=e})),s.apply(this,arguments),this}}if(o&&o.fn&&!t.allJQueries.includes(o)){const e={DOMContentLoaded:[],"rocket-DOMContentLoaded":[]};for(const t in e)document.addEventListener(t,()=>{e[t].forEach(t=>t())},{isRocket:!0});o.fn.ready=o.fn.init.prototype.ready=function(i){function s(){parseInt(o.fn.jquery)>2?setTimeout(()=>i.bind(document)(o)):i.bind(document)(o)}return"function"==typeof i&&(t.realDomReadyFired?!t.userActionTriggered||t.fauxDomReadyFired?s():e["rocket-DOMContentLoaded"].push(s):e.DOMContentLoaded.push(s)),this},s("on"),s("one"),s("off"),t.allJQueries.push(o)}e=o}t.allJQueries=[],o(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){o(t)}})}P(){const t=new Map;document.write=document.writeln=function(e){const i=document.currentScript,o=document.createRange(),s=i.parentElement;let n=t.get(i);void 0===n&&(n=i.nextSibling,t.set(i,n));const c=document.createDocumentFragment();o.setStart(c,0),c.appendChild(o.createContextualFragment(e)),s.insertBefore(c,n)}}async R(){return new Promise(t=>{this.userActionTriggered?t():this.onFirstUserAction=t})}async L(){return new Promise(t=>{document.addEventListener("DOMContentLoaded",()=>{this.realDomReadyFired=!0,t()},{isRocket:!0})})}async j(){return this.realWindowLoadedFired?Promise.resolve():new Promise(t=>{window.addEventListener("load",t,{isRocket:!0})})}M(){this.pendingScripts=[];this.scriptsMutationObserver=new MutationObserver(t=>{for(const e of t)e.addedNodes.forEach(t=>{"SCRIPT"!==t.tagName||!t.src||t.noModule||t.isWPRocket||this.pendingScripts.push({script:t,promise:new Promise(e=>{const i=()=>{const i=this.pendingScripts.findIndex(e=>e.script===t);i>=0&&this.pendingScripts.splice(i,1),e()};t.addEventListener("load",i,{isRocket:!0}),t.addEventListener("error",i,{isRocket:!0}),setTimeout(i,1e3)})})})}),this.scriptsMutationObserver.observe(document,{childList:!0,subtree:!0})}async F(){await this.X(),this.pendingScripts.length?(await this.pendingScripts[0].promise,await this.F()):this.scriptsMutationObserver.disconnect()}D(){this.delayedScripts={normal:[],async:[],defer:[]},document.querySelectorAll("script[type$=rocketlazyloadscript]").forEach(t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)})}async _(){await this.L();let t=[];document.querySelectorAll("script[type$=rocketlazyloadscript][data-rocket-src]").forEach(e=>{let i=e.getAttribute("data-rocket-src");if(i&&!i.startsWith("data:")){i.startsWith("//")&&(i=location.protocol+i);try{const o=new URL(i).origin;o!==location.origin&&t.push({src:o,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}catch(t){}}}),t=[...new Map(t.map(t=>[JSON.stringify(t),t])).values()],this.Y(t,"preconnect")}async G(t){if(await this.K(),!0!==t.noModule||!("noModule"in HTMLScriptElement.prototype))return new Promise(e=>{let i;function o(){(i||t).setAttribute("data-rocket-status","executed"),e()}try{if(navigator.userAgent.includes("Firefox/")||""===navigator.vendor||this.CSPIssue)i=document.createElement("script"),[...t.attributes].forEach(t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),i.setAttribute(e,t.nodeValue))}),t.text&&(i.text=t.text),t.nonce&&(i.nonce=t.nonce),i.hasAttribute("src")?(i.addEventListener("load",o,{isRocket:!0}),i.addEventListener("error",()=>{i.setAttribute("data-rocket-status","failed-network"),e()},{isRocket:!0}),setTimeout(()=>{i.isConnected||e()},1)):(i.text=t.text,o()),i.isWPRocket=!0,t.parentNode.replaceChild(i,t);else{const i=t.getAttribute("data-rocket-type"),s=t.getAttribute("data-rocket-src");i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",o,{isRocket:!0}),t.addEventListener("error",i=>{this.CSPIssue&&i.target.src.startsWith("data:")?(console.log("WPRocket: CSP fallback activated"),t.removeAttribute("src"),this.G(t).then(e)):(t.setAttribute("data-rocket-status","failed-network"),e())},{isRocket:!0}),s?(t.fetchPriority="high",t.removeAttribute("data-rocket-src"),t.src=s):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}}catch(i){t.setAttribute("data-rocket-status","failed-transform"),e()}});t.setAttribute("data-rocket-status","skipped")}async C(t){const e=t.shift();return e?(e.isConnected&&await this.G(e),this.C(t)):Promise.resolve()}O(){this.Y([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}Y(t,e){this.trash=this.trash||[];let i=!0;var o=document.createDocumentFragment();t.forEach(t=>{const s=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(s&&!s.startsWith("data:")){const n=document.createElement("link");n.href=s,n.rel=e,"preconnect"!==e&&(n.as="script",n.fetchPriority=i?"high":"low"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(n.crossOrigin=!0),t.crossOrigin&&(n.crossOrigin=t.crossOrigin),t.integrity&&(n.integrity=t.integrity),t.nonce&&(n.nonce=t.nonce),o.appendChild(n),this.trash.push(n),i=!1}}),document.head.appendChild(o)}W(){this.trash.forEach(t=>t.remove())}async T(){try{document.readyState="interactive"}catch(t){}this.fauxDomReadyFired=!0;try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(document,"DOMContentLoaded"),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this.K(),this.J(window,"DOMContentLoaded"),window.dispatchEvent(new Event("rocket-DOMContentLoaded"))}catch(t){console.error(t)}}async A(){try{document.readyState="complete"}catch(t){}try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(window,"load"),window.dispatchEvent(new Event("rocket-load")),await this.K(),window.rocketonload&&window.rocketonload(),await this.K(),this.allJQueries.forEach(t=>t(window).trigger("rocket-jquery-load")),await this.K(),this.J(window,"pageshow");const t=new Event("rocket-pageshow");t.persisted=this.persisted,window.dispatchEvent(t),await this.K(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted})}catch(t){console.error(t)}}async K(){Date.now()-this.lastBreath>45&&(await this.X(),this.lastBreath=Date.now())}async X(){return document.hidden?new Promise(t=>setTimeout(t)):new Promise(t=>requestAnimationFrame(t))}B(t,e=window){return e===document&&"readystatechange"===t||(e===document&&"DOMContentLoaded"===t||(e===window&&"DOMContentLoaded"===t||(e===window&&"load"===t||e===window&&"pageshow"===t)))}static run(){(new RocketLazyLoadScripts).t()}}RocketLazyLoadScripts.run()})();
+</script>
+  
+  <title>How to Clear Cloudy Pool Water (In 2 Days)</title>
+<style id="wpr-usedcss">@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(https://www.swimuniversity.com/wp-content/cache/fonts/1/google-fonts/fonts/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecg.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Poppins;font-style:normal;font-weight:700;font-display:swap;src:url(https://www.swimuniversity.com/wp-content/cache/fonts/1/google-fonts/fonts/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}:root{--wp--preset--aspect-ratio--square:1;--wp--preset--aspect-ratio--4-3:4/3;--wp--preset--aspect-ratio--3-4:3/4;--wp--preset--aspect-ratio--3-2:3/2;--wp--preset--aspect-ratio--2-3:2/3;--wp--preset--aspect-ratio--16-9:16/9;--wp--preset--aspect-ratio--9-16:9/16;--wp--preset--color--black:#000000;--wp--preset--color--cyan-bluish-gray:#abb8c3;--wp--preset--color--white:#ffffff;--wp--preset--color--pale-pink:#f78da7;--wp--preset--color--vivid-red:#cf2e2e;--wp--preset--color--luminous-vivid-orange:#ff6900;--wp--preset--color--luminous-vivid-amber:#fcb900;--wp--preset--color--light-green-cyan:#7bdcb5;--wp--preset--color--vivid-green-cyan:#00d084;--wp--preset--color--pale-cyan-blue:#8ed1fc;--wp--preset--color--vivid-cyan-blue:#0693e3;--wp--preset--color--vivid-purple:#9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple:linear-gradient(135deg,rgb(6, 147, 227) 0%,rgb(155, 81, 224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan:linear-gradient(135deg,rgb(122, 220, 180) 0%,rgb(0, 208, 130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange:linear-gradient(135deg,rgb(252, 185, 0) 0%,rgb(255, 105, 0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red:linear-gradient(135deg,rgb(255, 105, 0) 0%,rgb(207, 46, 46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray:linear-gradient(135deg,rgb(238, 238, 238) 0%,rgb(169, 184, 195) 100%);--wp--preset--gradient--cool-to-warm-spectrum:linear-gradient(135deg,rgb(74, 234, 220) 0%,rgb(151, 120, 209) 20%,rgb(207, 42, 186) 40%,rgb(238, 44, 130) 60%,rgb(251, 105, 98) 80%,rgb(254, 248, 76) 100%);--wp--preset--gradient--blush-light-purple:linear-gradient(135deg,rgb(255, 206, 236) 0%,rgb(152, 150, 240) 100%);--wp--preset--gradient--blush-bordeaux:linear-gradient(135deg,rgb(254, 205, 165) 0%,rgb(254, 45, 45) 50%,rgb(107, 0, 62) 100%);--wp--preset--gradient--luminous-dusk:linear-gradient(135deg,rgb(255, 203, 112) 0%,rgb(199, 81, 192) 50%,rgb(65, 88, 208) 100%);--wp--preset--gradient--pale-ocean:linear-gradient(135deg,rgb(255, 245, 203) 0%,rgb(182, 227, 212) 50%,rgb(51, 167, 181) 100%);--wp--preset--gradient--electric-grass:linear-gradient(135deg,rgb(202, 248, 128) 0%,rgb(113, 206, 126) 100%);--wp--preset--gradient--midnight:linear-gradient(135deg,rgb(2, 3, 129) 0%,rgb(40, 116, 252) 100%);--wp--preset--font-size--small:13px;--wp--preset--font-size--medium:20px;--wp--preset--font-size--large:36px;--wp--preset--font-size--x-large:42px;--wp--preset--font-family--poppins:Poppins,sans-serif;--wp--preset--spacing--20:0.44rem;--wp--preset--spacing--30:0.67rem;--wp--preset--spacing--40:1rem;--wp--preset--spacing--50:1.5rem;--wp--preset--spacing--60:2.25rem;--wp--preset--spacing--70:3.38rem;--wp--preset--spacing--80:5.06rem;--wp--preset--shadow--natural:6px 6px 9px rgba(0, 0, 0, .2);--wp--preset--shadow--deep:12px 12px 50px rgba(0, 0, 0, .4);--wp--preset--shadow--sharp:6px 6px 0px rgba(0, 0, 0, .2);--wp--preset--shadow--outlined:6px 6px 0px -3px rgb(255, 255, 255),6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp:6px 6px 0px rgb(0, 0, 0)}:where(body){margin:0}:where(.is-layout-flex){gap:.5em}:where(.is-layout-grid){gap:.5em}body{padding-top:0;padding-right:0;padding-bottom:0;padding-left:0}:root :where(.wp-element-button,.wp-block-button__link){background-color:#32373c;border-width:0;color:#fff;font-family:inherit;font-size:inherit;font-style:inherit;font-weight:inherit;letter-spacing:inherit;line-height:inherit;padding-top:calc(.667em + 2px);padding-right:calc(1.333em + 2px);padding-bottom:calc(.667em + 2px);padding-left:calc(1.333em + 2px);text-decoration:none;text-transform:inherit}.lasso-container *{box-sizing:border-box!important}.lasso-container{color:initial}.lasso-container{box-sizing:border-box!important;position:relative;width:100%;padding:0 15px!important;margin:30px auto!important;overflow:initial!important}.lasso-display{box-sizing:border-box;display:-ms-flexbox;display:flex;-ms-flex-wrap:wrap;flex-wrap:wrap;margin:0 -15px;font-family:inherit!important;background-color:var(--lasso-background)!important}.lasso-display.mobile{max-width:768px}.lasso-display a,.lasso-display a:hover{text-decoration:none!important;font-weight:700!important;opacity:1!important}.lasso-display a:hover{transition:.25s ease}.lasso-image img{display:inline-block!important;max-width:100%!important;height:auto;max-height:350px;width:inherit;object-fit:contain;box-shadow:none}.lasso-display.mobile .lasso-end{line-height:1}.lasso-display.mobile .lasso-description{line-height:1.5}.wp-block-affiliate-plugin-lasso:has(>div.lasso-container.sitestripe){display:inline-block}.lasso-box-1,.lasso-box-2{box-sizing:border-box;position:relative;-ms-flex:0 0 100%;flex:0 0 100%;max-width:100%;padding:0 15px!important}@media(max-width:767.98px){.lasso-box-1,.lasso-box-2{padding:0!important}}.lasso-badge{position:absolute;top:-18px;left:-10px;display:inline-block;background-color:var(--lasso-main);color:var(--lasso-button-text);z-index:500;padding:10px 15px;font-size:1rem;line-height:1rem;font-weight:700;box-shadow:2px 2px 2px 0 rgba(0,0,0,.14)}.lasso-badge::after{content:" ";display:block;position:absolute;left:-10px;bottom:-7px;border-color:transparent var(--lasso-main) transparent transparent;border-style:inset solid inset inset;border-width:0 10px 7px;filter:brightness(50%)}.lasso-title,a.lasso-title{display:block;font-size:30px!important;line-height:1.25;margin:10px 0!important;box-shadow:none!important;color:var(--lasso-title)!important;font-weight:700}.lasso-price{font-size:16px;font-weight:700;margin:0 0 10px!important;vertical-align:middle}.lasso-amazon-prime{display:inline-block;background:var(--wpr-bg-014a0a15-3ef0-4e1f-8a5a-58ff946f3c12);width:50px;height:15px;background-size:contain;background-repeat:no-repeat;background-position:center center}.lasso-description{font-size:16px;margin:0 0 10px!important;overflow-wrap:anywhere}.lasso-description p{margin:0 0 10px!important}.lasso-description ul{margin:0 0 10px 10px!important;padding:0 0 0 40px!important;list-style:inherit!important}.lasso-description li{margin:0 0 5px;display:list-item!important;list-style-type:initial!important;font-size:initial!important}.lasso-image{text-align:center;padding:0 0 10px!important}a.lasso-button-1,a.lasso-button-2{font-size:15px;padding:10px 15px!important;background:var(--lasso-button)!important;color:var(--lasso-button-text)!important;margin:0 10px 10px 0!important;text-align:center!important;line-height:initial!important}a.lasso-button-2{background:var(--lasso-secondary-button)!important}a.lasso-button-1:hover,a.lasso-button-2:hover{background:var(--lasso-button)!important;color:var(--lasso-button-text)!important;transition:.25s ease}a.lasso-button-2:hover{background:var(--lasso-secondary-button)!important}.lasso-date,.lasso-disclosure{font-size:12px;font-style:italic;color:#5f6368eb;display:inline}.lasso-disclosure span{line-height:1.2rem;margin:0}.lasso-container .lasso-splash{border:1px solid #e2e2e2;padding:25px!important;border-radius:10px}.lasso-splash .lasso-box-1{-ms-flex:0 0 30%!important;flex:0 0 30%!important;max-width:30%;order:2;-ms-flex-order:2;padding-right:0!important;text-align:center}.lasso-splash .lasso-box-2{-ms-flex:0 0 70%!important;flex:0 0 70%!important;max-width:70%;order:1;-ms-flex-order:1;padding-left:0!important}.lasso-splash a.lasso-button-1,.lasso-splash a.lasso-button-2{display:inline-block;background-color:var(--lasso-button);color:var(--lasso-button-text);padding:15px 25px;border-radius:5px;box-shadow:0 5px 10px 0 rgba(0,0,0,.2)!important}.lasso-splash a.lasso-button-2{background-color:var(--lasso-secondary-button)}.lasso-splash a.lasso-button-1:hover,.lasso-splash a.lasso-button-2:hover{box-shadow:none!important;transform:translateY(3px)}.lasso-splash a.lasso-button-2{margin:0 0 10px!important}.lasso-container .lasso-box-1 h1 a.lasso-title,.lasso-container .lasso-box-1 h1 span.lasso-title,.lasso-container .lasso-box-1 h2 a.lasso-title,.lasso-container .lasso-box-1 h2 span.lasso-title,.lasso-container .lasso-box-1 h3 a.lasso-title,.lasso-container .lasso-box-1 h3 span.lasso-title{font-size:inherit!important}@media(max-width:767.98px){.lasso-description ul{text-align:left!important}.lasso-splash .lasso-box-1,.lasso-splash .lasso-box-2{-ms-flex:0 0 100%!important;flex:0 0 100%!important;max-width:100%!important;text-align:center!important}.lasso-splash .lasso-box-1{-ms-flex-order:1;order:1}.lasso-splash .lasso-image{float:none}}.lasso-splash.mobile .lasso-box-1,.lasso-splash.mobile .lasso-box-2{-ms-flex:0 0 100%!important;flex:0 0 100%!important;max-width:100%!important;text-align:center!important}.lasso-splash.mobile .lasso-box-1{-ms-flex-order:1;order:1}.lasso-splash.mobile .lasso-image{float:none}:root{--green:#22baa0;--red:#e06470;--gray-border:#bcc6c9;--light-gray-border:#dee2e6}@-ms-viewport{width:device-width}html{box-sizing:border-box;-ms-overflow-style:scrollbar}*,::after,::before{box-sizing:inherit}.container{width:100%;padding-right:16px;padding-left:16px;margin-right:auto;margin-left:auto}@media (min-width:576px){.container{max-width:540px}}@media (min-width:768px){.container{max-width:720px}}@media (min-width:992px){.container{max-width:960px}}@media (min-width:1200px){.container{max-width:1140px}}.row{display:-webkit-box;display:-ms-flexbox;display:flex;-ms-flex-wrap:wrap;flex-wrap:wrap;margin-right:-16px;margin-left:-16px}.col,.col-12,.col-4,.col-lg-1,.col-lg-4,.col-lg-7,.col-md,.col-md-3,.col-md-4{position:relative;width:100%;min-height:1px;padding-right:16px;padding-left:16px}.col{-ms-flex-preferred-size:0;flex-basis:0;-webkit-box-flex:1;-ms-flex-positive:1;flex-grow:1;max-width:100%}.col-4{-webkit-box-flex:0;-ms-flex:0 0 33.333333%;flex:0 0 33.333333%;max-width:33.333333%}.col-12{-webkit-box-flex:0;-ms-flex:0 0 100%;flex:0 0 100%;max-width:100%}@media (min-width:768px){.col-md{-ms-flex-preferred-size:0;flex-basis:0;-webkit-box-flex:1;-ms-flex-positive:1;flex-grow:1;max-width:100%}.col-md-3{-webkit-box-flex:0;-ms-flex:0 0 25%;flex:0 0 25%;max-width:25%}.col-md-4{-webkit-box-flex:0;-ms-flex:0 0 33.333333%;flex:0 0 33.333333%;max-width:33.333333%}}@media (min-width:992px){.col-lg-1{-webkit-box-flex:0;-ms-flex:0 0 8.333333%;flex:0 0 8.333333%;max-width:8.333333%}.col-lg-4{-webkit-box-flex:0;-ms-flex:0 0 33.333333%;flex:0 0 33.333333%;max-width:33.333333%}.col-lg-7{-webkit-box-flex:0;-ms-flex:0 0 58.333333%;flex:0 0 58.333333%;max-width:58.333333%}}.d-none{display:none!important}.d-block{display:block!important}.d-flex{display:-webkit-box!important;display:-ms-flexbox!important;display:flex!important}@media (min-width:768px){.d-md-block{display:block!important}}.justify-content-end{-webkit-box-pack:end!important;-ms-flex-pack:end!important;justify-content:flex-end!important}.justify-content-between{-webkit-box-pack:justify!important;-ms-flex-pack:justify!important;justify-content:space-between!important}.align-items-center{-webkit-box-align:center!important;-ms-flex-align:center!important;align-items:center!important}html{font-family:var(--helvetica);-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;-ms-overflow-style:scrollbar;-webkit-tap-highlight-color:transparent;margin:0;padding:0;width:100%;min-height:100%;height:100%;background-color:var(--blue500)}body{font-family:var(--helvetica);color:var(--gray-800);text-align:left;background-color:var(--gray100);-webkit-font-smoothing:antialiased;text-shadow:1px 1px 1px rgba(0,0,0,.004);position:relative;text-rendering:optimizelegibility;-moz-osx-font-smoothing:grayscale;min-height:100%;padding:0;margin:0}article,figure,footer,header,nav,section{display:block}button{margin:0;font-family:inherit;font-size:inherit;line-height:inherit}button{background:0 0;color:inherit;border:none;padding:0;font:inherit;cursor:pointer!important;outline:inherit}img{transition:.2s ease}a{color:var(--blue400);outline:0;transition:.2s ease;text-decoration:underline;cursor:pointer}.no-underline,.no-underline a{text-decoration:none}.no-hover:focus,.no-hover:hover{transform:translateY(0)!important}p,ul{margin:0 0 32px}ul ul{margin-bottom:0}li{margin-bottom:4px}:root{--poppins:Poppins,Arial Black,Arial Bold,Arial,sans-serif;--helvetica:Helvetica,Arial,sans-serif;--font-small:16px;--font-body:18px;--font-large:22px;--font-h5:22px;--font-h4:26px;--font-h3:28px;--font-h2:36px;--font-h1:46px;--weight-regular:400;--weight-bold:700;--tracking-tight:-0.02em;--tracking-snug:-0.01em;--tracking-normal:0;--tracking-wide:0.01em;--line-height-heading:1.25;--line-height-body:1.6}@media (max-width:768px){:root{--font-large:18px;--font-h5:18px;--font-h4:20px;--font-h3:24px;--font-h2:32px;--font-h1:40px}}:root{--gray100:#ffffff;--gray200:#f7f7f7;--gray300:#e6eaed;--gray400:#cfd7dc;--gray500:#859bad;--gray600:#475866;--gray700:#2e3133;--gray800:#17181a;--blue100:#c9e2f7;--blue200:#a1c5e5;--blue300:#6da0cc;--blue400:#1866a0;--blue500:#275a86;--blue600:#0a3b66;--orange100:#ffde99;--orange200:#ffc857;--orange300:#ff9a1f;--orange400:#df7b01;--red100:#fae8eb;--red200:#f09dab;--red300:#e85d75;--red400:#cc334d;--red500:#a00423;--red600:#850117;--green100:#bce3df;--green200:#44b8ae;--green300:#338079;--green400:#125650;--purple100:#f2daec;--purple200:#e5acd7;--purple300:#cc7ab7;--purple400:#bc5ca3}.muted-bg{background-color:rgba(255,255,255,.15)}.gray100{color:var(--gray100)!important}.gray600{color:var(--gray600)!important}.gray700{color:var(--gray700)!important}.orange200{color:var(--orange200)!important}.gray200-bg{background-color:var(--gray200)!important}.blue500-bg{background-color:var(--blue500)!important}.h2,.h3,.h4,.h5,h1,h2,h3{font-family:var(--poppins);font-weight:var(--weight-bold)}h1{font-size:var(--font-h1);letter-spacing:var(--tracking-tight);line-height:var(--line-height-heading);color:var(--gray800);margin:0 0 12px}.h2,h2{font-size:var(--font-h2);letter-spacing:var(--tracking-snug);line-height:var(--line-height-heading);color:var(--gray800);margin:0 0 12px}.h3,h3{font-size:var(--font-h3);letter-spacing:var(--tracking-snug);line-height:var(--line-height-heading);color:var(--gray700);margin:0 0 8px}.h4{font-size:var(--font-h4);letter-spacing:var(--tracking-normal);line-height:var(--line-height-heading);color:var(--gray600);margin:0 0 8px}.h5{font-size:var(--font-h5);letter-spacing:var(--tracking-normal);line-height:var(--line-height-heading);color:var(--gray500);margin:0 0 4px}.text-right{text-align:right}.text-center{text-align:center}body,p{font-size:var(--font-body);font-weight:var(--weight-regular);letter-spacing:var(--tracking-normal);line-height:var(--line-height-body)}.small,small{font-size:var(--font-small);font-weight:var(--weight-regular);letter-spacing:var(--tracking-wide);line-height:var(--line-height-body)}.smaller{font-size:14px!important;line-height:22px!important}.font-weight-bold,strong{font-weight:700!important}.glow:hover{text-shadow:0 0 10px var(--gray100)!important}.circle{border-radius:500px}.rounded{border-radius:20px!important}.border{border:1px solid var(--gray300)!important}.pointer{cursor:pointer}.hide{display:none}.no-hover{transform:translateY(0)!important}@media (hover:hover){.hover-down:hover,.hover-down:hover img{transform:translateY(4px);box-shadow:none}}.container{position:relative}.container-800{max-width:820px;margin-left:auto;margin-right:auto;padding-left:16px;padding-right:16px}.w-100{width:100%}.img-fluid{max-width:100%;height:auto}.align-middle{vertical-align:middle!important}.mx-auto{margin-left:auto!important;margin-right:auto!important}.mb-0{margin-bottom:0!important}.mb-4{margin-bottom:4px!important}.mr-12{margin-right:12px!important}.mb-12{margin-bottom:12px!important}.pb-16{padding-bottom:16px!important}.pt-16{padding-top:16px!important}.py-16{padding-top:16px!important;padding-bottom:16px!important}.mr-20{margin-right:20px!important}.ml-20{margin-left:20px!important}.mb-20{margin-bottom:20px!important}.mt-20{margin-top:20px!important}.pt-20{padding-top:20px!important}.px-20{padding-left:20px!important;padding-right:20px!important}.mb-28{margin-bottom:28px!important}.mb-40{margin-bottom:40px!important}.pb-40{padding-bottom:40px!important}.pt-40{padding-top:40px!important}.p-40{padding:40px!important}.mb-60{margin-bottom:60px!important}.pt-60{padding-top:60px!important}.btn{white-space:normal;font-size:18px;line-height:26px;padding:20px 40px;text-decoration:none;border:0;border-radius:100px!important;cursor:pointer;display:inline-block;background-image:none!important;text-shadow:none!important;transition:.2s ease;font-family:var(--poppins);font-weight:700}.btn-xs{font-size:14px!important;line-height:22px!important;padding:4px 12px!important}.btn-lg{font-size:20px!important;line-height:28px!important;padding:12px 40px!important}.btn-orange{color:var(--gray800);background:var(--orange200);box-shadow:0 4px 0 0 var(--orange400)}.buttons{list-style:none;margin:0;padding:0}.buttons li{display:inline-flex;align-items:center;vertical-align:middle}.mobile,header{font-family:var(--poppins);font-weight:400}.mobile{height:100%;width:350px;position:fixed;z-index:3;top:0;left:-350px;background-color:var(--blue500);overflow-x:hidden;padding-top:32px;transition:.5s;border-right:solid 1px var(--blue300)}.mobile .icon-link{display:inline-flex;align-items:center;text-decoration:none}.overlay{position:fixed;width:100%;height:100%;top:0;left:0;right:0;bottom:0;background-color:rgba(0,0,0,.75);z-index:1;cursor:pointer;visibility:hidden;transition:opacity .5s ease;opacity:0}footer a{display:block;color:var(--gray100);text-decoration:none;margin-bottom:8px}.footer-menu{list-style:none;padding:0;margin:0}.footer-menu li{list-style:none;padding:0;margin:0}.footer-menu>li:first-child>a{font-size:22px;line-height:28px;font-weight:700;margin-bottom:8px;font-family:var(--poppins)}.footer-menu a:hover{text-shadow:0 0 10px var(--gray100)!important}.footer-menu .sub-menu{list-style:none;padding:0;margin:0}.footer-menu .sub-menu li{list-style:none;padding:0;margin:0}.post-card{position:relative;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;min-width:0;word-wrap:break-word;background-clip:border-box;transition:.2s ease}.post-card img{border:1px solid var(--gray300);transition:.2s ease;margin-bottom:.5rem}.category-chip{background-color:var(--blue500);color:var(--gray100);padding:8px 12px;border-radius:100px;font-size:14px;line-height:22px;font-weight:700;text-decoration:none}.category-chip-sm{display:inline-flex;align-items:center;height:28px;font-family:var(--poppins);font-size:12.5px;line-height:18px;padding:3.5px 9.5px;border:1.5px solid transparent;white-space:nowrap}.category-chip-outline{background-color:var(--gray100);color:var(--blue400);border-color:var(--blue400)}.byline{position:relative;margin-bottom:20px}.byline-rail{display:flex;align-items:center;flex-wrap:wrap;gap:14px}.byline-author{display:flex;align-items:center;gap:9px;flex:none}.byline-avatar{width:32px;height:32px;flex:none}.byline-name{font-family:var(--poppins);font-size:15px;line-height:22px;font-weight:700;color:var(--gray600);white-space:nowrap}.byline-divider{width:1px;height:20px;background-color:var(--gray300);flex:none}.byline-meta{font-family:var(--helvetica);font-size:15px;line-height:22px;font-weight:400;color:var(--gray500);white-space:nowrap;flex:none}.byline-date-short{display:none}.byline-tags{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.byline a:focus-visible{outline:2px solid var(--blue400);outline-offset:2px}.search-input{position:relative;width:317px;font-family:var(--poppins)}.search-input img{position:absolute;top:16px;right:36px}.bubbles-bg{position:relative}.bubbles-bg:before{content:" ";display:block;position:absolute;left:0;top:0;width:100%;height:100%;background-repeat:no-repeat;background-position:top center;background-size:cover}.bubbles-bg:before{background-image:linear-gradient(180deg,#275a86 0,rgba(39,90,134,.95) 50%,#275a86 100%),url("https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/bubbles.svg")}.wave-top{--mask:radial-gradient(67.08px at 50% 90px, #000 99%, #0000 101%) calc(50% - 60px) 0/120px 100%,radial-gradient(67.08px at 50% -60px, #0000 99%, #000 101%) 50% 30px/120px 100% repeat-x;-webkit-mask:var(--mask);-webkit-mask-composite:add;mask:var(--mask);mask-composite:add;overflow:hidden;position:relative;border:none;outline:0}.wave-bottom{--mask:radial-gradient(67.08px at 50% calc(100% - 90px), #000 99.5%, #0000 101%) calc(50% - 60px) 0/120px 100%,radial-gradient(67.08px at 50% calc(100% + 60px), #0000 99%, #000 100.5%) 50% calc(100% - 30px)/120px 100% repeat-x;-webkit-mask:var(--mask);-webkit-mask-composite:add;mask:var(--mask);mask-composite:add;overflow:hidden;position:relative;border:none;outline:0}.wp-block-embed-youtube,.wp-block-image{margin:0 0 32px;max-width:100%;width:auto;height:auto}.wp-block-embed-youtube img,.wp-block-image img{width:100%;height:auto}.lasso-container .lasso-splash{border-radius:20px!important}.lasso-title,a.lasso-title{font-family:var(--poppins);font-weight:700!important;font-size:24px!important;line-height:32px!important;color:var(--gray600)!important;margin-bottom:8px!important}.lasso-image img{max-height:250px!important}.lasso-description{color:var(--gray600)!important;font-size:16px!important;line-height:24px!important;margin:0 0 16px!important}.lasso-splash a.lasso-button-1,.lasso-splash a.lasso-button-2{color:var(--gray800)!important;white-space:normal;font-size:16px!important;line-height:24px!important;padding:12px 32px!important;text-decoration:none;border:0;border-radius:1000px!important;cursor:pointer;display:inline-block;background-image:none!important;text-shadow:none!important;background:var(--orange200)!important;transition:.2s ease;font-family:var(--poppins);font-weight:700;box-shadow:0 4px 0 0 var(--orange400)!important;margin:0 0 16px!important}.lasso-end{font-size:14px!important;line-height:18px!important}@media (max-width:991.99px){.container{max-width:100%}.lg-hide{display:none}.show-lg{display:contents}}@media (max-width:767.98px){.text-md-center{text-align:center!important}.byline{margin-bottom:12px;margin-left:-16px;margin-right:-16px}.byline-rail{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;gap:0;padding:0 16px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.byline-rail::-webkit-scrollbar{display:none}.byline::after{content:"";position:absolute;top:0;bottom:0;right:0;width:34px;background:linear-gradient(to right,rgba(255,255,255,0),var(--gray100) 70%);pointer-events:none}.byline-author{padding-right:12px}.byline-avatar{width:28px;height:28px}.byline-name{font-size:14px;line-height:20px}.byline-divider{height:18px;margin-right:12px}.byline-divider-tags{display:none}.byline-meta{font-size:14px;line-height:20px;padding-right:12px}.byline-read-time{padding-right:16px}.byline-date-long{display:none}.byline-date-short{display:inline}.byline-tags{flex-wrap:nowrap;padding-right:34px}}:where(.tablepress.dataTable) tbody .dtfc-fixed-end,:where(.tablepress.dataTable) tbody .dtfc-fixed-start{background-color:#fff}:root{--lasso-main:#275a86!important;--lasso-title:#275a86!important;--lasso-button:#df7b01!important;--lasso-secondary-button:#df7b01!important;--lasso-button-text:white!important;--lasso-background:white!important;--lasso-pros:#3ea863!important;--lasso-cons:#e06470!important}@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiEyp8kv8JHgFVrFJXUc1NECPY.woff2') format('woff2')}@font-face{font-family:Poppins;font-style:normal;font-weight:700;font-display:swap;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiByp8kv8JHgFVrLCz7V15vFP-KUEg.woff2') format('woff2')}.wp-block-image>a,.wp-block-image>figure>a{display:inline-block}.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}@media not (prefers-reduced-motion){.wp-block-image img.hide{visibility:hidden}}.wp-block-image :where(figcaption){margin-bottom:1em;margin-top:.5em}:root :where(.wp-block-image.is-style-rounded img,.wp-block-image .is-style-rounded img){border-radius:9999px}.wp-block-image figure{margin:0}ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:1.25em 2.375em}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}.wp-block-embed{overflow-wrap:break-word}.wp-block-embed :where(figcaption){margin-bottom:1em;margin-top:.5em}.wp-block-embed iframe{max-width:100%}.wp-block-embed__wrapper{position:relative}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="profile" href="https://gmpg.org/xfn/11" />
+  <link rel="pingback" href="https://www.swimuniversity.com/xmlrpc.php" />
+  <link rel="shortcut icon" href="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/favicon.ico" />
+  <meta name="theme-color" content="#275A86">
+  <meta name='ir-site-verification-token' value='-2027506002' />
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <meta name="apple-itunes-app" content="app-id=6479329322">
+  <meta name="google-play-app" content="app-id=com.poolcare.app">
+  <script type="text/rocketlazyloadscript" data-rocket-src="https://kit.fontawesome.com/0255be20a2.js" crossorigin="anonymous" data-rocket-defer defer></script>
+  
+<!-- Search Engine Optimization by Rank Math PRO - https://rankmath.com/ -->
+<meta name="description" content="Here are the 4 common issues that cause cloudy pool water and how to clear your cloudy pool fast using pool clarifier or flocculant."/>
+<meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://www.swimuniversity.com/cloudy-pool-water/" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="How to Clear Cloudy Pool Water (In 2 Days)" />
+<meta property="og:description" content="Here are the 4 common issues that cause cloudy pool water and how to clear your cloudy pool fast using pool clarifier or flocculant." />
+<meta property="og:url" content="https://www.swimuniversity.com/cloudy-pool-water/" />
+<meta property="og:site_name" content="Swim University" />
+<meta property="article:publisher" content="https://facebook.com/swimuniversity" />
+<meta property="article:author" content="http://www.facebook.com/swimuniversity" />
+<meta property="article:tag" content="Popular" />
+<meta property="article:section" content="Pool Troubleshooting" />
+<meta property="og:updated_time" content="2026-04-16T11:27:23-04:00" />
+<meta property="og:image" content="https://www.swimuniversity.com/wp-content/uploads/Featured-Cloudy-Pool-Water-to-Clear.png" />
+<meta property="og:image:secure_url" content="https://www.swimuniversity.com/wp-content/uploads/Featured-Cloudy-Pool-Water-to-Clear.png" />
+<meta property="og:image:width" content="1920" />
+<meta property="og:image:height" content="1080" />
+<meta property="og:image:alt" content="Cloudy Pool Water to Clear" />
+<meta property="og:image:type" content="image/png" />
+<meta property="article:published_time" content="2026-04-02T19:26:16-04:00" />
+<meta property="article:modified_time" content="2026-04-16T11:27:23-04:00" />
+<meta property="og:video" content="https://www.youtube.com/embed/mf989s42eJA" />
+<meta property="video:duration" content="481" />
+<meta property="og:video" content="https://www.youtube.com/embed/op0-qH5m4gY" />
+<meta property="video:duration" content="328" />
+<meta property="ya:ovs:upload_date" content="2023-05-13T08:00:25-07:00" />
+<meta property="ya:ovs:allow_embed" content="true" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="How to Clear Cloudy Pool Water (In 2 Days)" />
+<meta name="twitter:description" content="Here are the 4 common issues that cause cloudy pool water and how to clear your cloudy pool fast using pool clarifier or flocculant." />
+<meta name="twitter:site" content="@swimuniversity" />
+<meta name="twitter:creator" content="@swimuniversity" />
+<meta name="twitter:image" content="https://www.swimuniversity.com/wp-content/uploads/Featured-Cloudy-Pool-Water-to-Clear.png" />
+<meta name="twitter:label1" content="Written by" />
+<meta name="twitter:data1" content="Matt Giovanisci" />
+<meta name="twitter:label2" content="Time to read" />
+<meta name="twitter:data2" content="16 minutes" />
+<script type="application/ld+json" class="rank-math-schema-pro">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.swimuniversity.com/#organization","name":"Swim University\u00ae","sameAs":["https://facebook.com/swimuniversity","https://twitter.com/swimuniversity","https://pinterest.com/swimuniversity","https://youtube.com/swimuniversity","https://www.instagram.com/swimuniversity","https://www.tiktok.com/@swimuniversity"],"logo":{"@type":"ImageObject","@id":"https://www.swimuniversity.com/#logo","url":"https://www.swimuniversity.com/wp-content/uploads/SwimU-Logo-2017-transparent.png","contentUrl":"https://www.swimuniversity.com/wp-content/uploads/SwimU-Logo-2017-transparent.png","caption":"Swim University","inLanguage":"en-US","width":"784","height":"301"}},{"@type":"WebSite","@id":"https://www.swimuniversity.com/#website","url":"https://www.swimuniversity.com","name":"Swim University","alternateName":"SwimU","publisher":{"@id":"https://www.swimuniversity.com/#organization"},"inLanguage":"en-US"},{"@type":"ImageObject","@id":"https://www.swimuniversity.com/wp-content/uploads/Featured-Cloudy-Pool-Water-to-Clear.png","url":"https://www.swimuniversity.com/wp-content/uploads/Featured-Cloudy-Pool-Water-to-Clear.png","width":"1920","height":"1080","caption":"Cloudy Pool Water to Clear","inLanguage":"en-US"},{"@type":"BreadcrumbList","@id":"https://www.swimuniversity.com/cloudy-pool-water/#breadcrumb","itemListElement":[{"@type":"ListItem","position":"1","item":{"@id":"https://www.swimuniversity.com","name":"Homepage"}},{"@type":"ListItem","position":"2","item":{"@id":"https://www.swimuniversity.com/swimming-pool-care/pool-troubleshooting/","name":"Pool Troubleshooting"}},{"@type":"ListItem","position":"3","item":{"@id":"https://www.swimuniversity.com/cloudy-pool-water/","name":"How to Clear Cloudy Pool Water (in 48 Hours or Less)"}}]},{"@type":"WebPage","@id":"https://www.swimuniversity.com/cloudy-pool-water/#webpage","url":"https://www.swimuniversity.com/cloudy-pool-water/","name":"How to Clear Cloudy Pool Water (In 2 Days)","datePublished":"2026-04-02T19:26:16-04:00","dateModified":"2026-04-16T11:27:23-04:00","isPartOf":{"@id":"https://www.swimuniversity.com/#website"},"primaryImageOfPage":{"@id":"https://www.swimuniversity.com/wp-content/uploads/Featured-Cloudy-Pool-Water-to-Clear.png"},"inLanguage":"en-US","breadcrumb":{"@id":"https://www.swimuniversity.com/cloudy-pool-water/#breadcrumb"}},{"@type":"Person","@id":"https://www.swimuniversity.com/cloudy-pool-water/#author","name":"Matt Giovanisci","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=96&amp;d=wp_user_avatar&amp;r=g","url":"https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=96&amp;d=wp_user_avatar&amp;r=g","caption":"Matt Giovanisci","inLanguage":"en-US"},"sameAs":["https://www.swimuniversity.com","http://www.facebook.com/swimuniversity","https://twitter.com/@swimuniversity"],"worksFor":{"@id":"https://www.swimuniversity.com/#organization"}},{"headline":"How to Clear Cloudy Pool Water (In 2 Days)","description":"Here are the 4 common issues that cause cloudy pool water and how to clear your cloudy pool fast using pool clarifier or flocculant.","datePublished":"2026-04-02T19:26:16-04:00","dateModified":"2026-04-16T11:27:23-04:00","keywords":"cloudy pool water","image":{"@id":"https://www.swimuniversity.com/wp-content/uploads/Featured-Cloudy-Pool-Water-to-Clear.png"},"author":{"@id":"https://www.swimuniversity.com/cloudy-pool-water/#author","name":"Matt Giovanisci"},"@type":"Article","name":"How to Clear Cloudy Pool Water (In 2 Days)","articleSection":"Pool Troubleshooting","@id":"https://www.swimuniversity.com/cloudy-pool-water/#schema-3435483","isPartOf":{"@id":"https://www.swimuniversity.com/cloudy-pool-water/#webpage"},"publisher":{"@id":"https://www.swimuniversity.com/#organization"},"inLanguage":"en-US","mainEntityOfPage":{"@id":"https://www.swimuniversity.com/cloudy-pool-water/#webpage"}},{"@type":"VideoObject","name":"How to Clear Up a CLOUDY POOL in 48 HOURS OR LESS | Swim University","description":"Cloudy pool water is caused by four common issues: poor filtration, low chlorine levels, poor water chemistry, and outside contaminants like debris or algae....","uploadDate":"2023-05-13T08:00:25-07:00","thumbnailUrl":"https://www.swimuniversity.com/wp-content/uploads/how-to-clear-up-a-cloudy-pool-in.jpg","embedUrl":"https://www.youtube.com/embed/mf989s42eJA","duration":"PT8M1S","width":"1280","height":"720","isFamilyFriendly":"True","@id":"https://www.swimuniversity.com/cloudy-pool-water/#schema-3435484","isPartOf":{"@id":"https://www.swimuniversity.com/cloudy-pool-water/#webpage"},"publisher":{"@id":"https://www.swimuniversity.com/#organization"},"inLanguage":"en-US","mainEntityOfPage":{"@id":"https://www.swimuniversity.com/cloudy-pool-water/#webpage"}},{"@type":"VideoObject","name":"How to VACUUM a POOL to WASTE with a Sand Filter | Swim University","description":"Grab our free Pool Care Cheat Sheet at https://www.swimuniversity.com/cheatsheet \ud83d\udc4dIf you have debris or particles lingering in your pool, but you don\u2019t want...","uploadDate":"2024-05-04T07:00:38-07:00","thumbnailUrl":"https://www.swimuniversity.com/wp-content/uploads/how-to-vacuum-a-pool-to-waste-wi-1.jpg","embedUrl":"https://www.youtube.com/embed/op0-qH5m4gY","duration":"PT5M28S","width":"1280","height":"720","isFamilyFriendly":"True","@id":"https://www.swimuniversity.com/cloudy-pool-water/#schema-3435485","isPartOf":{"@id":"https://www.swimuniversity.com/cloudy-pool-water/#webpage"},"publisher":{"@id":"https://www.swimuniversity.com/#organization"},"inLanguage":"en-US","mainEntityOfPage":{"@id":"https://www.swimuniversity.com/cloudy-pool-water/#webpage"}}]}</script>
+<!-- /Rank Math WordPress SEO plugin -->
+
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="Swim University &raquo; How to Clear Cloudy Pool Water (in 48 Hours or Less) Comments Feed" href="https://www.swimuniversity.com/cloudy-pool-water/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.swimuniversity.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.swimuniversity.com%2Fcloudy-pool-water%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.swimuniversity.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.swimuniversity.com%2Fcloudy-pool-water%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css"></style>
+<style id="wp-emoji-styles-inline-css"></style>
+<style id="classic-theme-styles-inline-css"></style>
+
+<style id="global-styles-inline-css"></style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<style id="rocket-lazyload-inline-css">
+.rll-youtube-player{position:relative;padding-bottom:56.23%;height:0;overflow:hidden;max-width:100%;}.rll-youtube-player:focus-within{outline: 2px solid currentColor;outline-offset: 5px;}.rll-youtube-player iframe{position:absolute;top:0;left:0;width:100%;height:100%;z-index:100;background:0 0}.rll-youtube-player img{bottom:0;display:block;left:0;margin:auto;max-width:100%;width:100%;position:absolute;right:0;top:0;border:none;height:auto;-webkit-transition:.4s all;-moz-transition:.4s all;transition:.4s all}.rll-youtube-player img:hover{-webkit-filter:brightness(75%)}.rll-youtube-player .play{height:100%;width:100%;left:0;top:0;position:absolute;background:var(--wpr-bg-99d6bfaa-2d97-4fd3-bb27-bc8878417e7a) no-repeat center;background-color: transparent !important;cursor:pointer;border:none;}
+/*# sourceURL=rocket-lazyload-inline-css */
+</style>
+<script id="facebook-signal-js-extra" type="23e7222e2e6e3eb91ba3d897-text/javascript">
+var facebookSignalConfig = {"cookieName":"wc_facebook_signals_state","ajaxUrl":"https://www.swimuniversity.com/wp-admin/admin-ajax.php","signalsAction":"fbpix_set_pixel_signals","signalsNonce":"fffffea30e"};
+//# sourceURL=facebook-signal-js-extra
+</script>
+<script type="text/rocketlazyloadscript" id="facebook-signal-js" data-rocket-src="https://www.swimuniversity.com/wp-content/plugins/official-facebook-pixel/core/../js/facebook_signal.js?ver=5.2.2" data-rocket-defer defer></script>
+<link rel="https://api.w.org/" href="https://www.swimuniversity.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.swimuniversity.com/wp-json/wp/v2/posts/5916" /><link rel='shortlink' href='https://www.swimuniversity.com/?p=5916' />
+<style type="text/css"></style>
+			<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript">
+				// Notice how this gets configured before we load Font Awesome
+				let lassoFontAwesomeJS = "" == 1
+				// console.log("lassoFontAwesomeJS", lassoFontAwesomeJS)
+				window.FontAwesomeConfig = { autoReplaceSvg: lassoFontAwesomeJS }
+			</script>
+		
+<!-- Meta Pixel Code -->
+<script type="text/rocketlazyloadscript" data-rocket-type='text/javascript'>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+</script>
+<!-- End Meta Pixel Code -->
+<script type="text/rocketlazyloadscript" data-rocket-type='text/javascript'>FacebookSignal.init({"held":false,"ajaxUrl":"https:\/\/www.swimuniversity.com\/wp-admin\/admin-ajax.php","releaseAction":"fbpix_release_signals","pixelId":"414516845384280","attribution":{},"capig":"1"});FacebookSignal.initPixel("414516845384280",{},{"agent":"wordpress_0_fbl4b-7.1-5.2.2","includeCapiIntegration":true});</script><script type="text/rocketlazyloadscript" data-rocket-type='text/javascript'>
+    fbq('track', 'PageView', []);
+  </script><script type="text/rocketlazyloadscript" async id="google_gtagjs" data-rocket-src="https://www.swimuniversity.com/?local_ga_js=bc55921702930261f2c1d67ae4e8c97e"></script>
+<script type="text/rocketlazyloadscript" id="google_gtagjs-inline">
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-2E163Y9KE5', {'anonymize_ip': true} );
+</script>
+<style class="wp-fonts-local"></style>
+<link rel="icon" href="https://www.swimuniversity.com/wp-content/uploads/Swim-University-Site-Icon-150x150.png" sizes="32x32" />
+<link rel="icon" href="https://www.swimuniversity.com/wp-content/uploads/Swim-University-Site-Icon-300x300.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.swimuniversity.com/wp-content/uploads/Swim-University-Site-Icon-300x300.png" />
+<meta name="msapplication-TileImage" content="https://www.swimuniversity.com/wp-content/uploads/Swim-University-Site-Icon-300x300.png" />
+<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript><style id="wp-block-heading-inline-css"></style>
+<style id="wp-block-image-inline-css"></style>
+<style id="wp-block-list-inline-css"></style>
+<style id="wp-block-paragraph-inline-css"></style>
+<style id="wp-block-embed-inline-css"></style>
+
+<style id="wpr-lazyload-bg-container"></style><style id="wpr-lazyload-bg-exclusion"></style>
+<noscript>
+<style id="wpr-lazyload-bg-nostyle">.lasso-amazon-prime{--wpr-bg-014a0a15-3ef0-4e1f-8a5a-58ff946f3c12: url('https://www.swimuniversity.com/wp-content/plugins/lasso/admin/assets/images/amazon-prime.png');}.bubbles-bg:before{--wpr-bg-a4701878-63a6-4ea8-84a1-d8f038fad74c: url('https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/bubbles.svg');}.rll-youtube-player .play{--wpr-bg-99d6bfaa-2d97-4fd3-bb27-bc8878417e7a: url('https://www.swimuniversity.com/wp-content/plugins/wp-rocket/assets/img/youtube.png');}</style>
+</noscript>
+<script type="23e7222e2e6e3eb91ba3d897-application/javascript">const rocket_pairs = [{"selector":".lasso-amazon-prime","style":".lasso-amazon-prime{--wpr-bg-014a0a15-3ef0-4e1f-8a5a-58ff946f3c12: url('https:\/\/www.swimuniversity.com\/wp-content\/plugins\/lasso\/admin\/assets\/images\/amazon-prime.png');}","hash":"014a0a15-3ef0-4e1f-8a5a-58ff946f3c12","url":"https:\/\/www.swimuniversity.com\/wp-content\/plugins\/lasso\/admin\/assets\/images\/amazon-prime.png"},{"selector":".bubbles-bg","style":".bubbles-bg:before{--wpr-bg-a4701878-63a6-4ea8-84a1-d8f038fad74c: url('https:\/\/www.swimuniversity.com\/wp-content\/themes\/swimuniversity\/images\/bubbles.svg');}","hash":"a4701878-63a6-4ea8-84a1-d8f038fad74c","url":"https:\/\/www.swimuniversity.com\/wp-content\/themes\/swimuniversity\/images\/bubbles.svg"},{"selector":".rll-youtube-player .play","style":".rll-youtube-player .play{--wpr-bg-99d6bfaa-2d97-4fd3-bb27-bc8878417e7a: url('https:\/\/www.swimuniversity.com\/wp-content\/plugins\/wp-rocket\/assets\/img\/youtube.png');}","hash":"99d6bfaa-2d97-4fd3-bb27-bc8878417e7a","url":"https:\/\/www.swimuniversity.com\/wp-content\/plugins\/wp-rocket\/assets\/img\/youtube.png"}]; const rocket_excluded_pairs = [];</script><meta name="generator" content="WP Rocket 3.23.3.3" data-wpr-features="wpr_lazyload_css_bg_img wpr_remove_unused_css wpr_delay_js wpr_defer_js wpr_lazyload_images wpr_lazyload_iframes wpr_image_dimensions wpr_minify_css wpr_cdn wpr_preload_links wpr_host_fonts_locally wpr_desktop" /></head>
+
+<body id="swimu_body" class="wp-singular post-template-default single single-post postid-5916 single-format-standard wp-theme-swimuniversity lasso-v363">
+
+<!-- NAVIGATION -->
+<header id="navbar" class="blue500-bg pt-16 pb-16">
+	<div data-rocket-location-hash="6005da2017e5fd3302f88d75d9af55c2" class="container">
+		<div class="row align-items-center justify-content-between">
+			<div class="col">
+				<nav class="d-flex align-items-center">
+					<a href="/"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-logo.svg" alt="Swim University" width="150" height="60"></a>
+					<a href="/swimming-pool-care/" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">Pool Care</a>
+					<a href="/hot-tub-care/" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">Hot Tubs</a>
+					<a href="https://shop.swimuniversity.com/?utm_source=Website&utm_medium=Link&utm_campaign=Header" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">Shop</a>
+					<a href="/app/" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">App</a>
+					<a href="/about/" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">About</a>
+				</nav>
+			</div>
+
+			<div class="col-4">
+				<nav class="d-flex align-items-center justify-content-end">
+					<a href="https://shop.swimuniversity.com/cart" class="align-middle mr-20 lg-hide"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/cart.svg" alt="Cart" width="20" height="20" class="d-block"></a>
+					<a href="/find/" class="align-middle mr-20 lg-hide"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/search.svg" alt="Search" width="20" height="20" class="d-block"></a>
+					<a href="https://products.swimuniversity.com/login" class="gray100 no-underline small glow mr-20 lg-hide">Login</a>
+					<button class="btn btn-xs btn-orange hover-down lg-hide pool-newsletter-form-trigger">Join Now</button>
+					<button onclick="if (!window.__cfRLUnblockHandlers) return false; openNav()" class="gray100 no-underline small font-weight-bold hide show-lg" data-cf-modified-23e7222e2e6e3eb91ba3d897-="">Menu&nbsp;&nbsp;<img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/hamburger.svg" alt="Mobile" width="30" height="20"></button>
+				</nav>
+			</div>
+		</div>
+	</div>
+</header>
+
+
+<!-- MOBILE -->
+<div data-rocket-location-hash="924c6f27d1f6e9f8b2c9090e8fc218fb" id="mobile" class="mobile">
+	<div data-rocket-location-hash="deb9cbee272a7f60013116c13c06f746" class="container">
+		<div data-rocket-location-hash="f7154914635a13d4ab9fe2eaf14b35ac" class="row align-items-center justify-content-between mb-20">
+			<div class="col">
+				<a href="/"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2060'%3E%3C/svg%3E" alt="Swim University" width="60" height="60" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-icon.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-icon.svg" alt="Swim University" width="60" height="60"></noscript></a>
+			</div>
+			<div class="col text-right">
+				<button class="closebtn" onclick="if (!window.__cfRLUnblockHandlers) return false; closeNav()" data-cf-modified-23e7222e2e6e3eb91ba3d897-=""><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2028%2028'%3E%3C/svg%3E" alt="Close" width="28" height="28" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/close.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/close.svg" alt="Close" width="28" height="28"></noscript></button>
+			</div>
+		</div>
+
+		<div data-rocket-location-hash="1cad36e4ccac81e0954735ad1d568233" class="row align-items-center mb-28">
+			<div class="col search-input">
+				<form role="search" method="get" id="searchform" action="https://www.swimuniversity.com/">
+					<input type="text" value="" name="s" id="s" placeholder="Search" class="form-control" />
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2020%2020'%3E%3C/svg%3E" alt="Search Icon" width="20" height="20" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/search-800.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/search-800.svg" alt="Search Icon" width="20" height="20"></noscript>
+				</form>
+			</div>
+		</div>
+
+		<div data-rocket-location-hash="43f656ce58bcf0c4c5384f8e00d9c8a1" class="row align-items-center mb-28">
+			<div class="col text-center">
+				<a href="https://shop.swimuniversity.com/cart" class="d-block muted-bg rounded no-underline py-16 px-20">
+					<img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/cart.svg" alt="Cart Icon" width="20" height="20" class="d-block mx-auto mb-4">
+					<span class="gray100 smaller mb-0">Cart</span>
+				</a>
+			</div>
+			<div class="col text-center smaller gray100">
+				<a href="https://products.swimuniversity.com/login" class="d-block muted-bg rounded no-underline py-16 px-20">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2020%2020'%3E%3C/svg%3E" alt="Login Icon" width="20" height="20" class="d-block mx-auto mb-4" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/login.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/login.svg" alt="Login Icon" width="20" height="20" class="d-block mx-auto mb-4"></noscript>
+					<span class="gray100 smaller mb-0">Login</span>
+				</a>
+			</div>
+			<div class="col text-center smaller gray100">
+				<button class="pool-newsletter-form-trigger d-block muted-bg rounded no-underline py-16 px-20 w-100">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2020%2020'%3E%3C/svg%3E" alt="Join Icon" width="20" height="20" class="d-block mx-auto mb-4" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/join.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/join.svg" alt="Join Icon" width="20" height="20" class="d-block mx-auto mb-4"></noscript>
+					<span class="gray100 smaller mb-0">Join</span>
+				</button>
+			</div>
+		</div>
+
+		<div data-rocket-location-hash="ca722c0fa35488ed8b185d1aa84c8a90" class="row">
+			<div class="col-12 mb-20">
+				<a href="/swimming-pool-care/" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="Pool Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/pool.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/pool.svg" alt="Pool Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">Pool Care</span>
+				</a>
+			</div>
+			<div class="col-12 mb-20">
+				<a href="/hot-tub-care/" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="Hot Tub Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/hot-tub.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/hot-tub.svg" alt="Hot Tub Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">Hot Tubs</span>
+				</a>
+			</div>
+			<div class="col-12 mb-20">
+				<a href="https://shop.swimuniversity.com/?utm_source=Website&utm_medium=Link&utm_campaign=Mobile-Header" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="Shop Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/shop.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/shop.svg" alt="Shop Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">Shop</span>
+				</a>
+			</div>
+			<div class="col-12 mb-20">
+				<a href="/app/" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="App Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/app.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/app.svg" alt="App Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">App</span>
+				</a>
+			</div>
+			<div class="col-12">
+				<a href="/about/" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="About Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/about.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/about.svg" alt="About Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">About</span>
+				</a>
+			</div>
+		</div>
+
+	</div>
+</div>
+<div data-rocket-location-hash="ec487a12ac8dc2d887151048e78a148e" id="overlay" class="overlay"></div>
+
+<!-- OFFER -->
+<section data-rocket-location-hash="b56ef73033a069ea09855a82271e77dd" class="blue500-bg bubbles-bg wave-bottom pb-40">
+    <div data-rocket-location-hash="33b7ba25e0e241a35e27033a28962b24" class="container pt-20 pb-40">
+		                        <!-- REPLACES EMAIL OPT-IN WITH COURSE OFFER IF THEY CAME FROM AN EMAIL -->
+	<div data-rocket-location-hash="594a52a10427f030d834004561f68e80" class="row align-items-center text-md-center">
+		<div class="col-md">
+			<div class="h2 gray100 mb-12">Save Hundreds with Our Pool Care Cheat Sheets</div>
+			<p class="gray100 mb-20">Download these FREE printable cheat sheets to help you simplify pool maintenance for crystal-clear water.</p>
+			<button class="btn btn-lg btn-orange hover-down pool-form-trigger">Send Me The Cheat Sheets</button>
+		</div>
+		<div class="col-md-4 d-md-block d-none">
+			<div class="pool-form-trigger hover-down pointer">
+				<img width="800" height="800" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E" alt="Pool Care Cheat Sheet" class="img-fluid" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/Pool-Care-Cheat-Sheet-Stack.png"><noscript><img width="800" height="800" src="https://www.swimuniversity.com/wp-content/uploads/Pool-Care-Cheat-Sheet-Stack.png" alt="Pool Care Cheat Sheet" class="img-fluid"></noscript>
+			</div>
+		</div>
+	</div>
+            </div>
+</section>
+
+<!-- ARTICLE-->
+<article data-rocket-location-hash="79b4aed770698cc76cfb80e465a1d24d" class="mt-20 mb-60 container-800">
+    <h1>How to Clear Cloudy Pool Water (in 48 Hours or Less)</h1>
+    <div data-rocket-location-hash="a57325459cc495f91ef5cf492ea9d49f" class="byline">
+    <div data-rocket-location-hash="ee0314f4ab9f4aa8dd1b31af6becaec7" class="byline-rail">
+        <!-- Author -->
+        <a href="/about/" class="byline-author no-underline hover-down" rel="author">
+                            <img alt='Matt Giovanisci' src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3C/svg%3E" data-lazy-srcset='https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=64&#038;d=wp_user_avatar&#038;r=g 2x' class='avatar avatar-32 photo circle byline-avatar no-hover' height='32' width='32' decoding='async' data-lazy-src="https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=32&#038;d=wp_user_avatar&#038;r=g"/><noscript><img alt='Matt Giovanisci' src='https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=32&#038;d=wp_user_avatar&#038;r=g' srcset='https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=64&#038;d=wp_user_avatar&#038;r=g 2x' class='avatar avatar-32 photo circle byline-avatar no-hover' height='32' width='32' decoding='async'/></noscript>                        <span class="byline-name">Matt Giovanisci</span>
+        </a>
+
+        <span class="byline-divider"></span>
+
+        <!-- Updated Date -->
+        <span class="byline-meta">
+            <span class="byline-date-long">Updated April 16, 2026</span>
+            <span class="byline-date-short">Apr 16, 2026</span>
+        </span>
+
+        <span class="byline-divider"></span>
+
+        <!-- Read Time -->
+        <span class="byline-meta byline-read-time">15 min read</span>
+
+                    <span class="byline-divider byline-divider-tags"></span>
+
+            <!-- Categories & Tags -->
+            <span class="byline-tags">
+                                    <a href="https://www.swimuniversity.com/swimming-pool-care/pool-troubleshooting/" class="category-chip category-chip-sm category-chip-outline">Pool Troubleshooting</a>
+                            </span>
+            </div>
+</div>
+    <p class="wp-block-paragraph">Cloudy pool water is caused by 4 common pool issues: <strong>poor filtration, low chlorine levels, poor water chemistry, or contaminants in the water, like debris or algae.</strong> Here’s a step-by-step guide on how to fix these common issues, and how to clear up a cloudy pool fast using a clarifier or flocculant.</p>
+
+
+
+<p class="wp-block-paragraph">You can watch the quick video tutorial below. Or keep reading for the complete cloudy pool water troubleshooting guide.</p>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<div class="rll-youtube-player" data-src="https://www.youtube.com/embed/mf989s42eJA" data-id="mf989s42eJA" data-query="feature=oembed" data-alt="How to Clear Up a CLOUDY POOL in 48 HOURS OR LESS"></div><noscript><iframe title="How to Clear Up a CLOUDY POOL in 48 HOURS OR LESS" width="500" height="281" src="https://www.youtube.com/embed/mf989s42eJA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></noscript>
+</div></figure>
+
+
+
+<div data-rocket-location-hash="4088db7174c173f4bd417b4ccf1ff0ef" class="wp-block-affiliate-plugin-lasso"><div data-rocket-location-hash="9d7d098dbac1af9ea150da0c7c309116" id="lasso-anchor-id-36193-665120" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div class="lasso-display lasso-splash lasso-url-book ">
+
+		<!-- BADGE -->
+					<div class="lasso-badge">
+				Our Pick			</div>
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_self" href="https://shop.swimuniversity.com/products/pool-care-handbook?utm_source=Website&utm_medium=Lasso&utm_campaign=Article" data-lasso-box-trackable="true" data-lasso-id="665120" data-lasso-lid="36193" data-lasso-name="The Pool Care Handbook" title="The Pool Care Handbook" rel="">
+				<img fetchpriority="high" decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="The pool care handbook" title="How To Clear Cloudy Pool Water (In 48 Hours Or Less) 1" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/The-Pool-Care-Handbook-Front-2024.png"><noscript><img fetchpriority="high" decoding="async" class="rocket-lazyload" src="https://www.swimuniversity.com/wp-content/uploads/The-Pool-Care-Handbook-Front-2024.png" height="500" width="500" alt="The pool care handbook" title="How To Clear Cloudy Pool Water (In 48 Hours Or Less) 1"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_self" href="https://shop.swimuniversity.com/products/pool-care-handbook?utm_source=Website&utm_medium=Lasso&utm_campaign=Article" data-lasso-box-trackable="true" data-lasso-id="665120" data-lasso-lid="36193" data-lasso-name="The Pool Care Handbook" title="The Pool Care Handbook" rel="">
+						The Pool Care Handbook					</a>
+											
+
+			
+						<div class="clear"></div>
+							<div class="lasso-description">
+					<p>This is the ultimate guide to keeping your pool sparkling clean throughout the year that contains everything you need to know about taking care of your pool the right way. Including saltwater pools.</p>				</div>
+			
+			
+			<a class="lasso-button-1" target="_self" href="https://shop.swimuniversity.com/products/pool-care-handbook?utm_source=Website&utm_medium=Lasso&utm_campaign=Article" data-lasso-box-trackable="true" data-lasso-id="665120" data-lasso-lid="36193" data-lasso-name="The Pool Care Handbook" title="The Pool Care Handbook" rel="">
+				Get the Book			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+											</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+</div>
+
+
+
+<h2 class="wp-block-heading">4 Causes of Cloudy Pool Water And How To Fix It</h2>
+
+
+
+<p class="wp-block-paragraph">Poor filtration, low chlorine levels, poor water chemistry, and outside contaminants cause cloudy water. Here&#8217;s how to troubleshoot each one of these issues.</p>
+
+
+
+<h3 class="wp-block-heading">1. Poor Filtration</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Filter problems are the main cause of cloudy pool water.</strong>&nbsp;If your filter isn’t functioning properly, then it can&#8217;t remove the tiny contaminants that cause cloudy pool water.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>SOLUTION:</strong>&nbsp;Keep your pool’s circulation system flowing with regular cleaning, maintenance, and run times. Check for the following filtration issues:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Your pool filter has a clog or build-up. </strong>If you haven’t cleaned your filter in a while, it’s time to backwash your sand or D.E. filter, clean your D.E. filter grids, or clean the cartridge in your filter. Check out our <a data-lasso-id="653397" href="https://www.swimuniversity.com/clean-pool-filter/" target="_blank" rel="noopener">pool filter cleaning walkthrough</a>&nbsp;for more help.</li>
+
+
+
+<li><strong>Your skimmer basket or pump basket is full of debris. </strong>Remove any leaves, twigs, or other debris in your skimmer or pump basket. If you’re frequently finding debris in your circulation system, take a look at our <a data-lasso-id="653398" href="https://www.swimuniversity.com/pool-skimmer/" target="_blank" rel="noopener">pool skimmer troubleshooting guide</a>.</li>
+
+
+
+<li><strong>Your pool filter media needs replacing. </strong>If your filter media is worn out or damaged, it won’t be able to capture contaminants that cause cloudy water. So every 5 years, <a data-lasso-id="653399" href="https://www.swimuniversity.com/change-pool-filter-sand/" target="_blank" rel="noopener">change your filter sand</a>&nbsp;or replace your cartridge filters every 2-3 years. If you have a D.E. filter, add fresh diatomaceous earth powder or replace your D.E. grids.</li>
+
+
+
+<li><strong>You&#8217;re not running your filter long enough. </strong>To fix a cloudy pool, all of your pool water must run through the filter system at least once a day. You need to run your filter system for <a data-lasso-id="653400" href="https://www.swimuniversity.com/run-pool-pump/" target="_blank" rel="noopener">at least 8 to 12 hours a day</a>.</li>
+
+
+
+<li><strong>Your pool pump or filter needs replacing. </strong>As it gets older, your pool filter system can start to fail and you may need to replace major pieces of equipment.</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">2. Low Chlorine Levels</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Pathogens, bacteria, and cloudy water form when there’s not enough chlorine to sanitize your water</strong><strong>.</strong>&nbsp;Chlorine levels can drop if there’s&nbsp;lots of debris like leaves in your pool.</p>
+
+
+
+<p class="wp-block-paragraph">Also, if there’s a build-up of bodily contaminants like sweat or sunscreen, or if your water is exposed to the sun’s UV rays and your chlorine is not properly stabilized.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>SOLUTION:</strong>&nbsp;Test your free chlorine and combined chlorine levels, add shock to rebalance your chlorine levels, and add cyanuric acid to stabilize a sun-exposed pool.</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Test your free chlorine levels.</strong>&nbsp;“Free Chlorine” is the amount of chlorine that’s available to sanitize your pool water. If these levels are low, you don’t have enough chlorine working in your water. To test for free chlorine, use test strips, a liquid test kit, or take a sample to your local pool supply store. If you have a chlorine or salt water pool, your free chlorine and combined chlorine should read between 1 and 3 ppm (parts per million).</li>
+
+
+
+<li><strong>Calculate your combined chlorine levels.</strong>&nbsp;If your free chlorine levels are lower than your total chlorine levels, you can end up with chloramines. Chloramines are the byproduct of chlorine sanitizing which can be irritating and even corrosive. Your Combined Chlorine is <a data-lasso-id="653401" href="https://www.swimuniversity.com/total-free-chlorine-difference/" target="_blank" rel="noopener">the difference between your Free Chlorine reading and the Total Chlorine reading</a>. Your combined chlorine should be below 0.5 ppm.</li>
+
+
+
+<li><strong>Shock your pool with cal-hypo shock.</strong>&nbsp;To quickly bump up your free chlorine levels and remove chloramines, shock your pool using calcium hypochlorite shock. Calcium hypochlorite should be the main active ingredient in your pool shock (around 60 to 80%). Shocking your pool once per week during peak pool season refreshes your sanitizer levels and prevents cloudy water. If you need more help using shock, check out our guide on <a data-lasso-id="653402" href="https://www.swimuniversity.com/pool-shock/" target="_blank" rel="noopener">how to use pool shock</a>.</li>
+
+
+
+<li><strong>Test and add cyanuric acid if needed.</strong> Make sure you have the proper levels of cyanuric acid or CYA in your water. This will help prevent the sun’s UV rays from breaking down your chlorine too quickly. Your CYA levels should be between 30 and 50 ppm. Be sure to read our guide on <a data-lasso-id="655561" href="https://www.swimuniversity.com/cyanuric-acid/">how to balance your cyanuric acid levels</a>.</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">3. Poor Water Chemistry: High pH, Alkalinity, and Calcium Hardness Levels</h3>
+
+
+
+<p class="wp-block-paragraph">High levels of pH, Total Alkalinity, and Calcium Hardness can form scale on your pool surfaces and inside your plumbing. This can lead to pool filtration, bacteria growth, and cloudy water. And poor water chemistry makes it more difficult for your chlorine to function well and kill contaminants.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>The proper pool water chemistry levels are:</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>pH:</strong>&nbsp;7.4 to 7.6.</li>
+
+
+
+<li><strong>Alkalinity:</strong>&nbsp;100 parts per million (ppm) to 150 ppm, with 125 ppm being ideal.</li>
+
+
+
+<li><strong>Calcium Hardness:</strong>&nbsp;175 ppm to 225 ppm for vinyl liner pools, or 200 ppm to 275 ppm for concrete and plaster pools.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>SOLUTION: </strong>Test and balance your pH, total alkalinity, and calcium hardness levels.</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Test and balance your Total Alkalinity (TA) levels.</strong>&nbsp;Your alkalinity helps prevent fluctuations in your pH, so you’ll want to adjust these levels first. High alkalinity levels can cause pH and calcium scaling, which can cause cloudy water. To lower your alkalinity levels, <a data-lasso-id="655562" href="https://www.swimuniversity.com/muriatic-acid/">use muriatic acid</a> or a <keyword data-keyword-id="129">pH decreaser</keyword>. To raise your alkalinity levels, use an alkalinity increaser or <a data-lasso-id="655563" href="https://www.swimuniversity.com/baking-soda-in-pool/">baking soda.</a></li>
+
+
+
+<li><strong>Test and balance your pH levels</strong>. Improper pH levels can affect your chlorine and the other chemicals in your water. High levels of pH can cause calcium build-up and scaling which leads to cloudy pool water. Low levels of pH can cause your chlorine to become overly reactive and quickly depleted. This means it’s less effective at sanitizing, leading to a build-up of contaminants and cloudy pool water. You can lower your pH levels with a <keyword data-keyword-id="130">pH decreaser</keyword>. You can raise your pH with a pH increaser or soda ash. If you want more help balancing your pH and total alkalinity, check out our complete guide to <a data-lasso-id="653403" href="https://www.swimuniversity.com/pool-chemistry/" target="_blank" rel="noopener">basic pool water chemistry</a>.</li>
+
+
+
+<li><strong>Test and balance your Calcium Hardness levels.</strong> High calcium hardness levels can cause calcium build-up and scale inside your pool plumbing and equipment. This creates a cloudy pool water problem that’s not easy to fix. If you have high calcium hardness levels, the only thing you can do is dilute your pool water. Partially drain your pool and refill with fresh water from a garden hose filter. Just remember that diluting your pool water will affect all of your water chemistry levels, so you’ll need to test your water again. For more help, check out our guide on <a data-lasso-id="655564" href="https://www.swimuniversity.com/calcium-hardness/">how to balance your calcium hardness levels</a>.</li>
+</ul>
+
+
+
+<div data-rocket-location-hash="c211c8021f85fb81a6e1c20babe3656a" class="wp-block-affiliate-plugin-lasso"><div data-rocket-location-hash="4f2c2cce07711ce1b19072a28d7c7645" id="lasso-anchor-id-39003-674612" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div class="lasso-display lasso-splash lasso-url-pool-care-app ">
+
+		<!-- BADGE -->
+					<div class="lasso-badge">
+				Our Pick			</div>
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_blank" href="https://apps.apple.com/us/app/pool-care-by-swim-university/id6479329322" data-lasso-box-trackable="true" data-lasso-id="674612" data-lasso-lid="39003" data-lasso-name="The Pool Care App" title="The Pool Care App" rel="noopener">
+				<img decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="The pool care app" title="How To Clear Cloudy Pool Water (In 48 Hours Or Less) 2" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/Pool-Care-App.png"><noscript><img decoding="async" class="rocket-lazyload" src="https://www.swimuniversity.com/wp-content/uploads/Pool-Care-App.png" height="500" width="500" alt="The pool care app" title="How To Clear Cloudy Pool Water (In 48 Hours Or Less) 2"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_blank" href="https://apps.apple.com/us/app/pool-care-by-swim-university/id6479329322" data-lasso-box-trackable="true" data-lasso-id="674612" data-lasso-lid="39003" data-lasso-name="The Pool Care App" title="The Pool Care App" rel="noopener">
+						The Pool Care App					</a>
+											
+
+			
+						<div class="clear"></div>
+							<div class="lasso-description">
+					<p>Enter your water test results. Get a custom treatment plan. Know exactly what chemicals to add to keep your pool clear. Saltwater and hot tub compatible.</p>				</div>
+			
+			
+			<a class="lasso-button-1" target="_blank" href="https://apps.apple.com/us/app/pool-care-by-swim-university/id6479329322" data-lasso-box-trackable="true" data-lasso-id="674612" data-lasso-lid="39003" data-lasso-name="The Pool Care App" title="The Pool Care App" rel="noopener">
+				Download For Apple			</a>
+
+							<a class="lasso-button-2" target="_blank" href="https://play.google.com/store/apps/details?id=com.poolcare.app" data-lasso-box-trackable="true" data-lasso-id="674612" data-lasso-lid="39003" data-lasso-name="The Pool Care App" title="The Pool Care App" data-lasso-button="2" rel="noopener">
+					Download For Android				</a>
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+						<span>Try it free for 7 days! After that, it&#039;s just $49.99 a year.</span>					</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+</div>
+
+
+
+<h3 class="wp-block-heading">4. Contaminants, Like Debris or Algae</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Contaminants, particles, and small debris in your pool can cause cloudy water. </strong>This is especially common during the springtime. Early-stage algae growth may also cause cloudy pool water.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>SOLUTION:</strong>&nbsp;Treat algae in its early stages by cleaning and shocking your pool. Test, balance, and clean your water after a rainstorm or when debris or pollen accumulates in your pool.</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Treat algae.</strong>&nbsp;If you already have visible algae growth, you’ll need to get rid of your algae problem before you treat your cloudy pool water. Unfortunately, algaecide won’t solve the problem. It’s better as a preventative measure, not a treatment. To remove algae, you’ll need to skim, brush, and vacuum your pool. Be sure to bypass the filter by vacuuming on the waste setting. Then, you’ll want to shock your pool. If you need a step-by-step tutorial on getting rid of algae, check out our guide on <a data-lasso-id="653404" href="https://www.swimuniversity.com/pool-algae/" target="_blank" rel="noopener">how to get rid of algae in your pool.</a></li>
+
+
+
+<li><strong>Test, balance, and clean your pool after a rainstorm. </strong>Storms can blow dirt and debris into your pool and the rain can dilute your pool water. That means your chlorine levels can drop, which we know can lead to cloudy water. Test and balance your water after a rainstorm and skim, brush, and vacuum the pool as needed. If you need to lower your water level, follow this guide on <a data-lasso-id="653405" href="https://www.swimuniversity.com/drain-water-from-pool-after-rain/" target="_blank" rel="noopener">how to drain water from your pool after rain.</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">If you’ve tackled these common problems and you want to fix cloudy pool water fast, you can use either a <a data-lasso-id="655807" href="https://www.swimuniversity.com/pool-clarifier/">pool clarifier</a> or <a data-lasso-id="655808" href="https://www.swimuniversity.com/pool-flocculant/">pool flocculant</a> (aka <keyword data-keyword-id="69">pool floc</keyword>). However, your cloudy pool water will return if you don’t correct the underlying causes. So be sure your filter system is running smoothly, your chlorine levels are correct, your water is balanced, and you&#8217;ve eliminated any algae growth.</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" width="800" height="607" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20607'%3E%3C/svg%3E" alt="Pool clarifier vs pool flocculant" class="wp-image-35138" title="How To Clear Cloudy Pool Water (In 48 Hours Or Less) 3" data-lazy-srcset="https://www.swimuniversity.com/wp-content/uploads/Pool-Clarifier-vs-Pool-Flocculant-800x607.png 800w, https://www.swimuniversity.com/wp-content/uploads/Pool-Clarifier-vs-Pool-Flocculant-300x228.png 300w, https://www.swimuniversity.com/wp-content/uploads/Pool-Clarifier-vs-Pool-Flocculant-768x583.png 768w, https://www.swimuniversity.com/wp-content/uploads/Pool-Clarifier-vs-Pool-Flocculant-1536x1166.png 1536w, https://www.swimuniversity.com/wp-content/uploads/Pool-Clarifier-vs-Pool-Flocculant-2048x1555.png 2048w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/Pool-Clarifier-vs-Pool-Flocculant-800x607.png"><noscript><img decoding="async" width="800" height="607" src="https://www.swimuniversity.com/wp-content/uploads/Pool-Clarifier-vs-Pool-Flocculant-800x607.png" alt="Pool clarifier vs pool flocculant" class="wp-image-35138" title="How To Clear Cloudy Pool Water (In 48 Hours Or Less) 3" srcset="https://www.swimuniversity.com/wp-content/uploads/Pool-Clarifier-vs-Pool-Flocculant-800x607.png 800w, https://www.swimuniversity.com/wp-content/uploads/Pool-Clarifier-vs-Pool-Flocculant-300x228.png 300w, https://www.swimuniversity.com/wp-content/uploads/Pool-Clarifier-vs-Pool-Flocculant-768x583.png 768w, https://www.swimuniversity.com/wp-content/uploads/Pool-Clarifier-vs-Pool-Flocculant-1536x1166.png 1536w, https://www.swimuniversity.com/wp-content/uploads/Pool-Clarifier-vs-Pool-Flocculant-2048x1555.png 2048w" sizes="(max-width: 800px) 100vw, 800px"></noscript></figure>
+
+
+
+<h2 class="wp-block-heading">How To Use Pool Clarifier (Clears Cloudy Water In 48-72 Hours)</h2>
+
+
+
+<p class="wp-block-paragraph"><a data-lasso-id="655809" href="https://www.swimuniversity.com/pool-clarifier/">Pool clarifier</a> uses your pool filter system to clear up the cloudy water. This is the easiest method for clearing cloudy pool water, but it takes a few days, depending on your pool filter system’s power. A pool clarifier works with any filter type and works best with milder cloudy water issues.</p>
+
+
+
+<h3 class="wp-block-heading">1. Skim, Brush, and Vacuum Your Pool</h3>
+
+
+
+<p class="wp-block-paragraph">Remove large debris with a heavy-duty skimmer. Brush your walls well with a stiff pool brush, then <a href="https://www.swimuniversity.com/pool-vacuum/" data-lasso-id="655565">vacuum manually</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Do not use an automatic pool cleaner. It won&#8217;t properly suck up finer debris. Then vacuum your pool. But if you think you&#8217;ve got an algae problem, be sure to check out our guide on <a href="https://www.swimuniversity.com/pool-algae/" target="_blank" rel="noopener" data-lasso-id="653408">how to get rid of pool algae here</a>&nbsp;first.</p>
+
+
+
+<h3 class="wp-block-heading">2. Test and Balance Your Water</h3>
+
+
+
+<p class="wp-block-paragraph">Test your water with test strips or a liquid test kit. Test strips are easier and quicker to use, but are less accurate than a good liquid test kit. Or you can take a water sample to your local pool store. Then, <a data-lasso-id="655736" href="https://www.swimuniversity.com/pool-chemistry/">adjust your pH and alkalinity</a> as needed until your water is balanced.</p>
+
+
+
+<div data-rocket-location-hash="628032c84ae967785c3d255446265f5f" class="wp-block-affiliate-plugin-lasso"><div data-rocket-location-hash="eeef4d4f6d67fa05f43b343901d78cc1" id="lasso-anchor-id-34275-651350" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div class="lasso-display lasso-splash lasso-url-amzn-complete-liquid-test-kit-for-pools-and-hot-tubs-3 ">
+
+		<!-- BADGE -->
+					<div class="lasso-badge">
+				Our Pick			</div>
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_blank" href="https://amazon.com/dp/B001DNXK78?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="651350" data-lasso-lid="34275" data-lasso-name="Taylor K-2005 Liquid Test Kit For Pools and Hot Tubs" title="Taylor K-2005 Liquid Test Kit For Pools and Hot Tubs" rel="nofollow noopener sponsored">
+				<img decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="Taylor k-2005 liquid test kit for pools and hot tubs" title="How To Clear Cloudy Pool Water (In 48 Hours Or Less) 4" data-lazy-src="https://m.media-amazon.com/images/I/51SNtw9XdGL._SL500_.jpg"><noscript><img decoding="async" class="rocket-lazyload" src="https://m.media-amazon.com/images/I/51SNtw9XdGL._SL500_.jpg" height="500" width="500" alt="Taylor k-2005 liquid test kit for pools and hot tubs" title="How To Clear Cloudy Pool Water (In 48 Hours Or Less) 4"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_blank" href="https://amazon.com/dp/B001DNXK78?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="651350" data-lasso-lid="34275" data-lasso-name="Taylor K-2005 Liquid Test Kit For Pools and Hot Tubs" title="Taylor K-2005 Liquid Test Kit For Pools and Hot Tubs" rel="nofollow noopener sponsored">
+						Taylor K-2005 Liquid Test Kit For Pools and Hot Tubs					</a>
+											
+
+			
+							<div class="lasso-price">
+																<i class="lasso-amazon-prime"></i>
+									</div>
+						<div class="clear"></div>
+							<div class="lasso-description">
+					<p>This complete water testing kit helps keep your pool or hot tub clean and safe to swim in, with easy-to-follow color instructions and all the supplies you need in one box.</p>				</div>
+			
+			
+			<a class="lasso-button-1" target="_blank" href="https://amazon.com/dp/B001DNXK78?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="651350" data-lasso-lid="34275" data-lasso-name="Taylor K-2005 Liquid Test Kit For Pools and Hot Tubs" title="Taylor K-2005 Liquid Test Kit For Pools and Hot Tubs" rel="nofollow noopener sponsored">
+				Buy On Amazon			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+						<span>If you click this link and buy, we earn a commission at no additional cost to you.</span>					</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+</div>
+
+
+
+<h3 class="wp-block-heading">3. Shock Your Pool</h3>
+
+
+
+<p class="wp-block-paragraph">To eliminate&nbsp;any contaminants or chloramines in your cloudy pool water, add a high dose of chlorine by <a data-lasso-id="653409" href="https://www.swimuniversity.com/pool-shock/" target="_blank" rel="noopener">shocking your pool</a>. If the cloudy water in your pool is due to a pool algae bloom, you&#8217;ll have to double or triple shock, depending on the type of algae you have. And always shock your pool at dusk or night for maximum effectiveness.</p>
+
+
+
+<p class="wp-block-paragraph">Run your filter and let the shock dissolve overnight or for at least 8 hours. Then retest your water.</p>
+
+
+
+<h3 class="wp-block-heading">4. Run Your Filter 24/7</h3>
+
+
+
+<p class="wp-block-paragraph">You’ll need to continuously run your filter over the next few days to help clear up the cloudy water. Then you can return to regular filter run times once your water is clear.</p>
+
+
+
+<p class="wp-block-paragraph">Your pool will clear faster depending on the type of filter you own. D.E. Filters, for example, filter out extra fine particles and will clear up cloudy water more quickly. If you have a cartridge filter, it will take a bit longer. If you have a sand filter, it will take the longest.</p>
+
+
+
+<h3 class="wp-block-heading">5. Increase Your Pool Circulation</h3>
+
+
+
+<p class="wp-block-paragraph">Your skimmer, located at the surface of your pool, can&#8217;t get to the debris or cloudy water at the bottom of your pool. To help all of your pool water pass through your filter, you can <a data-lasso-id="655566" href="https://www.swimuniversity.com/pool-circulation/">increase your pool’s circulation</a>.</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Position your return jets.</strong> Point your return jet(s) down at a 45° angle and all in the same direction. This will help churn the cloudy water up from the bottom of the pool to the top, where your main skimmer can get it into your filter system.</li>
+
+
+
+<li><strong>Use your bottom drains.</strong>&nbsp;If you have an inground pool, make sure the main drain at the bottom is on and is pulling water from the bottom of the pool into your filter system. This will speed up filtering and clear the pool water faster.</li>
+
+
+
+<li><strong>Turn your vacuum upside down.</strong> If you have an above ground pool with no main drain, you can hook up your manual vacuum cleaner and turn it upside down at the bottom of the pool to mimic a bottom main drain.</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">6. Add Pool <keyword data-keyword-id="793">Water Clarifier</keyword></h3>
+
+
+
+<p class="wp-block-paragraph">After your pool water has circulated and your shock has dissipated, it’s time to add your clarifier. Clarifier helps bind tiny particles into bigger particles that your filter can capture. Be sure to read the manufacturer&#8217;s instructions to make sure you&#8217;re adding the correct amount for your size pool.</p>
+
+
+
+<p class="wp-block-paragraph">Here’s our recommendation for a pool clarifier:</p>
+
+
+
+<div data-rocket-location-hash="e0bdb602c4d097281b1ad8d30b1540d2" class="wp-block-affiliate-plugin-lasso"><div data-rocket-location-hash="cb1310660b211f5834cbccfdf7344ddb" id="lasso-anchor-id-33596-650829" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div class="lasso-display lasso-splash lasso-url-amzn-pool-water-clarifier-2-3 ">
+
+		<!-- BADGE -->
+					<div class="lasso-badge">
+				Our Pick			</div>
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_blank" href="https://www.amazon.com/dp/B00OJCNQDS?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="650829" data-lasso-lid="33596" data-lasso-name="Pool Water Clarifier" title="Pool Water Clarifier" rel="nofollow noopener sponsored">
+				<img decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="Pool water clarifier" title="How To Clear Cloudy Pool Water (In 48 Hours Or Less) 5" data-lazy-src="https://m.media-amazon.com/images/I/41YStHzfHkL._SL500_.jpg"><noscript><img decoding="async" class="rocket-lazyload" src="https://m.media-amazon.com/images/I/41YStHzfHkL._SL500_.jpg" height="500" width="500" alt="Pool water clarifier" title="How To Clear Cloudy Pool Water (In 48 Hours Or Less) 5"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_blank" href="https://www.amazon.com/dp/B00OJCNQDS?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="650829" data-lasso-lid="33596" data-lasso-name="Pool Water Clarifier" title="Pool Water Clarifier" rel="nofollow noopener sponsored">
+						Pool Water Clarifier					</a>
+											
+
+			
+							<div class="lasso-price">
+																<i class="lasso-amazon-prime"></i>
+									</div>
+						<div class="clear"></div>
+							<div class="lasso-description">
+					<p>Clears cloudy pool water by combining particles, making it easier for your filter to remove. Great for all pools. Also compatible with salt water pools.</p>				</div>
+			
+			
+			<a class="lasso-button-1" target="_blank" href="https://www.amazon.com/dp/B00OJCNQDS?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="650829" data-lasso-lid="33596" data-lasso-name="Pool Water Clarifier" title="Pool Water Clarifier" rel="nofollow noopener sponsored">
+				Buy On Amazon			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+						<span>If you click this link and buy, we earn a commission at no additional cost to you.</span>					</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+</div>
+
+
+
+<p class="wp-block-paragraph">Clarifier works to clear mild cloudy pool water. Add it every other day as your filter runs until your water clears. If you have extremely cloudy water, you need to use a <a href="https://www.amazon.com/dp/B00OBLXMMW?tag=swimunive-20" target="_blank" rel="nofollow sponsored noopener" data-keyword-location-id="107" data-lasso-id="662155" data-lasso-name="Pool Flocculant" data-lasso-lid="34314">pool flocculant</a>.</p>
+
+
+
+<h2 class="wp-block-heading">How To Use <keyword data-keyword-id="794">Pool Flocculant</keyword> (Clears Cloudy Water In 24-48 Hours)</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.swimuniversity.com/pool-flocculant/" data-lasso-id="655810">Pool flocculant</a>, also known as <keyword data-keyword-id="70">Pool Floc</keyword>, causes the particles to coagulate together, creating large clumps that sink to the bottom of your pool. It&#8217;s much faster and more powerful than a pool clarifier, but it takes much more work and requires a lot of manual vacuuming.</p>
+
+
+
+<p class="wp-block-paragraph">The coagulated particles cannot be removed by your filter, so you must be able to vacuum the water out of your pool while bypassing your filter media.</p>
+
+
+
+<h3 class="wp-block-heading">1. Balance Your pH</h3>
+
+
+
+<p class="wp-block-paragraph">Test your water’s pH levels with test strips or a liquid test kit. Then, adjust your pH as needed, either with a pH increaser or a <keyword data-keyword-id="131">pH decreaser</keyword>.</p>
+
+
+
+<h3 class="wp-block-heading">2. Add <keyword data-keyword-id="795">Pool Flocculant</keyword> (Floc) to Your Water</h3>
+
+
+
+<p class="wp-block-paragraph">Pool flocculant binds the contaminants that cause cloudy pool water. Those large clumps then sink to the bottom of your pool. Be sure to read the manufacturer&#8217;s instructions to make sure you&#8217;re adding the correct amount of floc for your size pool.</p>
+
+
+
+<p class="wp-block-paragraph">Here’s our recommendation for a <keyword data-keyword-id="108">pool flocculant</keyword>:</p>
+
+
+
+<div data-rocket-location-hash="830f8ae639d0e13e138d2575e15db3ab" class="wp-block-affiliate-plugin-lasso"><div data-rocket-location-hash="9eb158e4aa109cfb213be967081ec68f" id="lasso-anchor-id-34314-650828" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div class="lasso-display lasso-splash lasso-url-amzn-fast-floc ">
+
+		<!-- BADGE -->
+					<div class="lasso-badge">
+				Our Pick			</div>
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_blank" href="https://www.amazon.com/dp/B00OBLXMMW?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="650828" data-lasso-lid="34314" data-lasso-name="Pool Flocculant" title="Pool Flocculant" rel="nofollow noopener sponsored">
+				<img decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="Pool flocculant" title="How To Clear Cloudy Pool Water (In 48 Hours Or Less) 6" data-lazy-src="https://m.media-amazon.com/images/I/31RwDR08SuL._SL500_.jpg"><noscript><img decoding="async" class="rocket-lazyload" src="https://m.media-amazon.com/images/I/31RwDR08SuL._SL500_.jpg" height="500" width="500" alt="Pool flocculant" title="How To Clear Cloudy Pool Water (In 48 Hours Or Less) 6"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_blank" href="https://www.amazon.com/dp/B00OBLXMMW?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="650828" data-lasso-lid="34314" data-lasso-name="Pool Flocculant" title="Pool Flocculant" rel="nofollow noopener sponsored">
+						Pool Flocculant					</a>
+											
+
+			
+							<div class="lasso-price">
+																<i class="lasso-amazon-prime"></i>
+									</div>
+						<div class="clear"></div>
+							<div class="lasso-description">
+					<p>A fast-acting formula that drops cloudy water particles to the bottom of the pool so you can vacuum it out. Safe for all pools.</p>				</div>
+			
+			
+			<a class="lasso-button-1" target="_blank" href="https://www.amazon.com/dp/B00OBLXMMW?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="650828" data-lasso-lid="34314" data-lasso-name="Pool Flocculant" title="Pool Flocculant" rel="nofollow noopener sponsored">
+				Buy On Amazon			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+						<span>If you click this link and buy, we earn a commission at no additional cost to you.</span>					</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+</div>
+
+
+
+<h3 class="wp-block-heading">3. Circulate Your Water</h3>
+
+
+
+<p class="wp-block-paragraph">Circulate the pool water with your filter system for two hours. If you have a multiport valve, set it to &#8220;recirculate” to bypass your filter.</p>
+
+
+
+<p class="wp-block-paragraph">After circulating the pool chemical for two hours, shut off the filter system for the next 8-12 hours to let the particles settle to the bottom of the pool. Make sure your automatic timer doesn&#8217;t turn on in the middle of the night.</p>
+
+
+
+<h3 class="wp-block-heading">4. Vacuum Water Out Of Your Pool</h3>
+
+
+
+<p class="wp-block-paragraph">You should now see a big cloud at the bottom of the pool. This means the <keyword data-keyword-id="109">pool flocculant</keyword> collected all the particles that were making the water cloudy and sank them to the bottom. And that means it’s time to vacuum.</p>
+
+
+
+<p class="wp-block-paragraph">If you just vacuum your water through your filtration system, it&#8217;ll just blow right back in through the return jets. Instead, you have to vacuum the water out of your pool.</p>
+
+
+
+<p class="wp-block-paragraph">To do this with a multiport valve on your filter, just set it to the Waste option. This will send the pool water out of the backwash port as you vacuum. Keep a garden hose in your pool to refill your water while you vacuum.</p>
+
+
+
+<p class="wp-block-paragraph">If you don&#8217;t have a multiport valve, open the drain port on your filter and let it drain out as you vacuum.</p>
+
+
+
+<p class="wp-block-paragraph">Move the vacuum slowly along the bottom of the pool or else you&#8217;ll kick up the cloudy water. You may have to do this multiple times. Let the cloud resettle before continuing.</p>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<div class="rll-youtube-player" data-src="https://www.youtube.com/embed/op0-qH5m4gY" data-id="op0-qH5m4gY" data-query="feature=oembed" data-alt="How to VACUUM a POOL to WASTE with a Sand Filter"></div><noscript><iframe title="How to VACUUM a POOL to WASTE with a Sand Filter" width="500" height="281" src="https://www.youtube.com/embed/op0-qH5m4gY?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></noscript>
+</div></figure>
+
+
+
+<h3 class="wp-block-heading">5. Test And Balance Your Water</h3>
+
+
+
+<p class="wp-block-paragraph">Because you’ve removed water from your pool, you’ll need to rebalance your water chemistry. Test your pool water using test strips or a liquid test kit and adjust your Alkalinity and pH. Once you get those levels balanced, add your chlorine.</p>
+
+
+
+<p class="wp-block-paragraph">Now that you&#8217;ve gotten the cloudy water out of the pool, you can start running your filter system normally (8-12 hours a day or however long it takes your water to cycle through your filter at least once).</p>
+
+
+
+<h2 class="wp-block-heading">Frequently Asked Questions About Cloudy Pool Water</h2>
+
+
+
+<p class="wp-block-paragraph">Looking for more help with your cloudy pool water? Here are some common questions and answers.</p>
+
+
+
+<h3 class="wp-block-heading">How long does it take for a cloudy pool to clear?</h3>
+
+
+
+<p class="wp-block-paragraph">Depending on how cloudy your water is, it may take 2-3 days for your water to clear. If you’re using a clarifier, you’ll need to run your filter 24/7, keep your water chemistry balanced, and add the proper amount of <a href="https://www.amazon.com/dp/B00OJCNQDS?tag=swimunive-20" target="_blank" rel="nofollow sponsored noopener" data-keyword-location-id="39" data-lasso-id="662038" data-lasso-name="Pool Water Clarifier" data-lasso-lid="33596">water clarifier</a> every other day until it&#8217;s clear. <keyword data-keyword-id="113">Pool flocculant</keyword> is more powerful and can clear up your cloudy pool water in 1-2 days. But you will need to use a manual vacuum to remove all of the coagulated particles.</p>
+
+
+
+<h3 class="wp-block-heading">What if my pool is cloudy but my chemicals are fine?</h3>
+
+
+
+<p class="wp-block-paragraph">If your pool water is cloudy but your chemical levels are balanced, there are three likely reasons why:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Your filter needs cleaning.</strong> A dirty filter can cause cloudy water. Check your filter’s pressure gauge, and if it’s over 10 PSI, it’s time to backwash or clean your filter grids.</li>
+
+
+
+<li><strong>You just shocked your pool.</strong> After shocking, the dead contaminants will float in the water and cloud up your pool. You can use a clarifier or flocculant to clear up your water.</li>
+
+
+
+<li><strong>You’ve got debris.</strong> Check and empty out your skimmer and pump baskets. And be sure to regularly remove debris with a skimmer net.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Once you tackle the root of the issue, you can use a clarifier each week to keep your water sparkling and clear.</p>
+
+
+
+<h3 class="wp-block-heading">Should you swim in cloudy pool water?</h3>
+
+
+
+<p class="wp-block-paragraph">No, you should not swim in a cloudy pool. Cloudy pool water is full of contaminants and pathogens. There’s also an increased risk of drowning since swimmers can’t see the bottom of the pool.</p>
+
+
+
+<h3 class="wp-block-heading">Why is my pool cloudy after shocking?</h3>
+
+
+
+<p class="wp-block-paragraph">Adding pool shock to an otherwise perfectly clean and balanced pool can even cause temporary cloudiness. This is common, and it will dissipate over time as your filter runs. This can also happen if you use a cheaper shock. Be sure to use Cal-Hypo shock and read the instructions for the proper dosages.</p>
+
+
+
+<h3 class="wp-block-heading">Does too much chlorine make pool water cloudy?</h3>
+
+
+
+<p class="wp-block-paragraph">High doses of chlorine, like pool shock, can cause temporary cloudiness as it kills contaminants. High levels of pH, alkalinity, and calcium hardness are more likely to cause cloudy water.</p>
+
+
+
+<h3 class="wp-block-heading">Will rainwater make my pool cloudy?</h3>
+
+
+
+<p class="wp-block-paragraph">Rainstorms&nbsp;commonly cause cloudy pool water. They can wash contaminants into your pool water and the additional rainwater can throw off your pool water chemistry and lower your chlorine levels.</p>
+
+
+
+<h3 class="wp-block-heading">Will a cloudy pool clear on its own?</h3>
+
+
+
+<p class="wp-block-paragraph">If your filter system is running properly and consistently, your chlorine levels are correct, your water is balanced and you&#8217;ve eliminated any algae growth, your cloudy pool can clear on its own. Otherwise, consider using a pool clarifier or <keyword data-keyword-id="110">pool flocculant</keyword>.</p>
+
+
+
+<h2 class="wp-block-heading">Key Takeaways</h2>
+
+
+
+<ul class="wp-block-list">
+<li>Cloudy pool water comes from four main causes: poor filtration, low chlorine levels, imbalanced water chemistry (high pH, alkalinity, or calcium hardness), and contaminants like debris or algae.</li>
+
+
+
+<li>Always fix the root cause first. Skim, brush, and vacuum your pool, then balance your water chemistry and shock before adding a clarifier or flocculant.</li>
+
+
+
+<li>Pool clarifier is the easiest fix for mild cloudiness. It binds tiny particles into larger clumps your filter can capture, but it takes 48 to 72 hours and requires running your filter 24/7.</li>
+
+
+
+<li>Pool flocculant clears cloudy water faster (24 to 48 hours), but requires more work. You&#8217;ll need to manually vacuum the settled particles to waste, bypassing your filter.</li>
+
+
+
+<li>Run your filter for at least 8 to 12 hours a day during normal operation, and 24/7 when clearing cloudy water. D.E. filters clear water fastest, followed by cartridge filters, then sand filters.</li>
+
+
+
+<li>Never swim in cloudy pool water. It&#8217;s full of contaminants and pathogens, and the poor visibility increases the risk of drowning.</li>
+</ul></article>
+
+<!-- AUTHOR -->
+<section data-rocket-location-hash="bd4db7083f0bf417dc7ed9480bd0a8b2" class="mb-60">
+    <div data-rocket-location-hash="d45aa4d01516a0c72569967a2b48483f" class="container-800">
+        <a href="/about/" class="rounded border gray200-bg p-40 mb-40 no-underline d-block hover-down" title="Article by Matt Giovanisci" rel="author">
+	<div class="row align-items-center text-md-center gray600">
+		<div class="col-md-3">
+			<img alt='Matt Giovanisci, Founder and CEO of Swim University' src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20150%20150'%3E%3C/svg%3E" data-lazy-srcset='https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=300&#038;d=wp_user_avatar&#038;r=g 2x' class='avatar avatar-150 photo circle img-fluid border no-hover' height='150' width='150' decoding='async' data-lazy-src="https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=150&#038;d=wp_user_avatar&#038;r=g"/><noscript><img alt='Matt Giovanisci, Founder and CEO of Swim University' src='https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=150&#038;d=wp_user_avatar&#038;r=g' srcset='https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=300&#038;d=wp_user_avatar&#038;r=g 2x' class='avatar avatar-150 photo circle img-fluid border no-hover' height='150' width='150' decoding='async'/></noscript>		</div>
+		<div class="col-md">
+			<div class="h3 mb-0 no-underline">Matt Giovanisci</div>
+			<p class="mb-0">Matt is the founder of Swim University. He's been in the pool and spa industry since 1993. His mission is to make pool and hot tub care easy. Each year, he continues to help people with water chemistry, cleaning, troubleshooting, and more.</p>
+		</div>
+	</div>
+</a>
+    </div>
+</section>
+
+<!-- PRODUCTS  -->
+<section data-rocket-location-hash="9b0e4409b2498a52259bc95772400089" class="mb-40">
+    <div data-rocket-location-hash="5d3e24fbc02a98706d986081e63febcf" class="container">
+        <div data-rocket-location-hash="aa467770b2a93d816bd3ae499e7277f0" class="row align-items-center text-md-center mb-20">
+            <div class="col-md">
+                <h2>Featured Products</h2>
+            </div>
+            <div class="col-md-4 text-right text-md-center small">
+                <a href="https://shop.swimuniversity.com/?utm_source=Website&utm_medium=Link&utm_campaign=Article">Shop All</a>
+            </div>
+        </div>
+        <div data-rocket-location-hash="a1a3ebeccf40f36134004727fc899b72" class="row align-items-center text-center">
+            <div class="col-md mb-20">
+                <div data-rocket-location-hash="d63f0edd02175d2da47defa386045433" class="row">
+                    <a href="https://shop.swimuniversity.com/products/pool-care-handbook/?utm_source=Website&utm_medium=Image&utm_campaign=Article" class="col no-underline hover-down">
+                        <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20250%20250'%3E%3C/svg%3E" class="img-fluid rounded mb-4" width="250" height="250" alt="The Pool Care Handbook" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/pool-care-handbook.png"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/pool-care-handbook.png" class="img-fluid rounded mb-4" width="250" height="250" alt="The Pool Care Handbook"></noscript>
+                        <div class="h5 gray600">Pool Care Handbook</div>
+                    </a>
+                    <a href="https://shop.swimuniversity.com/products/pool-course/?utm_source=Website&utm_medium=Image&utm_campaign=Article" class="col no-underline hover-down">
+                        <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20250%20250'%3E%3C/svg%3E" class="img-fluid rounded mb-4" width="250" height="250" alt="The Pool Care Video Course" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/pool-care-video-course.png"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/pool-care-video-course.png" class="img-fluid rounded mb-4" width="250" height="250" alt="The Pool Care Video Course"></noscript>
+                        <div class="h5 gray600">Pool Care Video Course</div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md mb-20">
+                <div class="row">
+                <a href="https://shop.swimuniversity.com/products/hot-tub-handbook/?utm_source=Website&utm_medium=Image&utm_campaign=Article" class="col no-underline hover-down">
+                    <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20250%20250'%3E%3C/svg%3E" class="img-fluid rounded mb-4" width="250" height="250" alt="The Hot Tub Handbook" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/hot-tub-handbook.png"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/hot-tub-handbook.png" class="img-fluid rounded mb-4" width="250" height="250" alt="The Hot Tub Handbook"></noscript>
+                    <div class="h5 gray600">Hot Tub Handbook</div>
+                </a>
+                <a href="https://shop.swimuniversity.com/products/hot-tub-course/?utm_source=Website&utm_medium=Image&utm_campaign=Article" class="col no-underline hover-down">
+                    <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20250%20250'%3E%3C/svg%3E" class="img-fluid rounded mb-4" width="250" height="250" alt="The Hot Tub Video Course" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/hot-tub-video-course.png"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/hot-tub-video-course.png" class="img-fluid rounded mb-4" width="250" height="250" alt="The Hot Tub Video Course"></noscript>
+                    <div class="h5 gray600">Hot Tub Video Course</div>
+                </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- RECOMMENDATIONS -->
+<section data-rocket-location-hash="19280b7936980a94785f41f025ccbb34" class="mb-40">
+    <div class="container">
+        <div data-rocket-location-hash="9ac7e76ced5bc20517b912a4a6fe9cc3" class="row align-items-center text-md-center mb-20">
+            <div class="col-md">
+                <h2>More Reading</h2>
+            </div>
+            <div class="col-md text-right text-md-center small">
+                See more in <a href="https://www.swimuniversity.com/swimming-pool-care/pool-troubleshooting">Pool Troubleshooting</a>
+            </div>
+        </div>
+        			<div class="row">
+							<a href="https://www.swimuniversity.com/pool-leak/" class="col-md-4 post-card no-underline hover-down">
+    <img width="800" height="450" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20450'%3E%3C/svg%3E" alt="Pool Leak Detection: How To Quickly Find The Leak Yourself" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/pool-leak-detection.png"><noscript><img width="800" height="450" src="https://www.swimuniversity.com/wp-content/uploads/pool-leak-detection.png" alt="Pool Leak Detection: How To Quickly Find The Leak Yourself" class="img-fluid rounded"></noscript>
+    <h3 class="h5 gray700">Pool Leak Detection: How To Quickly Find The Leak Yourself</h3>
+    <p class="small gray600">Pool leak detection is the first step to fixing what can be a very damaging and expensive problem. Here's how to quickly find and fix a leak.</p>
+</a>					<a href="https://www.swimuniversity.com/water-bugs-in-pool/" class="col-md-4 post-card no-underline hover-down">
+    <img width="800" height="450" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20450'%3E%3C/svg%3E" alt="How To Get Rid Of Water Bugs In Your Pool" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/water-bugs-in-pool.png"><noscript><img width="800" height="450" src="https://www.swimuniversity.com/wp-content/uploads/water-bugs-in-pool.png" alt="How To Get Rid Of Water Bugs In Your Pool" class="img-fluid rounded"></noscript>
+    <h3 class="h5 gray700">How To Get Rid Of Water Bugs In Your Pool</h3>
+    <p class="small gray600">Water bugs in your pool? Not for long! All you need is a few tools, a couple of chemicals, and a little time, and you can get rid of them for good.</p>
+</a>					<a href="https://www.swimuniversity.com/pool-light-bulb/" class="col-md-4 post-card no-underline hover-down">
+    <img width="800" height="450" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20450'%3E%3C/svg%3E" alt="How To Change a Pool Light Bulb" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/pool-light-bulb.png"><noscript><img width="800" height="450" src="https://www.swimuniversity.com/wp-content/uploads/pool-light-bulb.png" alt="How To Change a Pool Light Bulb" class="img-fluid rounded"></noscript>
+    <h3 class="h5 gray700">How To Change a Pool Light Bulb</h3>
+    <p class="small gray600">Changing a pool light bulb isn't like changing a bulb in a lamp, but it's not difficult, either. You can do it with the right tools, and a careful process.</p>
+</a>					<a href="https://www.swimuniversity.com/polaris-pool-cleaner-troubleshooting/" class="col-md-4 post-card no-underline hover-down">
+    <img width="800" height="450" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20450'%3E%3C/svg%3E" alt="Polaris Pool Cleaner Troubleshooting Made Easy" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/polaris-pool-cleaner-troubleshooting.png"><noscript><img width="800" height="450" src="https://www.swimuniversity.com/wp-content/uploads/polaris-pool-cleaner-troubleshooting.png" alt="Polaris Pool Cleaner Troubleshooting Made Easy" class="img-fluid rounded"></noscript>
+    <h3 class="h5 gray700">Polaris Pool Cleaner Troubleshooting Made Easy</h3>
+    <p class="small gray600">Stallouts. Hose tangles. Frustration. All of these can be solved via Polaris pool cleaner troubleshooting. Learn the easy fixes and get back to swimming!</p>
+</a>					<a href="https://www.swimuniversity.com/white-water-mold-pink-slime-pool/" class="col-md-4 post-card no-underline hover-down">
+    <img width="800" height="450" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20450'%3E%3C/svg%3E" alt="How to Get Rid of White Water Mold and Pink Slime in a Pool" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/white-water-mold.png"><noscript><img width="800" height="450" src="https://www.swimuniversity.com/wp-content/uploads/white-water-mold.png" alt="How to Get Rid of White Water Mold and Pink Slime in a Pool" class="img-fluid rounded"></noscript>
+    <h3 class="h5 gray700">How to Get Rid of White Water Mold and Pink Slime in a Pool</h3>
+    <p class="small gray600">Pink, white and blue isn't a good look for your pool. Kick the white water mold and pink slime out to avoid illness and keep your pool swimmable.</p>
+</a>					<a href="https://www.swimuniversity.com/pool-algae/" class="col-md-4 post-card no-underline hover-down">
+    <img width="1920" height="1080" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201920%201080'%3E%3C/svg%3E" alt="The Fastest Way to Kill Pool Algae" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/Featured-The-Fastest-Way-to-Kill-Pool-Algae.png"><noscript><img width="1920" height="1080" src="https://www.swimuniversity.com/wp-content/uploads/Featured-The-Fastest-Way-to-Kill-Pool-Algae.png" alt="The Fastest Way to Kill Pool Algae" class="img-fluid rounded"></noscript>
+    <h3 class="h5 gray700">The Fastest Way to Kill Pool Algae</h3>
+    <p class="small gray600">Get rid of pool algae fast by following this sequence of pool cleaning steps. The quicker you act, the faster you can kill algae in your pool!</p>
+</a>			</div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer data-rocket-location-hash="12d7d0e6f754048ef2d62ece74fae935" class="blue500-bg pt-60 pb-40 bubbles-bg wave-top">
+	<div data-rocket-location-hash="cd37b8c69b265cd452d7a3d1347fa0ba" class="container pt-40 pb-40 gray100 text-md-center">
+
+		<!-- APP -->
+		<div data-rocket-location-hash="9507b742cc0b3844c3c3475b5c04bb91" class="mb-40">
+			<div data-rocket-location-hash="57ea972cc0df284808c12afa3cb0b320" class="row align-items-center">
+				<div class="col-md mb-40">
+					<div class="h4 orange200">The Pool Care App</div>
+					<h3 class="h2 mb-12 gray100">Pool Help When You Need It.</h3>
+					<p class="mb-20 gray100">Enter your water test results into the app and get a custom treatment plan based on your pool profile. And you won’t be sold a bunch of chemicals you don't need.</p>
+					<ul class="buttons">
+						<li class="mb-12"><a href="https://apps.apple.com/app/apple-store/id6479329322?pt=121220476&ct=Sales%20Page&mt=8"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20150%2050'%3E%3C/svg%3E" class="img-fluid hover-down" width="150" height="50" alt="Download on the App Store" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/apple-badge.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/apple-badge.svg" class="img-fluid hover-down" width="150" height="50" alt="Download on the App Store"></noscript></a></li>
+						<li class="mb-12"><a href="https://play.google.com/store/apps/details?id=com.poolcare.app"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20169%2050'%3E%3C/svg%3E" class="img-fluid hover-down" width="169" height="50" alt="Download on the App Store" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/google-badge.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/google-badge.svg" class="img-fluid hover-down" width="169" height="50" alt="Download on the App Store"></noscript></a></li>
+					</ul>
+					<small class="gray100"><strong>Try it free for 7 days!</strong> After that, it's just $49.99 a year.</small>
+				</div>
+				<div class="col-md-4">
+					<a href="/app/" class="hover-down"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20400%20400'%3E%3C/svg%3E" alt="Holding a Phone With a Screenshot of The Pool Care App by Swim University" class="img-fluid" width="400" height="400" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/footer-app-dashboard.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/footer-app-dashboard.svg" alt="Holding a Phone With a Screenshot of The Pool Care App by Swim University" class="img-fluid" width="400" height="400"></noscript></a>
+				</div>
+			</div>
+		</div>
+
+		<!-- CATEGORIES -->
+		<div data-rocket-location-hash="f4046ac3b2cdf0c8ebdc7f1dfd49026d" class="row small">
+		<div class="col-md mb-40">
+			<ul class="footer-menu"><li id="menu-item-39224" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor menu-item-has-children menu-item-39224"><a href="https://www.swimuniversity.com/swimming-pool-care/">Swimming Pool Care</a>
+<ul class="sub-menu">
+	<li id="menu-item-39225" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39225"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-water-chemistry/">Pool Water Chemistry</a></li>
+	<li id="menu-item-39226" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39226"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-equipment/">Pool Equipment</a></li>
+	<li id="menu-item-39227" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39227"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-maintenance/">Pool Maintenance</a></li>
+	<li id="menu-item-39228" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-39228"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-troubleshooting/">Pool Troubleshooting</a></li>
+	<li id="menu-item-39229" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39229"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-opening/">Pool Opening</a></li>
+	<li id="menu-item-39231" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39231"><a href="https://pool-school.transistor.fm/">Pool School Podcast</a></li>
+</ul>
+</li>
+</ul>		</div>
+
+		<div class="col-md mb-40">
+			<ul class="footer-menu"><li id="menu-item-39233" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-39233"><a href="https://www.swimuniversity.com/hot-tub-care/">Hot Tub Care</a>
+<ul class="sub-menu">
+	<li id="menu-item-39238" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39238"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-water-chemistry/">Hot Tub Water Chemistry</a></li>
+	<li id="menu-item-39235" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39235"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-maintenance/">Hot Tub Maintenance</a></li>
+	<li id="menu-item-39236" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39236"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-equipment/">Hot Tub Equipment</a></li>
+	<li id="menu-item-39237" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39237"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-troubleshooting/">Hot Tub Troubleshooting</a></li>
+	<li id="menu-item-39234" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39234"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-winterization/">Hot Tub Winterization</a></li>
+	<li id="menu-item-39239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39239"><a href="https://hot-tubs-101.transistor.fm/">Hot Tubs 101 Podcast</a></li>
+</ul>
+</li>
+</ul>		</div>
+
+			<div class="col-md mb-40">
+				<ul class="footer-menu"><li id="menu-item-39241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-39241"><a href="https://shop.swimuniversity.com/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Shop</a>
+<ul class="sub-menu">
+	<li id="menu-item-39242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39242"><a href="https://shop.swimuniversity.com/products/pool-care-handbook/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Pool Care Handbook</a></li>
+	<li id="menu-item-39243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39243"><a href="https://shop.swimuniversity.com/products/pool-course/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Pool Care Video Course</a></li>
+	<li id="menu-item-39244" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39244"><a href="https://www.swimuniversity.com/app/">Pool Care App</a></li>
+	<li id="menu-item-39245" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39245"><a href="https://shop.swimuniversity.com/products/hot-tub-handbook/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Hot Tub Handbook</a></li>
+	<li id="menu-item-39246" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39246"><a href="https://shop.swimuniversity.com/products/hot-tub-course/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Hot Tub Video Course</a></li>
+	<li id="menu-item-39247" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39247"><a href="https://products.swimuniversity.com/login">Course Login</a></li>
+</ul>
+</li>
+</ul>			</div>
+
+			<div class="col-md mb-40">
+				<ul class="footer-menu"><li id="menu-item-39249" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-has-children menu-item-39249"><a href="https://www.swimuniversity.com">Company</a>
+<ul class="sub-menu">
+	<li id="menu-item-39251" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39251"><a href="https://www.swimuniversity.com/about/">About Us</a></li>
+	<li id="menu-item-39252" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39252"><a href="https://www.swimuniversity.com/brand/">Brand Assets</a></li>
+	<li id="menu-item-39439" class="menu-item menu-item-type-post_type_archive menu-item-object-update menu-item-39439"><a href="https://www.swimuniversity.com/updates/">What&#8217;s New</a></li>
+	<li id="menu-item-39255" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39255"><a href="https://www.swimuniversity.com/shipping-refunds/">Shipping &#038; Refunds</a></li>
+	<li id="menu-item-39250" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-39250"><a rel="privacy-policy" href="https://www.swimuniversity.com/privacy/">Privacy Policy</a></li>
+	<li id="menu-item-39256" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39256"><a href="https://www.swimuniversity.com/terms/">Terms of Use</a></li>
+	<li id="menu-item-39253" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39253"><a href="https://www.swimuniversity.com/data/">My Personal Data</a></li>
+	<li id="menu-item-39254" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39254"><a href="https://www.swimuniversity.com/disclosures/">User Agreement</a></li>
+	<li id="menu-item-39257" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39257"><a href="https://account.swimuniversity.com/">My Account</a></li>
+</ul>
+</li>
+</ul>			</div>
+		</div>
+
+
+
+		<!-- COPYRIGHT -->
+		<div class="row align-items-center">
+			<div class="col-lg-1 footer-icon">
+				<a href="/" class="hover-down">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2075%2075'%3E%3C/svg%3E" alt="Swim University" width="75" height="75" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-icon.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-icon.svg" alt="Swim University" width="75" height="75"></noscript>
+				</a>
+			</div>
+
+			<div class="col-lg-7 text-md-center mb-20">
+				<strong>&copy; 2006 - 2026 Swim University®. All Rights Reserved.</strong><br><em>We are a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for us to earn commissions by linking to Amazon.com and affiliated sites.</em>
+			</div>
+
+		<div class="col-lg-4 mb-20">
+			<div class="row align-items-center text-center">
+				<div class="col">
+					<a href="https://facebook.com/swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2025%2025'%3E%3C/svg%3E" alt="Swim University On Facebook" class="img-fluid" width="25" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/facebook.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/facebook.svg" alt="Swim University On Facebook" class="img-fluid" width="25" height="25"></noscript>
+					</a>
+				</div>
+				<div class="col">
+					<a href="https://www.tiktok.com/@swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2021%2025'%3E%3C/svg%3E" alt="Swim University on TikTok" class="img-fluid" width="21" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/tiktok.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/tiktok.svg" alt="Swim University on TikTok" class="img-fluid" width="21" height="25"></noscript>
+					</a>
+				</div>
+				<div class="col">
+					<a href="https://pinterest.com/swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2025%2025'%3E%3C/svg%3E" alt="Swim University on Pinterest" class="img-fluid" width="25" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/pinterest.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/pinterest.svg" alt="Swim University on Pinterest" class="img-fluid" width="25" height="25"></noscript>
+					</a>
+				</div>
+				<div class="col">
+					<a href="https://youtube.com/swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2035%2025'%3E%3C/svg%3E" alt="The Swim University YouTube Channel" class="img-fluid" width="35" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/youtube.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/youtube.svg" alt="The Swim University YouTube Channel" class="img-fluid" width="35" height="25"></noscript>
+					</a>
+				</div>
+				<div class="col">
+					<a href="https://instagram.com/swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2025%2025'%3E%3C/svg%3E" alt="Swim University On Instagram" class="img-fluid" width="25" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/instagram.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/instagram.svg" alt="Swim University On Instagram" class="img-fluid" width="25" height="25"></noscript>
+					</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+
+        <!-- Meta Pixel Event Code -->
+        <script type="text/rocketlazyloadscript" data-rocket-type='text/javascript'>window.addEventListener('DOMContentLoaded', function() {
+        (function () {
+            function runPixelCode( response ) {
+                if ( ! response || ! response.data || ! response.data.fb_pxl_code ) {
+                    return;
+                }
+
+                try {
+                    new Function( response.data.fb_pxl_code )();
+                } catch ( e ) {
+                    console && console.warn
+                        && console.warn( 'Meta Pixel response parsing failed. Please check if your pixel is connected.', e );
+                }
+            }
+
+            var radio = window.nfRadio
+                || ( window.Backbone && window.Backbone.Radio );
+            if ( radio && radio.channel ) {
+                radio.channel( 'forms' ).on( 'submit:response', runPixelCode );
+            }
+
+            if ( window.jQuery ) {
+                window.jQuery( document ).on(
+                    'nfFormSubmitResponse',
+                    function ( event, data ) {
+                        if ( data && data.response ) {
+                            runPixelCode( data.response );
+                        }
+                    }
+                );
+            }
+        })();
+        });</script>
+        <!-- End Meta Pixel Event Code -->
+                <!-- Meta Pixel Event Code -->
+        <script type="text/rocketlazyloadscript" data-rocket-type='text/javascript'>window.addEventListener('DOMContentLoaded', function() {
+        (function ( $ ) {
+            if ( ! $ || typeof document === 'undefined' ) {
+                return;
+            }
+            // WPForms triggers this jQuery event and passes the AJAX response object.
+            $( document ).on( 'wpformsAjaxSubmitSuccess', function ( event, data ) {
+                if ( data && data.data && data.data.fb_pxl_code ) {
+                    try {
+                        new Function( data.data.fb_pxl_code )();
+                    } catch ( e ) {
+                        console && console.warn && console.warn( 'Meta Pixel eval failed', e );
+                    }
+                }
+            } );
+        })( window.jQuery );
+        });</script>
+        <!-- End Meta Pixel Event Code -->
+        <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/swimuniversity/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+			<!-- Google tag (gtag.js) -->
+			<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://www.googletagmanager.com/gtag/js?id=UA-4491316-1" defer></script>
+			<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript" defer>
+				window.dataLayer = window.dataLayer || [];
+				function gtag(){dataLayer.push(arguments);}
+				gtag('js', new Date());
+
+				// ? multiple tracking ids
+									gtag('config', 'UA-4491316-1', {
+						'send_page_view': Boolean(),
+						'anonymize_ip': Boolean()
+					});
+							</script>
+						<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript">
+				(function () {
+					if (window.LS_AFF_IS_LOADED || window.__LS_SEQ_LOADER__) {
+						return;
+					}
+					window.__LS_SEQ_LOADER__ = true;
+
+					var lsSources = [
+						"https:\/\/js.codedrink.com\/snippet.min.js?ver=363.20260828",
+						"https:\/\/www.swimuniversity.com\/?1251edd49375e725e6196280746a968e=1&ver=363.20260828"					];
+
+					var lsScriptLoadTimeoutMs = 2500;
+					var lsIndex = 0, lsTimeoutMs = lsScriptLoadTimeoutMs;
+
+					function lsLoadNext() {
+						if (window.LS_AFF_IS_LOADED || lsIndex >= lsSources.length) {
+							return;
+						}
+
+						var lsUrl = lsSources[lsIndex++];
+						var lsScript = document.createElement('script');
+						lsScript.src = lsUrl;
+						lsScript.onerror = function () {
+							try { s.remove(); } catch (_) {}
+							if (!window.LS_AFF_IS_LOADED) lsLoadNext();
+						};
+						var lsTimer = setTimeout(function () {
+							if (!window.LS_AFF_IS_LOADED) {
+								try { s.remove(); } catch (_) {}
+								lsLoadNext();
+							}
+						}, lsTimeoutMs);
+						lsScript.onload = (function (orig) {
+							return function () {
+								clearTimeout(lsTimer);
+								if (orig) orig();
+							};
+						})(lsScript.onload);
+						(document.head || document.documentElement).appendChild(lsScript);
+					}
+
+					lsLoadNext();
+				})();
+			</script>
+			<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript">
+				(function(){
+					var lsInitialized = false;
+					function lsDoInit(detail){
+						if (lsInitialized) return;
+						lsInitialized = true;
+						try {
+							(detail && detail.init ? detail : (window.LSAFFEvents || {})).init({
+								'lsid': 'ls-718461a4a8d4a9dcc515a8f489a4e169',
+								'pid': '5928',
+								'ipa': '',
+								'performance': '1',
+								'matching': '1',
+								'mobile_deep_linking': '1',
+								'international_click': '1',
+							});
+						} catch (err) {}
+					}
+
+					var lsPollCount = 0;
+					var lsPollTimer = null;
+					function lsStartPolling(){
+						if (lsPollTimer) return;
+						lsPollTimer = setInterval(function(){
+							if (lsInitialized) { clearInterval(lsPollTimer); return; }
+							if (window.LSAFFEvents && typeof window.LSAFFEvents.init === 'function') {
+								lsDoInit(window.LSAFFEvents);
+								clearInterval(lsPollTimer);
+								return;
+							}
+							lsPollCount++;
+							if (lsPollCount > 50) { // ~5s at 100ms
+								clearInterval(lsPollTimer);
+							}
+						}, 100);
+					}
+
+					if (window.LSAFFEvents && typeof window.LSAFFEvents.init === 'function') {
+						lsDoInit(window.LSAFFEvents);
+					} else {
+						document.addEventListener('LSAFFEventLoaded', function(e){
+							lsDoInit(e.detail);
+						}, { once: true });
+						lsStartPolling();
+					}
+				})();
+			</script>
+			    <!-- Meta Pixel Event Code -->
+    <script type="text/rocketlazyloadscript" data-rocket-type='text/javascript'>
+        document.addEventListener( 'wpcf7mailsent', function( event ) {
+        if( "fb_pxl_code" in event.detail.apiResponse){
+            eval(event.detail.apiResponse.fb_pxl_code);
+        }
+        }, false );
+    </script>
+    <!-- End Meta Pixel Event Code -->
+        <div data-rocket-location-hash="c86b75229801796baf1e328f36055abc" id="fb-pxl-ajax-code"></div><script type="text/rocketlazyloadscript" id="lasso-copy-clipboard-js" data-rocket-src="https://www.swimuniversity.com/wp-content/plugins/lasso/admin/assets/js/lasso-copy-clipboard.min.js?ver=1787933501" data-rocket-defer defer></script>
+<script id="wpil-frontend-script-js-extra" type="23e7222e2e6e3eb91ba3d897-text/javascript">
+var wpilFrontend = {"ajaxUrl":"/wp-admin/admin-ajax.php","postId":"5916","postType":"post","openInternalInNewTab":"0","openExternalInNewTab":"0","disableClicks":"0","openLinksWithJS":"0","trackAllElementClicks":"0","clicksI18n":{"imageNoText":"Image in link: No Text","imageText":"Image Title: ","noText":"No Anchor Text Found"}};
+//# sourceURL=wpil-frontend-script-js-extra
+</script>
+<script type="text/rocketlazyloadscript" id="wpil-frontend-script-js" data-rocket-src="https://www.swimuniversity.com/wp-content/plugins/link-whisper-premium/js/frontend.min.js?ver=1786719917" data-rocket-defer defer></script>
+<script type="text/rocketlazyloadscript" id="rocket-browser-checker-js-after">
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+//# sourceURL=rocket-browser-checker-js-after
+</script>
+<script id="rocket-preload-links-js-extra" type="23e7222e2e6e3eb91ba3d897-text/javascript">
+var RocketPreloadLinksConfig = {"excludeUris":"/(?:.+/)?feed(?:/(?:.+/?)?)?$|/(?:.+/)?embed/|/(index.php/)?(.*)wp-json(/.*|$)|/refer/|/go/|/recommend/|/recommends/","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php|html|htm","siteUrl":"https://www.swimuniversity.com","onHoverDelay":"100","rateThrottle":"3"};
+//# sourceURL=rocket-preload-links-js-extra
+</script>
+<script type="text/rocketlazyloadscript" id="rocket-preload-links-js-after">
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+
+//# sourceURL=rocket-preload-links-js-after
+</script>
+<script id="rocket_lazyload_css-js-extra" type="23e7222e2e6e3eb91ba3d897-text/javascript">
+var rocket_lazyload_css_data = {"threshold":"300"};
+//# sourceURL=rocket_lazyload_css-js-extra
+</script>
+<script id="rocket_lazyload_css-js-after" type="23e7222e2e6e3eb91ba3d897-text/javascript">
+!function o(n,a,c){function l(t,e){if(!a[t]){if(!n[t]){var r="function"==typeof require&&require;if(!e&&r)return r(t,!0);if(u)return u(t,!0);throw(e=new Error("Cannot find module '"+t+"'")).code="MODULE_NOT_FOUND",e}r=a[t]={exports:{}},n[t][0].call(r.exports,function(e){return l(n[t][1][e]||e)},r,r.exports,o,n,a,c)}return a[t].exports}for(var u="function"==typeof require&&require,e=0;e<c.length;e++)l(c[e]);return l}({1:[function(e,t,r){{let r="undefined"==typeof rocket_pairs?[]:rocket_pairs,o=(("undefined"==typeof rocket_excluded_pairs?[]:rocket_excluded_pairs).map(t=>{var e=t.selector;document.querySelectorAll(e).forEach(e=>{e.setAttribute("data-rocket-lazy-bg-"+t.hash,"excluded")})}),document.querySelector("#wpr-lazyload-bg-container"));var a=rocket_lazyload_css_data.threshold||300;let n=new IntersectionObserver(e=>{e.forEach(t=>{t.isIntersecting&&r.filter(e=>t.target.matches(e.selector)).map(t=>{var e;t&&((e=document.createElement("style")).textContent=t.style,o.insertAdjacentElement("afterend",e),t.elements.forEach(e=>{n.unobserve(e),e.setAttribute("data-rocket-lazy-bg-"+t.hash,"loaded")}))})})},{rootMargin:a+"px"});function c(){0<(0<arguments.length&&void 0!==arguments[0]?arguments[0]:[]).length&&r.forEach(t=>{try{document.querySelectorAll(t.selector).forEach(e=>{"loaded"!==e.getAttribute("data-rocket-lazy-bg-"+t.hash)&&"excluded"!==e.getAttribute("data-rocket-lazy-bg-"+t.hash)&&(n.observe(e),(t.elements||=[]).push(e))})}catch(e){console.error(e)}})}c(),(()=>{let r=window.MutationObserver;return function(e,t){if(e&&1===e.nodeType)return(t=new r(t)).observe(e,{attributes:!0,childList:!0,subtree:!0}),t}})()(document.querySelector("body"),c)}},{}]},{},[1]);
+//# sourceURL=rocket_lazyload_css-js-after
+</script>
+<script type="23e7222e2e6e3eb91ba3d897-text/javascript">window.lazyLoadOptions=[{elements_selector:"img[data-lazy-src],.rocket-lazyload,iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}},{elements_selector:".rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,}];window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://www.swimuniversity.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js" type="23e7222e2e6e3eb91ba3d897-text/javascript"></script><script type="23e7222e2e6e3eb91ba3d897-text/javascript">function lazyLoadThumb(e,alt,l){var t='<img data-lazy-src="https://i.ytimg.com/vi/ID/sddefault.jpg" alt="" width="640" height="480"><noscript><img src="https://i.ytimg.com/vi/ID/sddefault.jpg" alt="" width="640" height="480"></noscript>',a='<button class="play" aria-label="Play Youtube video"></button>';if(l){t=t.replace('data-lazy-','');t=t.replace('loading="lazy"','');t=t.replace(/<noscript>.*?<\/noscript>/g,'');}t=t.replace('alt=""','alt="'+alt+'"');return t.replace("ID",e)+a}function lazyLoadYoutubeIframe(){var e=document.createElement("iframe"),t="ID?autoplay=1";t+=0===this.parentNode.dataset.query.length?"":"&"+this.parentNode.dataset.query;e.setAttribute("src",t.replace("ID",this.parentNode.dataset.src)),e.setAttribute("frameborder","0"),e.setAttribute("allowfullscreen","1"),e.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"),this.parentNode.parentNode.replaceChild(e,this.parentNode)}document.addEventListener("DOMContentLoaded",function(){var exclusions=["swim-university-logo.svg","search.svg","cart.svg","hamburger.svg"];var e,t,p,u,l,a=document.getElementsByClassName("rll-youtube-player");for(t=0;t<a.length;t++)(e=document.createElement("div")),(u='https://i.ytimg.com/vi/ID/sddefault.jpg'),(u=u.replace('ID',a[t].dataset.id)),(l=exclusions.some(exclusion=>u.includes(exclusion))),e.setAttribute("data-id",a[t].dataset.id),e.setAttribute("data-query",a[t].dataset.query),e.setAttribute("data-src",a[t].dataset.src),(e.innerHTML=lazyLoadThumb(a[t].dataset.id,a[t].dataset.alt,l)),a[t].appendChild(e),(p=e.querySelector(".play")),(p.onclick=lazyLoadYoutubeIframe)});</script>
+<!-- JAVASCRIPT -->
+<!-- MOBILE NAVIGATION -->
+<script type="text/rocketlazyloadscript">
+function openNav() {
+  document.getElementById("mobile").classList.add('show');
+  
+  const overlay = document.getElementById("overlay");
+  overlay.classList.add('show');
+  setTimeout(() => overlay.classList.add('fade'), 10);
+}
+
+function closeNav() {
+  document.getElementById("mobile").classList.remove('show');
+  
+  const overlay = document.getElementById("overlay");
+  overlay.classList.remove('fade');
+  overlay.addEventListener(
+	  'transitionend',
+	  () => overlay.classList.remove('show'),
+	  { once: true }
+	);
+}
+</script>
+
+<!-- KLAVIYO -->
+<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript" async data-rocket-src="https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=UjJaA5"></script>
+<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript">
+	// POOL CHEAT SHEET POPUP
+	const poolTrigger = document.querySelectorAll('.pool-form-trigger');
+	for (let i = 0; i < poolTrigger.length; i++) {
+		poolTrigger[i].addEventListener("click", function() {
+			window._klOnsite = window._klOnsite || []; 
+			window._klOnsite.push(['openForm', 'Vt2v7m']);
+		});
+	}
+	 
+	// SPA CHEAT SHEET POPUP
+	const spaTrigger = document.querySelectorAll('.spa-form-trigger');
+	for (let i = 0; i < spaTrigger.length; i++) {
+		  spaTrigger[i].addEventListener("click", function() {
+		  window._klOnsite = window._klOnsite || []; 
+		  window._klOnsite.push(['openForm', 'V2dFsr']);
+		  });
+	}
+	  
+	// SALT CHEAT SHEET POPUP
+	const saltTrigger = document.querySelectorAll('.salt-form-trigger');
+	for (let i = 0; i < saltTrigger.length; i++) {
+		saltTrigger[i].addEventListener("click", function() {
+			  window._klOnsite = window._klOnsite || []; 
+			  window._klOnsite.push(['openForm', 'SCyvsp']);
+		});
+	}
+	
+	// POOL NEWSLETTER POPUP
+	const poolNewsTrigger = document.querySelectorAll('.pool-newsletter-form-trigger');
+	for (let i = 0; i < poolNewsTrigger.length; i++) {
+		poolNewsTrigger[i].addEventListener("click", function() {
+			  window._klOnsite = window._klOnsite || []; 
+			  window._klOnsite.push(['openForm', 'WmXLjn']);
+		});
+	}
+	
+	// HOT TUB NEWSLETTER POPUP
+	const hotNewsTrigger = document.querySelectorAll('.hot-tub-newsletter-form-trigger');
+	for (let i = 0; i < hotNewsTrigger.length; i++) {
+		hotNewsTrigger[i].addEventListener("click", function() {
+			  window._klOnsite = window._klOnsite || []; 
+			  window._klOnsite.push(['openForm', 'TGKJjL']);
+		});
+	}
+</script>
+
+<!-- LAZY LOAD VIDEO -->
+<script type="text/rocketlazyloadscript" async defer>
+	!function(){for(var t=document.querySelectorAll(".youtube"),e=0;e<t.length;e++)t[e].addEventListener("click",function(){var t=document.createElement("iframe");t.setAttribute("frameborder","0"),t.setAttribute("allow","accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"),t.setAttribute("allowfullscreen",""),t.setAttribute("width",this.dataset.width),t.setAttribute("height",this.dataset.height),t.setAttribute("src","https://www.youtube.com/embed/"+this.dataset.embed+"?rel=0&showinfo=0&autoplay=1"),this.innerHTML="",this.appendChild(t)})}();
+</script>
+
+
+<!-- RESPONSIVE TABLE LABELS -->
+<script type="text/rocketlazyloadscript">
+document.querySelectorAll('table').forEach(function(table) {
+	var headers = [];
+	table.querySelectorAll('thead th').forEach(function(th) {
+		headers.push(th.innerText.trim());
+	});
+	if (!headers.length) return;
+	table.querySelectorAll('tbody tr').forEach(function(row) {
+		row.querySelectorAll('td').forEach(function(td, i) {
+			if (i > 0 && headers[i]) td.setAttribute('data-cell', headers[i]);
+		});
+	});
+});
+</script>
+
+<!-- SMOOTH SCROLL -->
+<script type="text/rocketlazyloadscript">
+	document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+		anchor.addEventListener('click', function (e) {
+			e.preventDefault();
+	
+			document.querySelector(this.getAttribute('href')).scrollIntoView({
+				behavior: 'smooth'
+			});
+		});
+	});
+</script>
+
+<!-- RANK MATH TOC ACCORDION -->
+<script type="text/rocketlazyloadscript">
+document.addEventListener('DOMContentLoaded', function () {
+	var toc = document.getElementById('rank-math-toc');
+	if ( ! toc ) return;
+	var trigger = toc.firstElementChild;
+	var nav = toc.querySelector('nav');
+	if ( ! trigger || ! nav ) return;
+
+	trigger.setAttribute('role', 'button');
+	trigger.setAttribute('tabindex', '0');
+	trigger.setAttribute('aria-expanded', 'false');
+
+	function toggleToc() {
+		var open = toc.classList.toggle('is-open');
+		trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+	}
+
+	trigger.addEventListener('click', toggleToc);
+	trigger.addEventListener('keydown', function (e) {
+		if ( e.key === 'Enter' || e.key === ' ' ) {
+			e.preventDefault();
+			toggleToc();
+		}
+	});
+});
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script type="text/rocketlazyloadscript" async data-rocket-src="https://www.googletagmanager.com/gtag/js?id=AW-1063655084"></script>
+<script type="text/rocketlazyloadscript">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-1063655084');
+</script>
+<script type="23e7222e2e6e3eb91ba3d897-text/javascript">var rocket_beacon_data = {"ajax_url":"https:\/\/www.swimuniversity.com\/wp-admin\/admin-ajax.php","nonce":"6fd6534bf1","url":"https:\/\/www.swimuniversity.com\/cloudy-pool-water","is_mobile":false,"width_threshold":1600,"height_threshold":700,"delay":500,"debug":null,"status":{"atf":true,"lrc":true,"preload_fonts":true,"preconnect_external_domain":true},"elements":"img, video, picture, p, main, div, li, svg, section, header, span","lrc_threshold":1800,"preload_fonts_exclusions":["api.fontshare.com","cdn.fontshare.com"],"processed_extensions":["woff2","woff","ttf"],"external_font_exclusions":[],"preconnect_external_domain_elements":["link","script","iframe"],"preconnect_external_domain_exclusions":["static.cloudflareinsights.com","rel=\"profile\"","rel=\"preconnect\"","rel=\"dns-prefetch\"","rel=\"icon\""]}</script><script data-name="wpr-wpr-beacon" src='https://www.swimuniversity.com/wp-content/plugins/wp-rocket/assets/js/wpr-beacon.min.js' async type="23e7222e2e6e3eb91ba3d897-text/javascript"></script><script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="23e7222e2e6e3eb91ba3d897-|49" defer></script></body>
+</html>
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me -->

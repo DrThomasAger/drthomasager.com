@@ -1,0 +1,356 @@
+ class="overlay"></div></div>
+<section class="blue500-bg bubbles-bg py-40 wave-bottom">
+  <div class="container-900 pb-40 text-center position-relative">
+    <div class="h1 gray100 mb-16">The Only Pool Maintenance Manual You Need.</div>
+    <p class="large gray100 mb-28">
+      An illustrated guide to DIY pool care, including chemicals, maintenance, troubleshooting, and more. Stop
+      wasting time and money with confusing chemistry.
+    </p>
+    <div class="mb-28">
+      <div class="wistia_responsive_padding" style="padding:56.25% 0 0 0;position:relative;">
+        <div class="wistia_responsive_wrapper" style="height:100%;left:0;position:absolute;top:0;width:100%;">
+          <div class="wistia_embed wistia_async_z37ymy018x seo=true videoFoam=true" style="height:100%;position:relative;width:100%">
+            <div class="wistia_swatch" style="height:100%;left:0;opacity:0;overflow:hidden;position:absolute;top:0;transition:opacity 200ms;width:100%;">
+              <img src="https://fast.wistia.com/embed/medias/z37ymy018x/swatch" style="filter:blur(5px);height:100%;object-fit:contain;width:100%;" alt="" aria-hidden="true" onload="this.parentNode.style.opacity=1;" width="100%" height="100%">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <ul class="buttons mb-8">
+      <li><a href="https://shop.swimuniversity.com/cart/44009349054718:1?storefront=true" class="btn btn-xl btn-orange hover-down">Order Now</a></li>
+      <li><button onclick="scrollAnchor('pricing')" class="btn btn-xl btn-white btn-icon-right hover-down">Options <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/down-800.svg?v=171111581645698035651745348370" alt="Down Arrow Icon" width="24" height="24"></button></li>
+    </ul>
+    <div class="d-flex flex-wrap justify-content-center gap-12 gray100 small">
+      <span><i class="fa-solid fa-cart-circle-check"></i> One-Time Purchase</span>
+      <span><i class="fa-solid fa-shield-check green100"></i> 100% Money-Back Guarantee</span>
+      <span><i class="fa-solid fa-badge-check blue100"></i> Trusted Since 2006</span>
+        <span><i class="fa-solid fa-truck-fast orange100"></i> Free Shipping</span>
+    </div>
+  </div>
+</section>
+<section class="gray200-bg pt-60 pb-40" style="margin-top:-36px;">
+  <div class="container gray600">
+    <h2 class="h3 mb-32 gray600 text-center">The Handbook Covers Every Type of Pool</h2>
+    <div class="row justify-content-center text-center">
+      <div class="col-4 col-md-2 mb-20">
+        <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/pool-type-above-ground.svg?v=143141200728242040021776824015" alt="Above Ground Pool Icon" width="64" height="64" class="mb-12">
+        <p class="font-weight-bold mb-0">Above Ground</p>
+      </div>
+      <div class="col-4 col-md-2 mb-20">
+        <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/pool-type-inground.svg?v=144140664918321173861776824015" alt="Inground Pool Icon" width="64" height="64" class="mb-12">
+        <p class="font-weight-bold mb-0">Inground</p>
+      </div>
+      <div class="col-4 col-md-2 mb-20">
+        <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/pool-type-saltwater.svg?v=107231376446802701341776824015" alt="Saltwater Pool Icon" width="64" height="64" class="mb-12">
+        <p class="font-weight-bold mb-0">Saltwater</p>
+      </div>
+      <div class="col-4 col-md-2 mb-20">
+        <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/pool-type-mineral.svg?v=36479502331170318241776824015" alt="Mineral Pool Icon" width="64" height="64" class="mb-12">
+        <p class="font-weight-bold mb-0">Mineral</p>
+      </div>
+      <div class="col-4 col-md-2 mb-20">
+        <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/pool-type-stock-tank.svg?v=70100899618724514901776824015" alt="Stock Tank Pool Icon" width="64" height="64" class="mb-12">
+        <p class="font-weight-bold mb-0">Stock Tank</p>
+      </div>
+      <div class="col-4 col-md-2 mb-20">
+        <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/pool-type-inflatable.svg?v=133520327776223775211776824015" alt="Inflatable Pool Icon" width="64" height="64" class="mb-12">
+        <p class="font-weight-bold mb-0">Inflatable</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-60">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg mb-3 text-md-center">
+        <div class="product-image-container position-relative">
+            <div class="badge green300-bg gray100">Free Shipping</div>
+          <img id="featuredImage" src="//shop.swimuniversity.com/cdn/shop/files/The-Pool-Care-Handbook-Front_grande.jpg?v=1691627979" alt="The Pool Care Handbook" class="img-fluid rounded d-block mx-auto" width="540" height="540">
+        </div>
+        <div class="row my-20 justify-content-center product-image-gallery" id="product-image-gallery">
+            <div class="col-3 my-4">
+              <img src="//shop.swimuniversity.com/cdn/shop/files/The-Pool-Care-Handbook-Front_compact.jpg?v=1691627979" data-img="//shop.swimuniversity.com/cdn/shop/files/The-Pool-Care-Handbook-Front_grande.jpg?v=1691627979" class="product-image img-fluid rounded" alt="The Pool Care Handbook" onclick="imageGallery(this);" width="100%" height="100%" >
+            </div>
+            <div class="col-3 my-4">
+              <img src="//shop.swimuniversity.com/cdn/shop/files/The-Pool-Care-Handbook-Inside_compact.jpg?v=1691627979" data-img="//shop.swimuniversity.com/cdn/shop/files/The-Pool-Care-Handbook-Inside_grande.jpg?v=1691627979" class="product-image img-fluid rounded" alt="The Pool Care Handbook" onclick="imageGallery(this);" width="100%" height="100%" >
+            </div>
+            <div class="col-3 my-4">
+              <img src="//shop.swimuniversity.com/cdn/shop/files/The-Pool-Care-Handbook-Inside-Saltwater_compact.jpg?v=1718664167" data-img="//shop.swimuniversity.com/cdn/shop/files/The-Pool-Care-Handbook-Inside-Saltwater_grande.jpg?v=1718664167" class="product-image img-fluid rounded" alt="The Pool Care Handbook" onclick="imageGallery(this);" width="100%" height="100%" >
+            </div>
+            <div class="col-3 my-4">
+              <img src="//shop.swimuniversity.com/cdn/shop/files/Pool-Care-Handbook-Paver_compact.jpg?v=1718664167" data-img="//shop.swimuniversity.com/cdn/shop/files/Pool-Care-Handbook-Paver_grande.jpg?v=1718664167" class="product-image img-fluid rounded" alt="The Pool Care Handbook" onclick="imageGallery(this);" width="100%" height="100%" >
+            </div>
+        </div>
+      </div>
+      <div class="col-lg">
+        <h1 class="h2 gray800 mb-12">The Pool Care Handbook</h1>
+        <div class="h2 mb-12">
+          <span class="green300">$49</span>
+        </div>
+        <div class="mb-12">
+          <a href="#looxReviews">
+            <div class="loox-rating" data-id="8044536692990" data-rating="4.8" data-raters="781" ></div>
+          </a>
+        </div>
+        <div>
+          <p>Most pool owners waste hundreds of dollars a year on <strong>chemicals they don't need</strong>, advice that doesn't work, and pool service they could handle themselves.</p>
+<p>This illustrated, 335-page handbook gives you a <strong>simple 3-part system</strong> to maintain crystal clear water in any pool type, whether it's inground, above ground, saltwater, or a small Intex setup.</p>
+<ul>
+<li>
+<strong>How long to actually run your pump</strong> (the #1 "game changer" our readers report, and most people get it wrong)</li>
+<li>
+<strong>The exact order to add chemicals</strong> and why "just shock it" is almost always the wrong advice</li>
+<li>
+<strong>Cheaper household alternatives</strong> to expensive pool store chemicals (baking soda for Alkalinity Up is just the start)</li>
+<li>
+<strong>How to open and close your pool yourself</strong> so you're not paying someone $200+ twice a year</li>
+<li>
+<strong>Green, cloudy, or foamy water fixes</strong> with step-by-step troubleshooting, so you never panic</li>
+<li>
+<strong>Real chemical names</strong> so you can buy generic and stop overpaying for branded pool products</li>
+</ul>
+        </div>
+        <div class="row text-center">
+          <div class="col">
+            <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/paperback.svg?v=118479295837420231941721083625" alt="Paperback Book" width="50"  height="50">
+            <p class="small">335 Pages</p>
+          </div>
+          <div class="col">
+            <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/saltwater.svg?v=22599727726241839491721083625" alt="Saltwater Compatible Icon" width="50" height="50">
+            <p class="small">Saltwater Friendly</p>
+          </div>
+          <div class="col">
+            <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/digital-download.svg?v=77738154852964440461721083624" alt="Digital Version Icon" width="50" height="50">
+            <p class="small">PDF Included</p>
+          </div>
+        </div>
+        <form method="post" action="/cart/add" id="product_form_8044536692990" accept-charset="UTF-8" class="shopify-product-form" enctype="multipart/form-data"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" />
+          <select name="id" class="d-none">
+              <option value="44009349054718">
+                Default Title
+              </option>
+          </select>
+          <div class="row">
+            <div class="col-sm-3 mb-12">
+              <div class="quantity-container">
+                <label for="quantity" class="quantity-label">QTY</label>
+                <select name="quantity" class="quantity form-control">
+                  <option disabled value>QTY</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                  <option value="6">6</option>
+                  <option value="7">7</option>
+                  <option value="8">8</option>
+                  <option value="9">9</option>
+                </select>
+              </div>
+            </div>
+            <div class="col-sm mb-12">
+              <button type="submit" class="btn btn-xl btn-orange w-100 hover-down">Order Now</button>
+            </div>
+          </div>
+        <input type="hidden" name="product-id" value="8044536692990" /></form>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-40 gray200-bg">
+  <div class="container-900 py-40 text-center">
+    <div class="orange400 h4">VIDEO BOOK TOUR</div>
+    <h2 class="h1 mb-20">Get a Sneak Peek Inside</h2>
+    <div class="wistia_responsive_padding" style="padding:56.25% 0 0 0;position:relative;">
+      <div class="wistia_responsive_wrapper" style="height:100%;left:0;position:absolute;top:0;width:100%;">
+        <div class="wistia_embed wistia_async_es6jsgu102 seo=true videoFoam=true" style="height:100%;position:relative;width:100%" >
+          <div class="wistia_swatch" style="height:100%;left:0;opacity:0;overflow:hidden;position:absolute;top:0;transition:opacity 200ms;width:100%;" >
+            <img src="https://fast.wistia.com/embed/medias/es6jsgu102/swatch" style="filter:blur(5px);height:100%;object-fit:contain;width:100%;" alt="" aria-hidden="true" onload="this.parentNode.style.opacity=1;" width="100%" height="100%" >
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="mt-40" id="loox-default-carousel">
+      <div class="loox-v2-carousel-container" id="LOOX-V2_CAROUSEL-testimonial" data-slide-type="testimonial"></div>
+    </div>
+  </div>
+</section>
+<section class="blue600-bg py-60 wave-both" style="margin-top: -36px;">
+  <div class="container py-60">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-40">
+        <div class="orange200 h4 mb-8">STOP OVERPAYING</div>
+        <h2 class="h1 gray100 mb-20">This Book Replaces Your <span class="orange300">Pool Service</span>.</h2>
+        <p class="gray300 mb-32">Dozens of our readers bought this book specifically to fire their pool company and do it themselves. They're saving hundreds every month and their pools have never looked better.</p>
+        <div class="blue500-bg rounded p-20 mb-20">
+          <p class="gray300 mb-8"><em>"I dropped my pool service and the savings are equal to two rounds of golf per month. If there's a problem the book can probably tell me how to fix it."</em></p>
+          <div class="orange200 small font-weight-bold">Jeff S. — <i class="fa-solid fa-badge-check"></i> Verified Salt Water Pool Owner, FL</div>
+        </div>
+        <div class="blue500-bg rounded p-20 mb-20">
+          <p class="gray300 mb-8"><em>"I am no longer at the mercy of a pool guy or company. I saved several hundred dollars maintaining my pool step by step. It was the best investment I could have made."</em></p>
+          <div class="orange200 small font-weight-bold">Laura L. — <i class="fa-solid fa-badge-check"></i> Verified Buyer</div>
+        </div>
+        <div class="blue500-bg rounded p-20">
+          <p class="gray300 mb-8"><em>"I have learned things I never would have thought about. This book is saving me around $300 a month!"</em></p>
+          <div class="orange200 small font-weight-bold">Brenda K. — <i class="fa-solid fa-badge-check"></i> Verified Buyer</div>
+        </div>
+      </div>
+      <div class="col-lg-6 mb-40">
+        <div class="blue500-bg rounded p-40">
+          <h3 class="h2 gray100 text-center mb-32">The Math is Simple</h3>
+          <div class="d-flex justify-content-between py-16 border-dashed-bottom">
+            <span class="gray300">Average monthly pool service</span>
+            <span class="orange200 font-weight-bold">$150/mo</span>
+          </div>
+          <div class="d-flex justify-content-between py-16 border-dashed-bottom">
+            <span class="gray300">Annual pool service cost</span>
+            <span class="orange200 font-weight-bold">$1,800/yr</span>
+          </div>
+          <div class="d-flex justify-content-between py-16 border-dashed-bottom">
+            <span class="gray300">The Pool Care Handbook</span>
+            <span class="gray100 font-weight-bold">$49</span>
+          </div>
+          <div class="d-flex justify-content-between py-16 border-dashed-bottom">
+            <span class="gray300">One-time purchase</span>
+            <span class="gray500">not a subscription</span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center pt-20 mt-8">
+            <span class="gray100 font-weight-bold">Your first-year savings</span>
+            <span class="gray100 h2 mb-0 font-weight-bold">$1,750+</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-40">
+  <div class="container py-40">
+    <div class="h3 orange400 text-center">A SIMPLE SYSTEM FOR POOL CARE</div>
+    <h2 class="h1 text-center">1,000+ Pool Problems Solved</h2>
+    <p class="text-center mb-60">Pool care is not as complicated as pool stores make it sound. The handbook breaks everything down into a 3-part system you can learn in a single afternoon and follow all season long.</p>
+    <div class="row justify-content-center">
+      <div class="col-md-4 mb-40">
+        <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/pool-circulation.svg?v=90368193411663869161774726456" alt="Pool Circulation" class="img-fluid mb-20" width="500" height="350" >
+        <h2 class="h3">1. Circulation</h2>
+        <h3 class="h5 font-weight-normal mb-12">Keep The Water Moving</h3>
+        <p class="mb-20">Bad flow is the hidden cause behind most pool problems. Learn how your pump, filter, skimmers, and jets work together. And how to optimize them for your pool.</p>
+        <div class="blue400-bg gray100 rounded p-20 small">
+          <strong>Reader insight:</strong> "Learning how long and when to run my pump was a game changer. I was running it at the wrong times and not long enough."
+        </div>
+      </div>
+      <div class="col-md-4 mb-40">
+        <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/pool-cleaning.svg?v=47198368916884788541774726456" alt="Pool Cleaning" class="img-fluid mb-20" width="500" height="350">
+        <h2 class="h3">2. Cleaning</h2>
+        <h3 class="h5 font-weight-normal mb-12">A 15-Minute Daily Routine</h3>
+        <p class="mb-20">Stop scrubbing for hours. A simple schedule of skimming, brushing, and vacuuming prevent big problems (algae, cloudy water, stains) before they start.</p>
+        <div class="blue400-bg gray100 rounded p-20 small">
+          <strong>Reader insight:</strong> "I now only take care of my pool once a week because of the handbook. DIY pool care is quick and easy work when you know what to do."
+        </div>
+      </div>
+      <div class="col-md-4 mb-40">
+        <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/pool-chemistry.svg?v=18327801101028664701774726456" alt="Pool Water Chemistry" class="img-fluid mb-20" width="500" height="350">
+        <h2 class="h3">3. Chemistry</h2>
+        <h3 class="h5 font-weight-normal mb-12">Simpler Than You Think</h3>
+        <p class="mb-20">Learn which levels to test, what order to add chemicals, and the real names behind branded products so you can buy cheaper alternatives. No chemistry degree required.</p>
+        <div class="blue400-bg gray100 rounded p-20 small">
+          <strong>Reader insight:</strong> "I was totally clueless about chemicals and now I see the light. My confidence has soared. Plus I saved a ton of money!"
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="blue500-bg bubbles-bg py-60 wave-both">
+  <div class="container py-60 text-center position-relative" id="pricing">
+    <h2 class="orange200 h3">CHOOSE YOUR EDITION</h2>
+    <h3 class="h1 gray100 mb-40">One Book. Every Answer.</h3>
+    <div class="row align-items-center">
+      <div class="col-lg mb-36 order-1 order-lg-0">
+        <a href="https://shop.swimuniversity.com/cart/46526414815486:1?storefront=true" class="d-block rounded gray100-bg no-underline p-40" >
+          <h3 class="mb-12">Digital Only</h3>
+          <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/pool-care-handbook-digital-only.png?v=160667961229268321241745354799" alt="The Pool Care Handbook Digtal Only" class="img-fluid" width="300" height="300" >
+          <div class="h2 mb-12 green300">$29</div>
+          <p class="gray600 mb-16 small">Instant Download</p>
+          <p class="gray800 mb-20">Get the full Pool Care Handbook as a searchable PDF for any device.</p>
+          <button class="btn btn-lg btn-orange w-100 hover-down">Download Now</button>
+        </a>
+      </div>
+      <div class="col-lg mb-36 order-0 order-lg-1">
+        <a href="https://shop.swimuniversity.com/cart/44009349054718:1?storefront=true" class="d-block rounded gray100-bg no-underline px-40 py-60" >
+          <div class="popular-pill orange400-bg gray100">Most Popular</div>
+          <h3 class="mb-12">Print + Digital</h3>
+          <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/pool-care-handbook-plus-digital.png?v=72660474714612021131745354800" alt="The Pool Care Handbook Plus Digital Download" class="img-fluid" width="300" height="300" >
+          <div class="h2 mb-12 green300">$49</div>
+          <p class="gray600 mb-16 small">Fast Shipping + Instant PDF</p>
+          <p class="gray800 mb-20">The physical book shipped to your door, plus a digital copy for your phone or tablet.</p>
+          <button class="btn btn-lg btn-orange w-100 hover-down">Order Now</button>
+        </a>
+      </div>
+      <div class="col-lg mb-36 order-2 order-lg-2">
+        <a href="https://shop.swimuniversity.com/cart/44009349054718:1,43469279330558:1?storefront=true" class="d-block rounded gray100-bg no-underline p-40" >
+          <h3 class="mb-12">Book + Course</h3>
+          <img src="//shop.swimuniversity.com/cdn/shop/t/4/assets/pool-care-handbook-plus-course.png?v=30375510509881127811745354799" alt="The Pool Care Handbook and Video Course" class="img-fluid" width="300" height="300" >
+          <div class="h2 mb-12 green300">$198</div>
+          <p class="gray600 mb-16 small">Best value for visual learners</p>
+          <p class="gray800 mb-20">The handbook plus the full Pool Care Video Course with step-by-step walkthroughs.</p>
+          <button class="btn btn-lg btn-orange w-100 hover-down">Enroll Today</button>
+        </a>
+      </div>
+    </div>
+    <div class="d-flex flex-wrap justify-content-center gap-12 gray100 small">
+      <span><i class="fa-solid fa-cart-circle-check"></i> One-Time Purchase</span>
+      <span><i class="fa-solid fa-shield-check green100"></i> 100% Money-Back Guarantee</span>
+      <span><i class="fa-solid fa-badge-check blue100"></i> Trusted Since 2006</span>
+        <span><i class="fa-solid fa-truck-fast orange100"></i> Free Shipping</span>
+    </div>
+  </div>
+</section>
+<section class="gray200-bg py-40" style="margin-top:-36px;">
+  <div class="container py-60">
+    <h2 class="orange400 h3 text-center">REAL RESULTS</h2>
+    <h3 class="h1 mb-20 text-center">What Customers Are Saying</h3>
+    <p class="text-center">300+ verified reviews, 4.9 average rating. Here are some of the best stories.</p>
+    <div id="looxReviews" data-product-id="8044536692990"></div>
+  </div>
+</section>
+<section class="py-40">
+  <div class="container py-40">
+    <h2 class="orange400 h3 text-center">COMMON QUESTIONS</h2>
+    <h3 class="h1 text-center mb-60">Frequently Asked Questions</h3>
+    <div class="row">
+      <div class="col-md-6">
+        <h3 class="h4">Can't I just find this information online?</h3>
+        <p>You can find a lot of great free information on our YouTube channel and email list (and we encourage that). But the #1 thing book buyers tell us is that having everything organized in one place changed everything for them. No more hunting through hundreds of videos, sorting through conflicting advice, or wondering which tip applies to your pool. Multiple long-time followers say they wish they'd bought the book years ago because it would have saved them from expensive trial and error.</p>
+      </div>
+      <div class="col-md-6">
+        <h3 class="h4">Is it worth $49?</h3>
+        <p>One unnecessary chemical purchase at the pool store costs more than this book. One month of pool service costs 3x more. Our readers routinely report saving hundreds to thousands of dollars in their first season by learning which chemicals they actually need, cheaper generic alternatives, and how to handle maintenance themselves. As one reviewer put it: "The book pays for itself."</p>
+      </div>
+      <div class="col-md-6">
+        <h3 class="h4">Is the handbook easy to understand?</h3>
+        <p>"Easy to understand" is the single most common phrase in our 281 reviews. The handbook is written in plain English with full-color illustrations on every page. One reader said it best: "I barely made it through high school chemistry and the straightforward explanations have greatly contributed to understanding what is going on with the pool." If they can do it, you absolutely can too.</p>
+      </div>
+      <div class="col-md-6">
+        <h3 class="h4">Does it cover my type of pool?</h3>
+        <p>Yes. The handbook covers inground pools, above ground pools, saltwater pools, and even small Intex and inflatable setups. We have readers successfully using it in Florida heat, New England winters, and everywhere in between, including internationally in Italy, Israel, and the UK. If your specific situation isn't covered, we'll give you a full refund.</p>
+      </div>
+      <div class="col-md-6">
+        <h3 class="h4">How do I know I can trust the information?</h3>
+        <p> Swim University® has been the go-to pool care resource online since 2006, with 20+ years of industry experience behind every page. But here's the trust signal that matters most: professional pool technicians and pool company owners buy this book and use it as their own reference. One reader's pool tech told them he recommends Swim University to all his customers. Another pool company owner bought copies for his entire team. When the pros trust it, you can too.</p>
+      </div>
+      <div class="col-md-6">
+        <h3 class="h4">What if it doesn't help me?</h3>
+        <p>We offer a 100% money-back guarantee. If the handbook doesn't help you, return it for a full refund. But beyond that, every purchase includes direct access to our team. Multiple reviewers mention emailing Matt with follow-up questions and getting a fast, helpful response. You're not just buying a book, you're getting a support system.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="blue600-bg wave-top py-60 gray100 text-center" style="margin-bottom:-40px;">
+  <div class="container-800 py-60">
+    <h2 class="h1 mb-20 gray100">Pool Season is Coming.<br>Be <span class="orange200">Ready</span> This Year.</h2>
+    <p class="mb-28">Stop Googling. Stop guessing. Stop overpaying. Get the one book that 300+ pool owners say changed how they care for their pool.</p>
+    <button onclick="scrollAnchor('pricing')" class="btn btn-xl btn-orange hover-down">Get The Handbook</button>
+    <small class="d-block mt-28 blue100"><em>"This book immediately paid for itself and I can truly enjoy my pool versus hating to open the cover. It is highly recommended."</em> - <i class="fa-solid fa-badge-check blue100"></i> Verified Buyer Anthony P.</small>
+  </div>
+</section>
+		

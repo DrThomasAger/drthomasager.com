@@ -1,0 +1,33 @@
+Smile order
+
+starts as clojure
+
+becomes smile with deprh of swcrion
+
+( start
+
+( -> (-:
+
+Smile reveals itself only when necessary
+
+any
+
+clojure or lisp can suddenly be smile
+
+rhen you are prompting wirh a REPL etc
+
+and you jusr did a smileto do it while coding
+
+IDE integrated “Devim” like code assisranr
+
+every smile prompt is formatted with a smile
+
+(: Smile
+
+{CONTENT}
+
+:)
+
+additional smile onstrucrions are added like any other in the placemenr speciifed by rhe module.
+
+we can identify tokens that are more natural as phrases by identifying where they are used as commonly as a smaller phrase than them. the idea is rhe LLM is smartee by doinf rhis.

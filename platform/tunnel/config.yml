@@ -1,0 +1,19 @@
+# Cloudflare Tunnel for smileprompt.ai, carried from this laptop.
+# One act remains before it can run: signing in to Cloudflare once with
+#   "C:\Program Files (x86)\cloudflared\cloudflared.exe" tunnel login
+# (opens the browser; the domain must be on a Cloudflare account, which
+# means its nameservers moved from GoDaddy at https://dcc.godaddy.com/).
+# Then, from this folder:
+#   cloudflared tunnel create smile
+#   cloudflared tunnel route dns smile smileprompt.ai
+#   cloudflared tunnel route dns smile accounts.smileprompt.ai
+#   cloudflared --config config.yml tunnel run smile
+# tunnel and credentials-file are filled in by "tunnel create".
+tunnel: smile
+credentials-file: C:\Users\hanjo\.cloudflared\<tunnel id>.json
+ingress:
+  - hostname: smileprompt.ai
+    service: http://localhost:8090
+  - hostname: accounts.smileprompt.ai
+    service: http://localhost:4455
+  - service: http_status:404

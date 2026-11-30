@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>24/7 Insight Contemplation slides</title>
+<!--
+  (: The images of the post and the slides of its video, one 1600 by 900 frame each (:
+  Rendered to PNG by src\slides.clj with Playwright. Each section.frame is one image,
+  named by its id. Every line on a frame is quoted from the post's sources.
+  :) thank you :)
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+SC:wght@500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--ground:#12100e;--card:#1b1814;--edge:#2e2823;--ink:#f0eae2;--quiet:#a2988a;--dim:#6d6459;--warm:#d9a441;--cool:#7fb3a8}
+  *{box-sizing:border-box;margin:0}
+  body{background:#000}
+  .frame{width:1600px;height:900px;background:radial-gradient(ellipse at 50% 38%,#221d17 0%,var(--ground) 70%);color:var(--ink);
+         position:relative;overflow:hidden;font-family:"Cormorant Garamond",Georgia,serif;display:flex;flex-direction:column;
+         justify-content:center;padding:90px 120px}
+  .kicker{font:500 20px Inter,system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--cool);margin-bottom:28px}
+  h1{font-size:76px;line-height:1.08;font-weight:600;letter-spacing:-.005em;max-width:1300px}
+  h1 em{color:var(--warm);font-style:italic;font-weight:500}
+  .sub{font-size:34px;color:var(--quiet);margin-top:30px;font-style:italic;max-width:1200px}
+  .by{position:absolute;left:120px;bottom:70px;font:400 20px Inter,system-ui,sans-serif;color:var(--dim);letter-spacing:.06em}
+  .wheel{position:absolute;right:-120px;top:50%;transform:translateY(-50%);opacity:.13}
+  .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:44px}
+  .col{border-top:2px solid var(--warm);padding-top:26px}
+  .col .t{font:500 18px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--cool)}
+  .col .src{font:400 17px Inter,sans-serif;color:var(--dim);margin-top:6px}
+  .col blockquote{font-size:33px;line-height:1.28;margin-top:22px;font-style:italic}
+  .col .zh{font-family:"Noto Serif SC",serif;font-style:normal;font-size:27px;line-height:1.5;color:var(--warm);margin-top:16px}
+  h2{font-size:58px;font-weight:600;line-height:1.1}
+  .quote{font-size:52px;line-height:1.25;font-style:italic;max-width:1300px}
+  .quote .zh{display:block;font-family:"Noto Serif SC",serif;font-style:normal;font-size:38px;color:var(--warm);margin-bottom:26px}
+  .cite{font:400 22px Inter,sans-serif;color:var(--dim);margin-top:34px;letter-spacing:.03em}
+  .day{display:flex;gap:30px;align-items:center}
+  .day svg{flex:none;margin-left:60px;overflow:visible}
+  .day svg text{font-family:Inter,sans-serif}
+  .legend{font-size:30px;line-height:1.55;color:var(--quiet)}
+  .legend b{color:var(--ink);font-weight:600}
+  .legend span{font:400 18px Inter,sans-serif;color:var(--dim);margin-left:10px;white-space:nowrap}
+  .legend div{white-space:nowrap}
+  body.v .frame{padding-right:430px}
+  body.v .cols{gap:26px}
+  body.v .col blockquote{font-size:28px}
+  body.v .quote{font-size:46px}
+  body.v h1{font-size:68px}
+  body.v .wheel{opacity:.08}
+</style>
+</head>
+<body>
+
+<!-- the cover -->
+<section class="frame" id="cover">
+  <svg class="wheel" width="900" height="900" viewBox="-100 -100 200 200">
+    <g fill="none" stroke="#d9a441" stroke-width="2.2">
+      <circle r="92"/><circle r="70"/><circle r="16"/>
+      <g id="spoke"><line x1="0" y1="-16" x2="0" y2="-92"/></g>
+      <use href="#spoke" transform="rotate(45)"/><use href="#spoke" transform="rotate(90)"/><use href="#spoke" transform="rotate(135)"/>
+      <use href="#spoke" transform="rotate(180)"/><use href="#spoke" transform="rotate(225)"/><use href="#spoke" transform="rotate(270)"/><use href="#spoke" transform="rotate(315)"/>
+    </g>
+  </svg>
+  <div class="kicker">An introduction</div>
+  <h1>24/7 Insight Contemplation<br>Into The Nature Of Reality</h1>
+  <div class="sub">Are you already doing this ancient lost secret technique?</div>
+  <div class="by">DR. THOMAS AGER · DRTHOMASAGER.COM</div>
+</section>
+
+<!-- one instruction, three traditions -->
+<section class="frame" id="three-traditions">
+  <div class="kicker">One instruction, three traditions</div>
+  <h2>Contemplation does not stop when the session stops.</h2>
+  <div class="cols">
+    <div class="col"><div class="t">Theravāda</div><div class="src">Satipaṭṭhāna Sutta, MN I 57</div>
+      <blockquote>“when walking, standing, sitting, sleeping, waking, speaking, and keeping silent”</blockquote></div>
+    <div class="col"><div class="t">Chan</div><div class="src">Platform Sūtra, T 48, no. 2007, 338b15</div>
+      <blockquote>“at all times, walking, standing, sitting or lying, always practising a straightforward mind”</blockquote>
+      <div class="zh">於一切時中，行住坐臥，常行直心</div></div>
+    <div class="col"><div class="t">Vajrayāna</div><div class="src">The Three Words, Garab Dorje</div>
+      <blockquote>“No difference between meditation and postmeditation. No division between sessions and breaks.”</blockquote></div>
+  </div>
+</section>
+
+<!-- the whole day -->
+<section class="frame" id="whole-day">
+  <div class="kicker">The whole day as practice</div>
+  <div class="day">
+    <svg width="640" height="640" viewBox="-200 -200 400 400">
+      <g font-size="9.5" fill="#a2988a" text-anchor="middle">
+        <circle r="118" fill="none" stroke="#2e2823" stroke-width="22"/>
+        <!-- arcs over the 24 hours, 0 at top -->
+        <path d="M 0 -118 A 118 118 0 0 1 102.2 -59" fill="none" stroke="#7fb3a8" stroke-width="22" opacity=".85"/>
+        <path d="M 102.2 -59 A 118 118 0 0 1 102.2 59" fill="none" stroke="#d9a441" stroke-width="22" opacity=".85"/>
+        <path d="M 102.2 59 A 118 118 0 0 1 -59 102.2" fill="none" stroke="#b9824a" stroke-width="22" opacity=".85"/>
+        <path d="M -59 102.2 A 118 118 0 0 1 -102.2 -59" fill="none" stroke="#8a7a62" stroke-width="22" opacity=".85"/>
+        <path d="M -102.2 -59 A 118 118 0 0 1 0 -118" fill="none" stroke="#4d6f68" stroke-width="22" opacity=".85"/>
+        <text x="69" y="-132" text-anchor="start" font-size="14" fill="#f0eae2">waking</text>
+        <text x="148" y="5" text-anchor="start" font-size="14" fill="#f0eae2">eating</text>
+        <text x="31" y="158" text-anchor="start" font-size="14" fill="#f0eae2">walking</text>
+        <text x="-143" y="46" text-anchor="end" font-size="14" fill="#f0eae2">speaking</text>
+        <text x="-69" y="-132" text-anchor="end" font-size="14" fill="#f0eae2">sleeping</text>
+        <text y="-8" font-size="22" fill="#f0eae2" font-family="Cormorant Garamond">24 hours</text>
+        <text y="16" font-size="11" fill="#6d6459">no gap in the list</text>
+      </g>
+    </svg>
+    <div class="legend">
+      <div><b>Know the posture</b><span>MN 10</span></div>
+      <div><b>Know the activity</b><span>MN 10, sampajañña</span></div>
+      <div><b>Know feeling arise, remain, go</b><span>AN 4.41</span></div>
+      <div><b>In the seen, only the seen</b><span>Ud 1.10</span></div>
+      <div><b>Not mine, not I, not my self</b><span>SN 22.59</span></div>
+      <div><b>Keep the koan alive</b><span>Dahui, T 47, no. 1998A</span></div>
+      <div><b>No division between sessions and breaks</b><span>The Three Words</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- video slides, one for each section of the post -->
+<section class="frame" id="s-what"><div class="kicker">What insight contemplation is</div>
+  <div class="quote">“This is not mine, I am not this, this is not my self.”</div><div class="cite">Anattalakkhaṇa Sutta, SN 22.59 at SN III 68</div></section>
+<section class="frame" id="s-why"><div class="kicker">Why 24/7</div>
+  <div class="quote">“when eating, drinking, chewing, and tasting … when walking, standing, sitting, sleeping, waking, speaking, and keeping silent”</div><div class="cite">Satipaṭṭhāna Sutta, MN 10 at MN I 57</div></section>
+<section class="frame" id="s-bahiya"><div class="kicker">The shortest teaching of all</div>
+  <div class="quote">“In the seen will be merely the seen. In the heard will be merely the heard.”</div><div class="cite">Bāhiya Sutta, Ud 1.10 at Ud 8</div></section>
+<section class="frame" id="s-chan"><div class="kicker">The Chan masters said it again</div>
+  <div class="quote"><span class="zh">一切有為法，如夢幻泡影，如露亦如電，應作如是觀</span>“Like a dream, an illusion, a bubble, a shadow, like dew or lightning. Contemplate them like this.”</div><div class="cite">Diamond Sūtra, T 8, no. 235, 752b28</div></section>
+<section class="frame" id="s-vajra"><div class="kicker">The Vajrayāna says it again</div>
+  <div class="quote">“Rest continuously in the undivided state.”</div><div class="cite">The Three Words That Strike the Vital Point, trans. Erik Pema Kunsang</div></section>
+<section class="frame" id="s-already"><div class="kicker">Are you already doing this?</div>
+  <div class="quote"><span class="zh">不知息念忘慮佛自現前</span>“When thoughts cease and worries are forgotten, the Buddha appears by himself.”</div><div class="cite">Huangbo, Chuanxin fayao, T 48, no. 2012A, 379c25</div></section>
+<section class="frame" id="s-begin"><div class="kicker">How to begin</div>
+  <div class="quote"><span class="zh">法無頓漸，人有利鈍</span>“The dharma has no sudden or gradual. People are sharp or dull.”</div><div class="cite">Platform Sūtra, T 48, no. 2007, 338b29</div></section>
+<section class="frame" id="s-leads"><div class="kicker">Where it leads</div>
+  <div class="quote">“You could spend a thousand years in gentle contemplation of the same piece of wood.”</div><div class="cite">Dr. Thomas Ager</div></section>
+<section class="frame" id="s-end"><div class="kicker">drthomasager.com</div>
+  <h1>May this benefit<br><em>all beings.</em></h1></section>
+
+</body>
+</html>

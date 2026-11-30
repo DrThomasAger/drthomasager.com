@@ -49,11 +49,6 @@
                                  :file "C:/Users/hanjo/Claude/Projects/Ganapati/The Wheel/post/index.html"
                                  :facets {:format [:research] :tool [:clojure :babashka] :project [:ganapati]
                                           :practice [:sacred-architecture] :level [:engineer] :evidence [:built]}}
- "which-moments-decide-an-osrs-fight" {:title "Which Moments Decide an OSRS PvP Fight? Tension Points" :place :ai/old-school-runescape :date "2026-10-07" :readtime 8 :site-project "Videogames" :glyph "⚔"
-                                       :description "Three ticks decided a recorded Last Man Standing fight. Rolling it forward 444 times from every tick finds them, cuts them from the video and shows them in RuneLite."
-                                       :file "C:/Users/hanjo/Claude/Projects/osrs/Tension Points/which-moments-decide-an-osrs-fight.html"
-                                       :facets {:format [:research] :tool [:clojure :runelite :edge-tts] :method [:simulation]
-                                                :project [:tension-points] :level [:practitioner] :evidence [:measured]}}
  "how-every-device-reaches-mahodara-and-ekadanta" {:title "Ganapati's Temple in 2D, 3D and 4D, How People, Messages and Records Flow In and Out" :place :ai/ganapati :date "2026-10-09" :readtime 16 :site-project "Machine Learning" :glyph "☸"
                                                     :description "Ganapati drawn as a Dharma Wheel temple, every person, message and record of its two keepers in a plan, an elevation and a timeline, with the routes, the 39 hour rest and 169 tests beneath."
                                                     :file "C:/Users/hanjo/Claude/Projects/Device Sync/post/index.html"
@@ -65,6 +60,12 @@
                                       :file "C:/Users/hanjo/Claude/Projects/Ganapati/Timeline of Every Project/post/index.html"
                                       :facets {:format [:research] :model [:fable :opus] :tool [:babashka :clojure :d3 :paper-js :playwright :claude-code :runelite]
                                                :method [:program-measured :a-b-drawing] :project [:ganapati :smile] :level [:engineer] :evidence [:measured :built]}}
+ "the-history-of-smile" {:title "The History of the Smile Prompt Language, a Timeline of Every Idea from 2023 to Now" :place :ai/smile :date "2026-10-18" :readtime 19 :site-project "Smile" :glyph "☺"
+              :description "Every idea in Smile dated to the conversation, document or commit where it first appeared, nested as five regions, twelve threads and fifty-five sections, opening a series of fifty-three posts, one for each idea."
+              :file "C:/Users/hanjo/Claude/Projects/DrThomasAger/drafts/the-history-of-smile/index.html"
+              :facets {:format [:research] :tool [:babashka :clojure :d3 :playwright :claude-code]
+                       :method [:program-measured] :project [:smile]
+                       :level [:engineer] :evidence [:built :measured]}}
  "smilescape" {:title "SmileScape, an Account World Where Prompt Engineering Levels Up to 99" :place :ai/smile :date "2026-10-16" :readtime 12 :site-project "Smile" :glyph "☺"
               :description "One DrThomasAger account, characters with stats to 99, classes that are Smile Sanghas of agents, a battle pass twenty times faster with the prompt pack, and a Smile startup in every Claude instance."
               :file "C:/Users/hanjo/Claude/Projects/SmileScape/post/index.html"
@@ -77,9 +78,18 @@
               :facets {:format [:trial :research] :model [:opus] :tool [:babashka :clojure :d3 :paper-js :playwright :claude-code]
                        :method [:with-and-without-prompt :a-b-drawing] :project [:smile]
                        :level [:engineer] :evidence [:measured :built]}}
+<<<<<<< Updated upstream
  "cybernetic-buddhism-for-ai-ethics" {:title "Cybernetic Buddhism for AI Ethics" :place :buddhism/bodhisattva-vow
                                       :facets {:format [:essay] :project [:smile] :practice [:vow] :level [:beginner] :evidence [:argued :experienced]}}
  "cybernetic-buddhism-smile-portal" {:title "Cybernetic Buddhism for AI Ethics — (: Smile (Special Prompt Language (:" :place :ai/smile :date "2026-10-25" :readtime 21 :site-project "Smile" :glyph "☺"
                                      :description "The architecture of Smile, nodes @1@ to @11@, read through cybernetics and Buddhism. Positive valence syntax, the three vessels, abliteration and cultivation of mental factors in the residual stream, token karma fed back into context, and human collage over AI generation, with live simulators for each."
                                      :url "cybernetic-buddhism-smile-portal/"
                                      :facets {:format [:research :tool] :project [:smile] :level [:practitioner :engineer] :evidence [:built :argued]}}}
+=======
+ "every-zoom-call-in-spanish-by-itself" {:title "Every Zoom Call in Spanish by Itself, From the Cloud to the Drive, With Zoom's Own Summary of Each" :place :ai/ganapati :date "2026-10-22" :readtime 14 :site-project "Machine Learning" :glyph "☸"
+              :description "How Mahodara, a Gana of Ganapati, brings every Zoom cloud recording down when a call closes, carries it into Spanish with spoken audio, keeps 303 AI Companion summaries, and reaches Google Drive through a mobile line that drops."
+              :file "C:/Users/hanjo/Claude/Projects/Transcribe Voice Memos/zoom-cloud-to-spanish/post/index.html"
+              :facets {:format [:research] :tool [:babashka :clojure :d3 :paper-js :playwright :claude-code :edge-tts]
+                       :method [:program-measured :a-b-drawing] :project [:ganapati :smile]
+                       :level [:engineer] :evidence [:built :measured]}}}
+>>>>>>> Stashed changes

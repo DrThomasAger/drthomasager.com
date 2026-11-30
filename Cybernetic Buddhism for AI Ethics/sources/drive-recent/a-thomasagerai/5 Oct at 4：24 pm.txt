@@ -1,0 +1,13 @@
+The composer Ghana. And it also compose from existing sequential, AI dialogues with humans. Or any kind of dialogue. Why you take each problem response and then you give a certain amount of context, to a new being Who is in another context that matches it, or it doesn't match it.
+
+And you have a decision model that makes the decision. Does this matched context? Is this a similar situation as this other situation? Where this humans said the same thing. Assuming the human words are always called standard verb to be used, verbatim use. Um, And they're used as is drop dead.
+
+Let's drop. Um, So, once you identify the context, you can identify like similar contexts. Each of the context has a summary. And it's an agent. Um, and they all have similar, they will have prompts, they'll have things that you can drop in and replace they have additional contacts from that context.
+
+And then you just draw it in anything relevant. Any context that's relevant and you reuse any prompt that's relevant. Maybe you combine together prompts that are in a chain or are connected to each other. So we already have a database Of all of these conversations where everything's tagged and labelled.
+
+What can be used? What can be reused, paragraphs, sentences all based on semantic information which is possible with a decision model. Decision model is very simple. It just makes a decision based on the context based on the input. Of context that open context, that gives one token of output.
+
+Um, I'd eventually many tokens of output. And we're also going to optimise the existing algorithm for mcts which I have on my GitHub. We're gonna make it, uh, up to the soda so it can beat people online at any game reinforcement learning and integrate with Google stuff. Well, the highest tear reinforcement learning and training.
+
+Train it up with all our gpus, and then we're going to be using it for a lot of different things and also that's going to train agent. Have the role of improving using standard, AI getting things above, soda, researching new math, new computer science, new structures, new programming methods, Improving system implementations.

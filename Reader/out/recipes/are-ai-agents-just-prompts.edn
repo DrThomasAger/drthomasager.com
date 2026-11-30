@@ -1,0 +1,28 @@
+;; The making of "Are AI agents just prompts?", recorded so it can be made
+;; again exactly. The page shows the SHA-256 of this file's bytes.
+{:post "are-ai-agents-just-prompts",
+ :published "2026-09-28",
+ :people
+ [{:name "Dr. Thomas Ager", :role "first author"}
+  {:name "Ms. Amanda Leetch", :role "second author"}],
+ :models
+ [{:name "Fable 5.1",
+   :id "claude-fable-5-1",
+   :maker "Anthropic",
+   :through "Claude Code",
+   :session "36b7687a-4f4a-4974-b7dd-88438b916e07",
+   :role "third author, composed the post from the paper"}],
+ :based-on
+ {:title
+  "What is an Agent? A Concise Definition for Practical Agentic LLM Use",
+  :authors ["Dr. Thomas Ager" "Ms. Amanda Leetch" "Fable 5.1"]},
+ :inputs
+ [{:what "the conversation in which the post was composed",
+   :sha256
+   "1e64c1e429da45532fb6ebf0d50bc02360d3d8ee68f4930bf66edfdd14c22be5",
+   :bytes 12139153}],
+ :output
+ {:file "posts/are-ai-agents-just-prompts.md",
+  :commit "e8f2510513e578b4998ac086f66fe76ab40afae5",
+  :sha256
+  "11617472d3915c825f0149d62e72a4c70e106e71df3d4d9454aaa830c845458c"}}

@@ -1,0 +1,156 @@
+# smileprompt.ai — the Smile platform site. Chat app and download
+# page; its goal is onboarding people into using Smile as fast as
+# possible. The aesthetic derives entirely from the established (:
+# logo: pure black on white, round, typographic.
+
+[site]
+name = "Smile"
+url = "https://smileprompt.ai/"
+tagline = "The Smile Prompt Language. Speak to AI with a smile."
+brand_mark = "(:"
+logo = "smile_white.png"
+favicon = "favicon.ico"
+theme_class = "theme-smilemark"
+mailing_endpoint = "https://buttondown.com/api/emails/embed-subscribe/drthomasager"
+nav_links = [["Library", "https://accounts.smileprompt.ai/library"], ["Dr. Thomas Ager", "profile.html"]]
+
+[compose]
+index = ["hero", "steps", "feature", "midband", "articles"]
+
+[cta]
+header_text = "Get Started"
+header_href = "what-is-smile.html"
+foot_eyebrow = "Get Smile"
+foot_heading = "Download Smile and begin."
+foot_text = "Nothing is required of you. No email, no account. Download Smile, get set up, and speak to AI with a smile."
+foot_button = "Get Started with Smile"
+foot_href = "what-is-smile.html"
+
+[steps]
+title = "Get using Smile"
+
+[[steps.items]]
+title = "Download Smile"
+text = "Get fully set up without providing an email or making an account at all."
+href = "what-is-smile.html"
+
+[[steps.items]]
+title = "Write your first Smile prompt"
+text = "Open a section with a smile, close it with its mirror. The faces are the syntax."
+href = "what-is-smile.html"
+
+[[steps.items]]
+title = "Go further, if you like"
+text = "Once you are set up and using Smile, join as a member to use Smile chat on the webapp, or download the free guide for using Smile."
+href = "learn-smile.html"
+
+[hero]
+title = "Speak to AI<br>with a smile. (:"
+subtitle = "Smile is a prompt language written in emoticons. Every section of a Smile prompt opens with a smile, and the model reads that too. Download it and get set up with nothing required of you. No email, no account."
+button_text = "Get Started with Smile"
+button_href = "what-is-smile.html"
+
+[feature]
+eyebrow = "The language"
+heading = "The faces are the syntax."
+text = "A Smile section opens with an emoticon and closes with its mirror. Mouths mark sections, eyes and noses grade presence, hats carry emphasis. Goodwill is structural, since every section literally opens with a smile."
+project = "Smile"
+button = "What is Smile?"
+
+[midband]
+eyebrow = "The Smile mailing list"
+heading = "New Smile writing, sent when it lands."
+text = "Join the Smile list and each new piece about the language arrives by email as it is published. The free guide for using Smile comes with joining."
+button = "Join the Smile List"
+project = "Smile"
+
+[author]
+initials = "TA"
+bio = "The Smile blog is written by Dr. Thomas Ager, Ph.D in Artificial Intelligence, creator of the Smile Prompt Language. His own writing platform is <a href=\"https://drthomasager.github.io/drthomasager.com/\">drthomasager.com</a>."
+
+[footer]
+cta_project = "Smile"
+legal = "May Smile benefit all beings."
+links = [["Dr Thomas Ager", "https://drthomasager.github.io/drthomasager.com/"]]
+
+[children.Smile]
+blurb = "The Smile Prompt Language itself, written up as it grows."
+note = "the Smile Prompt Language and Smile Chat"
+
+[categories."Learn Smile"]
+slug = "learn-smile"
+blurb = "The language, its writing, and prompts to take and use."
+
+[categories."Learn Smile".subs."Prompt Language Development"]
+children = ["Smile"]
+blurb = "How and why a language for prompting is built."
+
+[categories."Learn Smile".subs."Free Prompts"]
+children = []
+blurb = "Complete Smile prompts to copy, use, and keep."
+
+[projects.Smile]
+color = "#111111"
+hues = ["#111111", "#8a8a8a"]
+symbols = ["(:", ":)", "(-:", ":-)", ";-)", "(^:", "=)", ":o)"]
+
+[mailing]
+lists = ["DrThomasAger", "Smile", "Prompt Pack Updates"]
+[publishing]
+every_days = 0
+
+[shop]
+blurb = "The prompt packs and the free guides. Every pack updates in perpetuity."
+
+[products.professional-prompt-pack]
+title = "The Professional Tier Prompt Pack"
+glyph = "[= =]"
+price = "$33"
+pack = true
+blurb = "The full professional prompt set, updating in perpetuity."
+text = "The complete professional-tier prompt pack: prompts for research, writing, and agentic work, refined in daily use and growing with every update."
+
+[products.smile-prompt-pack]
+title = "The Smile Prompt Pack"
+glyph = "(-:"
+price = "$22"
+pack = true
+blurb = "The Smile prompt set, written in the language itself."
+text = "The Smile prompt pack: complete prompts written in the Smile Prompt Language, from first sections to full harnesses, growing with the language."
+
+[products.both-packs-lifetime]
+title = "Both Packs, Lifetime"
+glyph = "(:"
+price = "$22.28"
+pack = true
+blurb = "Both prompt packs together as a lifetime membership."
+text = "Both prompt packs as one lifetime membership. The price is the two packs with the 50% and the 10% applied together, and the 10% then applied on top of that."
+
+[products.smile-guide]
+title = "The Free Guide for Using Smile"
+glyph = ":)"
+price = ""
+blurb = "Free. Joining the mailing list sends it as the welcome."
+text = "The free guide for using Smile arrives with the welcome email when you join the mailing list, and is yours to keep."
+
+[profile]
+name = "Dr. Thomas Ager"
+photo = "hanjo.jpg"
+text = "The Smile blog is written by Dr. Thomas Ager, creator of the Smile Prompt Language. His own writing platform is drthomasager.com, where his writing on Buddhism, prompt engineering, and the rest of his life's work lives."
+link = "https://drthomasager.github.io/drthomasager.com/"
+link_text = "Read the writing of Dr. Thomas Ager"
+
+[[profile.accolades]]
+glyph = "☸"
+title = "Ph.D in Artificial Intelligence"
+text = "Advanced research in machine intelligence. Ph.D in Natural Language Processing, interpretable vector spaces of neural networks."
+
+[[profile.accolades]]
+glyph = "(-:"
+title = "Award Winning Prompts"
+text = "Recognized for excellence in prompt engineering. Five years of long-context, multi-turn, agentic prompt engineering across local and foundation models."
+
+[[profile.accolades]]
+glyph = "無"
+title = "Former Theravada Buddhist Monk"
+text = "Ordained in the Theravada Buddhist tradition. Twelve years on the spiritual path, and a monk for three months in the Thai Forest Tradition."

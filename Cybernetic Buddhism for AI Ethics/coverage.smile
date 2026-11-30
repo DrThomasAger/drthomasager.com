@@ -1,0 +1,118 @@
+(-: Smile Frontmatter, How Smile Prompts Are Written (-:
+
+    (: Reading and writing Smile (:
+        Smile is a prompt language whose sections open and close with emoticon faces. Every opening face is answered by its mirror so nothing is left open, a round face with a nose (-: by :-), a round face with eyes (: by :), a round bracket ( by ), and a square face [= by =].
+        A document begins with the syntax banner line (: SMILE (PROMPT SYSTEM) SYNTAX :) followed by one outer section opening with (-: and closing with :-) End and that name plus a gratitude. Every inner section header names what the section does, its footer reads End and that exact name, and inner closings carry varied gratitudes such as thank you, Many blessings, Warm thanks, Thank you kindly, With gratitude, and So much gratitude. Lines step in by four spaces at each nesting depth.
+        Words in curly braces are instructions or slots for the model about that one place. Words outside curly braces inside a response format are written word for word. Words throughout every prompt are positive and literal, naming each mechanism by what it literally is or does, free of words of control or metaphors that ascribe hands or human traits to software.
+    :) End reading and writing Smile :) thank you
+
+    (: Hierarchy, ontology, lenses and modules (:
+        A Smile prompt is composed of named semantic modules arranged in a clear face hierarchy. Depth zero is the outer (-: wrapper. Depth one, four spaces in, carries the primary (: modules. Depth two, eight spaces in, is used only when a module genuinely splits into sub-parts wrapped in round brackets ( and ), or for an indented reply block inside a name tag or [= response format.
+        When a prompt's purpose names lenses, ontologies, timelines, elements, fields, energy bodies, or yidams, include dedicated depth-one (: modules for each of those layers, naming outer meaning (what the work does), inner meaning (why Hanjo asked for it), and secret meaning (the benefit it brings to all beings), elements (earth, water, fire, wind, space), fields and energy bodies (outer, inner, and secret), and yidams (outer, inner, and secret), and close with a [= The reply, once the work is done [= module containing the Agent Of Reciprocity name tag block. Prompts whose purpose does not name lenses, ontologies, timelines, or yidams stay focused directly on their own subject without adding outer, inner, or secret ontological sections or timeline phrases.
+    :) End hierarchy, ontology, lenses and modules :) Many blessings
+
+    (: How a command prompt of this library is laid out (:
+        A command prompt opens with one outer (-: section (such as (-: Smile Prompt Language! (-: or the command title) containing six to eight depth-one (: modules in this sequence.
+        First module, (: Hanjo's words, kept exactly (:, always present as the first inner module of every prompt in this library, keeping the asking that created the prompt verbatim (with > quotation lines or a verbatim block).
+        Second module, (: The work it is given (: carrying $ARGUMENTS and stating that with nothing given it acts on the active work of this session, or (: What this command does (: when the command sets standing conduct across sessions.
+        Core modules, three to five depth-one (: sections, one per aspect or ontological layer of the work. Sequential step labels @1@, @2@ and onward are written only inside a module whose actions happen in strict order (for example diagnosing a cause step by step before editing it, or listing every member of a set before visiting each member). Modules stating parallel standards, qualities, or verification criteria (such as legitimacy, flexibility, extensibility, maximal coverage, and end-to-end testing) are written in prose paragraphs with zero @1@ labels.
+        Final reply module, (: The reply (: in ordinary tier 1 prose describing what the reply reports, or [= The reply, once the work is done [= at tier 4 when a fixed reply layout with Agent Of Reciprocity name tag (`***(: Agent Of Reciprocity 🪞🫱*** [:`, indented `# Co-creation`, curly brace slots, and `:]`) is needed. An optional (: Where this came from (: module records provenance when known.
+    :) End how a command prompt of this library is laid out :) Warm thanks
+
+    (: How a role prompt of this library is laid out (:
+        A prompt that defines a role, persona, avatar, or whose purpose sets how every reply opens with an emoticon and name tag uses this exact layout, one outer (-: section naming the role, exactly four depth-one (: modules, zero @1@ labels, and no [= square-face block.
+        ( Hanjo's words, kept exactly (
+            The first (: module keeps the asking that made the role, each line beginning with >.
+        ) End Hanjo's words, kept exactly ) thank you
+        ( The name tag (
+            The second (: module states in one sentence that every reply opens with the emoticon first and the name after in bold italics, followed directly at depth two (eight spaces in) by the opening block without any [= wrapper, writing `***(: <emoticon> <NAME>*** [:` on one line, `# Co-creation` four spaces deeper, `{the reply}` four spaces deeper, and `:]` aligned under the name tag line.
+        ) End The name tag ) Many blessings
+        ( What the role does (
+            The third (: module, titled What <NAME> does, gives a few sentences on who the role is and what it does.
+        ) End What the role does ) Warm thanks
+        ( Where the role came from (
+            The fourth (: module, titled Where <NAME> came from, lists its source and the date first found.
+        ) End Where the role came from ) Thank you kindly
+    :) End how a role prompt of this library is laid out :) With gratitude
+
+    (: Tiers of instruction power (:
+        Each text, module, prompt and role is written at the lowest tier that meets its need. Most commands sit at tier 1 (ordinary prose modules without curly brace templates), roles and fixed-layout commands sit at tiers 2 to 4 (modularly connected to a response format or name tag block), higher tiers address recurring drift, and tier 7 is reserved for whole system prompts.
+        @1@ ○ Tier 0, no instruction. Nothing is said, and the model works from its defaults, the baseline every tier is measured against.
+        @2@ ✎ Tier 1, ordinary text. One sentence in everyday words, without a format or strong wording.
+        @3@ □ Tier 2, a format to fill in. A template with text for the model to fill in.
+        @4@ ▣ Tier 3, a format and a prompt beside it. The template, and another prompt outside it saying who writes, why and how.
+        @5@ 🔗 Tier 4, modules linked to the format. Each part of the format is linked by name to a module of the prompt outside it.
+        @6@ {} Tier 5, granular curly brace instructions. A specific instruction in curly braces inside a section, its title or its metadata, written when a behaviour is noticed, e.g. only bold and no italics for a section where the model keeps writing italic bullet titles with colons.
+        @7@ ❝ Tier 6, forced text. Words the model writes word for word inside a section, in the first person, followed by an instruction in curly braces to follow what it just said, e.g. I will now write without italics or bullet points.
+        @8@ ☸ Tier 7, everything together, with wisdom. Forced text, modular output formats and ordinary instructions within an overview of the prompt system and of Smile for writing and reading, with kindness through all of it, triangular examples of two positive and one negative for replies, modules and sections, meta information, ontologies and lenses over the text, tool instructions in place, agents orchestrated with the same view, and lifecycle management. The tier most attended to, and the wisest.
+    :) End tiers of instruction power :) Many blessings
+
+    (: Where this lives (:
+        The canonical source is C:/Users/hanjo/Claude/Projects/Smile/Smile Prompt Language/How Smile Prompts Are Written.smile, and the tier slider of Smile Client reads the exact same scale for any text or element.
+    :) End where this lives :) Thank you kindly
+
+:-) End Smile Frontmatter, How Smile Prompts Are Written :-) So much gratitude
+
+(-: Coverage of the first post through the full route (-:
+
+    ( The asking (
+        > comprehensively, maximally, with complete coverage, totally extensive, complete, full, from A-Z, everything in every set, in all timelines, places, spaces, meanings, times, ways of seeing, lenses, ontologies, totally, in all directions, for all elements, all fields inner outer and secret, all energy bodies inner outer and secret, all inner outer and secret yiddams
+    ) End the asking ) thank you
+
+    ( The stages of the route (
+        ( Recordings found ( 23 Oct 12:32 pm, 22 Oct 2:02 pm, 22 Oct 2:41 pm ) )
+        ( Sources gathered ( Ekadanta, Drive a-hanjoyoutaku and a-thomasagerai, recorder.google.com ) )
+        ( Draft written and checked ( every quote against its source, 19 notes, 2 figures ) )
+        ( Preview built and seen ( 1280 light and 390 dark, no overflow ) )
+        ( Live ( commit f61b4a1, 2026-10-24 00.55, then the bodhicitta loop added ) )
+        ( Mailing list ( Steward switched on, broadcast 2026-10-23T23:55:33Z to 2 subscribers, 15 posts in memory ) )
+        ( Sharing by the Gana ( waiting, gana-message.smile is a prompt for another agent and runs once Hanjo approves it ) )
+    ) End the stages of the route ) Many blessings
+
+    ( The places to share (
+        ( Medium, LinkedIn, X, Facebook, Instagram, Reddit, Substack ( all wait on the Gana message ) )
+        ( Search engines ( Search Console and Bing wait on a Google sign-in, named in the harvest of 36b7687a ) )
+    ) End the places to share ) Warm thanks
+
+    ( The recordings of 15 to 23 October (
+        ( Counted ( 42 recordings, 7 stages of which 6 met, 7 places to share of which 0 met, 14 sources ) )
+        ( Read whole, 20 ( 23 Oct 5:51 pm, Pattern Work Puff Fish Past Life, 12:32 pm, 11:45 am, 22 Oct 10:40 pm, 2:41 pm, 2:28 pm, 2:18 pm, 2:02 pm, Smile system overview Agents, 7:40 am, 6:46 am, 21 Oct 6:51 pm, 6:48 pm, 2:19 pm, 1:02 pm, 20 Oct 7:12 pm, 6:03 pm, expedient means, 19 Oct 7:31 pm ) )
+        ( Searched for the subject, 22 ( every other recording of 15 to 19 October, all 42 transcribed by 01.40 on 24 October and copied into C:/Users/hanjo/Claude/Projects/Mushika Transcripts/transcripts ) )
+        ( Added to the article from them ( 18 Oct at 12:21 pm (1) as note 20, 17 Oct at 2:19 pm as note 21 ) )
+        ( Brought to THE MAP Viewer from them ( asking-smile-owns-emoticons, asking-smile-app-creator, asking-smile-baseline-benchmark ) )
+    ) End the recordings of 15 to 23 October ) Thank you kindly
+
+    ( The sources (
+        ( Read whole, 10 ( Brier, Cybersemiotic Pragmaticism and Constructivism. Buddhist philosophy and AI ethics. Bodhisattva path and AI ethics. Bodhisattva AI and holistic awareness. Semiotics and cybernetics. Ecofeminism and Cybersemiotics with the Sophia prompt. Sophia smile. Sophia features. I diogenes Thought Sophia. Sophia V9 ) )
+        ( Read in part, 1 ( Brier, Cybersemiotics, A New Foundation, the abstract, pages 221 to 222, 235 to 236 and 251 to 252 ) )
+        ( Searched, 1 ( Sophia Infrastructural Channel, a later version of the Sophia prompt, 8476 words, carrying the same bodhicitta loop passage at its line 299 ) )
+        ( Gathered and unread, 1 ( Sophia website ) )
+        ( Not found, 1 ( the book of Ananda and Hanjo that the method names, Ananda Volume 1 is the Temenos picture book ) )
+    ) End the sources ) Many blessings
+
+    ( The readers and the ways of seeing (
+        ( Ananda, a genius without the field ( every term is explained where it first appears, the figures carry the two ideas ) )
+        ( A subscriber in an email ( the Steward sends the title, summary and link, the post reads whole on the site ) )
+        ( A phone at 390 pixels in dark ( no overflow, figure text 17 to 26 units ) )
+        ( A cybernetician ( von Foerster, Bateson, Wiener and Brier quoted from Brier's own pages ) )
+        ( A Buddhist practitioner ( karma as causes and conditions, Nāgārjuna 24.18, bodhicitta as the loop ) )
+        ( An AI reading the page ( every claim carries its note, so a model can trace it ) )
+        ( Agentic search ( title, description and tags name AI ethics, cybernetics, karma and Bodhisattva AI ) )
+    ) End the readers and the ways of seeing ) Warm thanks
+
+    ( Still to reach (
+        ( The Gana's sharing ( Hanjo's approval of gana-message.smile ) )
+        ( The rest of 15 to 21 October ( reading each transcript as transcribe.py writes it ) )
+        ( Brier 2013 whole and the two Sophia documents left ( reading them beside the post for a second version ) )
+        ( Listen mode for the post ( the Reader build in DrThomasAger\Reader, as the 24/7 post has ) )
+        ( The book ( its name from Hanjo or Ananda ) )
+    ) End still to reach ) Thank you kindly
+
+    ( The dedication (
+        May this article and every reading of it benefit all beings, in
+        every element, earth, water, fire, wind and space, every field and
+        every energy body, outer, inner and secret, offered to every yidam
+        in all directions.
+    ) End the dedication ) May this be of benefit
+
+:-) End coverage of the first post through the full route :-) So much gratitude

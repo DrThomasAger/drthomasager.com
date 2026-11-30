@@ -1,0 +1,5 @@
+;; Every model that has co-created on the site, by the name used in a
+;; post's authors line. A post's own recipe wins over this list, and this
+;; list lets a post without a recipe still credit its model as a model.
+{"Fable 5.1" {:id "claude-fable-5-1" :maker "Anthropic"}
+ "Opus 5.5"  {:id "claude-opus-5-5"  :maker "Anthropic"}}
