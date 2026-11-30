@@ -1,0 +1,6 @@
+accounts.db
+accounts.db-*
+outbox/
+*.log
+__pycache__/
+mail.ini
