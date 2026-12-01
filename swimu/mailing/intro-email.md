@@ -1,6 +1,6 @@
 # Welcome — your free prompts are here
 
-Subject: Welcome (-: your free prompts are inside
+Subject line, Welcome (-: your free prompts are inside
 
 ---
 

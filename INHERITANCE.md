@@ -1095,7 +1095,12 @@ underneath Dr Thomas Ager." And on assets, "note that I will separately
 generate all assets and you must integrate them. So just use
 placeholder image zones that can be replaced with the real images for
 now but make sure they have the right size." The named zones and their
-exact sizes are the contract in swimu\ASSET-MANIFEST.md.
+exact sizes are the contract in swimu\ASSET-MANIFEST.md. The swimu
+folder is its own project with its own INHERITANCE.md, CONNECTION.md
+and CLAUDE.md in Smile, written 2026-12-01, carrying his full redress
+prompt, his mailing architecture words, and a description in words of
+the redress reference image, whose file was in a cache that is now
+cleared.
 
 (-: 2026-12-01, the mailing and account work checked live (-:
 
@@ -1119,5 +1124,9 @@ exact sizes are the contract in swimu\ASSET-MANIFEST.md.
     (: What waits for Hanjo (:
         Switching the steward's task on, since that sends four public broadcasts and one welcome and reverses a machine-wide switch-off. The Cloudflare token, account id and GoDaddy nameservers for the move online, as listed in "smileprompt.ai and the move online".
     :) End what waits for Hanjo :) Thank you kindly
+
+    (: The library, read the same day (:
+        The example account lotus22@example.com, joined through the welcome page, reads verified on that page while its row in accounts.db has verified_at empty and no grants. The service on 4455 therefore lists The Free Guide for Using Smile as an item to buy, linking to https://smileprompt.ai/shop.html, seen in the browser pane at http://127.0.0.1:4455/library on this date and sent to Hanjo as a screenshot. The copy of accounts.py on disk, edited by another session and uncommitted, grants free items without the verified check, so that session restarting the service changes what the library shows. The join through the welcome page leaving verified_at empty is the cause to look at first, since the free guide waits on it in the running code.
+    :) End the library, read the same day :) With gratitude
 
 :-) End 2026-12-01, the mailing and account work checked live :-) So much gratitude

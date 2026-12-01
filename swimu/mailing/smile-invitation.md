@@ -1,6 +1,6 @@
 # The Smile invitation
 
-Subject: An invitation (-: the Smile list
+Subject line, An invitation (-: the Smile list
 
 For subscribers who joined DrThomasAger without the Smile sub-list.
 (The mirror of this email — inviting Smile-only subscribers into the

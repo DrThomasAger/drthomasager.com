@@ -75,6 +75,13 @@ INHERITANCE.md it lives.
 - **Finding an earlier chat** ("Finding an earlier chat of his"), one
   file with every prompt Hanjo has typed in Claude Code, by project and
   session.
+- **The Swim University copy and The Prompt Doctor design**, its own
+  project in `swimu\` with its own INHERITANCE.md and CONNECTION.md,
+  holding the tag-as-section engine, the list dropdown popup, the
+  subscriber count confirmed by the mailing provider, sized asset
+  zones with their manifest, and Hanjo's verbatim mailing architecture
+  and redress prompt. The 303 raw pages of swimuniversity.com and their
+  template anatomy are in `swim-research\`.
 - **Ganesha Notes timeline, pure Hitpoints Chronicle, and PDF companion**,
   `C:\Users\hanjo\Claude\Projects\Ganesha Notes\social-media-timeline-harmonization\sangha-runelite-chronicle\`
   (`975` cross-platform timeline posts reconciled with `177` arranged
