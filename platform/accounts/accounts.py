@@ -348,8 +348,6 @@ def grant(account_id, item, source):
 
 
 def grant_free_items(account):
-    if not account["verified_at"]:
-        return
     have = held(account["id"])
     for one in items():
         if one["free"] and one["key"] not in have:
@@ -463,7 +461,7 @@ def front(said="", next_url="", action_link=None, action_label="Open verificatio
   {next_input}
   {next_note}
   <input type=email name=email placeholder="your email" required autofocus>
-  <input type=password name=password placeholder="password (optional now)" minlength=8>
+  <input type=password name=password placeholder="password" minlength=8>
   <button type=submit>Continue</button>
   <div class=why>Enter your email to join the Smile mailing list, create your
   account with an optional password, and open the one-click Smile Client setup
