@@ -195,6 +195,18 @@ apostrophes travel whole. A per-post authorship file was searched for
 thoroughly across `C:\Users\hanjo\Claude\Projects` and the record lives
 with him, so ask rather than search.
 
+As of 2026-12-01 the rendering is live in `build.py` (an `authorship`
+front matter value prints as a paragraph under the article title), and
+one post of the nineteen in `posts\` carries a line,
+`diffractive-stigmergy-and-capability-cuts.md`. The article intake
+near line 1080 of `build.py` once wrote "co-created with AI from the
+author's words" into any arriving post that came without a value, and
+on 2026-12-01 that was changed so a post without a value simply gets
+no authorship paragraph, keeping every printed line one that Hanjo or
+the creating process actually wrote. The other eighteen posts await
+his sentence each, in his own phrasings, with the compact machine
+value beside it when he gives it.
+
 ## The mailing list, as it truly works (reconciled 2026-09-10)
 
 Both websites' signup forms post to the one Buttondown newsletter
@@ -998,3 +1010,63 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
     ) End what this repository gained )
 
 :-) End 2026-11-26, the Site Maker in the Smile Client :-) Many blessings
+
+(-: 2026-10-18 to 2026-12-01, four Ghost blogs each in its own aesthetic, session drthomasager-82 (-:
+
+    ( His words (
+        "make a blog now for all entities, V1CT0RY (anon gamer who makes
+        runelite plugins) Hanjo Purebuddha (...) and Dr. Thomas Ager", then
+        "on the blog we dont need this night setting , always daytime only",
+        then "only when they navigate deep into some menus, like 3 alyers
+        deep", then "all of the blogs, victory, drrthomasager and smile all
+        have their own aesthetic."
+    ) End his words ) thank you
+    ( Four sites, one theme (
+        Every site wears the blog-template theme from
+        D:\Claude\Projects\Ghost Trial\site\content\themes\blog-template. Dr
+        Thomas Ager is the trial on 2368. V1CT0RY on 2369, Hanjo Purebuddha on
+        2370 and Smile on 2371 live in D:\Claude\Projects\Ghost Sites, each
+        with its own content folder, cookies.txt and admin-password.txt. The
+        Ghost Sites scripts are start.sh (run by hand, with nothing starting it at sign-in),
+        setup-site.sh (owner, cookie jar, theme, title), and identity.sh
+        (author, accent, two pillar tags in the navigation). The session
+        scratchpad's deploy-all.sh ran gscan, zipped the theme and uploaded and
+        activated it on all four. Its loop is four curl calls per site, easy to
+        write again.
+    ) End four sites, one theme ) Many blessings
+    ( Each blog's aesthetic (
+        The custom theme setting "aesthetic" (drthomasager, smile, v1ct0ry,
+        purebuddha) becomes the body class aesthetic-<value>, and
+        assets\css\aesthetics.css redefines the template's tokens for it.
+        Smile takes smileprompt.ai's smilemark look from
+        DrThomasAger\platform\sites\smileprompt\theme\theme.css, black ink on
+        white, round cards, pill buttons and the SmileLogo font in headings.
+        V1CT0RY has quest scroll parchment, RuneLite orange, Pixelify Sans
+        headings, IBM Plex Sans text and JetBrains Mono labels. Hanjo
+        Purebuddha has warm white, amethyst and gold, Cormorant Garamond and EB
+        Garamond, with a ☸ between sections. The gold illuminated capital is
+        drawn on Dr Thomas Ager and Hanjo Purebuddha, and Smile and V1CT0RY get
+        a capital drawn in css. Smile's look is the one taken from an existing
+        source, and the other two were made from what each blog is about.
+        Ghost Trial\looks.clj photographs every front page and a post at 1100
+        wide into Ghost Trial\shots\looks-<port>-*.png and prints each post's
+        width at 390.
+    ) End each blog's aesthetic ) Warm thanks
+    ( What each site keeps apart (
+        V1CT0RY has the settings anonymous true and show_hsin_hsin_ming false,
+        so post.hbs leaves out the byline author and the author card. Its posts
+        name no person behind the account, no character, and neither the owners
+        of other accounts nor the clan. Every site is day only, and the member
+        menu shows Guru Rinpoche's eyes only at its third layer, Settings, This
+        blog, Blessing.
+    ) End what each site keeps apart ) Thank you kindly
+    ( Not yet done (
+        On 2026-12-01 all four sites were down, and the room check before a
+        start read 6 to 678 MB of free RAM with CPU at 100 percent, so the
+        headful photographs of the four aesthetics wait for a visit with room.
+        The register's Ghost gaps, the awards at the top, the shop and the
+        Prompt Doctor's hand, are next. smile-96 publishes the Smile posts into
+        2371 with publish_html.clj, given GHOST_URL and GHOST_COOKIES.
+    ) End not yet done ) With gratitude
+
+:-) End 2026-10-18 to 2026-12-01, four Ghost blogs each in its own aesthetic, session drthomasager-82 :-) So much gratitude
