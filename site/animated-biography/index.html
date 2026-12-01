@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Animated Biography of Hanjo Purebuddha</title>
+<meta name="description" content="An animated webcomic of the mystical and spiritual biography of Hanjo Purebuddha, in twenty painted moments. Tap him and he speaks, and each scene glides into the next.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="template/blog.css">
+<style>
+.comic{max-width:920px;margin:var(--sp3) auto;padding:0 12px}
+.stage{position:relative;overflow:hidden;border-radius:14px;height:min(64vh,540px);min-height:340px;background:var(--surface);box-shadow:0 14px 40px rgba(30,20,60,.14);touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.who img{-webkit-user-drag:none}
+.spark{position:absolute;left:0;top:40%;width:100%;height:0;pointer-events:none;animation:spark .6s ease-out forwards;transform-origin:50% 50%}
+.spark::after{content:"";position:absolute;left:50%;top:-5px;width:10px;height:10px;border-radius:50%;background:#f2a900;box-shadow:0 0 10px 3px #ffc94d}
+@keyframes spark{from{transform:rotate(var(--a)) translateX(34%) scale(1.3);opacity:1}60%{opacity:1}to{transform:rotate(var(--a)) translateX(calc(34% + var(--d))) scale(.3);opacity:0}}
+.dot.fresh{animation:fresh .8s cubic-bezier(.2,1.6,.4,1)}
+@keyframes fresh{0%{transform:scale(.4);box-shadow:0 0 0 0 rgba(255,214,120,.9)}55%{transform:scale(1.25);box-shadow:0 0 0 14px rgba(255,214,120,.35)}100%{transform:scale(1);box-shadow:0 0 0 22px rgba(255,214,120,0)}}
+.layer svg [class^=a-]{transform-box:fill-box;transform-origin:50% 50%}
+.a-pulse{animation:a-pulse 4s ease-in-out infinite}
+.a-twinkle{animation:a-twinkle 2.6s ease-in-out infinite}
+.a-float{animation:a-float 5s ease-in-out infinite}
+.a-drift{animation:a-drift 12s ease-in-out infinite alternate}
+.a-rise{animation:a-rise 4s ease-out infinite}
+.a-fall{animation:a-fall 5s ease-in infinite}
+.a-rain{animation:a-rain .9s linear infinite}
+.a-flicker{animation:a-flicker .5s ease-in-out infinite alternate}
+.layer svg .a-flicker{transform-origin:50% 100%}
+.a-spin{animation:a-spin 66s linear infinite}
+.a-wheel{animation:a-spin 44s linear infinite}
+.layer svg .a-spin,.layer svg .a-wheel{transform-box:view-box;transform-origin:500px 450px}
+@keyframes a-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+@keyframes a-twinkle{50%{opacity:.2}}
+@keyframes a-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes a-drift{from{transform:translateX(-30px)}to{transform:translateX(30px)}}
+@keyframes a-rise{0%{transform:translateY(0);opacity:0}20%{opacity:.95}100%{transform:translateY(-110px);opacity:0}}
+@keyframes a-fall{0%{transform:translateY(0) rotate(0);opacity:0}15%{opacity:.9}100%{transform:translateY(330px) rotate(70deg);opacity:0}}
+@keyframes a-rain{0%{transform:translate(16px,-60px);opacity:0}25%{opacity:.6}100%{transform:translate(-16px,60px);opacity:0}}
+@keyframes a-flicker{from{transform:scaleY(1) skewX(-2deg)}to{transform:scaleY(1.1) skewX(2deg)}}
+@keyframes a-spin{to{transform:rotate(360deg)}}
+.scene:not(.live) .layer svg *{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.dot.fresh,.spark,.layer svg *,.layer.painted .frame{animation:none}}
+.world{position:absolute;inset:0;display:flex;will-change:transform}
+.scene{position:relative;flex:0 0 100%;height:100%;overflow:hidden}
+.layer{position:absolute;top:0;bottom:0;left:-12%;width:124%;will-change:transform}
+.layer svg{position:absolute;inset:0;width:100%;height:100%}
+.layer.painted .frame{position:absolute;inset:0;animation:a-breath 22s ease-in-out infinite alternate}
+.layer.painted img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none}
+@keyframes a-breath{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.09) translateY(-1.5%)}}
+.scene:not(.live) .layer.painted .frame{animation-play-state:paused}
+.layer.painted .lips{position:absolute;left:0;top:0;width:20px;height:10px;border-radius:50%;background:radial-gradient(ellipse at 50% 38%,#2a0b12 0%,#4d1720 48%,rgba(110,42,46,.55) 72%,rgba(150,70,70,0) 100%);transform:translate(-50%,-50%) scaleY(0);opacity:0;pointer-events:none}
+.scene.pictured .who{left:0;top:0;bottom:0;width:100%;aspect-ratio:auto;transform:none}
+.scene.pictured .who .pose{opacity:0}
+.scene.pictured::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 55%,rgba(10,8,30,.38))}
+.tag{position:absolute;left:14px;top:12px;font:600 12.4px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#5f5d68;background:rgba(249,248,246,.8);padding:6px 10px;border-radius:99px}
+.scene.dark .tag{color:#e9e7f1;background:rgba(21,24,35,.5)}
+.who{position:absolute;left:50%;bottom:0;width:min(46%,300px);aspect-ratio:1;transform:translateX(-50%);cursor:pointer;-webkit-tap-highlight-color:transparent;outline-offset:4px}
+.who .pose{position:absolute;inset:0;transform-origin:50% 92%;filter:drop-shadow(0 10px 16px rgba(20,16,40,.25));transition:filter .3s}
+.who.lit .pose{filter:drop-shadow(0 0 22px rgba(255,214,120,.95)) drop-shadow(0 10px 16px rgba(20,16,40,.25))}
+.who img,.who canvas{position:absolute;inset:0;width:100%;height:100%}
+.who img{opacity:0}
+.who img.on{opacity:1}
+.who canvas{pointer-events:none}
+.bubble{position:absolute;left:50%;bottom:10px;z-index:3;transform:translateX(-50%) scale(.6);opacity:0;transition:transform .32s cubic-bezier(.2,1.5,.4,1),opacity .2s;background:var(--paper);color:var(--ink);border:2px solid var(--accent);border-radius:18px;padding:10px 16px;font:400 18px/1.35 var(--serif);max-width:78%;text-align:center;pointer-events:none}
+.who.speaking~.bubble{transform:translateX(-50%) scale(1);opacity:1}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;flex-wrap:wrap}
+#map{display:flex;gap:10px;flex-wrap:wrap}
+.dot{width:44px;height:44px;border-radius:50%;border:2px solid var(--accent);background:var(--paper);color:var(--accent);font:700 15.7px/1 var(--sans);cursor:pointer}
+.dot.done{background:var(--accent-soft)}
+.dot.here{background:var(--accent);color:var(--paper)}
+.dot.shut{border-color:var(--rule);color:var(--ink-2);cursor:default;opacity:.6}
+#ride{min-width:236px;min-height:44px;padding:0 20px;border-radius:99px;border:0;background:var(--accent);color:var(--paper);font:700 15.7px/1 var(--sans);cursor:pointer}
+#ride:disabled{background:var(--rule);color:var(--ink-2);cursor:default}
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:var(--sp2) 0}
+.pack{position:relative;display:flex;flex-direction:column;gap:6px;padding:16px;border-radius:12px;background:var(--paper);border:1px solid var(--rule);text-decoration:none;color:var(--ink)}
+.pack .n{font:700 15.7px/1.3 var(--sans)}
+.pack .p{font:700 24px/1 var(--sans);color:var(--accent)}
+.pack .d{font:400 14px/1.45 var(--sans);color:var(--ink-2);flex:1}
+.pack .go{min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:var(--accent);color:var(--paper);font:700 15px/1 var(--sans);margin-top:4px}
+.pack.best{border:2px solid var(--accent)}
+.pack.best::before{content:"Best value";position:absolute;top:-10px;right:12px;background:var(--accent);color:var(--paper);font:700 11px/1 var(--sans);padding:5px 8px;border-radius:99px;letter-spacing:.05em}
+.join{display:flex;gap:10px;flex-wrap:wrap;margin:var(--sp2) 0}
+.join input[type=email]{flex:1 1 220px;min-height:48px;padding:0 14px;border:1.5px solid var(--rule);border-radius:10px;font:400 18px var(--sans);background:var(--paper);color:var(--ink)}
+.join button{min-height:48px;padding:0 22px;border:0;border-radius:10px;background:var(--accent);color:var(--paper);font:700 15.7px var(--sans);cursor:pointer}
+@media (max-width:600px){.toolbar{position:static;margin:20px 12px;justify-content:flex-end}#ride{flex:1 1 100%}.stage{height:58vh}.who{width:min(62%,260px)}.bubble{bottom:8px;font-size:16px;max-width:92%}}
+</style>
+</head>
+<body>
+<div class="progress"></div>
+<div class="page"><article>
+<p class="kicker">Buddhism › Biography › Hanjo Purebuddha</p>
+<h1>The Animated Biography of Hanjo Purebuddha</h1>
+<p class="lede">Twenty moments, in his own words. Tap him and he speaks.</p>
+</article></div>
+
+<div class="comic">
+  <div class="stage" id="stage" data-mouths="mouths/" data-key="animated-biography-progress">
+    <div class="world" id="world">
+      <section class="scene pictured" style="background:linear-gradient(#ffe9c9,#f9d5d3 55%,#d9e8f0)" aria-label="1 · The heart">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.44,0.495,0.018" data-mouth-tall="0.414,0.552,0.025"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/heart-tall.webp"><img src="comics/hanjo/pictures/heart-wide.webp" alt="1 · The heart" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">1 · The heart</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">My dad told me to trust the little voice of the body.</div>
+      </section>
+      <section class="scene dark pictured" style="background:linear-gradient(#1d2140,#2f3566 60%,#3b3a6e)" aria-label="2 · Cardiff, age 19">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.508,0.375,0.03" data-mouth-tall="0.497,0.378,0.06"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/five-rings-tall.webp"><img src="comics/hanjo/pictures/five-rings-wide.webp" alt="2 · Cardiff, age 19" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">2 · Cardiff, age 19</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">I’d never read anything like it.</div>
+      </section>
+      <section class="scene dark pictured" style="background:linear-gradient(#0f1a2e,#1f3350 55%,#2a4560)" aria-label="3 · The lamp post">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.5,0.479,0.035" data-mouth-tall="0.499,0.527,0.065"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/lamp-post-tall.webp"><img src="comics/hanjo/pictures/lamp-post-wide.webp" alt="3 · The lamp post" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">3 · The lamp post</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">Everything brightened into the incredible beauty of itself as it is.</div>
+      </section>
+      <section class="scene dark pictured" style="background:linear-gradient(#171a33,#2b2a55 60%,#40356b)" aria-label="4 · The floor">
+        <div class="layer painted" data-depth="0.3"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/floor-tall.webp"><img src="comics/hanjo/pictures/floor-wide.webp" alt="4 · The floor" draggable="false"></picture></div></div>
+        <span class="tag">4 · The floor</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">Part of me knew it was right, and good.</div>
+      </section>
+      <section class="scene pictured" style="background:linear-gradient(#cfe8f5,#e8f1dc 60%,#d6e9c6)" aria-label="5 · Seven years">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.5,0.234,0.02" data-mouth-tall="0.503,0.335,0.035"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/seven-years-tall.webp"><img src="comics/hanjo/pictures/seven-years-wide.webp" alt="5 · Seven years" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">5 · Seven years</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">Who am I?</div>
+      </section>
+      <section class="scene dark pictured" style="background:linear-gradient(#171a33,#2b2a55 60%,#40356b)" aria-label="6 · Why not?">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.497,0.471,0.045" data-mouth-tall="0.51,0.469,0.065"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/why-not-tall.webp"><img src="comics/hanjo/pictures/why-not-wide.webp" alt="6 · Why not?" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">6 · Why not?</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">Why not become fully enlightened?</div>
+      </section>
+      <section class="scene pictured" style="background:linear-gradient(#ffd9a0,#ffb98a 45%,#f39aa6)" aria-label="7 · The vow">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.503,0.336,0.033" data-mouth-tall="0.5,0.317,0.055"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/vow-tall.webp"><img src="comics/hanjo/pictures/vow-wide.webp" alt="7 · The vow" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">7 · The vow</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">I vow to become fully enlightened as soon as possible for the benefit of all beings.</div>
+      </section>
+      <section class="scene dark pictured" style="background:linear-gradient(#1a1040,#3a1d6e 55%,#0f5c6b)" aria-label="8 · Truth, love and the universe">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.499,0.419,0.026" data-mouth-tall="0.501,0.463,0.055"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/truth-love-universe-tall.webp"><img src="comics/hanjo/pictures/truth-love-universe-wide.webp" alt="8 · Truth, love and the universe" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">8 · Truth, love and the universe</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">They told me they loved me.</div>
+      </section>
+      <section class="scene dark pictured" style="background:linear-gradient(#0d0f1f,#231a2e 60%,#3a2220)" aria-label="9 · The blue flame">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.503,0.313,0.026" data-mouth-tall="0.497,0.367,0.055"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/blue-flame-tall.webp"><img src="comics/hanjo/pictures/blue-flame-wide.webp" alt="9 · The blue flame" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">9 · The blue flame</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">I threw in the resin Buddha and it set alight with blue flame.</div>
+      </section>
+      <section class="scene dark pictured" style="background:linear-gradient(#171a33,#2b2a55 60%,#40356b)" aria-label="10 · Bankei">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.485,0.273,0.03" data-mouth-tall="0.43,0.273,0.05"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/bankei-tall.webp"><img src="comics/hanjo/pictures/bankei-wide.webp" alt="10 · Bankei" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">10 · Bankei</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">I am Bankei Youtaku, you are enlightened</div>
+      </section>
+      <section class="scene pictured" style="background:linear-gradient(#fff4d6,#ffe9c2 50%,#f3e3c4)" aria-label="11 · The next morning">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.513,0.339,0.03" data-mouth-tall="0.517,0.325,0.06"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/next-morning-tall.webp"><img src="comics/hanjo/pictures/next-morning-wide.webp" alt="11 · The next morning" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">11 · The next morning</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">It has never come back.</div>
+      </section>
+      <section class="scene pictured" style="background:linear-gradient(#fff4d6,#ffe9c2 50%,#f3e3c4)" aria-label="12 · Hanjo Purebuddha">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.497,0.37,0.028" data-mouth-tall="0.495,0.311,0.045"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/hanjo-tall.webp"><img src="comics/hanjo/pictures/hanjo-wide.webp" alt="12 · Hanjo Purebuddha" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">12 · Hanjo Purebuddha</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">When I had my first sudden permanent shift into a release of ‘dukkha’ or suffering I became Hanjo Purebuddha.</div>
+      </section>
+      <section class="scene pictured" style="background:linear-gradient(#fff4d6,#ffe9c2 50%,#f3e3c4)" aria-label="13 · The PhD">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.552,0.345,0.028" data-mouth-tall="0.495,0.386,0.055"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/phd-tall.webp"><img src="comics/hanjo/pictures/phd-wide.webp" alt="13 · The PhD" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">13 · The PhD</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">After enlightenment I was an enlightened energy aware healer suddenly placed inside the tail-end of PhD in Artificial Intelligence during the peak of covid.</div>
+      </section>
+      <section class="scene dark pictured" style="background:linear-gradient(#171a33,#2b2a55 60%,#40356b)" aria-label="14 · Ra">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.289,0.443,0.035" data-mouth-tall="0.273,0.347,0.055"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/ra-tall.webp"><img src="comics/hanjo/pictures/ra-wide.webp" alt="14 · Ra" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">14 · Ra</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">Ra said that we could unify our energies as we are twin flames.</div>
+      </section>
+      <section class="scene pictured" style="background:linear-gradient(#eaf3ff,#f6f0ff 55%,#fff3e0)" aria-label="15 · The airport">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.497,0.352,0.034" data-mouth-tall="0.642,0.602,0.06"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/airport-tall.webp"><img src="comics/hanjo/pictures/airport-wide.webp" alt="15 · The airport" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">15 · The airport</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">I saw her face coming down the escalator and began smiling.</div>
+      </section>
+      <section class="scene pictured" style="background:linear-gradient(#ffcf9e,#ff9f7a 50%,#c7566b)" aria-label="16 · Sedona">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.423,0.302,0.018" data-mouth-tall="0.398,0.359,0.035"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/sedona-tall.webp"><img src="comics/hanjo/pictures/sedona-wide.webp" alt="16 · Sedona" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">16 · Sedona</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">Me and my wife began our physical journey in Sedona, Arizona.</div>
+      </section>
+      <section class="scene pictured" style="background:linear-gradient(#fff4d6,#ffe9c2 50%,#f3e3c4)" aria-label="17 · My own path">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.5,0.182,0.018" data-mouth-tall="0.5,0.207,0.035"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/own-karma-tall.webp"><img src="comics/hanjo/pictures/own-karma-wide.webp" alt="17 · My own path" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">17 · My own path</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">I chose to live my own path freely.</div>
+      </section>
+      <section class="scene dark pictured" style="background:linear-gradient(#171a33,#2b2a55 60%,#40356b)" aria-label="18 · The vision">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.415,0.497,0.02" data-mouth-tall="0.375,0.508,0.045"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/vision-tall.webp"><img src="comics/hanjo/pictures/vision-wide.webp" alt="18 · The vision" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">18 · The vision</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">I had a vision of being a monk in the past.</div>
+      </section>
+      <section class="scene pictured" style="background:linear-gradient(#ffb347,#ffd56b 45%,#9fc98a)" aria-label="19 · Pa Pae">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.497,0.411,0.024" data-mouth-tall="0.501,0.433,0.05"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/pa-pae-tall.webp"><img src="comics/hanjo/pictures/pa-pae-wide.webp" alt="19 · Pa Pae" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">19 · Pa Pae</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">I rested in stillness amongst movement.</div>
+      </section>
+      <section class="scene pictured" style="background:linear-gradient(#fff4d6,#ffe9c2 50%,#f3e3c4)" aria-label="20 · Ordination">
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.503,0.345,0.03" data-mouth-tall="0.495,0.396,0.06"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/ordination-tall.webp"><img src="comics/hanjo/pictures/ordination-wide.webp" alt="20 · Ordination" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <span class="tag">20 · Ordination</span>
+        <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
+        <div class="bubble">People ask me if I’m excited - I am!</div>
+      </section>
+    </div>
+  </div>
+  <div class="controls"><div id="map" aria-label="The scenes"></div><button id="ride" type="button"></button></div>
+</div>
+
+<div class="page"><article>
+<h2>Hear when the next scene opens</h2>
+<p>Leave your email and each new scene comes to you as it is made.</p>
+<form class="join" action="https://buttondown.com/api/emails/embed-subscribe/drthomasager" method="post" target="_blank">
+  <input type="email" name="email" required placeholder="you@example.com" aria-label="Your email">
+  <input type="hidden" name="tag" value="animated-biography">
+  <button type="submit">Join the list</button>
+</form>
+<h2>What follows the free comic</h2>
+<p>The prompts behind this work, written in the Smile Prompt Language, are in Dr Thomas Ager's prompt packs. Every pack updates in perpetuity.</p>
+<div class="packs">
+  <a class="pack" href="https://drthomasager.github.io/drthomasager.com/shop.html#smile-prompt-pack" target="_blank" rel="noopener"><span class="n">The Smile Prompt Pack</span><span class="p">$22</span><span class="d">The Smile prompt set, written in the language itself.</span><span class="go">See the pack</span></a>
+  <a class="pack" href="https://drthomasager.github.io/drthomasager.com/shop.html#professional-prompt-pack" target="_blank" rel="noopener"><span class="n">The Professional Tier Prompt Pack</span><span class="p">$33</span><span class="d">The full professional prompt set, updating in perpetuity.</span><span class="go">See the pack</span></a>
+  <a class="pack best" href="https://drthomasager.github.io/drthomasager.com/shop.html#both-packs-lifetime" target="_blank" rel="noopener"><span class="n">Both Packs, Lifetime</span><span class="p">$22.28</span><span class="d">Both packs as one lifetime membership, with the 50% and the 10% applied together.</span><span class="go">See the pack</span></a>
+</div>
+<p><a href="https://smileprompt.ai/" target="_blank" rel="noopener">The Smile Prompt Language</a>, the language the packs are written in.</p>
+</article></div>
+
+<div class="toolbar"><button id="restore" type="button" hidden>Restore removed</button><button id="theme" type="button">☾ Night</button></div>
+<script src="template/blog.js"></script>
+<script src="template/scittle.js"></script>
+<script type="application/x-scittle">
+(ns comic.engine
+  "The pure parts of the animated comic, the same in Babashka and in the
+  page. Each function takes values and returns a value, so each is checked
+  at the REPL by test.clj."
+  (:require [clojure.string :as str]))
+
+;; The mouth. cues is a vector of [seconds letter], in order of time.
+(defn cue-at
+  "The mouth letter for time t, the closed mouth X before the first cue."
+  [cues t]
+  (or (->> cues (take-while #(<= (first %) t)) last second) "X"))
+
+;; The tap, in three phases, gathering, peak, settling.
+(def gather-ms 180)
+(def settle-ms 320)
+
+(defn tap-phase [ms]
+  (cond (< ms 0) :rest
+        (< ms gather-ms) :gather
+        (= ms gather-ms) :peak
+        (< ms (+ gather-ms settle-ms)) :settle
+        :else :rest))
+
+(defn tap-scale
+  "The size of the tapped character at ms after the tap. It draws in to
+  0.94, then passes 1 and returns to it."
+  [ms]
+  (case (tap-phase ms)
+    :gather (- 1 (* 0.06 (/ ms gather-ms)))
+    :peak 0.94
+    :settle (let [u (- (/ (- ms gather-ms) settle-ms) 1)
+                  c 2.5
+                  back (+ 1 (* (+ c 1) u u u) (* c u u))]
+              (+ 0.94 (* 0.06 back)))
+    1))
+
+;; Hair. A strand is a vector of [x y] points, the first its root.
+(defn follow
+  "Each point is laid piece away from the one before it, toward where it
+  was, beginning from root."
+  [pts root piece]
+  (reduce (fn [acc [px py]]
+            (let [[ax ay] (peek acc)
+                  dx (- px ax) dy (- py ay)
+                  d (max 0.000001 (Math/sqrt (+ (* dx dx) (* dy dy))))]
+              (conj acc [(+ ax (* piece (/ dx d))) (+ ay (* piece (/ dy d)))])))
+          [root] (rest pts)))
+
+(defn strand-step
+  "One frame of a strand. Every point but the root falls by gravity and
+  is moved sideways by (sway i), then the strand follows its root."
+  [pts root piece gravity sway]
+  (follow (vec (map-indexed (fn [i [x y]] [(+ x (sway i)) (+ y gravity)]) pts)) root piece))
+
+(defn hanging [root n piece]
+  (mapv (fn [i] [(first root) (+ (second root) (* i piece))]) (range n)))
+
+;; Scenes. One shared drift moves a near layer further than a far one.
+(defn layer-shift
+  "How far a layer of depth 0 to 1 is moved when the view has travelled
+  travel past its scene, 0 for the nearest layer."
+  [travel depth]
+  (* travel (- 1 depth)))
+
+;; The glide from scene to scene.
+(defn glide-ms
+  "The length of a glide grows with the distance travelled."
+  [distance]
+  (+ 600 (* 0.9 (Math/abs distance))))
+
+(defn ease [u]
+  (if (< u 0.5) (* 4 u u u) (let [v (- (* 2 u) 2)] (+ 1 (/ (* v v v) 2)))))
+
+(defn glide-at
+  "Where the view is at ms into a glide from one place to another."
+  [from to ms]
+  (let [total (glide-ms (- to from))
+        u (max 0 (min 1 (/ ms total)))]
+    (+ from (* (- to from) (ease u)))))
+
+;; Progression. Scene 0 is open at the start, and completing a scene
+;; opens the one after it.
+(defn fresh [] {:done #{} :open #{0}})
+
+(defn complete [progress scene n]
+  (if (contains? (:open progress) scene)
+    (cond-> (update progress :done conj scene)
+      (< (inc scene) n) (update :open conj (inc scene)))
+    progress))
+
+(defn open? [progress scene] (contains? (:open progress) scene))
+
+(def numbers (zipmap (map str (range 100)) (range 100)))
+
+(defn progress->str [progress] (str/join "," (sort (:done progress))))
+
+(defn str->progress [s n]
+  (reduce (fn [p scene] (complete p scene n))
+          (fresh)
+          (sort (keep numbers (str/split (or s "") #",")))))
+
+;; Cues are used in order of time, whatever order they were written in.
+(defn sort-cues [cues] (vec (sort-by first cues)))
+
+;; A tap sends a gust through the hair that fades over 900 ms.
+(defn gust [ms]
+  (if (and (>= ms 0) (< ms 900)) (* 3 (- 1 (/ ms 900))) 0))
+
+;; A strand is widest at its root and a fifth as wide at its tip.
+(defn strand-width [i n root-width]
+  (* root-width (- 1 (* 0.8 (/ i (max 1 (dec n)))))))
+
+;; The queue, at the reader's own pace. A drag moves the view, held
+;; within a little past the first scene and the last open one.
+(defn drag-pos [pos0 dx w last-open]
+  (max (* -0.12 w) (min (+ (* last-open w) (* 0.12 w)) (- pos0 dx))))
+
+(defn nearest-open
+  "The open scene whose place is nearest to pos."
+  [progress pos w n]
+  (apply min-key #(Math/abs (- pos (* % w))) (filter #(open? progress %) (range n))))
+
+;; The ride. From a scene, the reader is carried through every open
+;; scene after it, in order, and no further than the first shut one.
+(defn ride-stops [progress at n]
+  (vec (take-while #(open? progress %) (range (inc at) n))))
+
+;; The stubble. His face, in the drawing's own 280 wide measure, is an
+;; oval about [140 96] reaching 33 across and 41 down. The stubble has
+;; three places, a moustache over the upper lip, a goatee on the chin
+;; under the lower lip, and a beard along the bottom and the sides of
+;; the chin. The goatee and the beard never meet.
+(def face-oval [140 96 33 41])
+(def goatee-oval [140 126.5 8 4.5])
+(def goatee-clearing [140 126.5 12 7.5])
+
+(defn in-oval [[cx cy rx ry] x y]
+  (let [u (/ (- x cx) rx) v (/ (- y cy) ry)]
+    (+ (* u u) (* v v))))
+
+(defn stubble-place
+  "Which place of the stubble the point [x y] is in, or nil."
+  [x y]
+  (let [face (in-oval face-oval x y)
+        off (Math/abs (- x 140))]
+    (cond
+      (and (< 1.2 off 12.5) (< 105.5 y 110)) :moustache
+      (<= (in-oval goatee-oval x y) 1) :goatee
+      (and (<= 0.845 face 1) (> y 113) (> (in-oval goatee-clearing x y) 1)) :beard
+      :else nil)))
+
+(defn cover-point
+  "Where a point of a picture lands when the picture covers a box, as
+  object-fit cover lays it out. The point is given as fractions of the
+  picture, [0 0] its top left and [1 1] its bottom right. Answers the
+  point in the box's pixels and the scale the picture is drawn at."
+  [[bw bh] [pw ph] [fx fy]]
+  (let [s (double (max (/ bw pw) (/ bh ph)))]
+    [(+ (/ (- bw (* pw s)) 2) (* fx pw s))
+     (+ (/ (- bh (* ph s)) 2) (* fy ph s))
+     s]))
+
+(def lip-shapes
+  "How far the mouth opens and how wide it is for each mouth cue, the
+  same nine cues the drawn character speaks with. X and A rest closed."
+  {"X" [0 1] "A" [0 0.9] "B" [0.3 1] "C" [0.6 1] "D" [1 1.08]
+   "E" [0.7 0.82] "F" [0.4 0.62] "G" [0.22 1] "H" [0.5 0.95]})
+
+(defn lips
+  "The open and the width of a painted mouth for a cue, the unknown cue
+  resting closed."
+  [cue]
+  (get lip-shapes cue [0 1]))
+
+(defn stubble
+  "Every short hair of the stubble as [x y length lean place], laid by a
+  fixed sequence so the face is the same on every load."
+  [n]
+  (vec (for [i (range n)
+             :let [x (+ 104 (* 72 (mod (* i 0.6180339887) 1)))
+                   y (+ 104 (* 35 (mod (* i 0.7548776662) 1)))
+                   place (stubble-place x y)]
+             :when place]
+         [x y
+          (+ 1.0 (* 0.9 (Math/abs (Math/sin (* i 7.1)))))
+          (+ (* 0.5 (Math/sin (* i 3.3))) (if (= place :moustache) (* 0.05 (- x 140)) 0))
+          place])))
+
+(ns comic.app
+  "The page side of the animated comic. It reads the clock and the DOM,
+  asks comic.engine for every value, and writes the result to the page."
+  (:require [comic.engine :as e]))
+
+(def shapes ["A" "B" "C" "D" "E" "F" "G" "H" "X"])
+
+;; A stand-in cue list, 1.4 seconds of mouths, until a spoken line and
+;; its own cues exist.
+(def cues (e/sort-cues [[0 "B"] [0.12 "C"] [0.28 "D"] [0.42 "B"] [0.55 "F"] [0.7 "C"]
+           [0.85 "E"] [1.0 "H"] [1.15 "B"] [1.3 "A"] [1.4 "X"]]))
+(def line-ms 1400)
+
+(def still (.-matches (js/matchMedia "(prefers-reduced-motion: reduce)")))
+
+(defn el [id] (.getElementById js/document id))
+(defn all [sel] (vec (js/Array.from (.querySelectorAll js/document sel))))
+
+(def stage (el "stage"))
+(def store-key (.. stage -dataset -key))
+(def mouths (.. stage -dataset -mouths))
+(def world (el "world"))
+(def scenes (all ".scene"))
+(def layers
+  ;; Every layer once, with its scene and its depth.
+  (vec (for [[i scene] (map-indexed vector scenes)
+             layer (vec (js/Array.from (.querySelectorAll scene ".layer")))]
+         [i (js/parseFloat (.. layer -dataset -depth)) layer])))
+(def n (count scenes))
+(def ride (el "ride"))
+(def dots (el "map"))
+
+(defn kept []
+  (try (e/str->progress (.getItem js/localStorage store-key) n)
+       (catch :default _ (e/fresh))))
+
+(defonce state (atom {:progress (kept) :at 0 :glide nil :pos 0 :seen #{}}))
+
+(defn keep! [progress]
+  (try (.setItem js/localStorage store-key (e/progress->str progress))
+       (catch :default _ nil)))
+
+(defn width [] (.-clientWidth stage))
+
+;; The characters. Each .who holds nine mouth pictures and a canvas of
+;; hair strands and stubble laid over them.
+(def side 280)
+(def piece 9)
+
+(defn strand-roots []
+  (concat (for [k (range 14)] [(+ 82 (* k 2.2)) (+ 96 (* k 3.2))])
+          (for [k (range 14)] [(- 198 (* k 2.2)) (+ 96 (* k 3.2))])))
+
+(defn strand-length [k] (+ 10 (mod (* k 5) 4)))
+
+(defn stubble []
+  ;; Short strokes along the jaw and round the mouth, placed by a fixed
+  ;; sequence so the face is the same on every load.
+  ;; The three places, moustache, goatee and beard, are the engine's.
+  (e/stubble 2222))
+
+(defn make-who [node i]
+  (let [pose (.querySelector node ".pose")
+        imgs (into {} (for [s shapes]
+                        (let [img (js/Image.)]
+                          (set! (.-src img) (str mouths s ".webp"))
+                          (set! (.-alt img) (if (= s "X") "The character, drawn" ""))
+                          (.appendChild pose img)
+                          [s img])))
+        canvas (.createElement js/document "canvas")]
+    (set! (.-width canvas) (* 2 side))
+    (set! (.-height canvas) (* 2 side))
+    (.appendChild pose canvas)
+    (.add (.-classList (get imgs "X")) "on")
+    (atom {:node node :pose pose :imgs imgs :shown "X" :scene i
+           :painted (some-> (.closest node ".scene") (.querySelector ".layer.painted"))
+           :ctx (.getContext canvas "2d") :tap nil :stubble (vec (stubble))
+           :strands (vec (map-indexed (fn [k root] (vec (e/hanging root (strand-length k) piece))) (strand-roots)))
+           :roots (vec (strand-roots))})))
+
+(def whos (vec (map-indexed (fn [i node] (make-who node i)) (all ".who"))))
+
+(defn show-mouth! [who s]
+  (let [{:keys [imgs shown]} @who]
+    (when (not= s shown)
+      (.remove (.-classList (get imgs shown)) "on")
+      (.add (.-classList (get imgs s)) "on")
+      (swap! who assoc :shown s)
+      (swap! state update :seen conj s))))
+
+(def strand-hues ["rgba(44,28,25,0.6)" "rgba(74,50,42,0.5)" "rgba(138,98,78,0.38)"])
+
+(defn draw-hair! [who dx now since]
+  (let [{:keys [ctx strands roots stubble]} @who
+        t (/ now 1000)
+        reach (+ 0.035 (* 0.1 (e/gust since)))
+        moved (mapv (fn [k pts root]
+                      (if still
+                        pts
+                        (e/strand-step pts [(+ (first root) dx) (second root)] piece 1.3
+                                       (fn [i] (* reach i (Math/sin (+ (* t 1.3) (* i 0.5) k)))))))
+                    (range) strands roots)]
+    (swap! who assoc :strands moved)
+    (.setTransform ctx 2 0 0 2 0 0)
+    (.clearRect ctx 0 0 side side)
+    (set! (.-lineCap ctx) "round")
+    (set! (.-lineJoin ctx) "round")
+    (doseq [[k pts] (map-indexed vector moved)]
+      (set! (.-strokeStyle ctx) (nth strand-hues (mod k 3)))
+      (doseq [[i [[ax ay] [bx by]]] (map-indexed vector (partition 2 1 pts))]
+        (set! (.-lineWidth ctx) (e/strand-width i (count pts) 2))
+        (.beginPath ctx)
+        (.moveTo ctx (- ax dx) ay)
+        (.lineTo ctx (- bx dx) by)
+        (.stroke ctx)))
+    (set! (.-strokeStyle ctx) "rgba(60,44,40,0.34)")
+    (set! (.-lineWidth ctx) 0.55)
+    (.beginPath ctx)
+    (doseq [[x y len lean] stubble]
+      (.moveTo ctx x y)
+      (.lineTo ctx (+ x lean) (+ y len)))
+    (.stroke ctx)))
+
+(defn mouth-at
+  "The mouth of a painted picture, [x y width] as fractions of the
+  picture, for the picture the browser chose, wide or tall."
+  [painted img]
+  (let [shape (if (re-find #"-tall\." (or (.-currentSrc img) "")) "tall" "wide")
+        at (.getAttribute painted (str "data-mouth-" shape))]
+    (when at (mapv js/parseFloat (.split at ",")))))
+
+(defn move-lips!
+  "Opens his painted mouth for the cue, at its place in the picture."
+  [painted cue]
+  (when-let [lips-node (.querySelector painted ".lips")]
+    (let [img (.querySelector painted "img")
+          [fx fy fw] (mouth-at painted img)
+          [open wide] (e/lips cue)]
+      (if (or (nil? fx) (zero? open) (zero? (.-naturalWidth img)))
+        (set! (.. lips-node -style -opacity) "0")
+        (let [box [(.-clientWidth painted) (.-clientHeight painted)]
+              pic [(.-naturalWidth img) (.-naturalHeight img)]
+              [x y s] (e/cover-point box pic [fx fy])
+              ;; The measured width is the closed mouth corner to corner,
+              ;; and the opening sits inside it.
+              w (* 0.7 fw (first pic) s wide)]
+          (set! (.. lips-node -style -width) (str w "px"))
+          (set! (.. lips-node -style -height) (str (* 0.5 w) "px"))
+          (set! (.. lips-node -style -opacity) "1")
+          (set! (.. lips-node -style -transform)
+                (str "translate(" (- x (/ w 2)) "px," (- y (* 0.25 w)) "px) scaleY(" (+ 0.15 (* 0.85 open)) ")")))))))
+
+(defn frame-who! [who now hair?]
+  (let [{:keys [pose tap node]} @who
+        since (if tap (- now tap) -1)
+        speaking (and tap (< since line-ms))
+        dx (if still 0 (* 4 (Math/sin (/ (* 2 Math/PI now) 5300))))
+        up (if still 0 (* -2.5 (Math/sin (/ (* 2 Math/PI now) 3400))))
+        size (if (and tap (not still)) (e/tap-scale since) 1)]
+    (show-mouth! who (if speaking (e/cue-at cues (/ since 1000)) "X"))
+    (when-let [painted (:painted @who)]
+      (move-lips! painted (if speaking (e/cue-at cues (/ since 1000)) "X")))
+    (set! (.. pose -style -transform) (str "translate(" dx "px," up "px) scale(" size ")"))
+    (.toggle (.-classList node) "speaking" (boolean speaking))
+    (.toggle (.-classList node) "lit" (boolean (and tap (< since 500))))
+    (when hair? (draw-hair! who dx now since))))
+
+;; The map of scenes and the ride button.
+(declare go!)
+(defn paint-controls! []
+  (let [{:keys [progress at glide]} @state
+        next-scene (inc at)]
+    (set! (.-innerHTML dots) "")
+    (dotimes [i n]
+      (let [b (.createElement js/document "button")]
+        (set! (.-type b) "button")
+        (set! (.-className b) (str "dot" (when (= i at) " here")
+                                   (when (contains? (:fresh @state) i) " fresh")
+                                   (when (contains? (:done progress) i) " done")
+                                   (when-not (e/open? progress i) " shut")))
+        (set! (.-disabled b) (not (e/open? progress i)))
+        (.setAttribute b "aria-label" (str "Scene " (inc i) (if (e/open? progress i) "" ", not yet open")))
+        (set! (.-textContent b) (str (inc i)))
+        (.addEventListener b "click" (fn [] (swap! state assoc :tour nil) (go! i)))
+        (.appendChild dots b)))
+    (if (< next-scene n)
+      (do (set! (.-textContent ride) (if (e/open? progress next-scene) "Ride on →" "Tap him to open the ride"))
+          (set! (.-disabled ride) (or (some? glide) (not (e/open? progress next-scene)))))
+      (do (set! (.-textContent ride) "← Back to the queue")
+          (set! (.-disabled ride) (some? glide))))))
+
+(defn go! [to]
+  (let [{:keys [progress at glide]} @state]
+    (when (and (not glide) (not= to at) (e/open? progress to))
+      (swap! state assoc :glide {:from (* at (width)) :to (* to (width)) :t0 (.now js/performance) :scene to})
+      (paint-controls!))))
+
+(defn sparks! [node]
+  (when-not still
+    (dotimes [k 11]
+      (let [s (.createElement js/document "i")]
+        (set! (.-className s) "spark")
+        (.setProperty (.-style s) "--a" (str (* k 32.7) "deg"))
+        (.setProperty (.-style s) "--d" (str (+ 70 (* 9 (mod (* k 7) 5))) "px"))
+        (.appendChild node s)
+        (js/setTimeout (fn [] (.remove s)) 700)))))
+
+(defn tap! [who]
+  (let [{:keys [scene node]} @who
+        before (:open (:progress @state))]
+    (swap! who assoc :tap (.now js/performance))
+    (swap! state update :progress e/complete scene n)
+    (let [opened (set (remove before (:open (:progress @state))))]
+      (when (seq opened)
+        (swap! state assoc :fresh opened)
+        (js/setTimeout (fn [] (swap! state assoc :fresh #{}) (paint-controls!)) 900)))
+    (keep! (:progress @state))
+    (sparks! node)
+    (paint-controls!)))
+
+;; The queue at the reader's own pace. A drag or a swipe across the stage
+;; moves the view, and letting go settles on the nearest open scene.
+(defonce drag (atom nil))
+
+(.addEventListener stage "pointerdown"
+                   (fn [ev] (swap! state assoc :tour nil)
+                            (when-not (:glide @state)
+                              (reset! drag {:x0 (.-clientX ev) :pos0 (:pos @state) :dx 0 :moved false}))))
+
+(.addEventListener js/window "pointermove"
+                   (fn [ev] (when-let [d @drag]
+                              (let [dx (- (.-clientX ev) (:x0 d))]
+                                (when (or (:moved d) (> (Math/abs dx) 8))
+                                  (swap! drag assoc :moved true :dx dx))))))
+
+(defn let-go! []
+  (when-let [d @drag]
+    (reset! drag nil)
+    (when (:moved d)
+      (let [w (width)
+            {:keys [progress pos]} @state
+            lean (* 0.3 w (if (neg? (:dx d)) 1 -1))
+            to (e/nearest-open progress (+ pos lean) w n)
+            now (.now js/performance)]
+        (swap! state assoc :glide {:from pos :to (* to w) :t0 now :scene to} :dragged now)
+        (paint-controls!)))))
+
+(.addEventListener js/window "pointerup" (fn [_] (let-go!)))
+(.addEventListener js/window "pointercancel" (fn [_] (let-go!)))
+
+(.addEventListener js/window "keydown"
+                   (fn [ev] (case (.-key ev)
+                              "ArrowRight" (go! (inc (:at @state)))
+                              "ArrowLeft" (go! (dec (:at @state)))
+                              nil)))
+
+(doseq [who whos]
+  (let [node (:node @who)]
+    (.addEventListener node "click"
+                       (fn [] (when (> (- (.now js/performance) (or (:dragged @state) -1000)) 350)
+                                (tap! who))))
+    (.addEventListener node "keydown"
+                       (fn [ev] (when (contains? #{"Enter" " "} (.-key ev))
+                                  (.preventDefault ev)
+                                  (tap! who))))))
+
+;; The ride. One press carries the reader through every open scene after
+;; this one. At each stop the character speaks, and the ride moves on
+;; 1.9 seconds later. Any touch of the stage or the map ends the ride.
+(def stop-ms 1900)
+
+(.addEventListener ride "click"
+                   (fn [] (let [{:keys [at progress]} @state
+                                stops (e/ride-stops progress at n)]
+                            (if (seq stops)
+                              (do (swap! state assoc :tour (vec (rest stops)))
+                                  (go! (first stops)))
+                              (do (swap! state assoc :tour nil)
+                                  (go! 0))))))
+
+(defn arrive! [scene now]
+  (when-let [more (:tour @state)]
+    (swap! (nth whos scene) assoc :tap now)
+    (if (seq more)
+      (js/setTimeout (fn [] (when (= more (:tour @state))
+                              (swap! state assoc :tour (vec (rest more)))
+                              (go! (first more))))
+                     stop-ms)
+      (swap! state assoc :tour nil))))
+
+;; One clock for everything.
+(defn frame! [now]
+  (let [{:keys [glide at]} @state
+        w (width)
+        held @drag
+        pos (cond
+              glide (if still (:to glide) (e/glide-at (:from glide) (:to glide) (- now (:t0 glide))))
+              (:moved held) (e/drag-pos (:pos0 held) (:dx held) w (apply max (:open (:progress @state))))
+              :else (* at w))]
+    (when (and glide (or still (>= (- now (:t0 glide)) (e/glide-ms (- (:to glide) (:from glide))))))
+      (swap! state assoc :glide nil :at (:scene glide))
+      (arrive! (:scene glide) now)
+      (paint-controls!))
+    (swap! state assoc :pos pos)
+    (set! (.. world -style -transform) (str "translate3d(" (- pos) "px,0,0)"))
+    ;; Only a scene in view runs the motion drawn inside its pictures.
+    (doseq [[i scene] (map-indexed vector scenes)]
+      (.toggle (.-classList scene) "live" (< (Math/abs (- pos (* i w))) w)))
+    ;; Only the layers of scenes in view are moved.
+    (doseq [[i depth layer] layers
+            :let [travel (- pos (* i w))]
+            :when (< (Math/abs travel) w)]
+      (let [sway (if still 0 (* 6 depth (Math/sin (+ (/ now 2600) (* 3 depth)))))]
+        (set! (.. layer -style -transform)
+              (str "translate3d(" (+ (e/layer-shift travel depth) sway) "px,0,0)"))))
+    ;; A character out of view is left alone. While the view travels the
+    ;; hair is drawn on every other frame, and on no frame at all when
+    ;; the last frame took longer than 20 ms, so the glide keeps its
+    ;; frames on a slow phone.
+    (let [count (:frames (swap! state update :frames (fnil inc 0)))
+          travelling (or glide (:moved held))
+          slow (> (- now (or (:last @state) now)) 20)]
+      (swap! state assoc :last now)
+      (doseq [who whos
+              :when (< (Math/abs (- pos (* (:scene @who) w))) w)]
+        (frame-who! who now (or (not travelling) (and (even? count) (not slow))))))
+    (js/requestAnimationFrame frame!)))
+
+(paint-controls!)
+(js/requestAnimationFrame frame!)
+
+;; What the page knows of itself, for a walk to read.
+(set! (.-comicState js/window) (fn [] (pr-str {:state (dissoc @state :seen) :drag @drag})))
+
+</script>
+</body>
+</html>
