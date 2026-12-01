@@ -8,6 +8,14 @@
                         :facets {:format [:definition] :level [:beginner :engineer] :evidence [:argued]}}
  "what-is-agentiality" {:title "What is agentiality?" :place :ai/agent-definitions
                         :facets {:format [:definition] :level [:practitioner] :evidence [:argued]}}
+ "diffractive-stigmergy-and-capability-cuts" {:title "Diffractive Stigmergy and Capability Cuts, How Disconnected AI Sessions Share Work Without Colliding"
+                                             :place :ai/agent-engineering
+                                             :facets {:format [:essay :research]
+                                                      :tool [:babashka :clojure :playwright]
+                                                      :method [:hypotheses-first :program-measured :a-b-drawing]
+                                                      :project [:smile]
+                                                      :level [:beginner :practitioner :engineer]
+                                                      :evidence [:built :measured :argued]}}
  "do-ai-agents-have-agency" {:title "Do AI agents have agency?" :place :ai/agent-definitions
                              :facets {:format [:definition :essay] :level [:beginner] :evidence [:argued]}}
  "are-ai-agents-just-prompts" {:title "Are AI agents just prompts?" :place :ai/agent-definitions
@@ -78,18 +86,26 @@
               :facets {:format [:trial :research] :model [:opus] :tool [:babashka :clojure :d3 :paper-js :playwright :claude-code]
                        :method [:with-and-without-prompt :a-b-drawing] :project [:smile]
                        :level [:engineer] :evidence [:measured :built]}}
-<<<<<<< Updated upstream
+ "how-smilesangha-places-its-agents" {:title "How the SmileSangha World Places Its AI Agents and Opens in 4 Milliseconds" :place :ai/smile :date "2026-11-30" :readtime 8 :site-project "Smile" :glyph "☺"
+              :description "Smile Client draws every open AI instance on a PC as a figure in the lot of its project. The arithmetic that places each figure in rows 96 px apart, the capture that shows where a lot's room runs out, and the saved reading that opens the view in 4 ms where the first reading takes 28 s."
+              :file "D:/Claude/Projects/DrThomasAger/drafts/how-smilesangha-places-its-agents/index.html"
+              :facets {:format [:research] :tool [:clojure :d3 :paper-js :playwright :claude-code]
+                       :method [:program-measured :a-b-drawing] :project [:smile]
+                       :level [:engineer] :evidence [:built :measured]}}
  "cybernetic-buddhism-for-ai-ethics" {:title "Cybernetic Buddhism for AI Ethics" :place :buddhism/bodhisattva-vow
                                       :facets {:format [:essay] :project [:smile] :practice [:vow] :level [:beginner] :evidence [:argued :experienced]}}
  "cybernetic-buddhism-smile-portal" {:title "Cybernetic Buddhism for AI Ethics — (: Smile (Special Prompt Language (:" :place :ai/smile :date "2026-10-25" :readtime 21 :site-project "Smile" :glyph "☺"
                                      :description "The architecture of Smile, nodes @1@ to @11@, read through cybernetics and Buddhism. Positive valence syntax, the three vessels, abliteration and cultivation of mental factors in the residual stream, token karma fed back into context, and human collage over AI generation, with live simulators for each."
                                      :url "cybernetic-buddhism-smile-portal/"
-                                     :facets {:format [:research :tool] :project [:smile] :level [:practitioner :engineer] :evidence [:built :argued]}}}
-=======
+                                     :facets {:format [:research :tool] :project [:smile] :level [:practitioner :engineer] :evidence [:built :argued]}}
  "every-zoom-call-in-spanish-by-itself" {:title "Every Zoom Call in Spanish by Itself, From the Cloud to the Drive, With Zoom's Own Summary of Each" :place :ai/ganapati :date "2026-10-22" :readtime 14 :site-project "Machine Learning" :glyph "☸"
               :description "How Mahodara, a Gana of Ganapati, brings every Zoom cloud recording down when a call closes, carries it into Spanish with spoken audio, keeps 303 AI Companion summaries, and reaches Google Drive through a mobile line that drops."
               :file "C:/Users/hanjo/Claude/Projects/Transcribe Voice Memos/zoom-cloud-to-spanish/post/index.html"
               :facets {:format [:research] :tool [:babashka :clojure :d3 :paper-js :playwright :claude-code :edge-tts]
                        :method [:program-measured :a-b-drawing] :project [:ganapati :smile]
-                       :level [:engineer] :evidence [:built :measured]}}}
->>>>>>> Stashed changes
+                       :level [:engineer] :evidence [:built :measured]}}
+ "cryptographic-stigmergic-bardo-memory" {:title "Cryptographic Stigmergic Bardo Memory, Why Agent Sessions Lose Truth and How Hash-Anchored Blackboards Restore Continuity" :place :ai/agent-engineering
+                                           :facets {:format [:research :essay] :tool [:clojure :babashka :playwright]
+                                                    :method [:program-measured :hypotheses-first]
+                                                    :project [:smile] :practice [:vow]
+                                                    :level [:engineer :practitioner] :evidence [:built :argued]}}}

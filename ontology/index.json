@@ -80,12 +80,36 @@
   "depth" : 3,
   "readtime" : 6
 }, {
+  "description" : "Synthesizing event-sourced hash ledgers, asynchronous stigmergic blackboards, two-positive and one-negative contrast consolidation, and live attention decay so multi-agent sessions pass verified knowledge across transitions without context bloat.",
+  "date" : "2026-12-01",
+  "slug" : "cryptographic-stigmergic-bardo-memory",
+  "site-project" : "Smile",
+  "place" : ":ai/agent-engineering",
+  "kicker" : "Community AI › Agents › Agent Engineering",
+  "file" : null,
+  "route" : [ ":ai", ":ai/agents", ":ai/agent-engineering" ],
+  "title" : "Cryptographic Stigmergic Bardo Memory, Why Agent Sessions Lose Truth and How Hash-Anchored Blackboards Restore Continuity",
+  "root" : "ai",
+  "glyph" : "☸",
+  "url" : "cryptographic-stigmergic-bardo-memory.html",
+  "facets" : {
+    "format" : [ "research", "essay" ],
+    "tool" : [ "clojure", "babashka", "playwright" ],
+    "method" : [ "program-measured", "hypotheses-first" ],
+    "project" : [ "smile" ],
+    "practice" : [ "vow" ],
+    "level" : [ "engineer", "practitioner" ],
+    "evidence" : [ "built", "argued" ]
+  },
+  "depth" : 3,
+  "readtime" : 14
+}, {
   "description" : "Every conversation with an AI is a loop of causes and effects running through you and the machine together. Cybernetics names the loop, Buddhism calls its causes karma, and together they give an ethics for AI that lives in the loop rather than in a list of rules.",
   "date" : "2026-10-24",
   "slug" : "cybernetic-buddhism-for-ai-ethics",
   "site-project" : "Buddhism",
   "place" : ":buddhism/bodhisattva-vow",
-  "kicker" : "Buddhism › Practice › Bodhisattva Vow",
+  "kicker" : "Bodhisattva Practice › Practice › Bodhisattva Vow",
   "file" : null,
   "route" : [ ":buddhism", ":buddhism/practice", ":buddhism/bodhisattva-vow" ],
   "title" : "Cybernetic Buddhism for AI Ethics",
@@ -107,7 +131,7 @@
   "slug" : "cybernetic-buddhism-smile-portal",
   "site-project" : "Smile",
   "place" : ":ai/smile",
-  "kicker" : "AI › Prompt Engineering › Prompt Languages › Smile",
+  "kicker" : "Community AI › Prompt Engineering › Prompt Languages › Smile",
   "file" : null,
   "route" : [ ":ai", ":ai/prompt-engineering", ":ai/prompt-languages", ":ai/smile" ],
   "title" : "Cybernetic Buddhism for AI Ethics — (: Smile (Special Prompt Language (:",
@@ -122,6 +146,29 @@
   },
   "depth" : 4,
   "readtime" : 21
+}, {
+  "description" : "How independent artificial intelligence sessions coordinate through shared environmental traces, dual-timescale memory consolidation, visual verification cuts, and capability-sealed local media.",
+  "date" : "2026-12-01",
+  "slug" : "diffractive-stigmergy-and-capability-cuts",
+  "site-project" : "Smile",
+  "place" : ":ai/agent-engineering",
+  "kicker" : "Community AI › Agents › Agent Engineering",
+  "file" : null,
+  "route" : [ ":ai", ":ai/agents", ":ai/agent-engineering" ],
+  "title" : "Diffractive Stigmergy and Capability Cuts, How Disconnected AI Sessions Share Work Without Colliding",
+  "root" : "ai",
+  "glyph" : "◈",
+  "url" : "diffractive-stigmergy-and-capability-cuts.html",
+  "facets" : {
+    "format" : [ "essay", "research" ],
+    "tool" : [ "babashka", "clojure", "playwright" ],
+    "method" : [ "hypotheses-first", "program-measured", "a-b-drawing" ],
+    "project" : [ "smile" ],
+    "level" : [ "beginner", "practitioner", "engineer" ],
+    "evidence" : [ "built", "measured", "argued" ]
+  },
+  "depth" : 3,
+  "readtime" : 14
 }, {
   "description" : "Do AI agents die, persist or expire when a session ends? The pattern in the context ends, what was written down continues, and that an agent can end is part of what makes it an agent.",
   "date" : "2026-09-28",
@@ -217,7 +264,7 @@
   "route" : [ ":ai", ":ai/agents", ":ai/multi-agent-systems", ":ai/ganapati" ],
   "title" : "Every Zoom Call in Spanish by Itself, From the Cloud to the Drive, With Zoom's Own Summary of Each",
   "root" : "ai",
-  "glyph" : "?",
+  "glyph" : "☸",
   "url" : "file:///C:/Users/hanjo/Claude/Projects/Transcribe Voice Memos/zoom-cloud-to-spanish/post/index.html",
   "facets" : {
     "format" : [ "research" ],
@@ -297,6 +344,29 @@
   },
   "depth" : 4,
   "readtime" : 16
+}, {
+  "description" : "Smile Client draws every open AI instance on a PC as a figure in the lot of its project. The arithmetic that places each figure in rows 96 px apart, the capture that shows where a lot's room runs out, and the saved reading that opens the view in 4 ms where the first reading takes 28 s.",
+  "date" : "2026-11-30",
+  "slug" : "how-smilesangha-places-its-agents",
+  "site-project" : "Smile",
+  "place" : ":ai/smile",
+  "kicker" : "Community AI › Prompt Engineering › Prompt Languages › Smile",
+  "file" : "D:/Claude/Projects/DrThomasAger/drafts/how-smilesangha-places-its-agents/index.html",
+  "route" : [ ":ai", ":ai/prompt-engineering", ":ai/prompt-languages", ":ai/smile" ],
+  "title" : "How the SmileSangha World Places Its AI Agents and Opens in 4 Milliseconds",
+  "root" : "ai",
+  "glyph" : "☺",
+  "url" : "file:///D:/Claude/Projects/DrThomasAger/drafts/how-smilesangha-places-its-agents/index.html",
+  "facets" : {
+    "format" : [ "research" ],
+    "tool" : [ "clojure", "d3", "paper-js", "playwright", "claude-code" ],
+    "method" : [ "program-measured", "a-b-drawing" ],
+    "project" : [ "smile" ],
+    "level" : [ "engineer" ],
+    "evidence" : [ "built", "measured" ]
+  },
+  "depth" : 4,
+  "readtime" : 8
 }, {
   "description" : "Three months in robes in a monastery in Chiang Mai — ordination, the monastery day, and what remained after the robes came off.",
   "date" : "2026-08-29",

@@ -1,0 +1,27 @@
+;; The three tests of stage three, as data, in the form of D:\Claude\Projects\SmileScape\post\tests.edn.
+;; Each diagram names the instructions it takes out with ?without=, the skill entry each one is, and its measures.
+{:timezone "Europe/London"
+ :diagrams
+ [{:k "opening" :test "test1" :kind "a still diagram drawn in SVG"
+   :instructions {"fewticks" "A log axis that names a few of its ticks and leaves the others as bare marks"
+                  "named" "Time on a log scale, ticks at the moments people name"
+                  "round" "Whole pixels from the scale itself"
+                  "halo" "Label the line itself, a label with a halo"}
+   :measures [:labels :contrast :weight :draw :pixels :axis]}
+  {:k "spots" :test "test1" :kind "a still diagram drawn in SVG"
+   :instructions {"orient" "Each label on the side of its point that has room"
+                  "axisline" "Round domains, ticks set by width, the axis line taken away"
+                  "round" "Whole pixels from the scale itself"
+                  "halo" "Label the line itself, a label with a halo"}
+   :measures [:labels :contrast :weight :draw :pixels :axis]}
+  {:k "grid" :test "test2" :kind "an interactive diagram on a canvas, 24 figures in two panels"
+   :instructions {"dpr" "One drawing pass, sharp on every screen, the canvas sized by the device's pixels"
+                  "onepass" "One drawing pass, sharp on every screen, every circle of a colour in one pass"
+                  "centre" "A grid of as many columns as its room allows, the leftover width shared at both sides"}
+   :measures [:weight :draw :grid]}
+  {:k "walk" :test "test3" :kind "a moving diagram, Paper.js frame by frame"
+   :instructions {"ease" "A mark that eases toward its target each frame"
+                  "clamp" "A moving mark kept wholly in view by clamping its centre between its radius and the view less it"
+                  "shape" "A Shape for a mark that only moves, a Path when it must bend or be cut"
+                  "zoom" "A drawing wider than its column, fitted by the view's own zoom"}
+   :measures [:weight :draw :motion :walk]}]}

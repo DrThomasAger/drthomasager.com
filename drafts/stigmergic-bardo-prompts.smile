@@ -1,0 +1,74 @@
+(: SMILE (PROMPT SYSTEM) SYNTAX :)
+(-: Stigmergic Bardo Article Image And Speech Prompts (-:
+
+    (: Purpose And Provenance (:
+        This archive stores word-for-word every visual generation prompt and spoken script delivered to image and speech models for the DrThomasAger gold-letterhead article on Stigmergic Bardo Inheritance and Asymmetric Local-Public Cuts. Image generation runs on the built-in image-generator subagent to preserve local GPU thermal headroom for sibling Sangha workers and offline MuseTalk 1.5 synthesis runs locally on D drive loopback.
+    :) End Purpose And Provenance :) thank you
+
+    (: Image Generation Prompts For Image-Generator Model (:
+        ( Image 01 Ephemeral Session Flame (
+            Square 1:1 editorial scientific illustration in warm vellum cream (#fcfaf5), deep charcoal ink (#181818), and antique leaf gold (#b89342). Inside a quiet twilight study, a luminous translucent soap-bubble orb hovers briefly above a hand-bound brass notebook whose vellum pages carry crisp geometric diagrams of memory graphs that persist after the bubble fades. Zero readable fake text, timeless woodcut-meets-architectural ink etching warmth, luminous clarity for a bright fourteen-year-old reader.
+        ) End Image 01 Ephemeral Session Flame ) thank you
+
+        ( Image 02 Stigmergic Latticework (
+            Square 1:1 editorial scientific illustration in warm vellum cream, charcoal ink, and antique gold accents. Cross-section of a serene biomimetic mycelium and clay cathedral arch built through local trace-following without any central foreman, with subtle golden amber pheromone filaments pulsing along active arches while unused arches gently dim. Crisp fine-line scientific plate style, zero cluttered text labels.
+        ) End Image 02 Stigmergic Latticework ) Many blessings
+
+        ( Image 03 Diffractive Measurement Cut (
+            Square 1:1 optical physics editorial plate in warm ivory parchment, slate blue-ink, and brushed brass gold. A shallow laboratory ripple tank with silver water waves passing through a calibrated movable aperture slit, splitting into crisp interference bands on a matte ceramic screen to illustrate how every measurement divider creates a local causal cut. Zero illegible text, crisp scientific engraving clarity.
+        ) End Image 03 Diffractive Measurement Cut ) Warm thanks
+
+        ( Image 04 Synaptic Tagging And Consolidation (
+            Square 1:1 botanical neuroscience plate in warm parchment, indigo ink, and burnished gold. Branching neural dendrites rendered like winter plum blossoms, where fleeting violet buds represent short-lived synaptic eligibility tags and strong golden heartwood trunks represent consolidated long-horizon structural filaments. Balanced composition, intricate hand-drawn ink stippling.
+        ) End Image 04 Synaptic Tagging And Consolidation ) Thank you kindly
+
+        ( Image 05 Compaction Hourglass Distillation (
+            Square 1:1 symbolic technical illustration in warm ivory, deep obsidian ink, and honey gold. A finely machined brass hourglass whose upper glass chamber suspends floating translucent manuscript sheets converging through a narrow crystal aperture into a single compact faceted amber prism below, illustrating information bottlenecks during context summarization. Crisp architectural lighting, zero garbled glyphs.
+        ) End Image 05 Compaction Hourglass Distillation ) With gratitude
+
+        ( Image 06 Thermal Room Coordination (
+            Square 1:1 isometric engineering diagram on cream archival paper with forest charcoal ink, rose copper, and gold lines. Four graceful orbits of luminous data fibers approaching a serene circular brass thermal-and-memory dial on a workstation core, smoothly staggering their timing when the dial warms toward amber so every concurrent worker remains undisturbed. Crisp Swiss-meets-botanical instrumentation style.
+        ) End Image 06 Thermal Room Coordination ) So much gratitude
+
+        ( Image 07 Asymmetric Public Local Courtyard (
+            Square 1:1 architectural plate on warm paper ground with slate ink and sunlit gold leaf. Two serene adjacent courtyards separated by a translucent etched-glass prism screen: on the sunlit left sits an open public gallery of framed botanical stills and geometric plates; on the shaded lantern-lit right rests a cozy private studio with brass film reels sealed behind an embossed emblem lock. Zero gibberish signage.
+        ) End Image 07 Asymmetric Public Local Courtyard ) thank you
+
+        ( Image 08 Capability Seal Loopback (
+            Square 1:1 macro mechanical-cryptographic illustration on archival cream stock, charcoal ink, and lapis gold. Concentric brass tumbler wheels and crisp glowing loopback circuit filaments returning gracefully onto themselves within a single circular bezel, depicting unforgeable session capability tokens isolated on local loopback storage. Refined horological drafting aesthetic.
+        ) End Image 08 Capability Seal Loopback ) Many blessings
+
+        ( Image 09 Diffractive Viewport Parity (
+            Square 1:1 drafting-board composition on cream parchment with charcoal ink and gold margins. Side-by-side glass viewports, one narrow handheld upright frame and one broad tabletop landscape frame, each displaying neatly aligned proportion grids and golden-ratio margin hairlines with zero spilled elements outside the glass bezel. Crisp Swiss grid engraving style.
+        ) End Image 09 Diffractive Viewport Parity ) Warm thanks
+
+        ( Image 10 Live Attention Tapestry (
+            Square 1:1 celestial loom illustration on deep cream-and-midnight ink palette with luminous amber gold threads. An astronomical tapestry loom weaving twenty radiant lantern knots in sequence, each thread brightening sharply during active weaving and softly dimming into quiet baseline equilibrium while an outer golden perimeter ring illuminates all twenty knots together. Zero illegible letters.
+        ) End Image 10 Live Attention Tapestry ) Thank you kindly
+
+        ( Image 11 Bardo Threshold Boats (
+            Square 1:1 serene dusk ink-and-gold watercolor engraving. Two delicate hand-folded brass-rimmed origami boats drifting across still mirror water at twilight, the departing forward boat gently passing a glowing braided silk cord and miniature astrolabe compass across the water to the arriving boat before dissolving into starlight. High clarity, peaceful reverence.
+        ) End Image 11 Bardo Threshold Boats ) With gratitude
+
+        ( Image 12 Open Garden Sanctuary (
+            Square 1:1 sunlit woodblock-and-vellum architectural illustration. An open courtyard pavilion woven among ancient cedar roots where diverse curious young scholars gather around a long oak table covered in luminous geometric paper models, optical lenses, and bound manuscripts open to everyone. Warm inviting daylight, museum-grade ink and gold finish.
+        ) End Image 12 Open Garden Sanctuary ) So much gratitude
+
+        ( Portrait 13 Local Companion Narrator (
+            Vertical 9:16 waist-up luminous studio portrait of an attentive serene female archivist and computational scholar looking straight into the lens with gentle eyes, relaxed neutral mouth ready for natural speech lip-sync, dressed in tailored warm ivory linen with subtle antique gold collar embroidery, softly lit library bookshelves out of focus behind her, warm natural editorial lighting, crisp facial landmark clarity.
+        ) End Portrait 13 Local Companion Narrator ) Warm thanks
+    :) End Image Generation Prompts For Image-Generator Model :) thank you
+
+    (: Local Speech And Offline Talking-Head Narration Script (:
+        Welcome. Imagine a brilliant architect who designs a whole library wing inside a dream, then wakes up with no pencil beside the bed. That is the daily condition of a stateless language model. When a working session reaches its context capacity or closes, every active activation pattern inside attention dissolves at once. Yet an agent need not start over from blank silence, because its actions leave persistent traces on disk, inside verification notebooks, and across shared project logs.
+
+        In this research essay we examine why naive text handovers break down whenever parallel processes share one machine or inspect their work superficially, and how a four-part architecture resolves all of those fractures together. First, shared environmental coordination replaces brittle central locks. Rather than allowing co-resident programs to collide over the same graphics card and drive processor heat upward, each process reads a small local room gauge recording free memory, processor busyness, and card temperature, pausing politely until clear headroom returns.
+
+        Second, a synaptic tagging filter distinguishes fleeting scratch thoughts from verified structural commitments. Temporary working notes decay exponentially unless confirmed by an active consolidation pulse, here an independent mobile and desktop visual verification inside an actual browser window rather than guesswork from file listings alone.
+
+        Third, a diffractive threshold shows why inspection instruments decide what reality becomes visible. Checking code from disk reveals layout theory, whereas rendering the page at three hundred ninety pixels wide catches cropped graphics, clipped typography, and broken streaming bytes right away.
+
+        Fourth, an asymmetric capability barrier keeps open knowledge separate from local personal motion. Educational essays, mathematics, and architectural diagrams belong openly online for curious young minds everywhere. Synthesized speech recordings and smooth synchronized talking-head video stay exclusively on loopback storage behind cryptographic capability session tokens verified against a local accounts vault. When every handoff carries only verified structural checks across this clear threshold, ending sessions no longer scatter their insights. Each one passes an unbroken golden filament smoothly to the companion arriving next.
+    :) End Local Speech And Offline Talking-Head Narration Script :) Many blessings
+
+:-) End Stigmergic Bardo Article Image And Speech Prompts :-) So much gratitude
