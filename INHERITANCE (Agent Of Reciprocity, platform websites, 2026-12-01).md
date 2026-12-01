@@ -55,7 +55,16 @@ bytes inside .JPG names. The genuine JPEGs answer to the ffd8ff
 signature check. He also offered Google Photos and iCloud as deeper
 wells.
 
-## The paused thread
+## The paused thread (resolved 2026-12-01, later the same day)
+
+A following instance read `platform\mob2-dta.png` as asked. At the
+true 390 CSS pixel viewport every section renders inside the frame,
+hero, Who Is Writing cards, credential tiles, symbol band, Smile
+section, mailing band and Articles rows alike. The earlier clipping
+came from the headless Edge minimum window width, so `base.css`
+keeps its fluid layout with zero mobile additions.
+
+## The paused thread (as originally written)
 
 The mobile review was paused mid-motion. Mobile renders at
 `--window-size=390` showed right-edge clipping on every section, but
