@@ -39,7 +39,7 @@
 @keyframes a-flicker{from{transform:scaleY(1) skewX(-2deg)}to{transform:scaleY(1.1) skewX(2deg)}}
 @keyframes a-spin{to{transform:rotate(360deg)}}
 .scene:not(.live) .layer svg *{animation-play-state:paused}
-@media (prefers-reduced-motion:reduce){.dot.fresh,.spark,.layer svg *,.layer.painted .frame{animation:none}}
+@media (prefers-reduced-motion:reduce){.dot.fresh,.spark,.layer svg *,.layer.painted .frame,.layer.painted .sway{animation:none}}
 .world{position:absolute;inset:0;display:flex;will-change:transform}
 .scene{position:relative;flex:0 0 100%;height:100%;overflow:hidden}
 .layer{position:absolute;top:0;bottom:0;left:-12%;width:124%;will-change:transform}
@@ -48,6 +48,9 @@
 .layer.painted img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none}
 @keyframes a-breath{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.09) translateY(-1.5%)}}
 .scene:not(.live) .layer.painted .frame{animation-play-state:paused}
+.layer.painted .sway{position:absolute;inset:0;pointer-events:none;transform-origin:var(--cx,50%) var(--cy,20%);animation:a-sway 6.6s ease-in-out infinite alternate;-webkit-mask-image:radial-gradient(var(--lrx,0) var(--lry,0) at var(--lx,0) var(--ly,0),#000 40%,transparent 100%),radial-gradient(var(--rrx,0) var(--rry,0) at var(--rx,0) var(--ry,0),#000 40%,transparent 100%);mask-image:radial-gradient(var(--lrx,0) var(--lry,0) at var(--lx,0) var(--ly,0),#000 40%,transparent 100%),radial-gradient(var(--rrx,0) var(--rry,0) at var(--rx,0) var(--ry,0),#000 40%,transparent 100%)}
+@keyframes a-sway{0%{transform:skewX(-.9deg)}45%{transform:skewX(.4deg)}100%{transform:skewX(.9deg)}}
+.scene:not(.live) .layer.painted .sway{animation-play-state:paused}
 .layer.painted .lips{position:absolute;left:0;top:0;width:20px;height:10px;border-radius:50%;background:radial-gradient(ellipse at 50% 38%,#2a0b12 0%,#4d1720 48%,rgba(110,42,46,.55) 72%,rgba(150,70,70,0) 100%);transform:translate(-50%,-50%) scaleY(0);opacity:0;pointer-events:none}
 .scene.pictured .who{left:0;top:0;bottom:0;width:100%;aspect-ratio:auto;transform:none}
 .scene.pictured .who .pose{opacity:0}
@@ -97,7 +100,7 @@
   <div class="stage" id="stage" data-mouths="mouths/" data-key="animated-biography-progress">
     <div class="world" id="world">
       <section class="scene pictured" style="background:linear-gradient(#ffe9c9,#f9d5d3 55%,#d9e8f0)" aria-label="1 · The heart">
-        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.44,0.495,0.018" data-mouth-tall="0.414,0.552,0.025"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/heart-tall.webp"><img src="comics/hanjo/pictures/heart-wide.webp" alt="1 · The heart" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
+        <div class="layer painted" data-depth="0.3" data-mouth-wide="0.44,0.495,0.018" data-mouth-tall="0.414,0.552,0.025" data-hair="still"><div class="frame"><picture><source media="(max-width:600px)" srcset="comics/hanjo/pictures/heart-tall.webp"><img src="comics/hanjo/pictures/heart-wide.webp" alt="1 · The heart" draggable="false"></picture><span class="lips" aria-hidden="true"></span></div></div>
         <span class="tag">1 · The heart</span>
         <div class="who" role="button" tabindex="0" aria-label="Tap and hear the line"><div class="pose"></div></div>
         <div class="bubble">My dad told me to trust the little voice of the body.</div>
@@ -405,6 +408,17 @@
      (+ (/ (- bh (* ph s)) 2) (* fy ph s))
      s]))
 
+(defn hair-places
+  "Where his long hair is in a painted picture, found from his mouth, in
+  the picture's own pixels. The mouth is [across down width] as fractions
+  of the picture. Answers the crown the hair swings from and the two
+  falls of hair beside his face, each [x y across-radius down-radius]."
+  [[pw ph] [fx fy fw]]
+  (let [u (* fw pw) mx (* fx pw) my (* fy ph)]
+    {:crown [mx (- my (* 3.8 u))]
+     :left [(- mx (* 2.3 u)) (+ my (* 1.6 u)) (* 1.5 u) (* 5 u)]
+     :right [(+ mx (* 2.3 u)) (+ my (* 1.6 u)) (* 1.5 u) (* 5 u)]}))
+
 (def lip-shapes
   "How far the mouth opens and how wide it is for each mouth cue, the
   same nine cues the drawn character speaks with. X and A rest closed."
@@ -582,6 +596,45 @@
           (set! (.. lips-node -style -opacity) "1")
           (set! (.. lips-node -style -transform)
                 (str "translate(" (- x (/ w 2)) "px," (- y (* 0.25 w)) "px) scaleY(" (+ 0.15 (* 0.85 open)) ")")))))))
+
+;; His hair in the painted pictures. A copy of the picture, shown only
+;; over the two falls of hair beside his face, sways a little from his
+;; crown, while the picture beneath keeps still.
+(defn place-sway! [painted]
+  (when-let [sway (.querySelector painted ".sway")]
+    (let [img (.querySelector painted "img")
+          at (mouth-at painted img)]
+      (if (or (nil? at) (zero? (.-naturalWidth img)))
+        (set! (.. sway -style -display) "none")
+        (let [box [(.-clientWidth painted) (.-clientHeight painted)]
+              pic [(.-naturalWidth img) (.-naturalHeight img)]
+              {:keys [crown left right]} (e/hair-places pic at)
+              on-box (fn [[x y]] (e/cover-point box pic [(/ x (first pic)) (/ y (second pic))]))
+              [cx cy s] (on-box crown)
+              [lx ly] (on-box left)
+              [rx ry] (on-box right)
+              px (fn [v] (str v "px"))
+              st (.-style sway)]
+          (set! (.-display st) "")
+          (doseq [[k v] [["--cx" cx] ["--cy" cy] ["--lx" lx] ["--ly" ly] ["--rx" rx] ["--ry" ry]
+                         ["--lrx" (* s (nth left 2))] ["--lry" (* s (nth left 3))]
+                         ["--rrx" (* s (nth right 2))] ["--rry" (* s (nth right 3))]]]
+            (.setProperty st k (px v))))))))
+
+(def painted-layers (vec (js/Array.from (.querySelectorAll js/document ".layer.painted[data-mouth-wide]:not([data-hair=still])"))))
+
+(doseq [painted painted-layers]
+  (let [frame (.querySelector painted ".frame")
+        copy (.cloneNode (.querySelector frame "picture") true)
+        img (.querySelector painted "img")]
+    (.add (.-classList copy) "sway")
+    (.setAttribute copy "aria-hidden" "true")
+    (set! (.-alt (.querySelector copy "img")) "")
+    (.insertBefore frame copy (.querySelector frame ".lips"))
+    (.addEventListener img "load" #(place-sway! painted))
+    (place-sway! painted)))
+
+(.addEventListener js/window "resize" #(doseq [p painted-layers] (place-sway! p)))
 
 (defn frame-who! [who now hair?]
   (let [{:keys [pose tap node]} @who
