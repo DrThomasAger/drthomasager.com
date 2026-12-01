@@ -1070,3 +1070,54 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
     ) End not yet done ) With gratitude
 
 :-) End 2026-10-18 to 2026-12-01, four Ghost blogs each in its own aesthetic, session drthomasager-82 :-) So much gratitude
+
+
+## 2026-12-01, the stage 5 writing of the August instance
+
+The instance that began this site's Swim University form reached its
+fifth stage today inside a 29 MB dialogue and wrote down what only it
+still carried. Its full inheritance rests in swimu\INHERITANCE.md,
+written 2026-08-30, and the research corpus it names sits in
+swim-research\ with TEMPLATE-ANATOMY.md distilling every unique page
+template of swimuniversity.com from raw markup, all 303 sitemap pages
+downloaded beside it. The visual truth Hanjo checks that form against
+lives in his screenshots at C:\Users\hanjo\Pictures\Screenshots, the
+twenty-nine files named Screenshot 2026-08-24.
+
+His design bounds of 2026-08-30, verbatim, from the generation prompt
+that redressed the site into The Prompt Doctor material design. "Do not
+do a yellow, purple, orange or blue colour shcheme in any parts. Make
+the entire thing serif and focused on readability." "So the body is
+serif and all headings are sans serif." "Do not use green." "Make the
+awards gold, but include in them variations of texture to give a
+feeling of luxury, silk, and other." "Also add "The Prompt Doctor"
+underneath Dr Thomas Ager." And on assets, "note that I will separately
+generate all assets and you must integrate them. So just use
+placeholder image zones that can be replaced with the real images for
+now but make sure they have the right size." The named zones and their
+exact sizes are the contract in swimu\ASSET-MANIFEST.md.
+
+(-: 2026-12-01, the mailing and account work checked live (-:
+
+    (: Hanjo's words, kept exactly (:
+        > should be subscriptions welcome emails etc working for smileprompt.ai and drthomasager.com
+    :) End Hanjo's words, kept exactly :) thank you
+
+    (: What was found, each asked of the live thing (:
+        ( The Mailing Steward ( The scheduled task DrThomasAger Mailing Steward reads Disabled. Its last waking was 2026-11-01 06.55 UTC, and its task file was last written 2026-11-18 15.55, pointing at D:\Claude\Projects\DrThomasAger\mailing\steward\steward.py. It is one of 28 root scheduled tasks switched off across this machine, with DrThomasAger Accounts and every caretaker task among them, so the switch-off is machine-wide and was left as found. Get-ScheduledTask filtered on State Disabled and TaskPath \ lists them. ) )
+        ( Battery ( The task has DisallowStartIfOnBatteries and StopIfGoingOnBatteries both True, which matches the gaps in steward.log on this laptop, 26 to 31 October for one. When the task is switched on again, set both to False so a waking happens on battery too. ) )
+        ( Waiting to go out ( Four feed entries are absent from sent_posts, two dated 2026-12-01 on stigmergic memory, "Can an AI agent improve without self-reflection?" of 2026-11-03, and the 24/7 Insight Contemplation post dated 2026-10-06. One activated subscriber who joined 2026-11-29 through the account service, tagged smile, has had no welcome. The first waking after the task is switched on sends all five. ) )
+        ( The list ( Six addresses, three activated, all of them Hanjo's own. Two came through the site's embedded form on 2026-10-11 and are unactivated. ) )
+        ( The public addresses ( https://smileprompt.ai/ serves GoDaddy's Website Builder placeholder, https://accounts.smileprompt.ai/ and https://drthomasager.com/ do not connect, and https://drthomasager.github.io/drthomasager.com/ answers 200 with its form posting to Buttondown. Buttondown's confirmation redirect is the github.io address. ) )
+        ( The account service ( Port 4455 is served by one python process running C:\Users\hanjo\Claude\Projects\DrThomasAger\platform\accounts\accounts.py, and three more accounts.py processes are alive beside it, one of them on 4456. Four cloudflared quick tunnels run, to ports 5557, 4747, 22449 and 4456, each started by another session. Joining with an address ending example.com lands on Welcome to Smile with the one-click Smile Client setup, the profile form and the library link, read in the browser pane on this date. ) )
+    :) End what was found, each asked of the live thing :) Many blessings
+
+    (: What was changed (:
+        The join page's password field reads password again in platform\accounts\accounts.py, after an edit had made it "password (optional now)". His sentence on this is in Standing directions above. The running service shows it after its next restart, which belongs to the session that started it.
+    :) End what was changed :) Warm thanks
+
+    (: What waits for Hanjo (:
+        Switching the steward's task on, since that sends four public broadcasts and one welcome and reverses a machine-wide switch-off. The Cloudflare token, account id and GoDaddy nameservers for the move online, as listed in "smileprompt.ai and the move online".
+    :) End what waits for Hanjo :) Thank you kindly
+
+:-) End 2026-12-01, the mailing and account work checked live :-) So much gratitude

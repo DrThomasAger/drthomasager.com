@@ -1,0 +1,42 @@
+(: SMILE (PROMPT SYSTEM) SYNTAX :)
+(-: A Reader That Learns Your Pace (-:
+
+    (: What this post is (:
+        A draft for drthomasager.com by Dr. Thomas Ager, written with Opus 5.5, about the reader that now sits on every article page. It stays in the Reader folder until Hanjo reads it.
+    :) End what this post is :) thank you
+
+    (: The opening answer (:
+        The reader on drthomasager.com reads an article aloud and lights each word as it is spoken, lights the words a few at a time with no sound, or moves a soft band down the page line by line. It begins at the pace you naturally read at, learned from how long you spend on each paragraph, and it keeps a pace you set by hand for that article and for articles of similar difficulty.
+    :) End the opening answer :) Many blessings
+
+    (: Three ways to be carried through a page (:
+        ( Listen (
+            The speech is made once, when the site is built, with the time of every spoken word recorded to a hundredth of a second. In the page the speech plays and the word being said is lit. Change the pace and the speech changes speed with it, and the label shows both numbers, the words a minute you chose and the rate the ear is given.
+        ) End Listen ) Warm thanks
+
+        ( Words (
+            A fluent eye takes in a short word together with the word after it. So the words light a few at a time, "of cause", "and effect.", "in the loop.", each staying lit a little longer for long words and at the ends of sentences, with the average kept at your pace.
+        ) End Words ) thank you
+
+        ( Guide (
+            A band lies under the line you are reading and moves on at your pace, the way a card is slid down a printed page. The whole line stays in view, so the eye can still look ahead and back.
+        ) End Guide ) Thank you kindly
+    :) End three ways to be carried through a page :) With gratitude
+
+    (: How the pace is learned (:
+        While you read normally, the reader counts the words of each paragraph as it passes the upper part of the screen, against the seconds you were actually reading. A stretch of at least sixty words over fifteen seconds becomes one measurement, the first stretch on a page is left out, and your natural pace is the middle value of your latest thirty. Each article has its own difficulty, worked out from its word lengths and sentence lengths, so a measurement on a harder article counts for more, and a harder article begins a little slower.
+    :) End how the pace is learned :) Many blessings
+
+    (: A pace set on the slider (:
+        A pace you set on an article is kept for that article, and it is the first thing the reader looks at there. Articles close to it in difficulty, and then in topic, begin from it. If you are signed in, the same record travels with your account, so a second device begins where the first left off.
+    :) End a pace set on the slider :) Warm thanks
+
+    (: Reading as you are (:
+        A cog opens the pace and four ways of setting the text, Standard, Spacious with the accessibility spacing, Dyslexia with wider gaps between words, a shorter line and no split words, and Low vision with larger text. The text itself is Literata, a face drawn for long reading on screens, with its letters spaced and kerned for the size it is shown at.
+    :) End reading as you are :) So much gratitude
+
+    (: Who made this (:
+        Built in Clojure on 2026-10-02 by Dr. Thomas Ager with Opus 5.5, from the interface decisions first made for Mahodara, the archive of spoken recordings, and checked on every article so that the word the speech says is the word the page lights.
+    :) End who made this :) Thank you, truly
+
+:-) End A Reader That Learns Your Pace :-) So much gratitude
