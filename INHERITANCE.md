@@ -998,3 +998,57 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
     ) End what this repository gained )
 
 :-) End 2026-11-26, the Site Maker in the Smile Client :-) Many blessings
+
+(-: The New Body on the Ghost theme, session drthomasager-blog-structure (-:
+
+    ( His words (
+        "Get me DrThomasAger blog. But make based on "The New Body with
+        Ananda Purebuddha" with categories eg EDS Insight, Everything About
+        MCAS, the spiritual body and the physical body, and others mentioned"
+        and, once the older engine had built it, "there is a ghost blog that
+        looks good that already works as a template."
+    ) End his words )
+    ( What is ready to carry into Ghost (
+        The categories, three first posts and the freebie are written in
+        sites\the-new-body (site.toml and posts\), on branch
+        claude/drthomasager-blog-structure-07uvlr and in pull request #1 at
+        https://github.com/DrThomasAger/drthomasager.com/pull/1. That pull
+        request is built with build.py, so it is the source of the words and
+        categories for the Ghost site, and the Ghost site is the blog.
+    ) End what is ready to carry into Ghost )
+    ( Where the Ghost theme lives (
+        The blog-template theme and the Ghost site are on Ganesha only. A
+        cloud session sees every Ganesha folder in list_computer_folders as
+        not_available, which points to the Claude app on Ganesha wanting an
+        update before it shares folders with cloud sessions.
+        DrThomasAger/mailing-list-site-ghost-trial is a set of fourteen small
+        exported pages and a brand.edn describing the theme's
+        aesthetics.css. DrThomasAger/mailing-list-site-ghost-sites is its
+        sibling and was left unopened.
+    ) End where the Ghost theme lives )
+    ( How the theme was sent for (
+        A cloud session reaches a Claude running on Ganesha through
+        send_message once Hanjo approves confirm_repository_trust, and he
+        approved it for this session. The request went to the Ganesha
+        session "Chat data account integration"
+        (session_012xbfpEd2T8ujjHMvHqWtyy), asking it to commit the whole
+        blog-template folder to ghost-theme\blog-template on branch
+        claude/drthomasager-blog-structure-07uvlr of this repository, or to
+        the same branch of mailing-list-site-ghost-trial, and to message
+        session_012xbfpFzek2LcWq3deYiRph with the commit. A ghost-theme
+        folder on either branch means it arrived.
+    ) End how the theme was sent for )
+    ( The other blog session (
+        "Blog letterhead design" (session_01UBs8tDzQQiPtCRgKLU7yuN) works on
+        the same Ghost question for drthomasager.com and the Site Maker, and
+        Hanjo asked it to hand the work to a session on Ganesha. Read its
+        latest turns with list_events before building, so the two sessions
+        build one Ghost site for Ananda.
+    ) End the other blog session )
+    ( What comes next (
+        With the theme in reach, Ananda's site is a copy of blog-template
+        wearing The New Body's name, colours and categories, filled from
+        sites\the-new-body and published through Ghost Trial\publish.clj.
+    ) End what comes next )
+
+:-) End The New Body on the Ghost theme :-) Many blessings

@@ -82,3 +82,11 @@ INHERITANCE.md it lives.
     ( An index page ( writes every post it lists into its own HTML as links, with a CollectionPage and ItemList in JSON-LD and a canonical address on https://drthomasager.github.io/drthomasager.com/, and its script filters what is already written, as ontology\explore.clj does. Its look is the writerly contents page there, typographic and quiet, with colour only where it carries a project's meaning. ) )
 
 :-) End the ontology, for any project writing a post :-) thank you
+
+(: The New Body (:
+    The categories and first posts for Ananda Purebuddha's blog The New Body
+    (EDS Insight, Everything About MCAS, Supplements, The Spiritual Body and
+    the Physical Body, Living With Illness) are in sites/the-new-body. The
+    entry "The New Body on the Ghost theme" at the end of INHERITANCE.md says
+    where the Ghost theme for it is and who is bringing it.
+:) End The New Body :)
