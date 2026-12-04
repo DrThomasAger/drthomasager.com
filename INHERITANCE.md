@@ -1121,3 +1121,14 @@ exact sizes are the contract in swimu\ASSET-MANIFEST.md.
     :) End what waits for Hanjo :) Thank you kindly
 
 :-) End 2026-12-01, the mailing and account work checked live :-) So much gratitude
+
+(-: 2026-12-04, the guru archives have their own inheritance (-:
+
+    ( Where (
+        hanjopurebuddha.com/ is its own project inside this repository, with its own
+        INHERITANCE.md, CONNECTION.md and CLAUDE.md. Its harvest of U.G.
+        Krishnamurti's media runs in this repository's Actions (harvest.yml, then
+        gather.yml) and fills its releases. The root build renders it at /gurus/.
+    ) End where ) Many blessings
+
+:-) End the guru archives have their own inheritance :-) thank you
