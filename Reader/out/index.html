@@ -169,6 +169,13 @@ th { font-weight: 650; }
 .byline a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
 .making code { font-family: var(--mono); font-size: 0.9em; letter-spacing: 0; }
 .making a { color: var(--ink-soft); }
+/* The post's own authorship sentence, as build.py prints it on the site,
+   in round brackets under the byline, and absent when the post has none. */
+.authorship {
+  margin: 0.15em 0 0; color: var(--ink-soft);
+  font-size: 0.86em; line-height: 1.45; font-style: italic;
+  hyphens: manual;
+}
 
 /* The reader, after Mahodara's player. One row of controls, a drawer
    under the cog, and a note whose height is kept from the first paint so

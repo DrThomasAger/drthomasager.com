@@ -221,6 +221,14 @@ conversation behind the agent series, session
 of its 479 model entries, the other two synthetic), which is why Fable
 5.1 carries that id.
 
+A post's own `authorship:` sentence in its front matter is printed
+under the byline, character for character in round brackets, the same
+way build.py prints it on the main site (`<p class="authorship">`), and
+nothing is printed when the key is absent, empty or only spaces. On
+2026-12-08 two posts carried one, diffractive-stigmergy-and-capability-cuts
+and attentional-sparsification-and-competitive-sangha-tournaments, and
+the other 18 articles printed none.
+
 ### Mailing list and post updates
 
 Checked 2026-10-02 08:00. The
@@ -408,6 +416,17 @@ folder with
 
 ```
 bb -cp "src;test" -e "(require 'clojure.test 'reader.words-test 'reader.pace-test 'reader.timing-test) (clojure.test/run-tests 'reader.words-test 'reader.pace-test 'reader.timing-test)"
+```
+
+The byline is tested on the JVM, since `reader.build` reads markdown
+with commonmark. `test\reader\byline_test.clj` checks the authorship
+sentence with an absent, empty and spaces-only key, a gentle sentence,
+escaping, the order byline then authorship then making, and the two
+posts that carried a sentence on 2026-12-08. It runs from this folder
+with
+
+```
+clojure -Sdeps "{:paths [\"src\" \"test\"]}" -M -e "(require 'clojure.test 'reader.byline-test) (clojure.test/run-tests 'reader.byline-test)"
 ```
 
 The JVM build did not start on 2026-12-01 with 1967 MB of memory free,

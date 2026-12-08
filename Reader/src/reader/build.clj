@@ -380,6 +380,10 @@
            (str ", with "
                 (and-list (map #(str "<span class=\"author model\">" (esc (:name %)) "</span>") models))))
          "</p>"
+         ;; the post's own authorship sentence, character for character in
+         ;; round brackets as build.py prints it, and nothing when absent
+         (when-not (str/blank? (:authorship post))
+           (str "<p class=\"authorship\">(" (esc (:authorship post)) ")</p>"))
          "<p class=\"making\">"
          (str/join
           " · "
