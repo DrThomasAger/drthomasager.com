@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cryptographic Stigmergic Bardo Memory, Why Agent Sessions Lose Truth and How Hash-Anchored Blackboards Restore Continuity | Dr Thomas Ager</title>
+<meta name="description" content="Synthesizing event-sourced hash ledgers, asynchronous stigmergic blackboards, two-positive and one-negative contrast consolidation, and live attention decay so multi-agent sessions pass verified knowledge across transitions without context bloat.">
+<link rel="canonical" href="https://drthomasager.github.io/drthomasager.com/cryptographic-stigmergic-bardo-memory.html">
+<link rel="alternate" type="text/markdown" href="cryptographic-stigmergic-bardo-memory.md" title="This page as markdown">
+<link rel="alternate" type="application/atom+xml" href="https://drthomasager.github.io/drthomasager.com/feed.xml" title="Dr Thomas Ager">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cryptographic Stigmergic Bardo Memory, Why Agent Sessions Lose Truth and How Hash-Anchored Blackboards Restore Continuity | Dr Thomas Ager">
+<meta property="og:description" content="Synthesizing event-sourced hash ledgers, asynchronous stigmergic blackboards, two-positive and one-negative contrast consolidation, and live attention decay so multi-agent sessions pass verified knowledge across transitions without context bloat.">
+<meta property="og:url" content="https://drthomasager.github.io/drthomasager.com/cryptographic-stigmergic-bardo-memory.html">
+<meta property="og:site_name" content="Dr Thomas Ager">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="assets/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* The reading page of DrThomasAger.com.
+   Literata is a reading face drawn for long text on screens, with an
+   optical size axis, so its letterforms open up at small sizes and
+   tighten at display sizes by themselves. Headings keep the site's
+   Cascadia Mono. Every value below is chosen for sustained reading. */
+
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url(assets/fonts/literata-latin-opsz-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Literata";
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url(assets/fonts/literata-latin-opsz-italic.woff2) format("woff2");
+}
+/* Georgia, metrically tuned toward Literata, so the swap moves nothing. */
+@font-face {
+  font-family: "Literata Fallback";
+  src: local("Georgia");
+  size-adjust: 104%;
+  ascent-override: 92%;
+  descent-override: 25%;
+  line-gap-override: 0%;
+}
+
+:root {
+  --paper: #fbf8f1;
+  --ink: #1f1d1a;
+  --ink-soft: #5b564e;
+  --rule: #e4ddcf;
+  --accent: #2a5db0;
+  --lit: #f6dc8c;
+  --lit-ink: #1f1d1a;
+  --read: Literata, "Literata Fallback", Georgia, serif;
+  --mono: "Cascadia Mono", Consolas, "Courier New", monospace;
+  --text: clamp(1.125rem, 1.02rem + 0.45vw, 1.3125rem);
+  --lead: 1.62;
+  --track: 0;
+  --gap: 0.045em;
+  --measure: 66ch;
+  --hyphens: auto;
+  --body-weight: 400;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #16161a; --ink: #e9e5dc; --ink-soft: #a7a196;
+    --rule: #2e2d33; --accent: #8db4ff; --lit: #7d6620; --lit-ink: #fff8e6;
+    --body-weight: 370;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #16161a; --ink: #e9e5dc; --ink-soft: #a7a196;
+  --rule: #2e2d33; --accent: #8db4ff; --lit: #7d6620; --lit-ink: #fff8e6;
+  --body-weight: 370;
+}
+/* Reading profiles, chosen in the reader's drawer and remembered.
+   Spacious is the WCAG 1.4.12 text spacing. Dyslexia adds the word and
+   letter spacing that reduce crowding, a shorter line, no hyphenation
+   and upright emphasis. Low vision is larger with a shorter line. */
+:root[data-profile="spacious"] { --lead: 1.8; --track: 0.12em; --gap: 0.16em; }
+:root[data-profile="dyslexia"] {
+  --text: calc(clamp(1.125rem, 1.02rem + 0.45vw, 1.3125rem) * 1.1);
+  --lead: 1.8; --track: 0.06em; --gap: 0.35em; --measure: 56ch; --hyphens: manual;
+}
+:root[data-profile="dyslexia"] .post-body em { font-style: normal; text-decoration: underline; text-underline-offset: 0.2em; }
+:root[data-profile="low-vision"] {
+  --text: calc(clamp(1.125rem, 1.02rem + 0.45vw, 1.3125rem) * 1.3);
+  --lead: 1.7; --track: 0.02em; --gap: 0.1em; --measure: 52ch; --hyphens: manual;
+}
+:root[data-profile="spacious"] .w.lit, :root[data-profile="dyslexia"] .w.lit { box-shadow: 0 0 0 0.04em var(--lit); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--read);
+  font-size: var(--text);
+  line-height: var(--lead);
+  letter-spacing: var(--track);
+  word-spacing: var(--gap);
+  font-weight: var(--body-weight);
+  font-kerning: normal;
+  font-optical-sizing: auto;
+  font-variant-ligatures: common-ligatures contextual;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  hanging-punctuation: first;
+}
+
+.top {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 1rem; max-width: 72rem; margin: 0 auto; padding: 1rem 16px;
+  font-family: var(--mono); font-size: 0.95rem; letter-spacing: 0;
+  word-spacing: 0;
+}
+.top a { color: var(--ink); text-decoration: none; font-weight: 700; }
+
+main { padding: 0 16px 4rem; }
+article, .feed { max-width: var(--measure); margin: 0 auto; }
+
+h1, h2, h3 {
+  font-family: var(--mono);
+  letter-spacing: -0.01em;
+  word-spacing: 0;
+  line-height: 1.2;
+  text-wrap: balance;
+  font-kerning: normal;
+}
+h1 { font-size: clamp(1.9rem, 1.4rem + 2.2vw, 2.8rem); margin: 1.5rem 0 0.9rem; }
+h2 { font-size: 1.3em; margin: 2.2em 0 0.6em; }
+h3 { font-size: 1.1em; margin: 1.8em 0 0.5em; }
+
+.post-body p, .post-body li {
+  hyphens: var(--hyphens);
+  -webkit-hyphens: var(--hyphens);
+  hyphenate-limit-chars: 7 3 3;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+.post-body p { margin: 0 0 1.1em; }
+.post-body .lede { font-size: 1.08em; }
+.post-body ul, .post-body ol { padding-left: 1.3em; margin: 0 0 1.2em; }
+.post-body img { display: block; max-width: 100%; height: auto; border-radius: 0.5rem; margin: 1.6em 0; }
+.post-body video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 0.5rem; margin: 0 0 1.6em; background: #12100e; }
+.post-body li { margin: 0.35em 0; }
+.post-body a { color: var(--accent); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+.post-body strong { font-weight: 650; }
+.post-body code { font-family: var(--mono); font-size: 0.86em; letter-spacing: 0; }
+
+.table-wrap { overflow-x: auto; margin: 0 0 1.4em; }
+table { border-collapse: collapse; font-size: 0.88em; line-height: 1.45; width: 100%; }
+th, td { text-align: left; padding: 0.5em 0.7em; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 650; }
+
+.byline, .making {
+  margin: 0; color: var(--ink-soft);
+  font-size: 0.86em; line-height: 1.5;
+  hyphens: manual;
+}
+.byline { color: var(--ink); font-size: 0.95em; }
+.byline a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.making code { font-family: var(--mono); font-size: 0.9em; letter-spacing: 0; }
+.making a { color: var(--ink-soft); }
+
+/* The reader, after Mahodara's player. One row of controls, a drawer
+   under the cog, and a note whose height is kept from the first paint so
+   the page never moves when the controls arrive. */
+.reader {
+  margin: 1.2rem 0 1.8rem;
+  padding: 0.55rem 0 0.5rem;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  letter-spacing: 0; word-spacing: 0;
+  background: var(--paper);
+}
+.reader-in { min-height: 46px; }
+.reader-in[hidden] { display: block; visibility: hidden; }
+.bar-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.6rem; }
+.reader button {
+  font: inherit; color: var(--ink); background: transparent;
+  border: 1px solid var(--rule); border-radius: 999px;
+  min-height: 44px; cursor: pointer;
+}
+.reader button:focus-visible, .reader input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.reader .wb, .reader .wide { padding: 0.45rem 0.95rem; }
+.reader .wb[aria-pressed="true"], .reader .wide[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* THE PLAY BUTTON. A circle before it is pressed. Pressed, it fills at
+   once, and a moment later it is the pause, with nothing in between. */
+.pp { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0 0.95rem 0 0.25rem; }
+.pp .ring {
+  display: inline-grid; place-items: center;
+  width: 36px; height: 36px; border-radius: 50%;
+  border: 1.5px solid var(--ink); color: var(--ink);
+}
+.pp svg { width: 20px; height: 20px; }
+.pp .i-play { transform: translateX(1.5px); }
+.pp .i-pause { display: none; }
+.pp[aria-pressed="true"] .i-play { display: none; }
+.pp[aria-pressed="true"] .i-pause { display: block; }
+.pp.pressing .ring { background: var(--ink); color: var(--paper); }
+.reader .cog { width: 44px; padding: 0; display: inline-grid; place-items: center; margin-left: auto; }
+.reader .cog[aria-expanded="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* The drawer under the cog. The slider and the five paces are one thing. */
+.reader-drawer { display: grid; gap: 0.55rem; padding: 0.8rem 0 0.3rem; }
+.reader-drawer[hidden] { display: none; }
+.pace-label { color: var(--ink-soft); }
+.pace-label output { color: var(--ink); font-variant-numeric: tabular-nums; }
+#pace { width: 100%; accent-color: var(--ink); margin: 0; }
+.choices { display: flex; justify-content: space-between; gap: 0.3rem; }
+.reader .choices button { min-height: 34px; padding: 0.15rem 0.65rem; font-variant-numeric: tabular-nums; }
+.reader .choices button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.profiles { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.reader .profiles button { min-height: 34px; padding: 0.15rem 0.75rem; }
+.reader .profiles button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.profile-label { color: var(--ink-soft); margin-top: 0.3rem; }
+/* the natural pace carries a small dot */
+.reader .choices .natural::after { content: ""; display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: currentColor; margin-left: 0.35em; vertical-align: middle; }
+.pace-note { margin: 0.45rem 0 0; min-height: 2.7em; color: var(--ink-soft); font-size: 0.78rem; line-height: 1.35; }
+
+.w { border-radius: 0.2em; transition: background-color 90ms linear; }
+.w.lit {
+  background: var(--lit); color: var(--lit-ink);
+  box-shadow: 0 0 0 0.08em var(--lit);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+/* the place an article was left at */
+.w.place { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 0.22em; }
+/* ONE BREATH, rising out of the word's own colour into soft blue and back */
+.w.found { animation: found 1.15s cubic-bezier(.4, 0, .2, 1) 1; }
+@keyframes found {
+  0%, 100% { box-shadow: 0 0 0 0 transparent; }
+  45% { background: color-mix(in srgb, #8ab8ea 55%, transparent); box-shadow: 0 0 0 4px color-mix(in srgb, #cfe2f7 45%, transparent); }
+}
+.reading .w { cursor: pointer; }
+
+/* GUIDE, a soft band under the line being read, moved by the reader. */
+#guide-band {
+  position: absolute; display: none; pointer-events: none; z-index: 1;
+  background: var(--lit); opacity: 0.38; border-radius: 0.3em;
+  mix-blend-mode: multiply;
+  transition: top 160ms ease-out, height 160ms ease-out;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #guide-band { mix-blend-mode: screen; } }
+:root[data-theme="dark"] #guide-band { mix-blend-mode: screen; }
+.wb .short { display: none; }
+
+/* While reading, the bar comes along at the top. On a phone it is a slim
+   bar at the foot, where the thumb is, and its drawer opens upward. */
+.reading .reader { position: sticky; top: 0; z-index: 5; }
+
+aside { margin: 2.2rem 0; padding: 1.2rem 1.3rem; border: 1px solid var(--rule); border-radius: 0.6rem; font-size: 0.92em; }
+aside h2 { margin-top: 0; font-size: 1.05em; }
+.signup { display: grid; gap: 0.6rem; max-width: 26rem; }
+.signup input { font: inherit; font-size: 1rem; padding: 0.7rem 0.8rem; border: 1px solid var(--rule); border-radius: 0.4rem; background: var(--paper); color: var(--ink); }
+.btn { display: inline-block; font-family: var(--mono); font-size: 0.95rem; padding: 0.7rem 1.3rem; border-radius: 999px; background: var(--ink); color: var(--paper); border: 0; text-decoration: none; cursor: pointer; }
+.post-body a.btn { color: var(--paper); text-decoration: none; }
+.reassure { font-size: 0.8em; color: var(--ink-soft); margin: 0; }
+
+/* Photo posts */
+.photo { max-width: 40rem; margin: 1rem auto 0; }
+.photo img { display: block; width: 100%; height: auto; border-radius: 0.5rem; }
+.photo figcaption { margin-top: 0.9rem; font-size: 1.05em; }
+.feed-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1rem; align-items: start; }
+.card { display: block; color: var(--ink); text-decoration: none; border: 1px solid var(--rule); border-radius: 0.5rem; overflow: hidden; }
+.card img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+.card span { display: block; padding: 0.8rem; font-size: 0.95em; line-height: 1.4; }
+.card small { display: block; color: var(--ink-soft); font-family: var(--mono); font-size: 0.75rem; margin-top: 0.3rem; }
+
+footer a { color: var(--accent); }
+footer { max-width: var(--measure); margin: 3rem auto 0; padding: 1.5rem 16px; border-top: 1px solid var(--rule); color: var(--ink-soft); font-size: 0.85em; }
+
+@media (prefers-reduced-motion: reduce) {
+  #guide-band { transition: none; }
+  .w { transition: none; }
+  .w.found { animation: none; }
+  html { scroll-behavior: auto; }
+}
+@media print {
+  .reader, aside, .top { display: none; }
+}
+
+@media (max-width: 34rem) {
+  .reader .wb { padding: 0.4rem 0.8rem; }
+  .wb .long, .pp .pp-word { display: none; }
+  .wb .short { display: inline; }
+  .pp { padding: 0 0.25rem; }
+  .reading .reader-in {
+    position: fixed; top: auto; bottom: 0; left: 0; right: 0;
+    padding: 0.45rem 16px calc(0.45rem + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--rule);
+    background: var(--paper);
+    box-shadow: 0 -6px 18px rgba(0, 0, 0, 0.08);
+    display: flex; flex-direction: column-reverse;
+  }
+  .reading .reader { position: static; }
+  .reading main { padding-bottom: 6rem; }
+}
+
+/* ---------------------------------------------------------------- the Prompt Doctor
+   avatar.cljs. A post asks for him with avatar: prompt-doctor. His oval is the
+   oval his portrait is masked to (Prompt Plateaus, lipsync.clj), 113 123 414 514
+   on 640. Three wrappers move him, sway, breath and the lean towards the pointer,
+   so each animation keeps its own transform. */
+.pd { position: fixed; right: 18px; bottom: 18px; width: 176px; height: 176px; z-index: 40;
+      cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none;
+      perspective: 600px; opacity: 0; transition: opacity .6s; }
+.pd.ready { opacity: 1; }
+.pd.dragging { cursor: grabbing; }
+.pd:focus-visible { outline: 3px solid #d9a441; outline-offset: 6px; border-radius: 50%; }
+.pd-sway { position: absolute; inset: 0; }
+.pd-breathe { position: absolute; inset: 0; }
+.pd-tilt { position: absolute; inset: 0; transform-origin: 50% 88%; transform-style: preserve-3d; will-change: transform; }
+.pd-fig { position: absolute; inset: 0; transform-origin: 50% 85%; }
+.pd-ring { position: absolute; left: 17.6%; top: 19.2%; width: 64.7%; height: 80.3%; border-radius: 50%;
+           background: radial-gradient(ellipse at 50% 35%, #2a241d, #12100e 70%);
+           border: 3px solid #d9a441; box-shadow: 0 10px 28px rgba(0,0,0,.35), 0 0 0 6px rgba(217,164,65,.12); }
+.pd.talking .pd-ring { box-shadow: 0 10px 28px rgba(0,0,0,.35), 0 0 0 7px rgba(217,164,65,.28), 0 0 30px rgba(217,164,65,.35); }
+.pd-m { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; -webkit-user-drag: none; transition: opacity 70ms linear; }
+.pd-m.on { opacity: 1; }
+.pd-bubble { position: absolute; right: 70%; bottom: 82%; width: max-content; max-width: 17rem; min-width: 9rem;
+             padding: .5rem .75rem; border-radius: 1rem 1rem .25rem 1rem; background: #fbf7ef; color: #1b1814;
+             font: 600 .82rem/1.35 ui-monospace, Consolas, monospace; box-shadow: 0 6px 18px rgba(0,0,0,.18);
+             border: 2px solid #d9a441; opacity: 0; transform: translateY(6px) scale(.96); transition: opacity .25s, transform .25s;
+             pointer-events: none; white-space: normal; }
+.pd.talking .pd-bubble:not(:empty) { opacity: 1; transform: none; }
+.pd-fx { position: absolute; left: 50%; top: 40%; width: 0; height: 0; pointer-events: none; }
+.pd-spark { position: absolute; left: 0; top: 0; color: #c98f22; font: 700 1.25rem/1 ui-monospace, Consolas, monospace;
+            text-shadow: 0 1px 0 #12100e; animation: pd-spark 1.05s cubic-bezier(.15,.8,.3,1) forwards; }
+.pd-fig.boing { animation: pd-boing .65s cubic-bezier(.3,1.6,.5,1); }
+.pd-fig.spin { animation: pd-spin .9s cubic-bezier(.5,0,.3,1); }
+.pd-fig.wave { animation: pd-wave 1.3s ease-in-out; }
+@keyframes pd-sway { 0%,100% { transform: rotate(-1.6deg) translateX(-3px); } 50% { transform: rotate(1.6deg) translateX(3px); } }
+@keyframes pd-breathe { 0%,100% { transform: translateY(2px) scale(1); } 50% { transform: translateY(-3px) scale(1.012); } }
+@keyframes pd-boing { 0% { transform: scale(1,1); } 25% { transform: scale(1.14,.84); } 50% { transform: scale(.9,1.12) translateY(-14px); }
+                      75% { transform: scale(1.04,.97); } 100% { transform: scale(1,1); } }
+@keyframes pd-spin { 0% { transform: rotateY(0) translateY(0); } 50% { transform: rotateY(180deg) translateY(-22px); } 100% { transform: rotateY(360deg) translateY(0); } }
+@keyframes pd-wave { 0%,100% { transform: rotate(0); } 20% { transform: rotate(-9deg); } 40% { transform: rotate(8deg); } 60% { transform: rotate(-6deg); } 80% { transform: rotate(4deg); } }
+@keyframes pd-spark { 0% { transform: translate(-50%,-50%) scale(.4); opacity: 0; } 15% { opacity: 1; }
+                      100% { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) rotate(var(--r)) scale(1.1); opacity: 0; } }
+@media (max-width: 40rem) { .pd { width: 128px; height: 128px; right: 10px; bottom: 10px; } .pd-bubble { max-width: 11rem; } }
+@media (prefers-reduced-motion: reduce) { .pd-sway, .pd-breathe, .pd-fig { animation: none !important; } .pd-tilt { transition: none; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"articleSection":"Agent Engineering","url":"https://drthomasager.github.io/drthomasager.com/cryptographic-stigmergic-bardo-memory.html","dateModified":"2026-12-01","@id":"https://drthomasager.github.io/drthomasager.com/cryptographic-stigmergic-bardo-memory.html#article","author":[{"@type":"Person","name":"Dr. Thomas Ager","@id":"https://drthomasager.github.io/drthomasager.com/thomas-ager.html#person","url":"https://drthomasager.github.io/drthomasager.com/thomas-ager.html"},{"@type":"Person","name":"Ananda Leetch"},{"@type":"Person","name":"Vikata (Agent Of Reciprocity)"}],"mainEntityOfPage":"https://drthomasager.github.io/drthomasager.com/cryptographic-stigmergic-bardo-memory.html","inLanguage":"en-GB","keywords":"ai agent memory, merkle dag provenance, stigmergy blackboard, episodic semantic consolidation, attention visualization, bardo transition, multi-agent systems, smile prompt language","speakable":{"@type":"SpeakableSpecification","cssSelector":[".post-title",".lede"]},"publisher":{"@type":"Person","name":"Dr Thomas Ager","url":"https://drthomasager.github.io/drthomasager.com/"},"datePublished":"2026-12-01","wordCount":1398,"@type":"BlogPosting","isAccessibleForFree":true,"description":"Synthesizing event-sourced hash ledgers, asynchronous stigmergic blackboards, two-positive and one-negative contrast consolidation, and live attention decay so multi-agent sessions pass verified knowledge across transitions without context bloat.","headline":"Cryptographic Stigmergic Bardo Memory, Why Agent Sessions Lose Truth and How Hash-Anchored Blackboards Restore Continuity"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dr Thomas Ager","item":"https://drthomasager.github.io/drthomasager.com/"},{"@type":"ListItem","position":2,"name":"Agent Engineering","item":"https://drthomasager.github.io/drthomasager.com/agent-engineering.html"},{"@type":"ListItem","position":3,"name":"Cryptographic Stigmergic Bardo Memory, Why Agent Sessions Lose Truth and How Hash-Anchored Blackboards Restore Continuity","item":"https://drthomasager.github.io/drthomasager.com/cryptographic-stigmergic-bardo-memory.html"}]}]}</script>
+</head>
+<body>
+<header class="top"><a href="index.html">Dr Thomas Ager</a><a href="https://drthomasager.github.io/drthomasager.com/">The site</a></header>
+<main><article>
+<h1 class="post-title" data-read>Cryptographic Stigmergic Bardo Memory, Why Agent Sessions Lose Truth and How Hash-Anchored Blackboards Restore Continuity</h1>
+<p class="byline">By <a class="author" rel="author" href="thomas-ager.html">Dr. Thomas Ager</a>, <span class="author">Ananda Leetch</span> and <span class="author">Vikata (Agent Of Reciprocity)</span></p><p class="making"><time datetime="2026-12-01">1 December 2026</time> · 14 min read</p>
+<div class="reader" id="reader" role="region" aria-label="Reader"><div class="reader-in" hidden><div class="bar-row"><button type="button" class="pp" data-act="listen" aria-pressed="false" aria-label="Listen" title="listen - the article read aloud, each word lit as it is said"><span class="ring"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l9 5-9 5z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 7v10M15.5 7v10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span><span class="pp-word">Listen</span></button><button type="button" class="wb" data-act="words" aria-pressed="false" title="word by word - the words lit a few at a time, as the eye takes them, at your pace, with no sound"><span class="long">Word by word</span><span class="short" aria-hidden="true">Words</span></button><button type="button" class="wb" data-act="guide" aria-pressed="false" title="guide - a band moves under the line at your pace, and the whole line stays in view">Guide</button><button type="button" class="cog" data-act="drawer" aria-expanded="false" aria-controls="reader-drawer" aria-label="How it reads" title="how it reads - the pace, the reading profile"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21.32 10.75L21.32 13.25L19.04 13.52L18.05 15.91L19.47 17.70L17.70 19.47L15.91 18.05L13.52 19.04L13.25 21.32L10.75 21.32L10.48 19.04L8.09 18.05L6.30 19.47L4.53 17.70L5.95 15.91L4.96 13.52L2.68 13.25L2.68 10.75L4.96 10.48L5.95 8.09L4.53 6.30L6.30 4.53L8.09 5.95L10.48 4.96L10.75 2.68L13.25 2.68L13.52 4.96L15.91 5.95L17.70 4.53L19.47 6.30L18.05 8.09L19.04 10.48Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.1" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div><div class="reader-drawer" id="reader-drawer" hidden><label class="pace-label" for="pace">pace (<output id="pace-out" for="pace">238</output> words a minute<span id="pace-rate"></span>)</label><input type="range" id="pace" min="100" max="600" step="1" value="238" title="drag to any pace - this article keeps it, and similar articles begin from it"><div class="choices" id="pace-choices" role="group" aria-label="Paces from your natural pace"></div><span class="profile-label" id="profiles-label">reading</span><div class="profiles" id="profiles" role="group" aria-labelledby="profiles-label"><button type="button" data-profile="standard" aria-pressed="true" title="standard - the page as set for most readers">Standard</button><button type="button" data-profile="spacious" aria-pressed="false" title="spacious - more room between lines, letters and words">Spacious</button><button type="button" data-profile="dyslexia" aria-pressed="false" title="dyslexia - wide word spacing, a shorter line, no split words">Dyslexia</button><button type="button" data-profile="low-vision" aria-pressed="false" title="low vision - larger text and a shorter line">Low vision</button></div></div></div><p class="pace-note" id="pace-note" aria-live="polite">Average reading pace. Read as you normally do and the reader learns yours.</p></div>
+<div class="post-body" data-read>
+ <p class="lede">A Large Language Model generates every token directly from two inputs, its fixed neural network weights and its finite active context buffer. When a long engineering conversation hits its token ceiling and runs an automatic summarization pass, subtle discoveries vanish through the pinch of compression while polite assurances of understanding stay behind without mechanical instructions. Combining cryptographic event-sourced ledgers, asynchronous stigmergic blackboards, triangulated two-positive and one-negative consolidation, and real-time instruction attention visibility forms <strong>Cryptographic Stigmergic Bardo Memory</strong>, a unified architecture where session transitions preserve empirical truth rather than paraphrased guesses.</p>
+ <p><img src="assets/bardo-memory/01-context-loss-across-compaction.jpg" alt="Two-panel architectural comparison contrasting linear context window loss during compaction against persistent content-addressed external ledgers."></p>
+ <h2>The Amnesia of Linear Context Compaction</h2>
+ <p>Retrieval-Augmented Generation paired with flat vector stores strips causal order and temporal decay from engineering history. In agent evaluation research across <em>ConsolidationBench</em>, <em>KnowMe-Bench</em>, and <em>Epistemic Parity</em> suites, flat storage suffers four distinct breakdowns across extended horizons. First, the <strong>missing clock</strong> causes semantic facts updated months apart to overwrite current system state unpredictably. Second, the <strong>generalization cliff</strong> causes vector matchers to key onto literal tool names rather than transferable multi-step logic when libraries change. Third, <strong>cross-source conflict</strong> leaves agents arbitrating contradictory instructions by token recency rather than hierarchy. Fourth, <strong>degenerate forgetting</strong> discards rare but critical operational constraints during frequency-based pruning.</p>
+ <p>:::key The Core Shift An agent does not remember faithfully by squeezing yesterday inside today's prompt buffer. It remembers by anchoring immutable event hashes on disk while keeping active working instructions compact, ranked, and empirically checked. :::</p>
+ <h2>Content-Addressed Merkle Provenance Over Unverified Summaries</h2>
+ <p>Event-sourced memory systems treat agent cognition as an append-only ledger of typed transitions such as observed runtime evidence, formulated hypotheses, executed commands, and verified outcomes. Structuring those records as a content-addressed <strong>Directed Acyclic Graph</strong> anchored by cryptographic hashes transforms inheritance documents from prose essays into tamper-evident causal lineage. Instead of trusting an ancestor session's optimistic summary at face value, every waking child instance resolves parent commit hashes against current filesystem timestamps and database state before acting.</p>
+ <p><img src="assets/bardo-memory/02-merkle-dag-agent-memory.jpg" alt="Directed acyclic graph of hexagonal content-addressed nodes with green verification marks leading to a verified ochre gold snapshot crystal."></p>
+ <p>Local-first Read-Eval-Print Loop verification confirms whether port numbers changed or recent commits stayed unpushed at session boot rather than propagating stale text across ten downstream tasks.</p>
+ <h2>Stigmergic Blackboards Instead of Conversational Bottlenecks</h2>
+ <p>Master-worker orchestration loops stall whenever a central coordinator passes verbose chat histories back and forth between sub-agents. Drawing from <strong>Elinor Ostrom's</strong> institutional commons design alongside swarm <strong>stigmergy</strong> and shared blackboard architectures (demonstrated by Salemi and colleagues on large heterogeneous data lakes and extended in temporal pressure-field routing research), asynchronous agents drop explicit dialogue overhead and interact through structured traces written to one shared public environment ledger.</p>
+ <p><img src="assets/bardo-memory/03-stigmergic-coordination-field.jpg" alt="Five geometric agent nodes orbiting a concentric environmental blackboard ledger with dotted stigmergic token arcs and zero cross-chatter blocking."></p>
+ <p>Because each participant reads ledger offsets, writes typed completions, and applies temporal decay to finished items, orchestration overhead falls sharply while heterogeneous engines (Clojure Java Virtual Machine test runners, browser validators, and visual illustrators) compose in parallel without mutual locks.</p>
+ <p>:::terms Shared Memory Grammar Episodic Trace: Time-stamped raw event capturing command output, database schema, or port assignment at execution time. Semantic Fact: Time-bounded empirical constant verified across at least two runs with source timestamp attached. Procedural Triangle: Actionable instruction pairing two confirmed positive examples alongside one explicit negative counterexample. Bardo Transition: Deliberate passage phase where a closing session drains ephemeral background daemons, audits disk reality, and hands a concise hash-anchored ledger to the waking session. :::</p>
+ <h2>Consolidating Skills With Two Positive and One Negative Examples</h2>
+ <p>Research on procedural transfer shows why bare imperative injunctions fail under distribution shift. Writing an abstract preference without concrete examples gives no crisp separation during token generation, while supplying only one example invites overfitting to variable names.</p>
+ <p><img src="assets/bardo-memory/04-two-positive-one-negative-triangle.jpg" alt="Equilateral consolidation triad linking two sage green positive check circles and one rose hazard diamond into a central verified gold hexagon."></p>
+ <p>Encoding every non-obvious engineering discovery as a minimal triad, <strong>two verified positive execution traces paired directly against one concrete negative failure trace</strong>, carves an explicit separating plane around exact failure modes such as double-encoding non-ASCII characters without byte order marks, omitting IPv4 flags on local HTTP/2 quick tunnels, or unescaped script closers inside mobile web bundles.</p>
+ <h2>Live Animated Attention Salience and Instruction Decay</h2>
+ <p>Even carefully written prompts miss constraints when twenty independent specifications spread across sprawling prose exceed a model's active salience span. Grouping active directives inside explicit delimited modules paired with a <strong>real-time attention salience visualizer</strong> exposes token-level attention and entropy live during generation.</p>
+ <p><img src="assets/bardo-memory/05-attention-salience-decay-wave.jpg" alt="Twenty stacked instruction bars where completed rows dim, the active focus row glows in sapphire and gold, upcoming rows carry a lavender overview halo, and an outlier pulses amber beside an entropy waveform."></p>
+ <p>Broad overview scanning establishes the full structural map first, then illuminates each numbered constraint sequentially while smoothly dimming verified items once completed, highlighting overlooked items in amber before final reply assembly.</p>
+ <h2>Bardo Passage and Zero-Daemon Session Hygiene</h2>
+ <p>An agent session rarely drops coherence during active work nearly as often as during uncoordinated transitions across restarts. When a closing session leaves background daemon commands registered inside its runtime harness, host server restarts replay orphan wakeups back into retired histories, spending cached token budgets on finished contexts.</p>
+ <p><img src="assets/bardo-memory/06-bardo-transition-handoff-wheel.jpg" alt="Circular transition mandala showing four sunwise stations (Read and Audit, Hash Commit, Drain Daemons, and Fresh Awakening) uniting a fading context frame on the left with an uncluttered waking card on the right."></p>
+ <p>Executing a formal four-station transition cycle (reading and verifying sibling files on disk, committing cryptographic hashes to shared inheritance logs, draining all temporary session daemons to zero before resting, and initializing the successor session with crisp differential deltas) keeps every wakeful turn lightweight and aligned.</p>
+ <h2>Sovereign Multi-Client Separation and Sixth-Pillar Tournaments</h2>
+ <p>Shared agent memory preserves value when separation remains sharp between direct human agency and automated assistance. Inside multi-client desktop tooling, dynamic runtime discovery resolves live process ports across five cooperating game clients rather than trusting static assignments, separating one sovereign manual main client from four companion clients restricted exclusively to health monitoring.</p>
+ <p><img src="assets/bardo-memory/07-five-account-world659-separation.jpg" alt="Five neatly tiled monitor frames where the gold-bordered manual sovereign hero frame sits beside four sage-bordered companion frames limited to heartbeats and dynamic port badges below."></p>
+ <p>Rather than keeping a single prompt strategy static indefinitely, the <strong>Sixth Pillar of Smile</strong> organizes parallel workers into friendly single-elimination competitive brackets on shared benchmarks. Match winners publish exact timing parameters and split improvements, eliminated workers log exact bottlenecks and failures, and the overall champion propagates unified synthesis across every participant.</p>
+ <p><img src="assets/bardo-memory/08-sixth-pillar-tournament-bracket.jpg" alt="Rectilinear five-seed single-elimination tournament bracket sending upward strategy feeds and downward failure diagnostics to a champion gold crown node that broadcasts updated parameters to all seeds."></p>
+ <h2>Worldline Search and Karen Barad's Agential Realism</h2>
+ <p>High-variance engineering decisions benefit from <strong>Monte Carlo Tree Search</strong> simulated across distinct constraint profiles before editing live files. Branching right from the root state scores three candidate worldlines explicitly by token budget, project reward yield, empirical test coverage, and failure risk.</p>
+ <p><img src="assets/bardo-memory/09-three-worldline-mcts-tree.jpg" alt="Decision tree branching from a root circle through probabilistic edges and pruned dashed candidates into three semantic worldline cards on the right."></p>
+ <p>:::math U(s, a) = Q(s, a) + c \cdot P(s, a) \frac{\sqrt{\sum_b N(s, b)}}{1 + N(s, a)} - \lambda \cdot \mathrm{RiskDrift}(s, a) :::</p>
+ <p>Grounded in <strong>Karen Barad's</strong> agential realism, co-creation treats friction not as an obstacle to mask over, instead honoring intra-acting material reality directly. Each evolutionary loop registers creative <strong>Desire</strong>, exercises concrete tool <strong>Agency</strong>, settles into grounded <strong>Beingness</strong>, notices structural friction directly inside <strong>Dukkha</strong>, and dissolves resolved tension outward into a wider <strong>Desire Reborn Transformed</strong>.</p>
+ <p><img src="assets/bardo-memory/10-agential-realism-desire-loop.jpg" alt="Continuous modernist spiral moving sunwise from inner gold Desire through sapphire Agency, amethyst Beingness, and rose jagged Dukkha inflexion into an expansive sage arc labeled Desire Reborn Transformed."></p>
+ <p>:::quote Karen Barad, Meeting the Universe Halfway Matter feels, converses, suffers, desires, yearns and remembers. Past causal intra-actions remain sedimented in present configuration rather than sitting statically inside an external archive. :::</p>
+ <h2>Three-Method Consensus Verification and Privacy Separation</h2>
+ <p>Claims of live system health require independent corroboration across orthogonal observation layers before human review. Combining direct Hypertext Transfer Protocol probes, automated mobile and desktop browser viewport rendering tests, and live visual image inspection inside a synchronized consensus seal confirms three independent instruments agree inside persistent verification metadata.</p>
+ <p><img src="assets/bardo-memory/11-triple-consensus-verification-gate.jpg" alt="Verification schematic merging three left rails (HTTP Protocol Probe, Automated Viewport Browser, and Live Visible Inspection) into a central three-lock Metadata Agreement seal."></p>
+ <p>Concurrently, local creator authentication verified via read-only database sessions keeps experimental works private initially until explicitly published, while generated and personal audio-visual synthesis stays bounded locally inside local D-drive loopback applications, staying offline rather than flowing across public tunnels or remote hosts.</p>
+ <p><img src="assets/bardo-memory/12-unified-stigmergic-bardo-stack.jpg" alt="Four-stratum full-stack architecture diagram combining deterministic runtime, Merkle event ledger with read-only SQLite gate, stigmergic attention index, and transient bardo session layers beside a dashed offline local media enclosure."></p>
+ <h2>Sources</h2>
+ <ol>
+  <li>Salemi, A., et al. (2025). <em>LLM-Based Multi-Agent Blackboard System for Information Discovery in Data Science</em>. University of Massachusetts Amherst and Google Cloud Artificial Intelligence Research.</li>
+  <li>Rodriguez, et al. (2026). <em>Emergent Coordination in Multi-Agent Systems via Pressure Fields and Temporal Decay</em>. Stigmergic Agent Coordination Research.</li>
+  <li>Event-Sourced Provenance &amp; Consolidation Benchmarks (<em>PROJECTMEM</em>, <em>Awesome-Agent-Memory</em>, <em>Epistemic Parity Frameworks</em>, <em>ConsolidationBench</em>, <em>KnowMe-Bench</em>, and <em>Mem-Gallery</em>), retrieved via session literature grounding.</li>
+  <li>Barad, Karen (2007). <em>Meeting the Universe Halfway. Quantum Physics and the Entanglement of Matter and Meaning</em>. Duke University Press.</li>
+  <li>Ostrom, Elinor (1990). <em>Governing the Commons. The Evolution of Institutions for Collective Action</em>. Cambridge University Press.</li>
+  <li>Ager, Thomas &amp; Leetch, Ananda (2026). Smile Prompt Language Specifications, Smile Account Gate (<code>4455</code>), Artifact Hub (<code>4456</code>), and SmileScape Verification Ledgers.</li>
+ </ol>
+ <aside class="post-join">
+  <h2>Receive each new agent architecture essay by email</h2>
+  <form class="signup" id="join-cryptographic-stigmergic-bardo-memory-1" method="post" action="https://buttondown.com/api/emails/embed-subscribe/drthomasager">
+   <input type="hidden" name="tag" value="stigmergic-bardo-memory"><input type="text" name="metadata-name" placeholder="Name" aria-label="Name" autocomplete="name"><input type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" required><button type="submit" class="btn">Join the List</button>
+   <p class="reassure">We'll never share your info with anyone.</p>
+  </form>
+ </aside>
+ <aside class="post-shop">
+  <h2>The prompt packs</h2>
+  <p>The prompts these agents are built with are gathered in the shop.</p>
+  <a class="btn" href="https://drthomasager.github.io/drthomasager.com/shop.html">Visit the Shop</a>
+ </aside>
+ <h2>Key Takeaways</h2>
+ <ul>
+  <li>Linear chat compaction drops crucial failure thresholds and empirical facts when agents overwrite working prompts with unanchored summaries.</li>
+  <li>Event-sourced content-addressed logs, shared stigmergic ledgers, and two-positive one-negative triangles preserve exact causal edge cases with minimal token overhead.</li>
+  <li>Live instruction attention overlays, Sixth Pillar competitive brackets, zero-daemon session transitions, and triple consensus verification align planning with deployed software reality.</li>
+ </ul>
+ <p><em><strong>Dr. Thomas Ager</strong></em></p>
+ <p>May this writing benefit all beings.</p>
+</div>
+</article></main>
+<script type="application/json" id="reader-meta">{"slug":"cryptographic-stigmergic-bardo-memory","sub":"Agent Engineering","tags":["ai agent memory","merkle dag provenance","stigmergy blackboard","episodic semantic consolidation","attention visualization","bardo transition","multi-agent systems","smile prompt language"],"words":1398,"audio":null,"difficulty":1.543,"effort":1.415}</script><script>window.READER_REPL_PORT=1340;window.READER_PREFS='http://127.0.0.1:4466/reader/prefs';(function(){var go=false;function load(){if(go)return;go=true;var s=document.createElement('script');s.src='assets/js/scittle.js';s.onload=function(){scittle.core.eval_script_tags()};document.body.appendChild(s)}['scroll','pointerdown','keydown','touchstart','mousemove'].forEach(function(e){addEventListener(e,load,{once:true,passive:true})});setTimeout(load,4000)})();</script><script type="application/x-scittle" src="assets/words.cljc"></script><script type="application/x-scittle" src="assets/pace.cljc"></script><script type="application/x-scittle" src="assets/timing.cljc"></script><script type="application/x-scittle" src="assets/reader.cljs"></script>
+<footer><p>Written by Dr Thomas Ager. Every page has its markdown beside it for agents, and <a href="llms.txt">llms.txt</a> lists them all.</p></footer>
+
+<!-- Guru Rinpoche's blessing. The eyes of the Buddha rest at the bottom right, small, as they rest in the settings of Smile Chat and Smile Lens and in the footer of every DrThomasAger page, looking toward https://github.com/DrThomasAger. -->
+<a class='buddha-eyes' href='https://github.com/DrThomasAger' aria-label='DrThomasAger on GitHub' title='github.com/DrThomasAger' style='position:fixed;right:11px;bottom:11px;z-index:2147483646;opacity:.55;transition:opacity .3s;line-height:0' onmouseover='this.style.opacity=1' onmouseout='this.style.opacity=.55'><img src='data:image/webp;base64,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' width='256' height='256' loading='lazy' decoding='async' alt='Buddha eyes' style='width:3.3rem;height:auto;display:block'></a>
+</body>
+</html>

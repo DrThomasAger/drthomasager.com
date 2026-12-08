@@ -572,6 +572,23 @@ interfaces, etc"
 - Playwright with `clock.install()` and `route.fulfill` from `Reader\out`
   tests timed behaviour such as dwell measurement in seconds of real time,
   with no server running.
+- The browser pane of the Claude desktop app paints no frames while it
+  is out of view, and its timers keep running (0 animation frames and 15
+  timer calls in 1.5 seconds on 2026-12-08). Anything in the page that
+  moves once per painted frame does not move there. Listen now lights
+  words from the audio's clock with timers (`Reader\src\reader\timing.cljc`).
+  The same pane's audio element stopped at 2.955 s with media error 2
+  after 64 range requests that `bb serve` answered correctly, so Listen
+  fetches the whole mp3 once and plays it from a blob, and an audio error
+  hands over to the browser's own speech from the lit word. The page's
+  ClojureScript is evaluated in the pane with
+  `scittle.core.eval_string("(in-ns 'reader) ...")` through the pane's
+  JavaScript tool, which reads `@state` directly.
+- The tests are in `Reader\test\reader\` and run in Babashka with
+  `-cp "src;test"` (a semicolon on Windows), 13 tests and 61 assertions
+  across words, pace and timing on 2026-12-08. The JVM build would not
+  start on 2026-12-01 with 1967 MB of memory free, which is why the tests
+  were written for Babashka.
 - Mahodara runs at http://127.0.0.1:8888/Claude/Projects/Transcribe%20Voice%20Memos/timeline-viewer/timeline.html
   and its player code in `C:\Users\hanjo\Claude\Projects\Transcribe Voice Memos\timeline-viewer\build_players.py`
   and `build_timeline.py` carries Hanjo's interface decisions beside the

@@ -1,9 +1,24 @@
-Sections whose first sentence does not answer on its own, 3 of them. Nothing was changed.
+Sections whose first sentence does not answer on its own, 6 of them. Nothing was changed.
 
 an-introduction-to-24-7-insight-contemplation-into-the-nature-of-reality-are-you-already-doing-this-ancient-lost-secret-technique
   ## Are you already doing this?
   opens with "here"
   Here is the good news, and it is the heart of this post.
+
+attentional-sparsification-and-competitive-sangha-tournaments
+  ## Tiled Delimiter Spans and Real-Time Visual Attention
+  52 words
+  The Smile prompt language solves unchunked instruction blur by wrapping every semantic unit inside mirrored emoticon faces arranged across balanced four-space indentation depths[[note: Every outer section opens with `(-:` and closes with `:-)`, primary semantic modules use `(:` mirrored by `:)`, sub-parts step inward with `(` and `)`, square brackets `[= .
+
+attentional-sparsification-and-competitive-sangha-tournaments
+  ## Backward Failure-Trace Propagation and Strategy Crossover
+  42 words
+  Recent multi-agent self-play evaluations such as evolutionary competitive programming and cooperative troubleshooting benchmarks established why binary win/loss flags stall iterative improvement, because errors propagate forward across trajectory nodes so optimization requires tracing failures backward to their root transition before updating agent strategy.
+
+cybernetic-buddhism-for-ai-ethics
+  ## One being, one world
+  opens with "there"
+  There is another piece, and it came from a conversation between Ananda and me.
 
 do-ai-agents-have-memory
   ## Memory is what the agent has undergone

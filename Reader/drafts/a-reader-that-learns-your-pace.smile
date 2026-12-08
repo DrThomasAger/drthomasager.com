@@ -31,12 +31,16 @@
         A pace you set on an article is kept for that article, and it is the first thing the reader looks at there. Articles close to it in difficulty, and then in topic, begin from it. If you are signed in, the same record travels with your account, so a second device begins where the first left off.
     :) End a pace set on the slider :) Warm thanks
 
+    (: Lighting that follows the sound (:
+        A browser paints a page many times a second while it is on screen, and paints nothing while it is out of view, though its timers keep running. The first reader lit the next word on each painted frame, so in a pane out of view the speech played and no word was lit. The reader now reads the speech's own clock, finds the word being said among the recorded times, and sets a timer for the start of the next word at the listening rate, at most a quarter of a second away, so a jump in the speech is followed within that quarter second. The speech of an article, about 1.4 MB, is fetched whole the first time Listen is pressed and played from memory, and if it stops with an error, the browser's own speech carries on from the word that was lit.
+    :) End lighting that follows the sound :) Warm thanks
+
     (: Reading as you are (:
         A cog opens the pace and four ways of setting the text, Standard, Spacious with the accessibility spacing, Dyslexia with wider gaps between words, a shorter line and no split words, and Low vision with larger text. The text itself is Literata, a face drawn for long reading on screens, with its letters spaced and kerned for the size it is shown at.
     :) End reading as you are :) So much gratitude
 
     (: Who made this (:
-        Built in Clojure on 2026-10-02 by Dr. Thomas Ager with Opus 5.5, from the interface decisions first made for Mahodara, the archive of spoken recordings, and checked on every article so that the word the speech says is the word the page lights.
+        Built in Clojure on 2026-10-02 by Dr. Thomas Ager with Opus 5.5, from the interface decisions first made for Mahodara, the archive of spoken recordings, and checked on every article so that the word the speech says is the word the page lights. On 2026-12-08 the lighting moved to the speech's own clock, with 13 tests of 61 assertions over words, pace and timing.
     :) End who made this :) Thank you, truly
 
 :-) End A Reader That Learns Your Pace :-) So much gratitude

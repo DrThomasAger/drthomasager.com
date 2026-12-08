@@ -18,6 +18,12 @@ a podcast feed with its cover come out of the same build. Nothing is
 pushed. The order for taking it live is the section "Joining the Reader
 into drthomasager.com" below.
 
+On 2026-12-08 Listen was changed to light words from the audio's own
+clock and to play its speech from one whole download, after it lit
+nothing in the browser pane of the Claude desktop app. The chapter
+"Listen in the built-in browser pane, and the tests" has the causes and
+the readings.
+
 The chapters after "How each request was met" are dated and in the order
 the work happened, each one adding to the one before.
 
@@ -53,6 +59,8 @@ the work happened, each one adding to the one before.
 | The reader in the page | `src\reader\reader.cljs` | ClojureScript through Scittle, no compile step |
 | One rule for what a word is, and fixation units | `src\reader\words.cljc` | Clojure on the JVM and in Scittle |
 | Pace as a record of facts | `src\reader\pace.cljc` | Clojure on the JVM and in Scittle |
+| Which spoken word is lit, and when to look again | `src\reader\timing.cljc` | Clojure on the JVM, in Babashka and in Scittle |
+| Tests of words, pace and timing | `test\reader\*_test.clj` | Babashka |
 | The words check | `src\reader\check.clj` | Clojure, headless Edge |
 | The one-JVM workshop | `src\reader\dev.clj` | Clojure on the JVM |
 | Reader settings kept with accounts | `src\reader\prefs.clj`, data in `prefs.db` | Clojure on the JVM, port 4466 |
@@ -361,6 +369,49 @@ dark ground with the purple shade (the site has its own palette).
 
 Checked in Chromium at 1280 and 390 wide. Lighthouse still reads 100 in
 all five categories on the article, CLS 0.
+
+## Listen in the built-in browser pane, and the tests (2026-12-08)
+
+Pressing Listen in the browser pane of the Claude desktop app played the
+speech and lit no word. Two separate causes were found, each read
+directly in the pane.
+
+The lighting moved once per painted frame (requestAnimationFrame). A
+page whose pane is out of view paints no frames, and in 1.5 seconds it
+drew 0 frames while its timers ran 15 times. The lighting now follows
+the audio's own clock with a timer. `reader.timing/index-at` finds the
+word being said, `reader.timing/next-wait-ms` sets the timer for the
+start of the next word at the listening rate, between 15 and 250 ms,
+and the audio's playing, seeked and ratechange events set it again at
+once.
+
+The audio then stopped at 2.955 seconds with media error 2 (network)
+while the whole file read as buffered. The pane had made 64 range
+requests, and curl showed `bb serve` answering each range correctly
+(206, bytes 1048576-1377935, 329359 bytes, and 1377936 bytes whole). The
+speech of one article is about 1.4 MB, so Listen now fetches the mp3
+once as a whole file and plays it from memory (a blob address), the
+same on every server. If the audio still stops with an error, the
+browser's own speech carries on from the lit word.
+
+Rechecked in the pane. Ten seconds of Listen lit word 85 "sessions"
+through word 104 "sessions", about 1.7 seconds of speech each second at
+the 1.668 listening rate, with no error. An error raised on purpose at
+word 105 "Training" handed over to the browser's speech, which went on
+to word 107 "weights". Word by word and Guide light as before.
+
+`reader.timing` is a .cljc file, loaded by the page through Scittle as
+its own script tag and tested in Babashka, where it gives the same
+answers as in the page. The tests are in `test\reader\`, 13 tests with
+61 assertions across words, pace and timing, 0 failures, run from this
+folder with
+
+```
+bb -cp "src;test" -e "(require 'clojure.test 'reader.words-test 'reader.pace-test 'reader.timing-test) (clojure.test/run-tests 'reader.words-test 'reader.pace-test 'reader.timing-test)"
+```
+
+The JVM build did not start on 2026-12-01 with 1967 MB of memory free,
+and on 2026-12-08 it built 20 articles and 1 photo post.
 
 ## Decisions made without Hanjo's input
 

@@ -506,6 +506,7 @@
        "addEventListener(e,load,{once:true,passive:true})});setTimeout(load,4000)})();</script>"
        "<script type=\"application/x-scittle\" src=\"assets/words.cljc\"></script>"
        "<script type=\"application/x-scittle\" src=\"assets/pace.cljc\"></script>"
+       "<script type=\"application/x-scittle\" src=\"assets/timing.cljc\"></script>"
        "<script type=\"application/x-scittle\" src=\"assets/reader.cljs\"></script>"))
 
 (defn- reader-bar
@@ -737,6 +738,7 @@
                      ["static/favicon.svg" "assets/favicon.svg"]
                      ["src/reader/words.cljc" "assets/words.cljc"]
                      ["src/reader/pace.cljc" "assets/pace.cljc"]
+                     ["src/reader/timing.cljc" "assets/timing.cljc"]
                      ["src/reader/reader.cljs" "assets/reader.cljs"]
                      ["static/avatar.cljs" "assets/avatar.cljs"]]]
     (let [dst (io/file out-dir to)]

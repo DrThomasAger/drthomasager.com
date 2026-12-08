@@ -21,7 +21,8 @@
                   or tags begin from it."
   (:require [clojure.string :as str]
             [reader.words :as wd]
-            [reader.pace :as pace]))
+            [reader.pace :as pace]
+            [reader.timing :as timing]))
 
 ;; ---------------------------------------------------------------- settings
 
@@ -31,9 +32,9 @@
 (def max-wpm pace/max-wpm)
 (def block-sel wd/block-selector)
 
-(declare sync-buttons! finish!)
+(declare sync-buttons! finish! stop! browser-speak!)
 
-(defonce state (atom {:mode nil :i -1 :timer nil :raf nil :audio nil :times nil}))
+(defonce state (atom {:mode nil :i -1 :timer nil :audio nil :times nil}))
 (defonce words (atom []))
 
 (def page-meta
@@ -357,24 +358,50 @@
       (set! (.-playbackRate a) r)
       (show-rate! (when (= :listen (:mode @state)) r)))))
 
-(defn- index-at [times t]
-  (loop [lo 0 hi (dec (count times)) best -1]
-    (if (> lo hi) best
-        (let [mid (quot (+ lo hi) 2)]
-          (if (<= (first (nth times mid)) t) (recur (inc mid) hi mid) (recur lo (dec mid) best))))))
+;; THE WORD FOLLOWS THE SOUND BY ITS OWN CLOCK (2026-12-08). The lighting
+;; first followed the audio once per painted frame. A page that paints no
+;; frames, in a pane or tab out of view, or a window covered by another,
+;; played the speech and lit nothing (measured in the built-in browser pane,
+;; 0 frames in 1.5 seconds while timers ran 15 times). The lighting now
+;; reads the audio's time, lights the word being said, and sets a timer for
+;; the moment the next word begins at the present playback rate, so it runs
+;; whether or not the page paints. Seeking, a change of rate, and the audio
+;; starting or pausing set it again at once.
 
 (defn- follow! []
-  (when-let [a (:audio @state)]
-    (let [i (index-at (:times @state) (.-currentTime a))]
-      (when (and (>= i 0) (not= i (:i @state))) (light! i)))
-    (swap! state assoc :raf (js/requestAnimationFrame follow!))))
+  (when-let [t (:timer @state)] (js/clearTimeout t))
+  (let [a (:audio @state)]
+    (when (and a (= :listen (:mode @state)) (not (.-paused a)))
+      (let [times (:times @state)
+            t (.-currentTime a)
+            i (timing/index-at times t)]
+        (when (and (>= i 0) (not= i (:i @state))) (light! i))
+        (swap! state assoc :timer
+               (js/setTimeout follow! (timing/next-wait-ms times i t (.-playbackRate a))))))))
+
+(defn- watch-audio!
+  "Once per audio element, the events that move the sound's clock set the
+  lighting again at once."
+  [a]
+  (when-not (.-readerWatched a)
+    (set! (.-readerWatched a) true)
+    (doseq [ev ["playing" "seeked" "ratechange"]]
+      (.addEventListener a ev (fn [_] (follow!))))
+    ;; if the speech stops with an error, the browser's own speech carries
+    ;; on from the word that was lit
+    (.addEventListener a "error"
+                       (fn [_]
+                         (when (= :listen (:mode @state))
+                           (js/console.warn "reader: the speech stopped with error"
+                                            (some-> (.-error a) .-code))
+                           (browser-speak! (max 0 (:i @state))))))))
 
 (defn- speech-ok? [data]
   (and data (= (.-count data) (count @words))
        (= (.-first data) (.-textContent (first @words)))
        (= (.-last data) (.-textContent (last @words)))))
 
-(defn- browser-speak! [from]
+(defn browser-speak! [from]
   ;; Speaks block by block with the browser's own speech, lighting words
   ;; from its boundary events. Used when no rendered speech exists.
   (let [ws @words
@@ -396,22 +423,52 @@
                         (finish!)))))
     (.speak js/speechSynthesis u)))
 
+;; THE SPEECH IS FETCHED WHOLE, ONCE (2026-12-08). Played from its address,
+;; the audio element asked the server for ranges as it went, and in the
+;; built-in browser pane it made 64 range requests and stopped at 2.96
+;; seconds with a network error (code 2) while the file was fully buffered
+;; and the server answered every range correctly. The speech of one article
+;; is about 1.4 MB, so it is fetched once as a whole file when Listen is
+;; first pressed and played from memory, the same on every server.
+
+(defonce speech-blob-url (atom nil))
+
+(defn- speech-audio
+  "A promise of [timing data, audio element] for this article's speech."
+  [base]
+  (if-let [a (:audio @state)]
+    (-> (js/fetch (str base ".json")) (.then #(.json %)) (.then (fn [d] [d a])))
+    (-> (js/Promise.all
+         (clj->js [(-> (js/fetch (str base ".json")) (.then #(.json %)))
+                   (-> (js/fetch (str base ".mp3"))
+                       (.then (fn [r] (if (.-ok r) (.blob r) (throw (js/Error. (str "speech " (.-status r))))))))]))
+        (.then (fn [[d blob]]
+                 (let [u (js/URL.createObjectURL blob)]
+                   (reset! speech-blob-url u)
+                   [d (js/Audio. u)]))))))
+
 (defn- listen! [from]
   (if-let [base (:audio page-meta)]
-    (-> (js/fetch (str base ".json"))
-        (.then #(.json %))
-        (.then (fn [data]
+    (-> (speech-audio base)
+        (.then (fn [[data a]]
                  (if (speech-ok? data)
-                   (let [times (js->clj (.-times data))
-                         a (or (:audio @state) (js/Audio. (str base ".mp3")))]
+                   (let [times (js->clj (.-times data))]
                      (swap! state assoc :audio a :times times)
                      (set! (.-onended a) (fn [_] (finish!)))
+                     (watch-audio! a)
                      (apply-rate!)
                      (set! (.-currentTime a) (max 0 (- (first (nth times from)) 0.05)))
-                     (.play a)
-                     (follow!))
+                     ;; the "playing" event starts the lighting. If the
+                     ;; browser declines to play, the reader stops and says so.
+                     (-> (.play a)
+                         (.catch (fn [e]
+                                   (js/console.warn "reader: the speech did not start," (str e))
+                                   (stop!) (sync-buttons!)
+                                   (note! "The speech did not start in this browser. Press Listen again, or use Words or Guide.")))))
                    (browser-speak! from))))
-        (.catch (fn [_] (browser-speak! from))))
+        (.catch (fn [e]
+                  (js/console.warn "reader: rendered speech unavailable, using the browser's speech," (str e))
+                  (browser-speak! from))))
     (browser-speak! from)))
 
 ;; ---------------------------------------------------------------- modes
@@ -426,12 +483,11 @@
       (update-store! assoc-in [:places (keyword (:slug page-meta))] i))))
 
 (defn stop! []
-  (let [{:keys [timer raf audio]} @state]
+  (let [{:keys [timer audio]} @state]
     (when timer (js/clearTimeout timer))
-    (when raf (js/cancelAnimationFrame raf))
     (when audio (.pause audio))
     (when (.-speechSynthesis js/window) (.cancel js/speechSynthesis))
-    (swap! state assoc :mode nil :timer nil :raf nil)
+    (swap! state assoc :mode nil :timer nil)
     (some-> (js/document.getElementById "guide-band") .-style (.setProperty "display" "none"))
     (show-rate! nil)
     (save-place!)
