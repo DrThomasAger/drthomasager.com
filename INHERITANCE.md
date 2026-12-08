@@ -1147,3 +1147,19 @@ cleared.
     :) End the library, read the same day :) With gratitude
 
 :-) End 2026-12-01, the mailing and account work checked live :-) So much gratitude
+
+(-: 2026-12-08, the four blog looks read again with Ghost down, session drthomasager-82 (-:
+
+    (: What the evening found (:
+        Room for Ghost was short all evening, 1062 MB free at 21.34 and 5632 MB at about 21.55 against the 6144 the room check asks for, with 68 Claude processes using 16972 MB, so no Ghost site ran and nothing was ended. Reading the 18 October photographs in D:\Claude\Projects\Ghost Trial\shots again showed three faults. The V1CT0RY post in-client-sangha-orchestration-and-symbolic-pid carried doubled words from an earlier replacement of a project name by "the progression platform". The trial's lotus post excerpt read "risen.Join the garden letter". The V1CT0RY look drew "first" as "Arst" and "fight" as "Aght" in its headings.
+    :) End what the evening found :) thank you
+
+    (: What was changed (:
+        The V1CT0RY database and the trial database were copied to D:\Temp and then mended with Node's own sqlite while Ghost was stopped, six phrases in the V1CT0RY post and a custom excerpt on the lotus post. One sentence, "in the the progression platform and osrs workspaces", changed only in the post's plaintext column, since markup splits it in the editor text and the html, and waits for the Ghost editor. The heading fault is Pixelify Sans' fi ligature, switched on by blog.css through font-feature-settings "kern","liga","onum" on the body, so aesthetics.css now sets font-variant-ligatures none and "liga" 0 on body.aesthetic-v1ct0ry and every element inside it. The stylesheet was copied into every blog-template under D:\Claude\Projects\Ghost Sites, and seen drawing "The first lotus of the season" correctly in the browser pane at http://127.0.0.1:2469/, a copy of the trial's static export with the current theme assets, in D:\Temp\trial static styled.
+    :) End what was changed :) Many blessings
+
+    (: What a next instance carries on (:
+        D:\Claude\Projects\Ghost Trial\looks.clj now takes a label and the word headful, and reports whether each heading's first named face draws its letters. In the browser pane Fraunces, Pixelify Sans and Cormorant Garamond draw their headings and SmileLogo leaves the letters of "Smile" to the next face, since it draws the (: marks. The Hanjo Purebuddha site is the folder hanjo-purebuddha under Ghost Sites. The Smile database for 2371 has 61 draft posts and no published one, waiting on HOLD.txt. Ghost's own starter post "Coming soon" is still published on the trial. Tasks 43, 46, 48, 49 and 50 carry the rest, all photographed headful once Ghost has room.
+    :) End what a next instance carries on :) Warm thanks
+
+:-) End 2026-12-08, the four blog looks read again with Ghost down :-) So much gratitude
