@@ -589,6 +589,14 @@ interfaces, etc"
   across words, pace and timing on 2026-12-08. The JVM build would not
   start on 2026-12-01 with 1967 MB of memory free, which is why the tests
   were written for Babashka.
+- A post's front matter `authorship:` sentence is printed on its Reader
+  page under the byline, in round brackets with class authorship, the
+  same as build.py prints it on the main site, and nothing is printed
+  when the key is absent. `Reader\test\reader\byline_test.clj` checks it
+  on the JVM (reader.build needs commonmark), 3 tests and 10 assertions
+  on 2026-12-08, run with `clojure -Sdeps "{:paths [\"src\" \"test\"]}"`.
+  The Babashka run names its test namespaces, so this JVM file is left out
+  of it.
 - Mahodara runs at http://127.0.0.1:8888/Claude/Projects/Transcribe%20Voice%20Memos/timeline-viewer/timeline.html
   and its player code in `C:\Users\hanjo\Claude\Projects\Transcribe Voice Memos\timeline-viewer\build_players.py`
   and `build_timeline.py` carries Hanjo's interface decisions beside the
@@ -1155,11 +1163,15 @@ cleared.
     :) End what the evening found :) thank you
 
     (: What was changed (:
-        The V1CT0RY database and the trial database were copied to D:\Temp and then mended with Node's own sqlite while Ghost was stopped, six phrases in the V1CT0RY post and a custom excerpt on the lotus post. One sentence, "in the the progression platform and osrs workspaces", changed only in the post's plaintext column, since markup splits it in the editor text and the html, and waits for the Ghost editor. The heading fault is Pixelify Sans' fi ligature, switched on by blog.css through font-feature-settings "kern","liga","onum" on the body, so aesthetics.css now sets font-variant-ligatures none and "liga" 0 on body.aesthetic-v1ct0ry and every element inside it. The stylesheet was copied into every blog-template under D:\Claude\Projects\Ghost Sites, and seen drawing "The first lotus of the season" correctly in the browser pane at http://127.0.0.1:2469/, a copy of the trial's static export with the current theme assets, in D:\Temp\trial static styled.
+        The V1CT0RY database and the trial database were copied to D:\Temp and then mended with Node's own sqlite while Ghost was stopped, six phrases in the V1CT0RY post and a custom excerpt on the lotus post. The sentence "in the the progression platform and osrs workspaces" is split by a code mark in the lexical and html columns, and later that evening it was mended there too, so it reads "in the progression platform and osrs workspaces" in all three columns. The heading fault is Pixelify Sans' fi ligature, switched on by blog.css through font-feature-settings "kern","liga","onum" on the body, so aesthetics.css now sets font-variant-ligatures none and "liga" 0 on body.aesthetic-v1ct0ry and every element inside it. The stylesheet was copied into every blog-template under D:\Claude\Projects\Ghost Sites, and seen drawing "The first lotus of the season" correctly in the browser pane at http://127.0.0.1:2469/, a copy of the trial's static export with the current theme assets, in D:\Temp\trial static styled.
     :) End what was changed :) Many blessings
 
+    (: V1CT0RY kept anonymous (:
+        A scan of the V1CT0RY database found the owner named in published text, and it was mended with Ghost stopped, the copy D:\Temp\v1ct0ry ghost-local before anonymity mend 2026-12-08.db taken first. The about page read "launched in October 2026 by Hanjo." and now ends at "October 2026.". The first post carried a sentence from an author card, "PhD in artificial intelligence. Builds Smile, the prompt language, and Ganapati, a local Smile Sangha of his own work.", which is gone, and the github.com/V1CT0RY link after it stays. Both posts cited files in a folder named dr_prompt_750, and the folder name is gone from the citations. The first post's contents entry linked to #smilescape and now links to its heading's id. A scan for hanjo, thomas, drthomasager, dr_prompt and smilescape across every post finds nothing, and the user record is V1CT0RY with the bio "An anonymous player who makes RuneLite plugins.". Ganapati and Vijaya Ganapati still appear in both posts, as the hivemind and the deity.
+    :) End V1CT0RY kept anonymous :) With gratitude
+
     (: What a next instance carries on (:
-        D:\Claude\Projects\Ghost Trial\looks.clj now takes a label and the word headful, and reports whether each heading's first named face draws its letters. In the browser pane Fraunces, Pixelify Sans and Cormorant Garamond draw their headings and SmileLogo leaves the letters of "Smile" to the next face, since it draws the (: marks. The Hanjo Purebuddha site is the folder hanjo-purebuddha under Ghost Sites. The Smile database for 2371 has 61 draft posts and no published one, waiting on HOLD.txt. Ghost's own starter post "Coming soon" is still published on the trial. Tasks 43, 46, 48, 49 and 50 carry the rest, all photographed headful once Ghost has room.
+        D:\Claude\Projects\Ghost Trial\looks.clj now takes a label and the word headful, and reports whether each heading's first named face draws its letters. In the browser pane Fraunces, Pixelify Sans and Cormorant Garamond draw their headings and SmileLogo leaves the letters of "Smile" to the next face, since it draws the (: marks. The Hanjo Purebuddha site is the folder hanjo-purebuddha under Ghost Sites. The Smile database for 2371 has 61 draft posts and no published one, waiting on HOLD.txt. Ghost's own starter post "Coming soon" is still published on the trial. The four looks were seen at 390 wide in the browser pane, each 390 wide with nothing past the right edge. Tasks 48, 49, 50, 51 and 52 carry the rest, all photographed headful on the live sites once Ghost has room.
     :) End what a next instance carries on :) Warm thanks
 
 :-) End 2026-12-08, the four blog looks read again with Ghost down, session drthomasager-82 :-) So much gratitude
