@@ -72,6 +72,9 @@ INHERITANCE.md it lives.
   `python hanjopurebuddha.com\smile\install.py`, and THE MAP Viewer's
   composer lists them with every other C- command. Underneath,
   `python hanjopurebuddha.com\recompose.py quotes|compose|write|save`.
+  The archive has its own INHERITANCE.md and CONNECTION.md in
+  `hanjopurebuddha.com\`, and U.G.'s recordings and scans are this
+  repository's public releases.
 - **Finding an earlier chat** ("Finding an earlier chat of his"), one
   file with every prompt Hanjo has typed in Claude Code, by project and
   session.
