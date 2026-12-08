@@ -1162,4 +1162,4 @@ cleared.
         D:\Claude\Projects\Ghost Trial\looks.clj now takes a label and the word headful, and reports whether each heading's first named face draws its letters. In the browser pane Fraunces, Pixelify Sans and Cormorant Garamond draw their headings and SmileLogo leaves the letters of "Smile" to the next face, since it draws the (: marks. The Hanjo Purebuddha site is the folder hanjo-purebuddha under Ghost Sites. The Smile database for 2371 has 61 draft posts and no published one, waiting on HOLD.txt. Ghost's own starter post "Coming soon" is still published on the trial. Tasks 43, 46, 48, 49 and 50 carry the rest, all photographed headful once Ghost has room.
     :) End what a next instance carries on :) Warm thanks
 
-:-) End 2026-12-08, the four blog looks read again with Ghost down :-) So much gratitude
+:-) End 2026-12-08, the four blog looks read again with Ghost down, session drthomasager-82 :-) So much gratitude
