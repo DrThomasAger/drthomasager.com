@@ -105,7 +105,12 @@ edge-tts package uses, directly over a WebSocket in Clojure, with word
 boundaries turned on. The edge-tts command line only writes sentence
 times, which is why it is not called. The build speaks each paragraph,
 list item, heading and table cell, joins the mp3s, and gives every page
-word its own start and end time. All fourteen articles have speech, 16 MB together. In the eight agent
+word its own start and end time. All 20 articles have speech. Fifteen
+had it before 2026-12-08 (the first fourteen came to 16 MB), and on
+2026-12-08 `bb speak` rendered the five added from 24 October to 2
+December, another 25 MB, with 2100 of 2159 to 2382 of 2407 words timed
+by the speech itself (96 to 99 percent), in 7 minutes 6 seconds with
+the build. In the eight agent
 articles every word was timed by the speech itself (546 of 546 in "Do AI
 agents have memory?", 3 min 49 s of en-GB-RyanNeural). In the six older
 posts 6 to 19 words each, dashes, symbols and the smile emoticons, take
@@ -298,7 +303,7 @@ The review's agreed first step, built in auto mode.
   whose first sentence leans on the one before or runs past 40 words.
   Two today, in "Do AI agents have memory?" and the Flower of Life post.
   Nothing is changed by it.
-- Podcast feed. `out\audio.xml`, 14 episodes, each linking its article
+- Podcast feed. `out\audio.xml`, 20 episodes on 2026-12-08, each linking its article
   and giving its markdown copy as the transcript. Apple Podcasts also
   asks for a square cover image of at least 1400 px, which is still to
   be made.
