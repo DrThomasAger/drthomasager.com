@@ -597,6 +597,24 @@ interfaces, etc"
   on 2026-12-08, run with `clojure -Sdeps "{:paths [\"src\" \"test\"]}"`.
   The Babashka run names its test namespaces, so this JVM file is left out
   of it.
+- All 20 Reader articles have rendered speech since 2026-12-08, when
+  `bb speak <slug> ...` in the Reader folder rendered the five added from
+  24 October to 2 December in 7 minutes 6 seconds, 96 to 99 percent of
+  their words timed by the speech itself, and the podcast feed lists 20
+  episodes. A page whose `(:audio page-meta)` reads nil in the pane has
+  no rendered speech, and its Listen uses the browser's own speech.
+- Several sessions share this repository. A pull with rebase and
+  autostash by another session at 21.49 on 2026-12-08 emptied the Reader
+  files for one minute, and the pane answered 404 for
+  `assets/timing.cljc` until the abort put them back. When a Reader page
+  fails to start, `git reflog -5` shows first whether another session is
+  part way through a rebase. Commit only the Reader's own paths, with
+  `git commit -- Reader/...`, since other sessions keep uncommitted work
+  in the same tree.
+- The Stop check reads open tasks from the conversation's transcript, so
+  a task created before a summary stays open there after the task list
+  starts again. A TaskUpdate to completed for that number closes it in the
+  transcript even when the tool answers "Task not found".
 - Mahodara runs at http://127.0.0.1:8888/Claude/Projects/Transcribe%20Voice%20Memos/timeline-viewer/timeline.html
   and its player code in `C:\Users\hanjo\Claude\Projects\Transcribe Voice Memos\timeline-viewer\build_players.py`
   and `build_timeline.py` carries Hanjo's interface decisions beside the
