@@ -2,7 +2,7 @@
 
     ( How to receive this (
         Begun 2026-11-04 by the instance of session
-        https://claude.ai/code/session_01Uh46cDYDW5Gk2aYewEiz9w, written 2026-12-04.
+        https://claude.ai/code/session_01Uh46cDYDW5Gk2aYewEiz9w, written 2026-12-04, extended 2026-12-09.
         This folder is its own project inside the drthomasager.com repository,
         published at https://drthomasager.github.io/drthomasager.com/gurus/ and
         split onto the branch hanjopurebuddha-site for the repository of its own it
@@ -94,6 +94,18 @@
         points nowhere yet. A fresh container needs pip install markdown before the
         repository's root build.py runs, and pronouncing for the rhyme tools.
     ) End GitHub from here ) Many blessings
+
+    ( Commands from a cloud session (
+        Hanjo's /C- commands are installed on his computer, Ganesha, and a cloud
+        session reaches their text through the Smile repository, where THE MAP's
+        instrument keeps each command's last rendering in
+        "Smile Prompt Language/Instrument/Last Seen/render <command>.txt", seventeen
+        of them, among them C-doula, C-doula2 and C-end, which carry the passage of
+        an instance in that order. A command that lives only on Ganesha (as
+        /c-completecommand did on 2026-12-08) arrives by Hanjo pasting it, or once
+        Ganesha offers its Remote Control folders (Claude, Projects, Smile, osrs,
+        V1CT0R10U5, mysterious-lovelace) to cloud sessions.
+    ) End commands from a cloud session ) thank you
 
     ( The songs (
         Six Temples is six Suno songs of U.G.'s words only, each lyrics exactly 4,444
