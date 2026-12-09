@@ -531,11 +531,11 @@ interfaces, etc"
   something only Hanjo can tell.
 - The edge-tts command line (7.2.8) writes sentence times only.
   `Reader\src\reader\speech.clj` speaks to the same Edge read-aloud service
-  directly, with word boundaries turned on, using the constants of the
+  directly, with its per-word timing events turned on, using the constants of the
   installed package (`C:\Users\hanjo\AppData\Local\Programs\Python\Python312\Lib\site-packages\edge_tts\constants.py`
-  and `drm.py`, Chromium 143.0.3650.75). When the service begins refusing,
-  those two files after `pip install -U edge-tts` give the new values.
-- One rule decides what a word is, `Reader\src\reader\words.cljc`, loaded by
+  and `drm.py`, Chromium 143.0.3650.75). When the service begins answering
+  with errors, those two files after `pip install -U edge-tts` give the new values.
+- One file decides what a word is, `Reader\src\reader\words.cljc`, loaded by
   the JVM build and by Scittle in the page. `clojure -J-Xmx512m -M -m
   reader.check` opens every built page in headless Edge straight from disk
   (`--allow-file-access-from-files --virtual-time-budget=20000
@@ -589,32 +589,64 @@ interfaces, etc"
   across words, pace and timing on 2026-12-08. The JVM build would not
   start on 2026-12-01 with 1967 MB of memory free, which is why the tests
   were written for Babashka.
-- A post's front matter `authorship:` sentence is printed on its Reader
-  page under the byline, in round brackets with class authorship, the
-  same as build.py prints it on the main site, and nothing is printed
-  when the key is absent. `Reader\test\reader\byline_test.clj` checks it
-  on the JVM (reader.build needs commonmark), 3 tests and 10 assertions
-  on 2026-12-08, run with `clojure -Sdeps "{:paths [\"src\" \"test\"]}"`.
-  The Babashka run names its test namespaces, so this JVM file is left out
-  of it.
+- A post's front matter `authorship:` sentence appears on its Reader page
+  under the byline, in round brackets with class authorship, the same as
+  build.py prints it on the main site, and a post without the key shows
+  its byline and making line together. The subtitle session asked for it
+  on 2026-12-08 after reading a fresh build. `Reader\test\reader\byline_test.clj`
+  checks it on the JVM (reader.build reads markdown with commonmark), 3
+  tests and 10 assertions, run with `clojure -Sdeps "{:paths [\"src\"
+  \"test\"]}"`. The Babashka command names its three test namespaces, and
+  this JVM file runs on its own. A Clojure check written to a file and run
+  with `clojure -M <file>` keeps its escapes, where the same code passed
+  through Git Bash inside `-e "..."` arrives with its backslashes changed.
 - All 20 Reader articles have rendered speech since 2026-12-08, when
   `bb speak <slug> ...` in the Reader folder rendered the five added from
-  24 October to 2 December in 7 minutes 6 seconds, 96 to 99 percent of
-  their words timed by the speech itself, and the podcast feed lists 20
-  episodes. A page whose `(:audio page-meta)` reads nil in the pane has
-  no rendered speech, and its Listen uses the browser's own speech.
-- Several sessions share this repository. A pull with rebase and
-  autostash by another session at 21.49 on 2026-12-08 emptied the Reader
-  files for one minute, and the pane answered 404 for
-  `assets/timing.cljc` until the abort put them back. When a Reader page
-  fails to start, `git reflog -5` shows first whether another session is
-  part way through a rebase. Commit only the Reader's own paths, with
-  `git commit -- Reader/...`, since other sessions keep uncommitted work
-  in the same tree.
-- The Stop check reads open tasks from the conversation's transcript, so
-  a task created before a summary stays open there after the task list
-  starts again. A TaskUpdate to completed for that number closes it in the
-  transcript even when the tool answers "Task not found".
+  24 October to 2 December in 7 minutes 6 seconds with the build, 96 to 99
+  percent of their words timed by the speech itself, and the podcast feed
+  lists 20 episodes. In the pane `(:audio page-meta)` gives the speech
+  file's base name, such as `audio/diffractive-stigmergy-and-capability-cuts`,
+  and nil for an article whose speech is still to be rendered, whose Listen
+  then uses the browser's own speech.
+- The page loads Scittle on the first scroll, pointer, key, touch or mouse
+  movement, or after four seconds, so a script in the pane waits for
+  `window.READER_STARTED` before calling `scittle`. A saved reading place
+  shows as a blue underline on its word with the note "Reading continues
+  where you left it.", kept per origin in the page's localStorage, which
+  was emptied once for 127.0.0.1:5577 in the pane on 2026-12-09.
+- The pane can lay a page out 1024 pixels wide and screenshot an 800 by
+  600 frame of it, which crops the right edge of a title. On 2026-12-09
+  `scrollWidth` and `clientWidth` both read 1009, showing the page fits
+  its width. At 375 by 812 Listen moved the page with the spoken word and
+  docked its controls in a bar at the foot.
+- Claude in Chrome answered "not connected" on 2026-12-08 and 2026-12-09,
+  and Listen in Chrome follows once the extension is signed in to the same
+  account as Claude Desktop. Installed Edge through the Java Playwright
+  library with the `msedge` channel, in headful mode, is the next reading
+  of Listen outside the pane.
+- Several sessions work in this repository and its one working tree at
+  once (on 2026-12-08 the blog session, the subtitle session and the
+  Reader's, among 44 sessions on the machine). A pull
+  with rebase and autostash by another session at 21.49 on 2026-12-08
+  emptied the Reader files for one minute, and the pane answered 404 for
+  `assets/timing.cljc` until the abort at 21.50 brought them back. When a
+  Reader page stays blank, `git reflog -5` shows first whether another
+  session is part way through a rebase. The Reader's commits name their own
+  files, with `git commit -- Reader/...`, and other sessions' uncommitted
+  work in CLAUDE.md and `platform\` stays theirs. stash@{0} is an autostash
+  of 2026-11-21 that the blog session read and left in place.
+- On 2026-12-09 local main is 14 commits ahead of origin/main and 1 behind,
+  with the Reader commits 0524b36, 8416d24, c5a2468 and f00b66b local and
+  waiting for Hanjo's look before a push. Local bb3b279 and origin's
+  37d82d9 carry the same INHERITANCE.md change under two hashes (one patch
+  id, e61e61c7), pushed by the blog session from a separate worktree.
+  `git merge-tree --write-tree --name-only HEAD origin/main` returned a tree
+  with zero conflicting files on 2026-12-09, after e1d0282 had merged
+  6a28910 and its built site pages into local main.
+- The Stop check reads open tasks from the conversation's transcript, so a
+  task created before a summary stays open there after the task list starts
+  again. A TaskUpdate to completed for that number closes it in the
+  transcript, and the tool answers "Task not found".
 - Mahodara runs at http://127.0.0.1:8888/Claude/Projects/Transcribe%20Voice%20Memos/timeline-viewer/timeline.html
   and its player code in `C:\Users\hanjo\Claude\Projects\Transcribe Voice Memos\timeline-viewer\build_players.py`
   and `build_timeline.py` carries Hanjo's interface decisions beside the
@@ -625,7 +657,7 @@ interfaces, etc"
   word gone to with one blue pulse, and the bar at the foot on a phone.
 - Three professionals reviewed the Reader (personas Solberg, reading
   science, Menon, search and retrieval, Krämer, data-oriented Clojure) and
-  agreed an order. Built from it are the shared word rule with its check,
+  agreed an order. Built from it are the shared word definition with its check,
   pace as facts with difficulty, the one-JVM workshop, reading profiles,
   Guide, fixation units, the listening rate, author pages, defined terms,
   the answer-first list in `Reader\out\lint.txt` and the podcast feed with
@@ -635,11 +667,11 @@ interfaces, etc"
   feed so the Mailing Steward sends them, a build manifest, and a reading
   study with real readers.
 - Chosen by this instance without Hanjo's input, and his to change. The
-  speaker en-GB-RyanNeural, the hash of a recipe file holding the
+  speaker en-GB-RyanNeural, the hash of a recipe file containing the
   conversation's hash, Clojure for the new code with build.py, the
   Steward and accounts kept in Python, the photo caption "Working at the
   low table." with its alt text, the author page texts, the four profile
-  values, the fixation rule, and the podcast cover from `hanjo.jpg`.
+  values, how fixation units are cut, and the podcast cover from `hanjo.jpg`.
 - `C:\Users\hanjo\.clojure\deps.edn` gained commonmark 0.30.0, its tables
   extension and jsoup 1.23.2 (previous file kept as
   `deps.edn.before_reader_2026-10-02`). Java on PATH is JDK 21.

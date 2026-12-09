@@ -54,7 +54,7 @@ INHERITANCE.md it lives.
   of every spoken word (`src\reader\speech.clj`), with the alignment of
   spoken words to page words in `src\reader\build.clj`, useful to
   Mahodara, Smile or any project that wants speech with word timings.
-  One word rule shared by the JVM and Scittle (`src\reader\words.cljc`),
+  One word definition shared by the JVM and Scittle (`src\reader\words.cljc`),
   and a check that renders Scittle pages in headless Edge from disk
   (`src\reader\check.clj`). A read-only reader of the account service's
   sessions (`src\reader\prefs.clj`), for any page that wants to know who

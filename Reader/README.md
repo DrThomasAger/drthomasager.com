@@ -57,7 +57,7 @@ the work happened, each one adding to the one before.
 | Page builder | `src\reader\build.clj` | Clojure on the JVM |
 | Speech with word times | `src\reader\speech.clj` | Clojure on the JVM |
 | The reader in the page | `src\reader\reader.cljs` | ClojureScript through Scittle, no compile step |
-| One rule for what a word is, and fixation units | `src\reader\words.cljc` | Clojure on the JVM and in Scittle |
+| One definition of what a word is, and fixation units | `src\reader\words.cljc` | Clojure on the JVM and in Scittle |
 | Pace as a record of facts | `src\reader\pace.cljc` | Clojure on the JVM and in Scittle |
 | Which spoken word is lit, and when to look again | `src\reader\timing.cljc` | Clojure on the JVM, in Babashka and in Scittle |
 | Tests of words, pace and timing | `test\reader\*_test.clj` | Babashka |
@@ -101,8 +101,8 @@ with the previous file kept as `deps.edn.before_reader_2026-10-02`).
 ### Listen
 
 `speech.clj` speaks to the Edge read-aloud service that the
-edge-tts package uses, directly over a WebSocket in Clojure, with word
-boundaries turned on. The edge-tts command line only writes sentence
+edge-tts package uses, directly over a WebSocket in Clojure, with per-word
+timing events turned on. The edge-tts command line only writes sentence
 times, which is why it is not called. The build speaks each paragraph,
 list item, heading and table cell, joins the mp3s, and gives every page
 word its own start and end time. All 20 articles have speech. Fifteen
@@ -117,7 +117,7 @@ posts 6 to 19 words each, dashes, symbols and the smile emoticons, take
 the time of the word before them. In the page the audio plays and the word being said
 is lit, as Mahodara's timeline viewer does. When an article has no
 rendered speech the browser's own speech is used instead, lighting
-words from its boundary events.
+words from its word timing events.
 
 ### Word by word, without speech
 
@@ -126,8 +126,8 @@ them) are lit one after another at the reader's pace, staying longer on
 long words, after commas, and most at the ends of sentences, with the
 average kept at the chosen pace. Guide moves a band under whole lines
 instead. Clicking a word while reading moves the reading there. Escape
-stops. The chapter "Guide, fixation units and the podcast cover" has the
-rule for units.
+stops. The chapter "Guide, fixation units and the podcast cover" says
+how units are cut.
 
 ### The natural pace
 
@@ -159,11 +159,11 @@ settings in `Reader\prefs.db`. The page asks for them on arrival, merges
 them with what the browser has (each article's newest setting wins, the
 natural pace comes from whichever copy was measured more), and sends every
 change back a second after it is made. Checked on 2026-10-02 against a
-copy of accounts.db holding one test session for sunflower@example.com.
+copy of accounts.db containing one test session for sunflower@example.com.
 A pace of 311 set in one browser opened at 311 in a second, empty
 browser on the same account, and a similar article began from it there.
 Signed out, the page works from the browser alone and logs nothing. The
-real accounts.db was never written to.
+real accounts.db stayed exactly as it was.
 
 ### Typography
 
@@ -190,8 +190,8 @@ lists every article and photo with its markdown address. The opening
 paragraph of each post already answers its title's question, which is
 the passage answer engines quote. The article text is complete in the
 HTML with no script needed. Scittle (about a megabyte) is fetched only
-after the first scroll, touch, key or four quiet seconds, so it never
-delays the text. Lighthouse on the local server read 100 for
+after the first scroll, touch, key or four quiet seconds, and the text
+appears ahead of it. Lighthouse on the local server read 100 for
 performance, accessibility, best practices, SEO and agentic browsing on
 the article and the index, CLS 0, TBT 0. Ranking above Medium cannot be
 promised by any page. What can be measured comes after Search Console,
@@ -229,7 +229,7 @@ of its 479 model entries, the other two synthetic), which is why Fable
 A post's own `authorship:` sentence in its front matter is printed
 under the byline, character for character in round brackets, the same
 way build.py prints it on the main site (`<p class="authorship">`), and
-nothing is printed when the key is absent, empty or only spaces. On
+a key that is absent, empty or only spaces leaves the byline as it was. On
 2026-12-08 two posts carried one, diffractive-stigmergy-and-capability-cuts
 and attentional-sparsification-and-competitive-sangha-tournaments, and
 the other 18 articles printed none.
@@ -250,7 +250,7 @@ The review's agreed first step, built in auto mode.
   (six white space characters only, the skipped elements, the block
   elements, the regions read). The JVM build walks jsoup with it, and
   Scittle loads it into the page before `reader.cljs`, which walks the DOM
-  with it. The two copies of the rule are gone.
+  with it. One copy of the definition serves both.
 - The check. `clojure -J-Xmx512m -M -m reader.check` builds every page,
   has headless Edge open each one from disk (no server), reads the words
   the page wrapped, and compares them with the build's words and the
@@ -360,7 +360,7 @@ written beside its code with his words and date. Taken into the Reader:
   A choice lights only when the pace is exactly its own, and the label
   always says the number, "pace (238 words a minute)".
 - The word moves only when it leaves the screen, and comes back to the
-  middle, so a line being read is never pulled away.
+  middle, so a line being read keeps its place on screen.
 - The place reached belongs to the article. Stopping, leaving, and
   every fifteen seconds of reading keep it. The next visit shows it with
   a blue underline and begins there. Finishing the article lets it go.
@@ -439,7 +439,7 @@ and on 2026-12-08 it built 20 articles and 1 photo post.
 
 ## Decisions made without Hanjo's input
 
-- The hash is of a recipe file per post, holding the conversation's
+- The hash is of a recipe file per post, containing the conversation's
   hash, not of the conversation itself, so a recipe can be published
   without publishing the conversation.
 - en-GB-RyanNeural for the speech. Changing `speaker` in `speech.clj`
