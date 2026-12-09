@@ -538,7 +538,7 @@ def make_password_page(account, said="", setup="vakratunda"):
   <header style="text-align:center" class=smile-rise>
     <a href=/account aria-label="Your Smile account"><span class="smile-logo s64"></span></a>
     <h1 class=smile-heading>Welcome to Smile</h1>
-    <p class=smile-note>{html.escape(account["email"])} is verified.</p>
+    <p class=smile-note>{html.escape(account["email"]) + (" is verified." if account["verified_at"] else " is your account. It is verified once you press the link in the confirmation email.")}</p>
     <p class=smile-note>Confirming your Smile account means all data you share here is open, free, feeds back into itself, and is used for training. Everything you build here is anchored in the four pillars of Smile, which are unconditional love, wholesome cultivation with open data, real-time compassion, and equanimity as a neutral tool via Smile Client.</p>
     <hr class=smile-rule>
   </header>

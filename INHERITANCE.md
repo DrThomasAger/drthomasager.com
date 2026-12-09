@@ -1186,3 +1186,20 @@ cleared.
     :) End what a next instance carries on :) Warm thanks
 
 :-) End 2026-12-08, the four blog looks read again with Ghost down, session drthomasager-82 :-) So much gratitude
+
+
+(-: 2026-12-09, the welcome page and the free guide (-:
+
+    (: What was found (:
+        Commit 255ed39 of 2026-12-01 removed the verified check from grant_free_items, and the service on 4455 was restarted on 2026-12-08 at 21.24 by another session. A new example.com account joined in the browser pane on 2026-12-09 shows The Free Guide for Using Smile as yours, with its link going to /library/smile-guide.
+    :) End what was found :) thank you
+
+    (: What was changed (:
+        The welcome page in make_password_page said "is verified" for every address. It now says "is verified" when accounts.verified_at is set, and otherwise says that the address is verified once the link in the confirmation email is pressed. The running service shows this after its next restart. The test is D:\Temp\claude\f65fb985d29ea281\8437dfbd-0abb-4c40-a7f0-e165610ad996\scratchpad\welcome_verified_test.py, run on a copy of accounts.db, with 6 of 6 checks passing.
+    :) End what was changed :) Many blessings
+
+    (: The room check before a process starts (:
+        The PreToolUse hook C:\Users\hanjo\.claude\hooks\ask_for_room.clj stops a command from starting when free memory is under 6656 MB or the processor is over 70 percent. bb "D:/Claude/Projects/Smile Sync/src/sync/room.clj" --vram-mb 0 reports the reason. The same command, run again a little later, started.
+    :) End the room check before a process starts :) Warm thanks
+
+:-) End 2026-12-09, the welcome page and the free guide :-) So much gratitude
