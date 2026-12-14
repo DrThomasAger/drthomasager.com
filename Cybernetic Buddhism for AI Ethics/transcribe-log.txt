@@ -1,0 +1,45 @@
+C:\Users\hanjo\Claude\Projects\DrThomasAger\Cybernetic Buddhism for AI Ethics\transcribe.py:1: SyntaxWarning: invalid escape sequence '\ '
+  """Transcribes Mushika's recordings, newest first, into transcripts\ beside this file.
+recordings 42
+wrote 23 Oct at 5_51 pm.m4a, 376 s audio in 12 s
+wrote Pattern Work Puff Fish Past Life.m4a, 230 s audio in 21 s
+wrote 23 Oct at 12_32 pm.m4a, 2113 s audio in 179 s
+wrote 23 Oct at 11_45 am.m4a, 1133 s audio in 104 s
+wrote 22 Oct at 10_40 pm.m4a, 1177 s audio in 3 s
+wrote 22 Oct at 2_41 pm.m4a, 473 s audio in 20 s
+wrote 22 Oct at 2_28 pm.m4a, 779 s audio in 65 s
+wrote 22 Oct at 2_18 pm.m4a, 573 s audio in 52 s
+wrote 22 Oct at 2_02 pm.m4a, 781 s audio in 44 s
+wrote Smile system overview Agents.m4a, 1406 s audio in 64 s
+wrote 22 Oct at 7_40 am.m4a, 2502 s audio in 182 s
+wrote 22 Oct at 6_46 am.m4a, 16 s audio in 1 s
+wrote 21 Oct at 6_51 pm.m4a, 1352 s audio in 122 s
+wrote 21 Oct at 6_48 pm.m4a, 198 s audio in 3 s
+wrote 21 Oct at 2_19 pm.m4a, 904 s audio in 92 s
+wrote 21 Oct at 1_02 pm.m4a, 865 s audio in 80 s
+wrote 20 Oct at 7_12 pm.m4a, 14 s audio in 1 s
+wrote 20 Oct at 6_03 pm.m4a, 59 s audio in 3 s
+wrote expedient means.m4a, 575 s audio in 47 s
+wrote 19 Oct at 7_31 pm.m4a, 389 s audio in 31 s
+wrote 19 Oct at 10_21 am.m4a, 4746 s audio in 308 s
+wrote 19 Oct at 4_47 am.m4a, 1154 s audio in 3 s
+wrote 18 Oct at 12_25 pm.m4a, 9059 s audio in 272 s
+wrote 18 Oct at 12_21 pm (1).m4a, 231 s audio in 36 s
+wrote 18 Oct at 12_21 pm.m4a, 7 s audio in 0 s
+wrote 18 Oct at 11_19 am.m4a, 2907 s audio in 264 s
+wrote 17 Oct at 3_33 pm.m4a, 5357 s audio in 428 s
+wrote 17 Oct at 3_22 pm.m4a, 262 s audio in 21 s
+wrote 17 Oct at 2_23 pm.m4a, 103 s audio in 5 s
+wrote 17 Oct at 2_19 pm.m4a, 258 s audio in 36 s
+wrote 17 Oct at 1_42 pm.m4a, 1938 s audio in 99 s
+wrote 17 Oct at 12_47 pm.m4a, 3056 s audio in 327 s
+wrote 17 Oct at 12_23 pm.m4a, 949 s audio in 91 s
+wrote 16 Oct at 6_58 pm.m4a, 9521 s audio in 194 s
+wrote 16 Oct at 6_47 pm.m4a, 672 s audio in 3 s
+wrote 16 Oct at 6_08 pm.m4a, 542 s audio in 65 s
+wrote 16 Oct at 1_46 pm.m4a, 2562 s audio in 220 s
+wrote 16 Oct at 1_04 pm.m4a, 2461 s audio in 171 s
+wrote 16 Oct at 10_44 am.m4a, 6 s audio in 1 s
+wrote 16 Oct at 10_40 am.m4a, 175 s audio in 12 s
+wrote 15 Oct at 9_45 pm.m4a, 1224 s audio in 3 s
+wrote 15 Oct at 5_18 pm.m4a, 3058 s audio in 164 s

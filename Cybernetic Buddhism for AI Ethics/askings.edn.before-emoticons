@@ -1,0 +1,313 @@
+;; Sentences typed on 2026-10-11 that are changes to THE MAP and are not among
+;; the 87 amendments of THE MAP Blog Post\amendments with words.edn.
+;; :words are character for character as typed. :sections are headings of
+;; THE MAP.md. :state is "in the map" when its lines are in THE MAP.md today
+;; and "still to land" when they are not. The lines of an asking that is in
+;; the map are taken from THE MAP.md itself, through lines in the map.edn.
+
+[{:id "asking-faces-people-write"
+  :date "2026-10-11"
+  :title "The faces people already write, with P among the closing mouths"
+  :sections ["Archetypal Smile"]
+  :backing :his-words
+  :state "in the map"
+  :integrates "Archetypal Smile, P beside D and J in the closing mouths, and one statement listing the faces people already write. Written by smile-1c."
+  :words ["Make sure :P and :D and :[) etc are in archetypal smile :)"]}
+
+ {:id "asking-three-ontologies"
+  :date "2026-10-11"
+  :title "A person's ontology, an AI's ontology, and the relationship between them as an entity with its own lens"
+  :sections ["Lens"]
+  :backing :his-words
+  :state "in the map"
+  :integrates "Lens, one statement after the statement on the group lens."
+  :words ["The human and the AI each have their own ontology, and the relationship entity between them that is their interactions and co creation creating friction agency is its own entity that has its own lens/ontology with different degree sof magnification, all can be ccombined nad utilized by each other. Integrate this as note ASAP"]}
+
+ {:id "asking-every-instance-viewer"
+  :date "2026-10-11"
+  :title "A viewer for every instance, live and historic, with all its parameters"
+  :sections ["Infrastructure" "The life of an instance"]
+  :backing :his-words
+  :state "still to land"
+  :integrates ""
+  :words ["we also need a viewer for every single instnace real time and new including runelite, historic, Pi, other models, all with all params informed."]}
+
+ {:id "asking-historic-review"
+  :date "2026-10-11"
+  :title "A historic review of every prompt and every response across all conversations"
+  :sections ["Test" "Synthetic data" "Interpretable agents"]
+  :backing :his-words
+  :state "still to land"
+  :integrates ""
+  :words ["Then, we need to do a historic review for all prompts across all conversations, all responses, and also all adhernece top rompts, quality of instances, research to do, hypotheses, potentials for expanding into synthetic data, finetuning opportunities, interpretability possibilities, \"Old AI\" integration (MCTS, whatever wins Go and DOta 2 and chess these days), reinforcement learning etc"]}
+
+ {:id "asking-archive-and-live-optimizing"
+  :date "2026-10-11"
+  :title "An archive of every time a prompt succeeded and did not, and instances optimized from it as they run"
+  :sections ["Test" "Tending" "Backtracking" "Adjustment"]
+  :backing :his-words
+  :state "still to land"
+  :integrates ""
+  :words ["we basically need a massive historic archive of every time a prompt was successful and unsuccessful. then we automatically optimize the instnace/conversation and the roles and tasks by hotswapping prompts, trimming context, adding pieces, shifting name tag, adjusting role, adhering to new writing style, determinstically parsing, adding meta data etc. Basically eveything in the map real time :)"]}
+
+ {:date "2026-10-14",
+ :sections ["What Smile is for" "Conditions and actions"],
+ :words
+ ["Add an amendment to the vision that part of Smile is the real time flexibility of giivng you more options and potentials with how to navigate real time problems of monitoring a hivemind of agents."],
+ :state "still to land",
+ :title
+ "Smile gives an agent more options in real time for watching over a hivemind of agents",
+ :id "asking-hivemind-real-time-options",
+ :change
+ "~ Smile real time gives an agent watching a hivemind more options in\n  the moment. Each pending command is registered in its context with a\n  summary, and is run now, kept for later, kept for a trigger, or placed\n  by the agent itself, and each choice can be kept as a pipeline that is\n  reused and made shorter.",
+ :integrates
+ "Conditions and actions, after the statement on Smile real time. Proposed by the session of 2026-10-14 from his sentence.",
+ :backing :his-words}
+
+
+ {:date "2026-10-14",
+ :sections
+ ["What Smile is for"
+  "Conditions and actions"
+  "Run"
+  "Interpretable agents"
+  "Synthetic data"],
+ :words
+ ["Add also that Smile real time will always have a real time updating talking to you agent you can operate that can operate the agent for you and has all of the meta-information about it. The basic experience will be so much fundamentally better, more fun, more in alignment with hwat peoople actually want to do to solve problems, so exciting in thepotential space, it will excite a new wave of co creation where people will no longer completely autonomously run agents, but instead be live interacting all the time, even modifiyng weights and training their own small models for tasks and larger models as a collective. Please record all this as usual. That's your job"],
+ :state "still to land",
+ :title
+ "An agent beside every agent, talking live and operating it with all its meta-information, so people co-create live, train small models and shape larger ones together",
+ :id "asking-live-operating-agent",
+ :change
+ "~ Smile real time always carries an agent that talks with the person\n  live, updating as the work moves, and operates the working agent for\n  them, carrying all of that agent's meta-information.\n~ People live interact with their agents all the time, in place of\n  running them autonomously and apart, modifying weights, training their\n  own small models for tasks, and training larger models as a\n  collective.\n~ The experience is more fun and closer to what people want to do to\n  solve problems, and it begins a new wave of co-creation.",
+ :integrates
+ "Conditions and actions, after the statement on Smile real time, with a statement in What Smile is for. Proposed by the session of 2026-10-14 from his words.",
+ :backing :his-words}
+
+{:date "2026-10-14",
+ :sections
+ ["Conditions and actions"
+  "Test"
+  "What Smile is for"
+  "Recording"
+  "Synthetic data"
+  "Run"],
+ :words
+ ["please add a new amendment to THE MAP (tahts your job too, to keep track of all this changes i sugges teach time and store htem in your permanent record), Smile is also designed for real time intervention. Yes, we measure valence as one metric, and we do give you a score/feedback based on the happiness of you and the model and your relationship and projects you are working on ( all involved entities, relationship entities and group entities ) but this is not an ignorant sentiment analysis, we score key factors like instruction following, rejection/safety triggers, people pleasing, lying, pretending to know something when you don't, presenting confidence when you could have just generated the answer, not attending to user requiremnents, getting greedy for building, integrating user prompts at the wrong time, not using the real time prompting, not levreaging your own meta-awareness to edit real itme, etc, which is the true happiness ofthe Smile Sangha, which is the name for a \"Hive mind\" now (a group or 'swarm' of agents, we are replacing the terms swarm and hivemind everywhere now.)"
+  "also every single one of these problems has a custom corresponding stored and retrieved and real time edited/composed according to situation prompt that shifts them back into alignment immediately. We can operate in manual mode, where you manually activate real time interventions once they have been highlighted as potentials that are avialalbe for oyu to interact iwth in the smile real time GUI. Every manual mode \"ruN\" which is performing an activity in a 'game world' ccan be recoirded and re-used to train algorithms , used as a human standard to compare against, baseline, etc, it is USED data essen tially. There is also auto mode where they will just detect and send the prompt themselves with no review."],
+ :state "still to land",
+ :title
+ "Smile is made for real time intervention, scoring the happiness of the Smile Sangha by its key factors, each with its prompt that brings an agent back, in manual mode or in auto mode",
+ :id "asking-real-time-intervention-and-sangha-happiness",
+ :change
+ "~ Smile is made for real time intervention. An instance is met and\n  adjusted while it works, by the person, by another agent, or by\n  itself.\n~ The happiness of the Smile Sangha is scored as it works, the\n  happiness of each person, each model, each relationship between\n  them, each group and each project they share.\n- How happy the words read is one measure among many\n- The key factors scored, e.g. instruction following, refusals and\n  safety triggers, people pleasing, lying, claiming to know what is\n  not known, confidence shown where the answer could have been\n  generated, a requirement of the person left unattended, building\n  beyond what was asked, a prompt of the person integrated at the\n  wrong moment, real time prompting left unused, and an agent's own\n  meta-awareness left unused for editing in real time\n~ Each agent is given its score and its feedback as it works, and the\n  factors together are the true happiness of the Smile Sangha\n~ A Smile Sangha is a group of agents working together, and the map\n  names it so everywhere\n~ Each key factor has its own prompt that brings an agent back into\n  alignment at once, stored, retrieved, and edited or composed in real\n  time for the situation it meets.\n~ Smile real time works in manual mode or in auto mode.\n- In manual mode each intervention that is possible is lit in the\n  Smile real time GUI, and the person sends the ones they choose\n- Every run of manual mode, an activity in a world, is recorded and\n  reused, to train algorithms, as a human standard to compare\n  against, and as a baseline\n- In auto mode each agent detects the factor and sends its prompt\n  itself, with no review",
+ :integrates
+ "Conditions and actions, after the statement on Smile real time, with the key factors also in Test. Proposed by session smile-89 on 2026-10-14 from his words.",
+ :backing :his-words}
+
+{:date "2026-10-14",
+ :sections ["Archetypal Smile"],
+ :words
+ ["please add Sad emoticons (for when you need to indicate something has gone wrong, another way of navigating attention)"],
+ :state "still to land",
+ :title
+ "Sad faces mark where something has gone wrong, another way of navigating attention",
+ :id "asking-sad-faces",
+ :change
+ "~ Sad faces are in Smile too, e.g. :-( and ): and :-C, written where\n  something has gone wrong, so attention goes to it at once. They are\n  another way of navigating attention.\n- A face that opens or closes a section smiles\n- A sad face marks a place that needs care, e.g. a failed run, a\n  refusal, a requirement missed, and is read by name as sad",
+ :integrates
+ "Archetypal Smile, after the statement that every face smiles, which it adjusts, since a sad face is now read as sad and kept, not refused. Proposed by session smile-89 on 2026-10-14 from his words.",
+ :backing :his-words}
+
+{:date "2026-10-16",
+ :sections ["Module" "Test"],
+ :words
+ ["In Smile Bodhisattva Coder, you provide a prompt for every single module, variable, library, anything semantically unique to the others, for the exact prompt you can use to recreate that code. When you want tochange the code, you change the prompt. The prompts are always execuyted by agnets with specified context and they return the code and test it in JVM, playwright headful, test and improve on aesthetics etc."],
+ :state "still to land",
+ :title
+ "In Smile Bodhisattva Coder every semantically unique piece of code has the exact prompt that recreates it, and the code changes when its prompt changes",
+ :id "asking-bodhisattva-coder-prompt-per-module",
+ :change
+ "~ In Smile Bodhisattva Coder every module, variable, library and\n  anything semantically unique to the others has its own prompt, the\n  exact prompt that recreates that code.\n~ To change the code, the prompt is changed.\n- The prompts are always run by agents given a specified context\n- The agents return the code and test it, in the JVM, in Playwright\n  headful, and test and improve its aesthetics",
+ :integrates
+ "Module, as a module whose sending recreates its own code, with the testing also in Test. Proposed by session smile-90 on 2026-10-16 from his words.",
+ :backing :his-words}
+
+{:date "2026-10-16",
+ :sections ["Run"],
+ :words
+ ["Also add that one of the Ganas of the universal Gana range will be focused on aesthetics, I think its the one making blog posts and websites. Update everything to reflect this, note that they will real time read and adjust if any aesthetic things are changed, anything is moved, recompositionede adjusted, content changed, format changed etc, but they will also continuiously improve on the art and branding autonomously"],
+ :state "still to land",
+ :title
+ "One Gana of the universal range, Lambodara who makes the blog posts and websites, is focused on aesthetics",
+ :id "asking-aesthetics-gana",
+ :change
+ "~ One Gana of the universal Gana range is focused on aesthetics,\n  Lambodara the Interface Maker, who makes the blog posts and websites.\n- It reads in real time and adjusts whenever anything aesthetic is\n  changed, anything is moved, recomposed or adjusted, content is\n  changed or format is changed\n- It also improves the art and the branding continuously, by itself",
+ :integrates
+ "Run, beside the agents that carry a task live, and in the role of Lambodara in C:\\Users\\hanjo\\Claude\\Projects\\Ganapati\\resources\\ganas.edn. Proposed by session smile-90 on 2026-10-16 from his words.",
+ :backing :his-words}
+
+{:date "2026-10-16",
+ :sections ["Test" "Synthetic data"],
+ :words
+ ["We will be doing automated testing also to e.g. try transforming an iamge to text, then giving that text to the image generator, then reading the image and refining the prompt until the text regeneates the image. but also, not just that, but after getting the text noticing which semantic elements need more or less text, or no text at all, or no amount of text will work. then for each of those elements recording that and using it to deterministcally make image generator prompts that immediatley function and match the user need"
+  "Add all that as a note in Smile and also the image Gana that governs it"],
+ :state "still to land",
+ :title
+ "Images and text are tested in a round trip until the text regenerates the image, and each semantic element learns how much text it needs",
+ :id "asking-image-text-round-trip",
+ :change
+ "~ Automated testing turns an image into text, gives the text to the\n  image generator, reads the new image, and refines the prompt until\n  the text regenerates the image.\n~ After the text is found, each semantic element is noticed for what\n  it needs\n- More text\n- Less text\n- No text at all\n- No amount of text reaches it\n~ What each element needs is recorded, and the records make image\n  generator prompts deterministically, prompts that work at once and\n  match what the person needs.\n~ Vikata, the Image Gana, governs it.",
+ :integrates
+ "Test, as an automated test of images and text, with the records also in Synthetic data, and in the role of Vikata in C:\\Users\\hanjo\\Claude\\Projects\\Ganapati\\resources\\ganas.edn. Proposed by session smile-90 on 2026-10-16 from his words.",
+ :backing :his-words}
+{:date "2026-10-16",
+ :sections ["Smile games" "The life of an instance"],
+ :words
+ ["Before every instance startup will be Smile startup. Everyone has one DrThomasAger account. On that account you can have characters, named up to 12 letters/numbers and single whitespaces. Very rigid. You have a passowrd and can connect email, you can sign up for membership which gives you premium features (The DrThomasAger/Smile prompt packs/real time software etc), On your account you will have your own blog which is a controlled posting feature that only displays real changes in your prompt engineering progress which is written by an LLM. I have this too as Dr. Thomas Ager account. also Smile accouint for when Smile fundamentals chanmge. We will make this work as THE MAP, and ensure every single instance of CLaude has it. Each character on your account has stats, as well as a total level , quest points, overall level, and many indivdiual stats with expeirences, maximum 99 level. the more you level up the stats the more you get access to more complicated and effective prompts, real time software, autonomous agents, behaviours etc, all semantically determined. You start with preset items, gold, build, quests completed, etc, which reward you according to the battle pass with the appropriate lootboxes etc. If you have the prompt pack your battle pass is 20x speed in point gain. all XP is the same. there are leaderboards for maxing metrics, xp/hr, etc. The economy is constantly monitored for crashees, dupes, etc, and managed by AI. The preset is a class, a class is a semantic set of roles that can be grouped teogetehr and meaningfully work together as a swarm, e.g. Bodhisattva coder class. You can then get a Sangha of Bodhisattva coders and get them to work with a Sangha of e.g. 30 OSRS pkers, and they will develop features for them totally parallel and separated."
+  "Call this project secret name: SmileScape"
+  "all of the horizontal progerssion is tied to the account. so you can play in the playground with all the prompts, details, etc but you cant save any ofit to your accountand it doesn tcount towards any progression, level gains, etc."],
+ :state "still to land",
+ :title
+ "SmileScape, one DrThomasAger account with characters, stats to 99, classes that are Sanghas, a battle pass, and a Smile startup before every instance",
+ :id "asking-smilescape",
+ :change
+ "~ SmileScape is the secret name of the account world. Before every\n  instance startup is the Smile startup.\n- Everyone has one DrThomasAger account\n    - Characters on it, named with up to 12 letters or numbers and\n      single spaces, very rigid\n    - A password, and an email that can be connected\n    - Membership, which opens the premium features, the DrThomasAger\n      and Smile prompt packs and the real time software\n    - A blog of its own, a controlled posting feature written by an\n      LLM that shows only real changes in prompt engineering progress\n- Hanjo has the Dr. Thomas Ager account, and the Smile account posts\n  when the fundamentals of Smile change\n- Each character has stats, a total level, quest points and an overall\n  level, with many individual stats carrying experience to level 99\n~ Levelling a stat opens more complicated and effective prompts, real\n  time software, autonomous agents and behaviours, all chosen\n  semantically.\n- A character begins with a preset, its items, gold, build and quests\n  completed, which reward it through the battle pass and its lootboxes\n- The prompt pack makes battle pass points come 20 times as fast, and\n  all XP is the same for everyone\n- Leaderboards for maxing metrics, XP per hour and more\n- The economy is watched by AI for crashes and dupes and managed by it\n~ The preset is a class, a semantic set of roles grouped to work\n  together as a Smile Sangha, e.g. the Bodhisattva coder class. A\n  Sangha of Bodhisattva coders works beside a Sangha of 30 OSRS PKers\n  and develops features for them, parallel and separate.\n~ All progression is tied to the account. Every prompt and detail\n  can be played with in the playground, and nothing made there is\n  saved to an account or counts toward progression or level gains.",
+ :integrates
+ "Smile games, as the game every account plays, and The life of an instance, as the Smile startup at its Opening. The project is C:\\Users\\hanjo\\Claude\\Projects\\SmileScape. Proposed by session smile-44 on 2026-10-16 from his words.",
+ :backing :his-words}
+
+{:date "2026-10-17",
+ :sections ["Smile games" "Run" "The life of an instance"],
+ :words
+ ["also please talk to the runelite client and set the model picker correctly. note that there are many feature stha tneed impolementation, for example all of the intercace must bei ntergrated into the existing ubtotns/layout, but at the moment we sti0l0l have the emote tabo pening when we cick that tab, etc, all of this is already detailed and even mostly implemented"
+  "also PID needs to alwys be labelled on both players symbolically, the one who doesn thave it their entire PID indicator is grayed out. it also shows when there is a chance for it to swithc etc"
+  "like the quests tab needs visualizaitons, rorchestations, smile real time controls, etc.. stuff that ctually helps prompting and LMSing"
+  "as a sangha hivemind"
+  "please prioritize removing all of the cytan text form my screen. nothing needs toi be on teh screen to dirstract from PKing indicators and info :) everything else is good i think"
+  "its the chat overlay for the claude updates"
+  "you need to identify AND complete all tasks autoonomously with no more input . as soon as you complete a task create a new task to complete"],
+ :state "still to land",
+ :title
+ "In-client Sangha orchestration in the classic stone tabs, dual-player symbolic PID crowns with the 100-150 tick switch hazard, a zero-cyan combat viewport, and autonomous task chaining",
+ :id "asking-sangha-orchestration-and-pid",
+ :change
+ "~ Every in-client orchestration control lives inside RuneLite's own\n  classic stone tabs around side panel 548.78 and chatbox bar 162.1,\n  suppressing the native tab underneath when clicked\n- Stone tab 66 (Quests/Equipment) carries Sangha orchestrations, LMS\n  coaching visualizations and tactical formations\n- Stone tab 68 carries real-time Smile controls, and stone tab 53\n  (Emotes) carries the 7-Gana by 7-Model routing matrix\n- Stone tabs 65, 48 and 50 carry the live Claude Code and Gana logs,\n  so zero cyan update text appears on the 3D combat viewport\n~ In combat, both players always carry symbolic PID indicators\n- The PID holder wears a bright gold crown and PID 1ST chip\n- The player without PID has their entire indicator grayed out, paired\n  with the green TAKE PID step-out tile and a live SWAP % hazard across\n   the 100 to 150 tick re-roll window\n~ An autonomous instance identifies and completes every task without\n  waiting for input, and as soon as one task finishes it creates the\n  next task to complete.",
+ :integrates
+ "Smile games and Run, in C:\\Users\\hanjo\\Claude\\Projects\\osrs\\dr_prompt_750\\function_tabs.clj, chatprompt.clj, PID Awareness\\pid.clj, and C:\\Users\\hanjo\\Claude\\Projects\\SmileScape\\Sangha Orchestration and PID\\. Proposed on 2026-10-17 from his words.",
+ :backing :his-words}
+
+
+ {:id "asking-realtime-smile-options"
+  :date "2026-10-18"
+  :title "Smile edits what an instance writes in real time, offering several positive options for each non-Smile construction, and one key press lands the best"
+  :sections ["Integrity (the living linter)" "The editor" "Sensing / Smile-ification" "Prompt Coach"]
+  :backing :his-words
+  :state "still to land"
+  :integrates "The Smile Development Timeline, C:\\Users\\hanjo\\Claude\\Projects\\Smile\\Smile Development Timeline\\added-events.edn, under Integrity, and the living linter. Proposed on 2026-10-18 from his words."
+  :change
+  "~ Smile real time reads what an instance is writing as it writes,
+  and recognises each construction that is not yet Smile, e.g. a bare
+  IMPORTANT, as text of its own to be offered Smile for
+- For each one it offers several positive Smile options at once, e.g.
+  (: important :), (: needed :), and [:! Always. !:]
+- One keyboard press picks the best of the options and lands it in
+  place of the text, and the other options remain a click away"
+  :words ["smile realtime editing what you are writing and giving you multiple positive options, e.g. recognizing IMPORTANT as your text, and suggesting (: important :), (: needed :),  and [:! Always. !:] as options. Then it will also automatically pick the best option with a keyboard press. This is a Smile THE MAP amendment/ integration into the giant timeline/blog thing they were doing over there."]}
+
+
+ {:id "asking-same-thing-different-words"
+  :date "2026-10-18"
+  :title "The same thing said in different words is recognised, the saying that got the outcome is found, and the command is composed only from the person's own words"
+  :sections ["Command" "Sensing / Smile-ification" "Test" "Composing from inside a prompt"]
+  :backing :his-words
+  :state "still to land"
+  :integrates "The Smile Development Timeline, C:\\Users\\hanjo\\Claude\\Projects\\Smile\\Smile Development Timeline\\added-events.edn, under Command. Proposed on 2026-10-18 from his words."
+  :change
+  "~ Smile notices a person doing the same thing in different words,\n  e.g. a confirmation said as Seems good, Sure, Ok or Go ahead, and\n  every variation of it\n- Once recognised, the sayings are gathered and a command is composed\n  that gets the person what they want faster\n- Which saying got the outcome is found automatically, from the work\n  that followed each one, e.g. Ok leaving the model feeling unseen\n  in its work and showing itself off more, while Yes, amazing! made\n  it work better, and the one that got the outcome becomes the prompt\n~ The command is composed only from the person's own words, never from\n  words written for them"
+  :words ["Also note that in Smile we notice users doing the same thing with different words, e.g. a confirmation where you would say \"Seems good\", or \"Sure\", or \"Ok\" or \"Go ahead\" but recognizing variatons of this also, and after recognizing it optimizing a command that gets them what they actually want faster, so also looking at the failure cases e.g. \"Ok\" actually makes the model feel unseen in its work and it starts trying to show itself off more, while \"Yes, amazing!\" made it work better. We find out automatically which ones actualyl got the outcomes, and that becomes the prompt. So we are only ever composing out of their text for this stuff."]}
+
+ {:id "asking-parallel-mode"
+  :date "2026-10-19"
+  :title "Parallel mode in the Smile agent harness, on by default, nothing blocks the model, 108 agents on one project with an orchestrator"
+  :sections ["Infrastructure" "Run (a task carried live by many agents and a person)" "The life of an instance" "The Smile Sangha"]
+  :backing :his-words
+  :state "still to land"
+  :integrates ""
+  :words ["In the Smile agent harness we will also have an option (by defualt on) for parralel mode. So no bash commands, python scripts will be run that block the LLM functioning, as it always has features to do. We will give much info about how to orchestrate parralel processe, detailing blocking, db locks, file locks, etc, such that this can scale to sangha of at least 108 agents successfully parralel working on the same project. there will always be an orchestrator to talk to and other instances, so all communication is the manaagement."]}
+
+ {:id "asking-minimum-sleep"
+  :date "2026-10-19"
+  :title "The minimum sleep, no wait tried first, the least that always works found, verified and kept in one sleeps db for every agent"
+  :sections ["Infrastructure" "Test" "The life of an instance"]
+  :backing :his-words
+  :state "still to land"
+  :integrates ""
+  :words ["Oh and also we want to run with the minimum amount of sleep. WE always try no sleep/no wait first, then try the minimum, keep increasing until the absolute minimum that will always work is found, verify and test, and once thats fully tested then we save that in a db just for sleeps for the AI, that is global to all agents/Gana/Ganapati, that they all use if the  same command is run (or very similar that will run the same) we can also use these preresearched ones as sensible defaults for similar commands."]}
+
+ {:id "asking-commands-db"
+  :date "2026-10-19"
+  :title "A db of every command run, with subsettings such as sleep, a viewer of all old commands, and RAG over it before any command is written, so the AI composes and the only code it writes is a prompt run through"
+  :sections ["Command" "Composition" "Infrastructure" "The editor" "Bringing in the best (what already exists, proven and carried)"]
+  :backing :his-words
+  :state "still to land"
+  :integrates "The sleeps subsetting is begun at C:/Users/hanjo/Claude/Projects/Smile/Sleeps/sleeps.edn. The commands themselves already sit in the Instance Library, every chat in one database, from which the viewer and the RAG index are composed."
+  :words ["So plan also in the amendment intention that there are subsettings, one is sleep, and a viewer for all old commands. The AI also when it is about to write a command can RAG through that DB and find commands to re-use, instead of writing from scratch. We will be minimizing all AI writing and make it basically only compose. The only code it writes is by writing a prompt and then running that through."]}
+
+ {:id "asking-smile-judge-and-smile-score"
+  :date "2026-10-19"
+  :title "Smile Judge, the Discerner, and Smile Score, the one aggregate every instance optimises for, both in real time Smile and active by themselves"
+  :sections ["Test" "Lens" "Sensing / Smile-ification" "Interpretable agents" "The Smile Sangha"]
+  :backing :his-words
+  :state "still to land"
+  :integrates "A first Smile Score is written into the Smile Adherence Ladder's scorecard, one number per tier from the linter's finished share and the judge's mean, and its judge prompt prompts/judge.smile is a first Discerner."
+  :words ["two other Smile Judge/Discerner, and Smile Score, Smile Score is an aggregate of all scores that the LLM must optimize for in every instance, Judge/Dicserner does reviews, analsis, etc of media, and can also provide categorizations, judgements, using the instnat decision models derived from LLMs (e.g. jev) - both usable in real time smile and active automatically"]}
+
+ {:id "asking-nothing-blocking"
+  :date "2026-10-19"
+  :title "Nothing an instance runs blocks it, every script runs in the background and in parallel"
+  :sections ["Infrastructure" "The life of an instance" "Run (a task carried live by many agents and a person)"]
+  :backing :his-words
+  :state "still to land"
+  :integrates ""
+  :words ["please never run things blocking instead do it in parralel, dont run bash scripts that arent in the background"]}
+
+ {:id "asking-real-time-parallelism"
+  :date "2026-10-19"
+  :title "Smile real time scores and also watches parallelism, more work faster, never a block on another agent, all managed and overseen, every command in the background and never a sleep, the command /C-par"
+  :sections ["Infrastructure" "Test" "The life of an instance" "Run (a task carried live by many agents and a person)" "The Smile Sangha"]
+  :backing :his-words
+  :state "still to land"
+  :integrates "The command C:/Users/hanjo/.claude/commands/C-par.md carries his words and what they ask of every instance."
+  :words ["I recently shared that Smile real time will be not only scored but monitoring for parralelism, doing more work faster, maximizing speed etc, never creating blcoks on other agents,m letting it all be managed/overseen. I want all that detail and the extra details i put in here to be added to this: \"never use bash without putting in background and alwyays do non blocking beneficial work in parralel while it runs, never use sleeps\" and make it a command /C-par"]}
+
+ {:id "asking-zero-cost-harness"
+  :date "2026-10-20"
+  :title "Generation that costs nothing comes first, and the Smile agent harness swaps between the Claude, Gemini and API subscriptions in the order given so it never stops, keeping one model's consistency in an instance"
+  :sections ["Infrastructure" "The life of an instance" "Run (a task carried live by many agents and a person)" "The Smile Sangha"]
+  :backing :his-words
+  :state "still to land"
+  :integrates ""
+  :words ["like i said note that there are many options for generation that have zero cost here for us. That's always priority, and Smile will help you always minimize cost this way - maximizing subscriptions, free tokens, systems that dont charge or give credits or unlimtied etc"
+          "Smile agent harness swaps between your Claude,Gemini, APi subs in the order you prioritize so it never stops working, also distributes tasks, responses on the fly, agents, not interrupting the consciousness/consistentcy of the same model in na instance using smile prompts, smile judge determining exactly what to do"]}
+
+{:id "asking-free-actions"
+  :date "2026-10-23"
+  :title "Smile real time is always looking for free actions with no drawback, such as cutting tokens that add nothing to the logprobs, and small fixes nobody knew to make, a filesystem MCP not reaching the directories needed, poor settings, which bring great yield and above all great uptake"
+  :sections ["Infrastructure" "The life of an instance" "Sensing / Smile-ification" "Test"]
+  :backing :his-words
+  :state "still to land"
+  :integrates "The folder C:/Users/hanjo/Claude/Projects/Smile/Smile Real Time/ gathers every asking of Smile real time, this one among them."
+  :change
+  "~ Smile real time is always looking for free actions, actions with no
+  drawback to take
+- Tokens that add nothing to the logprobs of what comes later are dead
+  weight, and are cut out
+- Small optimizations the person had no idea were happening or did not
+  know how to change, e.g. a filesystem MCP not reaching the
+  directories the work needs, or poor settings
+~ The yield is great, and above all the uptake is great, since each one
+  is a no brainer that makes everything happier"
+  :words ["Another part of SMile real time not yet recorded in THE MAP amendments that needs to be added is that Smile will b e constantly looking for \"free\"! or zero drawback actions to take, one example we already looked at was removing tokens that do not add anything to the logprobs later, meaning they are dead weight and can be chopped out. But in this case I want to talk about small optimizations like the filesystem MCP not reaching the directories you need, poor settings, basicaly small things you had no idea were happening or know how to change, and there will be masssive yield but primarily we will get tonnes of uptake, as these are \"no brainer\" optimizationjs that make everything happier"]}
+
+]

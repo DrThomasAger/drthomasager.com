@@ -1,0 +1,30 @@
+/* (: Paper, white with the faintest tooth, for the writerly pages of DrThomasAger (:
+   Linked after blog.css. His words that set it, "i want it to be white, but
+   extremely extremely extremely low opacity paperyness" and "its cream rn so
+   ugly". The paper is white, the surfaces a neutral near white with no warmth,
+   and over the page lies one fine grain of neutral grey, inline SVG with no
+   image file, so faint it is felt more than seen. Nothing moves and nothing
+   catches the pointer.
+   :) End paper :) thank you */
+
+:root{
+  --paper:#ffffff;
+  --surface:#f7f7f7;
+  --rule:#e6e6e6;
+  --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  --paper-strength:.06;
+}
+
+body{position:relative;isolation:isolate}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:var(--paper-grain);
+  background-size:240px 240px;
+  mix-blend-mode:multiply;
+  opacity:var(--paper-strength);
+}
+
+/* The night theme keeps its deep blue from blog.css, with the same grain as faint. */
+:root[data-theme="night"] body::before{mix-blend-mode:soft-light;opacity:.08}
+
+@media print{ body::before{display:none} }

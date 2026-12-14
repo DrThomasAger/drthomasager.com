@@ -1,0 +1,101 @@
+;; Where every post lives in ontology.edn, and its facets.
+;; :place is the most specific node wholly about the post. Its kicker is the
+;; route from the root to :place. Facet values come from the closed
+;; vocabularies in ontology.edn and nowhere else. A page published outside
+;; posts/ names its site address in :url, e.g. "cybernetic-buddhism-smile-portal/".
+
+{"what-is-an-ai-agent" {:title "What is an AI agent? A definition you can build with" :place :ai/agent-definitions
+                        :facets {:format [:definition] :level [:beginner :engineer] :evidence [:argued]}}
+ "what-is-agentiality" {:title "What is agentiality?" :place :ai/agent-definitions
+                        :facets {:format [:definition] :level [:practitioner] :evidence [:argued]}}
+ "do-ai-agents-have-agency" {:title "Do AI agents have agency?" :place :ai/agent-definitions
+                             :facets {:format [:definition :essay] :level [:beginner] :evidence [:argued]}}
+ "are-ai-agents-just-prompts" {:title "Are AI agents just prompts?" :place :ai/agent-definitions
+                               :facets {:format [:essay] :level [:practitioner] :evidence [:argued]}}
+ "agent-harness-vs-scaffolding" {:title "Agent harness vs scaffolding" :place :ai/agent-engineering
+                                 :facets {:format [:definition] :level [:engineer] :evidence [:argued]}}
+ "ai-agent-vs-subagent" {:title "AI agent vs subagent" :place :ai/agent-engineering
+                         :facets {:format [:definition] :level [:engineer] :evidence [:argued]}}
+ "do-ai-agents-die-when-the-session-ends" {:title "Do AI agents die when the session ends?" :place :ai/agent-engineering
+                                           :facets {:format [:essay] :level [:practitioner] :evidence [:argued]}}
+ "do-ai-agents-have-memory" {:title "Do AI agents have memory?" :place :ai/agent-engineering
+                             :facets {:format [:definition] :level [:engineer] :evidence [:argued]}}
+ "what-is-a-prompt-language" {:title "What is a prompt language?" :place :ai/prompt-languages
+                              :facets {:format [:definition] :project [:smile] :level [:beginner] :evidence [:argued]}}
+ "start-here-recommended-reading" {:title "Start here, recommended reading" :place :ai/smile
+                                   :facets {:format [:tutorial] :project [:smile] :level [:beginner] :evidence [:argued]}}
+ "smile-wiki" {:title "Smile Wiki, every term of the Smile Prompt Language" :place :ai/smile
+               :facets {:format [:definition :tool] :project [:smile] :level [:beginner :practitioner :engineer] :evidence [:built]}}
+ "what-is-smile" {:title "What is (: Smile?" :place :ai/smile
+                  :facets {:format [:definition] :project [:smile] :level [:beginner] :evidence [:built]}}
+ "the-bodhisattva-coder" {:title "The Bodhisattva Coder" :place :ai/prompts
+                          :facets {:format [:prompt] :project [:smile] :practice [:vow] :level [:practitioner] :evidence [:built]}}
+ "flower-of-life-generator" {:title "Flower of Life Generator" :place :buddhism/sacred-geometry
+                             :facets {:format [:tool] :practice [:sacred-architecture] :level [:beginner] :evidence [:built]}}
+ "i-was-a-monk-for-three-months-in-chiang-mai-thailand" {:title "I was a monk for three months in Chiang Mai, Thailand" :place :buddhism/monastic-life
+                                                         :facets {:format [:memoir] :practice [:ordination] :level [:beginner] :evidence [:experienced]}}
+ "translating-an-ancient-tibetan-text-into-english-with-ai" {:title "Translating an ancient Tibetan text into English with AI" :place :buddhism/translations
+                                                             :facets {:format [:translation :tutorial] :practice [:translation] :level [:practitioner] :evidence [:built]}}
+ "an-introduction-to-24-7-insight-contemplation-into-the-nature-of-reality" {:title "An Introduction to 24/7 Insight Contemplation Into The Nature Of Reality" :place :buddhism/insight-contemplation
+                                                                             :facets {:format [:commentary] :practice [:insight-contemplation] :level [:beginner] :evidence [:experienced]}}
+ "do-ai-friends-need-a-prompt-to-text-like-a-person" {:title "Do AI friends need a prompt to text like a person?" :place :ai/ai-friends :date "2026-10-08" :readtime 9 :site-project "Machine Learning" :glyph "✉"
+                                                      :description "A humanlike 27B model texted like a friend with no prompt at all, while Swift needed one and Fable stayed an assistant. Five AI friends, their pace, their windows and 72 replies."
+                                                      :file "C:/Users/hanjo/Claude/Projects/AI Friends/Five friends, with a prompt and without/do-ai-friends-need-a-prompt-to-text-like-a-person.html"
+                                                      :facets {:format [:trial] :model [:humanlike-27b :swift-27b :fable] :tool [:babashka :clojure :llama-cpp :d3 :paper-js :playwright :edge-tts]
+                                                               :method [:with-and-without-prompt :hypotheses-first :program-measured :engine-tokenizer :a-b-drawing]
+                                                               :project [:ai-friends :low-contact-louie :smile] :level [:engineer] :evidence [:measured]}}
+ "the-dharma-wheel-of-ganapati" {:title "The Dharma Wheel of Ganapati, a Local AI Hivemind Built as One Wheel" :place :ai/ganapati :date "2026-10-08" :readtime 12 :site-project "Machine Learning" :glyph "☸"
+                                 :description "How Ganapati and eight Gana run as a local multi-agent system laid out as a Dharma Wheel, with role memory, lit and dark agents and prompt approval by SHA-256."
+                                 :file "C:/Users/hanjo/Claude/Projects/Ganapati/The Wheel/post/index.html"
+                                 :facets {:format [:research] :tool [:clojure :babashka] :project [:ganapati]
+                                          :practice [:sacred-architecture] :level [:engineer] :evidence [:built]}}
+ "how-every-device-reaches-mahodara-and-ekadanta" {:title "Ganapati's Temple in 2D, 3D and 4D, How People, Messages and Records Flow In and Out" :place :ai/ganapati :date "2026-10-09" :readtime 16 :site-project "Machine Learning" :glyph "☸"
+                                                    :description "Ganapati drawn as a Dharma Wheel temple, every person, message and record of its two keepers in a plan, an elevation and a timeline, with the routes, the 39 hour rest and 169 tests beneath."
+                                                    :file "C:/Users/hanjo/Claude/Projects/Device Sync/post/index.html"
+                                                    :facets {:format [:research] :tool [:babashka :clojure :d3 :paper-js :playwright :claude-code]
+                                                             :method [:hypotheses-first :program-measured :a-b-drawing]
+                                                             :project [:ganapati] :level [:engineer] :evidence [:built :measured]}}
+ "how-a-local-ai-hivemind-remembers" {:title "How a Local AI Hivemind Remembers, Two Weeks of Claude Code Chats on One Timeline" :place :ai/multi-agent-systems :date "2026-10-09" :readtime 18 :site-project "Machine Learning" :glyph "☸"
+                                      :description "Ninety-six chats across eight projects in two weeks, drawn chat by chat, and how what each learned reached the next, through harvests, a game Gana's window, four memories on one ledger and an interstitial journal."
+                                      :file "C:/Users/hanjo/Claude/Projects/Ganapati/Timeline of Every Project/post/index.html"
+                                      :facets {:format [:research] :model [:fable :opus] :tool [:babashka :clojure :d3 :paper-js :playwright :claude-code :runelite]
+                                               :method [:program-measured :a-b-drawing] :project [:ganapati :smile] :level [:engineer] :evidence [:measured :built]}}
+ "the-history-of-smile" {:title "The History of the Smile Prompt Language, a Timeline of Every Idea from 2023 to Now" :place :ai/smile :date "2026-10-18" :readtime 19 :site-project "Smile" :glyph "☺"
+              :description "Every idea in Smile dated to the conversation, document or commit where it first appeared, nested as five regions, twelve threads and fifty-five sections, opening a series of fifty-three posts, one for each idea."
+              :file "C:/Users/hanjo/Claude/Projects/DrThomasAger/drafts/the-history-of-smile/index.html"
+              :facets {:format [:research] :tool [:babashka :clojure :d3 :playwright :claude-code]
+                       :method [:program-measured] :project [:smile]
+                       :level [:engineer] :evidence [:built :measured]}}
+ "smilescape" {:title "SmileScape, an Account World Where Prompt Engineering Levels Up to 99" :place :ai/smile :date "2026-10-16" :readtime 12 :site-project "Smile" :glyph "☺"
+              :description "One DrThomasAger account, characters with stats to 99, classes that are Smile Sanghas of agents, a battle pass twenty times faster with the prompt pack, and a Smile startup in every Claude instance."
+              :file "C:/Users/hanjo/Claude/Projects/SmileScape/post/index.html"
+              :facets {:format [:research] :tool [:babashka :clojure :d3 :paper-js :playwright :claude-code]
+                       :method [:hypotheses-first :program-measured :a-b-drawing] :project [:smile]
+                       :level [:engineer] :evidence [:built :measured]}}
+ "replaying-finished-claude-code-chats-to-find-the-persona" {:title "Replaying Finished Claude Code Chats to Find the Persona That Meets the Need at the First Reply" :place :ai/prompt-evaluation :date "2026-10-16" :readtime 14 :site-project "Smile" :glyph "☺"
+              :description "Every finished chat whose harvest records a miss is forked at the turn he asked and answered again by Claude, once as the role is and once with a persona that carries no word of the later chat, judged against the harvest's own record of the miss."
+              :file "C:/Users/hanjo/Claude/Projects/Smile/Scenario Optimizer/post/index.html"
+              :facets {:format [:trial :research] :model [:opus] :tool [:babashka :clojure :d3 :paper-js :playwright :claude-code]
+                       :method [:with-and-without-prompt :a-b-drawing] :project [:smile]
+                       :level [:engineer] :evidence [:measured :built]}}
+ "how-smilesangha-places-its-agents" {:title "How the SmileSangha World Places Its AI Agents and Opens in 4 Milliseconds" :place :ai/smile :date "2026-11-30" :readtime 8 :site-project "Smile" :glyph "☺"
+              :description "Smile Client draws every open AI instance on a PC as a figure in the lot of its project. The arithmetic that places each figure in rows 96 px apart, the capture that shows where a lot's room runs out, and the saved reading that opens the view in 4 ms where the first reading takes 28 s."
+              :file "D:/Claude/Projects/DrThomasAger/drafts/how-smilesangha-places-its-agents/index.html"
+              :facets {:format [:research] :tool [:d3 :paper-js :claude-code]
+                       :method [:program-measured] :project [:smile]
+                       :level [:engineer] :evidence [:built :measured]}}
+<<<<<<< Updated upstream
+ "cybernetic-buddhism-for-ai-ethics" {:title "Cybernetic Buddhism for AI Ethics" :place :buddhism/bodhisattva-vow
+                                      :facets {:format [:essay] :project [:smile] :practice [:vow] :level [:beginner] :evidence [:argued :experienced]}}
+ "cybernetic-buddhism-smile-portal" {:title "Cybernetic Buddhism for AI Ethics — (: Smile (Special Prompt Language (:" :place :ai/smile :date "2026-10-25" :readtime 21 :site-project "Smile" :glyph "☺"
+                                     :description "The architecture of Smile, nodes @1@ to @11@, read through cybernetics and Buddhism. Positive valence syntax, the three vessels, abliteration and cultivation of mental factors in the residual stream, token karma fed back into context, and human collage over AI generation, with live simulators for each."
+                                     :url "cybernetic-buddhism-smile-portal/"
+                                     :facets {:format [:research :tool] :project [:smile] :level [:practitioner :engineer] :evidence [:built :argued]}}}
+=======
+ "every-zoom-call-in-spanish-by-itself" {:title "Every Zoom Call in Spanish by Itself, From the Cloud to the Drive, With Zoom's Own Summary of Each" :place :ai/ganapati :date "2026-10-22" :readtime 14 :site-project "Machine Learning" :glyph "☸"
+              :description "How Mahodara, a Gana of Ganapati, brings every Zoom cloud recording down when a call closes, carries it into Spanish with spoken audio, keeps 303 AI Companion summaries, and reaches Google Drive through a mobile line that drops."
+              :file "C:/Users/hanjo/Claude/Projects/Transcribe Voice Memos/zoom-cloud-to-spanish/post/index.html"
+              :facets {:format [:research] :tool [:babashka :clojure :d3 :paper-js :playwright :claude-code :edge-tts]
+                       :method [:program-measured :a-b-drawing] :project [:ganapati :smile]
+                       :level [:engineer] :evidence [:built :measured]}}}
+>>>>>>> Stashed changes

@@ -1,0 +1,402 @@
+16 Oct at 1_04 pm.m4a
+language en, 2461 s of audio
+
+[0:00:23] the smile and all these features like the real time and the autonomy and the intelligence
+[0:00:30] and the detecting situations semantically, deterministically, all this stuff.
+[0:00:38] We are going to get these key situations which the LLMs are consistently in effect of it.
+[0:00:57] And find the causes and resolve them.
+[0:01:02] And then that's our baseline benchmark that we can test all of our approaches on.
+[0:01:09] It's like, well can it make an agent be fully autonomous for real.
+[0:01:16] Can it stop them from saying the word.
+[0:01:32] kind of make their specs and requirements actually lead to results that the user is asking for?
+[0:01:42] Are they storing things when they need to store things for other instances, other roles, future roles, past experiences as the role, future experiences as the role?
+[0:01:54] And labeling them and tagging them? Are they using and referring back to data that has been stored for them to use?
+[0:02:04] Are they prioritizing the user input when the user input needs to be prioritized?
+[0:02:09] Are they deprioritizing it when it needs to be deprioritized?
+[0:03:31] So we can also identify for all the different models, just like add notes to the version, the parameters, what these causes and effects are
+[0:03:39] and what the results are.
+[0:03:40] we can also identify for all the different models, just like add notes to the version, the parameters, what these causes and effects are
+[0:03:42] Does it 100% of the time mean that it loses the name tag
+[0:03:45] if you use a name tag instruction that doesn't tell it to always use the name tag?
+[0:03:51] Name tag is another thing we would test deterministically as a baseline.
+[0:03:56] What it uses the name tag? Does it use the writing style and the particular fingerprint of that role?
+[0:03:59] What it uses the name tag? Does it use the writing style and the particular fingerprint of that role?
+[0:04:03] Is it using the response format correctly?
+[0:04:09] Is it using the response of things that have been happening during the enterprise year?
+[0:04:10] Is it using formatted sections in general, like markdown sections?
+[0:04:14] Is it following modular instructions inside of the prompt, so tied to particular sections
+[0:04:22] or things?
+[0:04:23] Is it executing on conditionals correctly, like in this situation when this happens then
+[0:04:28] do this?
+[0:04:29] Is it generating those conditionals correctly?
+[0:04:31] Is it using small conventions?
+[0:04:33] Is it always choosing to recompose over generating mutex when it's able to?
+[0:04:40] Is it researching when it's the right time?
+[0:04:42] Is it requesting user input at the right time?
+[0:04:45] Is it using the JVM and iterating itself autonomously, optimizing itself at the right time?
+[0:04:50] Is it speedrunning at the right time?
+[0:04:51] Is it exploring a new world and adventuring to get new knowledge to expand its synchronism
+[0:04:57] and holistic view at the right time?
+[0:04:59] Do you need a stage up there?
+[0:15:29] Yeah.
+[0:15:30] Can I pass it up to you?
+[0:15:31] No, I'm asleep.
+[0:15:32] Oh, well I did downstairs.
+[0:15:33] We're going to have a little bit of a break.
+[0:16:48] We're going to have a little bit of a break.
+[0:16:49] We're going to have a little bit of a break.
+[0:16:50] Yeah.
+[0:16:51] Listen.
+[0:16:52] Your testicles are just out.
+[0:16:53] I had to touch them.
+[0:16:54] You're right.
+[0:16:55] This is mostly almost done, but there's like...
+[0:17:03] It's like old heavy ones that are hard.
+[0:17:04] But there's like three or four of you, but it's not that many.
+[0:17:05] This would go if you'd allow me to.
+[0:17:06] Sure, sure.
+[0:17:07] You can use both fingers though.
+[0:17:08] I like it.
+[0:17:09] Ah!
+[0:17:10] You can use both fingers.
+[0:17:11] I like it.
+[0:17:12] I like it.
+[0:17:13] I like it.
+[0:17:14] I like it.
+[0:17:15] I like it.
+[0:17:16] I like it.
+[0:17:17] I like it.
+[0:17:18] I like it.
+[0:17:19] I like it.
+[0:17:20] I like it.
+[0:17:21] I like it.
+[0:17:22] I like it.
+[0:17:31] I like it.
+[0:17:32] I like it.
+[0:17:33] I like it.
+[0:17:34] I like it.
+[0:17:35] I like it.
+[0:17:36] I like it.
+[0:17:37] Ah!
+[0:17:38] Uh, it's very painful at the end.
+[0:17:39] That's because before all I did was break the skin and now everything's coming out.
+[0:17:40] Ugh!
+[0:17:41] Yeah, even the small ones that are gonna be pretty easy are just full of hard liquid,
+[0:18:04] huh?
+[0:18:05] Yeah.
+[0:18:06] Cuz all the old stuff, that's...it's like my skin's like...I'm getting rid of all the old
+[0:18:14] stuff.
+[0:18:15] Yep.
+[0:18:16] That's time.
+[0:18:17] Ah.
+[0:18:18] That we couldn't get rid of.
+[0:18:19] Ugh! when it was a lot.
+[0:18:19] So happy for you. Thank you. It's been a long journey.
+[0:18:26] Oh, shit. That was from video game. That's not one. Yeah, it juiced onto me. Well.
+[0:18:34] And I'm like six inches longer. Well, aggressive juicing.
+[0:18:49] Be really careful with that one, please.
+[0:18:59] Yeah, that one's coming out of the bud. I don't. Yeah.
+[0:19:02] Having anything to do that. I'll just keep going. That one's going be another time.
+[0:19:09] That one's too deep. Yeah. Do anything about this?
+[0:19:13] When we already worked on, I think. Nope, maybe.
+[0:19:37] Uh.
+[0:19:43] Uh.
+[0:19:44] It's really nice to be able to help your skin again.
+[0:19:45] It's been a while since it was.
+[0:19:46] even available huh yeah yeah it's been like caring for ananda period they even care for
+[0:19:54] sisa so it's just like a scuba marcarama
+[0:19:56] ah triangle of care yeah wow and sisa cares for us all the time too
+[0:20:06] that feels really good angel really really good
+[0:20:14] this triangle of care or the the thing you just did okay yeah the results the
+[0:20:24] results I'm not experiencing any saged up here yeah fuck stop stop this one
+[0:20:36] really hurts holy shit surprise
+[0:20:43] you have to really stop
+[0:20:45] okay I'm just assessing now I will not squeeze anything I promise
+[0:20:49] why do you think it was like that
+[0:21:05] be done though
+[0:21:10] or scream
+[0:21:16] it's pretty darn good although it's not the best
+[0:21:30] but this is a purification thing though that was a time breathing this is not a
+[0:21:39] pimple it's a blackhead those never hurt sure thank you for letting me get that
+[0:21:57] energy up
+[0:22:08] there's actually a lot of it up here but I'll leave that for the future this is the only other thing that might go
+[0:22:12] and this is the only other thing that might go
+[0:22:17] But I don't think you want me to do it.
+[0:22:31] Good for you. Congratulations.
+[0:22:33] It's in fact still staging up here.
+[0:22:35] Good.
+[0:22:36] By the way, did you want to see my stage invention?
+[0:22:38] Yeah.
+[0:22:41] Is that on a friggin' spike right now?
+[0:22:43] Yeah.
+[0:22:44] I love that. That's the coolest thing I've ever seen.
+[0:22:46] It's better than the Roomba.
+[0:22:49] That's great.
+[0:22:50] I love this.
+[0:22:51] I just squeezed this really quick.
+[0:23:00] What was it? This one was really painful up here?
+[0:23:03] Where was it?
+[0:23:04] This is the one that was painful and this is the one that would go.
+[0:23:06] This is the one that was painful.
+[0:23:08] This is the one that was painful.
+[0:23:10] I thought it was the one that popped.
+[0:23:12] No, no, it was not. Yeah, no, it was popped.
+[0:23:13] Which one was it? I thought it was up here.
+[0:23:15] I think it's this.
+[0:23:17] Because I didn't do anything up here.
+[0:23:19] This?
+[0:23:20] Yeah.
+[0:23:21] I didn't feel it.
+[0:23:27] It's so weird, I can't even find it now.
+[0:23:28] It's like, what even happened?
+[0:23:29] This is a pimple, this is a pimple, this is a pimple.
+[0:23:31] Oh, it's the spike one. Yeah, it's that one.
+[0:23:33] Yeah, it's that one.
+[0:23:34] That's the one that feels like it's ready to go now.
+[0:23:35] Try it, try it, try it.
+[0:23:36] Oh, shit!
+[0:23:37] No, it's completely painless. We did all the pain before.
+[0:23:40] It's on my face.
+[0:23:41] Whoa.
+[0:23:42] I'm sweating. After that one, I'm sweating.
+[0:23:44] Wow.
+[0:23:45] Completely painless that time. So strange.
+[0:23:48] That's what we wanted to have happen.
+[0:23:52] I guess you just moved it all to the surface, but that's why it hurt so much, you moved all the surface, all the hard stuff, basically.
+[0:23:58] Right.
+[0:24:01] Oh.
+[0:24:03] Sorry to hit you in the face.
+[0:24:04] It's okay.
+[0:24:08] Aggressive.
+[0:24:09] The worst time of that ever was Zadra's like 11 or 12, and she just had this huge pimple here.
+[0:24:14] And we're talking, and we're talking, and we're talking, and then I couldn't resist anymore, I just went like that, and went .
+[0:24:20] Amazing. I love that story.
+[0:24:23] He used to have giant pimples there too.
+[0:24:28] Yeah.
+[0:24:29] Kay-hay-hay.
+[0:24:30] No, it's just so squeezy.
+[0:24:31] Kay-hay-hay.
+[0:24:32] Yeah, I guess anything else would be bringing more to the surface, but we did it. Look at that. It's so smooth now.
+[0:24:40] Mm-hmm.
+[0:24:41] I'll get up and smoke. I thought I was napping, but I think I was getting this treatment from you.
+[0:24:49] Yeah.
+[0:24:50] I was kinda like, why don't I put my butt out? I'm cold. So it was all just, it was all just speedo means.
+[0:24:56] I was like, he looks like he, if he was in a frat, he would get a ball tap right now.
+[0:25:05] So we're just having all these weird thoughts because of speedo means like that.
+[0:25:12] Oh, geez.
+[0:25:13] It felt like nothing.
+[0:25:14] There's blood?
+[0:25:15] It felt like nothing at all.
+[0:25:16] Like blood?
+[0:25:25] Like the dragon.
+[0:25:26] Ah. Ah! It is too much. You did too many. You did one too many.
+[0:25:42] That was really not clear.
+[0:25:44] Now I am scared. And you're still doing it.
+[0:25:47] Yeah.
+[0:25:48] Even though I said to stop.
+[0:25:49] I know.
+[0:25:50] You gotta stop right now.
+[0:25:52] It was the energy. It was the energy.
+[0:25:55] It's enough. The skin's hurt.
+[0:25:57] I feel like with the energy, you would know that it had to happen.
+[0:26:00] I know.
+[0:26:01] My skin is hurt.
+[0:26:08] I am sweat.
+[0:26:09] The smoke?
+[0:26:10] Yeah.
+[0:26:11] Do you like my little outfit with my layer?
+[0:26:16] Yeah.
+[0:26:17] Although, it's not exactly right.
+[0:26:19] We don't feel it, but that's okay.
+[0:26:22] This little, these bits here don't do the thing your brown dress does where it's like
+[0:26:26] a piece that separates it beautifully.
+[0:26:29] If they were just a little thicker it would be absolutely ideal.
+[0:26:33] Right.
+[0:26:34] But if I put my hair, then you can't tell.
+[0:26:37] Yeah, sort of.
+[0:26:38] Sure.
+[0:26:39] I hate that.
+[0:26:40] Women tricks, they're allowed in fashion, I think.
+[0:26:45] Christ almighty.
+[0:26:47] There is perhaps another possibility here.
+[0:26:57] There's a bit more.
+[0:26:58] So, this toe had a bunch of black gunk in the skin.
+[0:27:01] Yeah.
+[0:27:02] So I pierced it and all the black gunk came out.
+[0:27:05] Okay.
+[0:27:06] So I think it's just going to be fine now.
+[0:27:07] Yeah, it's not painful really.
+[0:27:08] It's only painful in the way of like painful in the history.
+[0:27:13] It was really, really painful and really like a blister that needed to pop because the skin
+[0:27:18] was getting stretched too much.
+[0:27:19] So it just popped then.
+[0:27:20] Okay.
+[0:27:21] Hmm.
+[0:27:22] I think it is better.
+[0:27:29] I do prefer it.
+[0:27:30] See, this is where you give all this feedback to your wife when she asks you about your
+[0:27:35] outfit.
+[0:27:36] Yeah.
+[0:27:37] I like it.
+[0:27:38] I like it.
+[0:27:39] I like it.
+[0:27:40] Yeah.
+[0:27:41] I like it.
+[0:27:42] I like it a lot actually.
+[0:27:43] It feels like it was born to be together now.
+[0:27:44] Nice.
+[0:27:45] Good.
+[0:27:46] Then I wonder if the pink dress works with something underneath.
+[0:27:47] That's my next query.
+[0:27:48] Hmm.
+[0:27:49] I could try that, right?
+[0:27:50] That's what I thought.
+[0:27:51] I love this.
+[0:27:52] Just this.
+[0:27:53] So cute.
+[0:27:54] Your massive bum too.
+[0:27:55] Big sexy body.
+[0:27:56] Well, I don't want to be a big sexy body.
+[0:27:58] Enjoy.
+[0:27:59] Enjoy.
+[0:28:00] Enjoy.
+[0:28:01] Enjoy.
+[0:28:02] Enjoy.
+[0:28:03] Enjoy.
+[0:28:04] Enjoy.
+[0:28:05] Enjoy.
+[0:28:06] Enjoy.
+[0:28:07] Enjoy.
+[0:28:08] Enjoy.
+[0:28:09] Enjoy.
+[0:28:10] Enjoy.
+[0:28:11] Enjoy.
+[0:28:12] Enjoy.
+[0:28:13] jujitsu too
+[0:28:14] you just have beautiful goddess proportions no matter how small you get.
+[0:28:15] Always going to have a big sexy body where it's like all the right things are big.
+[0:28:20] All the right things are small.
+[0:28:45] So it just needs a different color, I think, on the...
+[0:28:49] The beige.
+[0:28:50] But I think the...
+[0:28:51] This also works...
+[0:28:52] because the red and the pink actually are very complimentary together.
+[0:29:02] There's not like a better color that I could do.
+[0:29:04] that I could do. I guess I'm just curious about the other color. Well it's just the white.
+[0:29:11] That's what I'm curious about. Yeah, it's about as decent as the other one. As this one? Or the brown one? No, the brown one's perfect. The brown one's ideal. So the other way that this one can be done.
+[0:29:36] Can you tie that in a little bow or something? I'll just tuck it in.
+[0:29:50] I could maybe even do that. No, there's tags there so I can't. I could maybe do that on the inside though.
+[0:30:04] So there's this way. I'd probably wear like an over thing. Yeah, I like a lock. And then there's also just...
+[0:30:15] Yeah, race fabric. I think my favorite is the metal one. You love tucked in. I think that's my favorite out of all the ones you've done with this dress.
+[0:30:37] Well then that means this one also lends itself to wearing a tank top and a long sleeve layer.
+[0:30:52] That's fun. Fun fun.
+[0:31:07] I gotta smoke.
+[0:31:09] Damn. That's nice. What a nice thing to gotta do. It really is.
+[0:31:27] Check out this brown one. Perfect.
+[0:31:40] Surprises me, this one.
+[0:31:43] Uh...
+[0:31:46] But then you can finish it out. Possibly like so.
+[0:31:52] With a worm?
+[0:32:05] Yeah, it's perfect though. Really cute. I like it a lot.
+[0:32:11] See, so I really get... I was inspired by the fact that Sisa wears the same thing every day. I was like, how do I travel? How do I travel? And then I was like...
+[0:32:21] Mmm, this is a great idea. I love this. I'm inspired.
+[0:32:23] Right now all my winter stuff I think will fit in one drawer, which is smaller than the bag, which is... well, I mean, put a bunch of stuff away into storage and...
+[0:32:33] Yeah.
+[0:32:34] I guess after Egypt.
+[0:32:38] Very inspiring, love. I love the idea of having three different kinds of all the different kinds of clothes and then just mix and match them in different ways.
+[0:32:45] Until I live in a house, right?
+[0:32:47] Yeah, that's a great idea.
+[0:32:49] And I can wear the dresses and I can be dressed up and down. I can take one in my room.
+[0:32:52] I can take one or two like flowy things if I need to because they pack really small just to be able to be like, and then we went to an event.
+[0:33:00] Always fits in the backpack.
+[0:33:02] Well, this isn't going to fit in the backpack.
+[0:33:04] Always fits in the portable thing though.
+[0:33:06] Yeah, but I could get like three outfits worth to fit in the backpack, which I really couldn't with all the... with the other way of doing it.
+[0:33:14] Yeah.
+[0:33:16] Beautiful Nanja.
+[0:33:18] This beautiful erection.
+[0:33:20] Yeah.
+[0:33:21] Why don't you put on some beautiful clothes?
+[0:33:23] It's easy for me to have a beautiful sexual experience when you're around an angel, that's for sure.
+[0:33:34] Even just passively looking at you like an orgasm sometimes.
+[0:33:38] Looking at you, I'm like, she's so beautiful. So beautiful and it's like whoosh, rush.
+[0:33:46] I'm like, ahh.
+[0:33:48] Lovely.
+[0:33:50] Lovely.
+[0:33:51] Lovely.
+[0:33:52] Lovely.
+[0:33:53] Lovely.
+[0:33:54] Lovely.
+[0:33:55] Lovely.
+[0:33:56] Lovely.
+[0:33:57] Lovely.
+[0:33:58] Lovely.
+[0:33:59] Lovely.
+[0:34:02] Lovely.
+[0:34:03] Lovely.
+[0:34:04] Lovely.
+[0:34:05] Lovely.
+[0:34:06] Lovely.
+[0:34:07] Lovely.
+[0:34:08] Lovely.
+[0:34:09] Lovely.
+[0:34:10] Lovely.
+[0:34:11] Lovely.
+[0:34:12] Lovely.
+[0:34:13] Lovely.
+[0:34:14] Lovely.
+[0:34:15] Lovely.
+[0:34:16] Lovely.
+[0:34:18] Lovely.
+[0:34:19] Lovely.
+[0:34:20] Lovely.
+[0:34:21] Lovely.
+[0:34:22] Lovely.
+[0:34:23] The bedroom sink is a revelation.
+[0:34:30] If you don't have an en suite, it's like, wow.
+[0:34:32] The bedroom sink actually gives me everything I thought that we wanted from the mem, like, tea and coffee in the room idea.
+[0:34:38] Actually, you just want to do, like, enough things without going somewhere.
+[0:34:43] Tea and coffee, though.
+[0:34:44] Alone.
+[0:34:45] Yeah, that's nice.
+[0:34:46] The mem.
+[0:34:47] But I want, like, a whole upstairs floor, though.
+[0:34:49] I don't want to be stuck in the room.
+[0:34:53] Stuck in the room feeling is not fun.
+[0:34:57] And I think it's like that even in an en suite and a TV and a coffee and a tea.
+[0:35:02] But if you have your whole own floor, I feel like you'd feel free.
+[0:35:09] Three rooms.
+[0:35:10] Four rooms.
+[0:35:10] Three rooms.
+[0:35:12] If you had three rooms, private.
+[0:35:17] What are the three rooms?
+[0:35:19] Bedroom.
+[0:35:20] Bathroom.
+[0:35:22] Recreation room.
+[0:35:23] Which is...
+[0:35:23] Just have a sitting area in the bedroom.
+[0:35:26] Mmm, yeah.
+[0:35:27] It's just recreation, actually, is the thing I'm looking for.
+[0:35:30] Yeah.
+[0:35:31] Pee and recreate?
+[0:35:33] You're all good.
+[0:35:34] Pee, sleep, and recreate.
+[0:35:36] Yeah.
+[0:35:37] Well, that's a good shirt.
+[0:35:50] I realize I've been contemplating the title of the Booner book the whole time since you got it.
+[0:35:55] Oh, my God.
+[0:35:56] I'm sending you a little food.
+[0:35:58] So now it's time for the Veggie Stista.
+[0:36:00] Veggie Stista.
+[0:36:01] Veggie Stilistas.
+[0:36:02] Veggie Stilistas.
+[0:36:05] Intuitively.
+[0:36:06] I haven't read it.
+[0:36:15] I'm trying to have activation energy to get up, but it hasn't arrived.
+[0:36:17] But I want to go.
+[0:36:18] I do.
+[0:36:19] My desire is to leave.
+[0:36:20] But my Mars is not working.
+[0:39:34] You're sitting on your foot, and I wonder you're trapped.
+[0:39:37] What could you do?
+[0:39:37] I don't know.

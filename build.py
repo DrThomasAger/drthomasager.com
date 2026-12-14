@@ -1077,7 +1077,7 @@ def make_site(answer_file, target=None):
                  "readtime": str(art.get("readtime") or max(1, len(art.get("body", "").split()) // 230)),
                  "glyph": art.get("glyph", C("site", "default_glyph", "✦")), "project": proj,
                  "tags": ", ".join(art.get("tags", [])), "style": "article",
-                 "authorship": art.get("authorship", "co-created with AI from the author's words")}
+                 "authorship": art.get("authorship", "")}
         article_file = POSTS / f'{slugify(art["title"])}.md'
         POSTS.mkdir(exist_ok=True)
         old = before.get("article_file")

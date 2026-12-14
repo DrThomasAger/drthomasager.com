@@ -54,7 +54,7 @@ INHERITANCE.md it lives.
   of every spoken word (`src\reader\speech.clj`), with the alignment of
   spoken words to page words in `src\reader\build.clj`, useful to
   Mahodara, Smile or any project that wants speech with word timings.
-  One word rule shared by the JVM and Scittle (`src\reader\words.cljc`),
+  One word definition shared by the JVM and Scittle (`src\reader\words.cljc`),
   and a check that renders Scittle pages in headless Edge from disk
   (`src\reader\check.clj`). A read-only reader of the account service's
   sessions (`src\reader\prefs.clj`), for any page that wants to know who
@@ -72,9 +72,27 @@ INHERITANCE.md it lives.
   `python hanjopurebuddha.com\smile\install.py`, and THE MAP Viewer's
   composer lists them with every other C- command. Underneath,
   `python hanjopurebuddha.com\recompose.py quotes|compose|write|save`.
+  The archive has its own INHERITANCE.md and CONNECTION.md in
+  `hanjopurebuddha.com\`, and U.G.'s recordings and scans are this
+  repository's public releases.
 - **Finding an earlier chat** ("Finding an earlier chat of his"), one
   file with every prompt Hanjo has typed in Claude Code, by project and
   session.
+- **The Swim University copy and The Prompt Doctor design**, its own
+  project in `swimu\` with its own INHERITANCE.md and CONNECTION.md,
+  holding the tag-as-section engine, the list dropdown popup, the
+  subscriber count confirmed by the mailing provider, sized asset
+  zones with their manifest, and Hanjo's verbatim mailing architecture
+  and redress prompt. The 303 raw pages of swimuniversity.com and their
+  template anatomy are in `swim-research\`.
+- **Ganesha Notes timeline, pure Hitpoints Chronicle, and PDF companion**,
+  `C:\Users\hanjo\Claude\Projects\Ganesha Notes\social-media-timeline-harmonization\sangha-runelite-chronicle\`
+  (`975` cross-platform timeline posts reconciled with `177` arranged
+  paragraphs in `timeline.edn`, pure Hitpoints-and-health blog proofs in
+  `blog-chronicle-export\`, four-page editorial PDF guide
+  `lambodara-chronicle-visual-guide.pdf`, and non-video mobile portal
+  with `208` personal videos kept offline on local drive storage).
+  Full index in `C:\Users\hanjo\Claude\Projects\Ganesha Notes\CONNECTION.md`.
 
 (-: The ontology, for any project writing a post (-:
 
@@ -87,6 +105,6 @@ INHERITANCE.md it lives.
     The categories and first posts for Ananda Purebuddha's blog The New Body
     (EDS Insight, Everything About MCAS, Supplements, The Spiritual Body and
     the Physical Body, Living With Illness) are in sites/the-new-body. The
-    entry "The New Body on the Ghost theme" at the end of INHERITANCE.md says
-    where the Ghost theme for it is and who is bringing it.
+    entry "The New Body, its categories and first posts for its Ghost site" in INHERITANCE.md says
+    where its Ghost site is and how the categories become Ghost tags.
 :) End The New Body :)

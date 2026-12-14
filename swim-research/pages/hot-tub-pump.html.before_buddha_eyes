@@ -1,0 +1,1867 @@
+
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: https://ogp.me/ns#">
+<head><meta charset="UTF-8" /><script type="6675d13f95cc866ba3b35bf7-text/javascript">if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script type="6675d13f95cc866ba3b35bf7-text/javascript">(()=>{class RocketLazyLoadScripts{constructor(){this.v="2.0.5",this.userEvents=["keydown","keyup","mousedown","mouseup","mousemove","mouseover","mouseout","touchmove","touchstart","touchend","touchcancel","wheel","click","dblclick","input"],this.attributeEvents=["onblur","onclick","oncontextmenu","ondblclick","onfocus","onmousedown","onmouseenter","onmouseleave","onmousemove","onmouseout","onmouseover","onmouseup","onmousewheel","onscroll","onsubmit"]}async t(){this.i(),this.o(),/iP(ad|hone)/.test(navigator.userAgent)&&this.h(),this.u(),this.l(this),this.m(),this.k(this),this.p(this),this._(),await Promise.all([this.R(),this.L()]),this.lastBreath=Date.now(),this.S(this),this.P(),this.D(),this.O(),this.M(),await this.C(this.delayedScripts.normal),await this.C(this.delayedScripts.defer),await this.C(this.delayedScripts.async),await this.T(),await this.F(),await this.j(),await this.A(),window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this.everythingLoaded=!0,this.lastTouchEnd&&await new Promise(t=>setTimeout(t,500-Date.now()+this.lastTouchEnd)),this.I(),this.H(),this.U(),this.W()}i(){this.CSPIssue=sessionStorage.getItem("rocketCSPIssue"),document.addEventListener("securitypolicyviolation",t=>{this.CSPIssue||"script-src-elem"!==t.violatedDirective||"data"!==t.blockedURI||(this.CSPIssue=!0,sessionStorage.setItem("rocketCSPIssue",!0))},{isRocket:!0})}o(){window.addEventListener("pageshow",t=>{this.persisted=t.persisted,this.realWindowLoadedFired=!0},{isRocket:!0}),window.addEventListener("pagehide",()=>{this.onFirstUserAction=null},{isRocket:!0})}h(){let t;function e(e){t=e}window.addEventListener("touchstart",e,{isRocket:!0}),window.addEventListener("touchend",function i(o){o.changedTouches[0]&&t.changedTouches[0]&&Math.abs(o.changedTouches[0].pageX-t.changedTouches[0].pageX)<10&&Math.abs(o.changedTouches[0].pageY-t.changedTouches[0].pageY)<10&&o.timeStamp-t.timeStamp<200&&(window.removeEventListener("touchstart",e,{isRocket:!0}),window.removeEventListener("touchend",i,{isRocket:!0}),"INPUT"===o.target.tagName&&"text"===o.target.type||(o.target.dispatchEvent(new TouchEvent("touchend",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new MouseEvent("mouseover",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new PointerEvent("click",{target:o.target,bubbles:!0,cancelable:!0,detail:1,clientX:o.changedTouches[0].clientX,clientY:o.changedTouches[0].clientY})),event.preventDefault()))},{isRocket:!0})}q(t){this.userActionTriggered||("mousemove"!==t.type||this.firstMousemoveIgnored?"keyup"===t.type||"mouseover"===t.type||"mouseout"===t.type||(this.userActionTriggered=!0,this.onFirstUserAction&&this.onFirstUserAction()):this.firstMousemoveIgnored=!0),"click"===t.type&&t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),"touchstart"===this.lastEvent&&"touchend"===t.type&&(this.lastTouchEnd=Date.now()),"click"===t.type&&(this.lastTouchEnd=0),this.lastEvent=t.type,t.composedPath&&t.composedPath()[0].getRootNode()instanceof ShadowRoot&&(t.rocketTarget=t.composedPath()[0]),this.savedUserEvents.push(t)}u(){this.savedUserEvents=[],this.userEventHandler=this.q.bind(this),this.userEvents.forEach(t=>window.addEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.addEventListener("visibilitychange",this.userEventHandler,{isRocket:!0})}U(){this.userEvents.forEach(t=>window.removeEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.removeEventListener("visibilitychange",this.userEventHandler,{isRocket:!0}),this.savedUserEvents.forEach(t=>{(t.rocketTarget||t.target).dispatchEvent(new window[t.constructor.name](t.type,t))})}m(){const t="return false",e=Array.from(this.attributeEvents,t=>"data-rocket-"+t),i="["+this.attributeEvents.join("],[")+"]",o="[data-rocket-"+this.attributeEvents.join("],[data-rocket-")+"]",s=(e,i,o)=>{o&&o!==t&&(e.setAttribute("data-rocket-"+i,o),e["rocket"+i]=new Function("event",o),e.setAttribute(i,t))};new MutationObserver(t=>{for(const n of t)"attributes"===n.type&&(n.attributeName.startsWith("data-rocket-")||this.everythingLoaded?n.attributeName.startsWith("data-rocket-")&&this.everythingLoaded&&this.N(n.target,n.attributeName.substring(12)):s(n.target,n.attributeName,n.target.getAttribute(n.attributeName))),"childList"===n.type&&n.addedNodes.forEach(t=>{if(t.nodeType===Node.ELEMENT_NODE)if(this.everythingLoaded)for(const i of[t,...t.querySelectorAll(o)])for(const t of i.getAttributeNames())e.includes(t)&&this.N(i,t.substring(12));else for(const e of[t,...t.querySelectorAll(i)])for(const t of e.getAttributeNames())this.attributeEvents.includes(t)&&s(e,t,e.getAttribute(t))})}).observe(document,{subtree:!0,childList:!0,attributeFilter:[...this.attributeEvents,...e]})}I(){this.attributeEvents.forEach(t=>{document.querySelectorAll("[data-rocket-"+t+"]").forEach(e=>{this.N(e,t)})})}N(t,e){const i=t.getAttribute("data-rocket-"+e);i&&(t.setAttribute(e,i),t.removeAttribute("data-rocket-"+e))}k(t){Object.defineProperty(HTMLElement.prototype,"onclick",{get(){return this.rocketonclick||null},set(e){this.rocketonclick=e,this.setAttribute(t.everythingLoaded?"onclick":"data-rocket-onclick","this.rocketonclick(event)")}})}S(t){function e(e,i){let o=e[i];e[i]=null,Object.defineProperty(e,i,{get:()=>o,set(s){t.everythingLoaded?o=s:e["rocket"+i]=o=s}})}e(document,"onreadystatechange"),e(window,"onload"),e(window,"onpageshow");try{Object.defineProperty(document,"readyState",{get:()=>t.rocketReadyState,set(e){t.rocketReadyState=e},configurable:!0}),document.readyState="loading"}catch(t){console.log("WPRocket DJE readyState conflict, bypassing")}}l(t){this.originalAddEventListener=EventTarget.prototype.addEventListener,this.originalRemoveEventListener=EventTarget.prototype.removeEventListener,this.savedEventListeners=[],EventTarget.prototype.addEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalAddEventListener.call(this,e,i,o):(t.savedEventListeners.push({target:this,remove:!1,type:e,func:i,options:o}),"mouseenter"!==e&&"mouseleave"!==e||t.originalAddEventListener.call(this,e,t.savedUserEvents.push,o))},EventTarget.prototype.removeEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalRemoveEventListener.call(this,e,i,o):t.savedEventListeners.push({target:this,remove:!0,type:e,func:i,options:o})}}J(t,e){this.savedEventListeners=this.savedEventListeners.filter(i=>{let o=i.type,s=i.target||window;return e!==o||t!==s||(this.B(o,s)&&(i.type="rocket-"+o),this.$(i),!1)})}H(){EventTarget.prototype.addEventListener=this.originalAddEventListener,EventTarget.prototype.removeEventListener=this.originalRemoveEventListener,this.savedEventListeners.forEach(t=>this.$(t))}$(t){t.remove?this.originalRemoveEventListener.call(t.target,t.type,t.func,t.options):this.originalAddEventListener.call(t.target,t.type,t.func,t.options)}p(t){let e;function i(e){return t.everythingLoaded?e:e.split(" ").map(t=>"load"===t||t.startsWith("load.")?"rocket-jquery-load":t).join(" ")}function o(o){function s(e){const s=o.fn[e];o.fn[e]=o.fn.init.prototype[e]=function(){return this[0]===window&&t.userActionTriggered&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=i(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach(t=>{const e=arguments[0][t];delete arguments[0][t],arguments[0][i(t)]=e})),s.apply(this,arguments),this}}if(o&&o.fn&&!t.allJQueries.includes(o)){const e={DOMContentLoaded:[],"rocket-DOMContentLoaded":[]};for(const t in e)document.addEventListener(t,()=>{e[t].forEach(t=>t())},{isRocket:!0});o.fn.ready=o.fn.init.prototype.ready=function(i){function s(){parseInt(o.fn.jquery)>2?setTimeout(()=>i.bind(document)(o)):i.bind(document)(o)}return"function"==typeof i&&(t.realDomReadyFired?!t.userActionTriggered||t.fauxDomReadyFired?s():e["rocket-DOMContentLoaded"].push(s):e.DOMContentLoaded.push(s)),this},s("on"),s("one"),s("off"),t.allJQueries.push(o)}e=o}t.allJQueries=[],o(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){o(t)}})}P(){const t=new Map;document.write=document.writeln=function(e){const i=document.currentScript,o=document.createRange(),s=i.parentElement;let n=t.get(i);void 0===n&&(n=i.nextSibling,t.set(i,n));const c=document.createDocumentFragment();o.setStart(c,0),c.appendChild(o.createContextualFragment(e)),s.insertBefore(c,n)}}async R(){return new Promise(t=>{this.userActionTriggered?t():this.onFirstUserAction=t})}async L(){return new Promise(t=>{document.addEventListener("DOMContentLoaded",()=>{this.realDomReadyFired=!0,t()},{isRocket:!0})})}async j(){return this.realWindowLoadedFired?Promise.resolve():new Promise(t=>{window.addEventListener("load",t,{isRocket:!0})})}M(){this.pendingScripts=[];this.scriptsMutationObserver=new MutationObserver(t=>{for(const e of t)e.addedNodes.forEach(t=>{"SCRIPT"!==t.tagName||!t.src||t.noModule||t.isWPRocket||this.pendingScripts.push({script:t,promise:new Promise(e=>{const i=()=>{const i=this.pendingScripts.findIndex(e=>e.script===t);i>=0&&this.pendingScripts.splice(i,1),e()};t.addEventListener("load",i,{isRocket:!0}),t.addEventListener("error",i,{isRocket:!0}),setTimeout(i,1e3)})})})}),this.scriptsMutationObserver.observe(document,{childList:!0,subtree:!0})}async F(){await this.X(),this.pendingScripts.length?(await this.pendingScripts[0].promise,await this.F()):this.scriptsMutationObserver.disconnect()}D(){this.delayedScripts={normal:[],async:[],defer:[]},document.querySelectorAll("script[type$=rocketlazyloadscript]").forEach(t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)})}async _(){await this.L();let t=[];document.querySelectorAll("script[type$=rocketlazyloadscript][data-rocket-src]").forEach(e=>{let i=e.getAttribute("data-rocket-src");if(i&&!i.startsWith("data:")){i.startsWith("//")&&(i=location.protocol+i);try{const o=new URL(i).origin;o!==location.origin&&t.push({src:o,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}catch(t){}}}),t=[...new Map(t.map(t=>[JSON.stringify(t),t])).values()],this.Y(t,"preconnect")}async G(t){if(await this.K(),!0!==t.noModule||!("noModule"in HTMLScriptElement.prototype))return new Promise(e=>{let i;function o(){(i||t).setAttribute("data-rocket-status","executed"),e()}try{if(navigator.userAgent.includes("Firefox/")||""===navigator.vendor||this.CSPIssue)i=document.createElement("script"),[...t.attributes].forEach(t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),i.setAttribute(e,t.nodeValue))}),t.text&&(i.text=t.text),t.nonce&&(i.nonce=t.nonce),i.hasAttribute("src")?(i.addEventListener("load",o,{isRocket:!0}),i.addEventListener("error",()=>{i.setAttribute("data-rocket-status","failed-network"),e()},{isRocket:!0}),setTimeout(()=>{i.isConnected||e()},1)):(i.text=t.text,o()),i.isWPRocket=!0,t.parentNode.replaceChild(i,t);else{const i=t.getAttribute("data-rocket-type"),s=t.getAttribute("data-rocket-src");i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",o,{isRocket:!0}),t.addEventListener("error",i=>{this.CSPIssue&&i.target.src.startsWith("data:")?(console.log("WPRocket: CSP fallback activated"),t.removeAttribute("src"),this.G(t).then(e)):(t.setAttribute("data-rocket-status","failed-network"),e())},{isRocket:!0}),s?(t.fetchPriority="high",t.removeAttribute("data-rocket-src"),t.src=s):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}}catch(i){t.setAttribute("data-rocket-status","failed-transform"),e()}});t.setAttribute("data-rocket-status","skipped")}async C(t){const e=t.shift();return e?(e.isConnected&&await this.G(e),this.C(t)):Promise.resolve()}O(){this.Y([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}Y(t,e){this.trash=this.trash||[];let i=!0;var o=document.createDocumentFragment();t.forEach(t=>{const s=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(s&&!s.startsWith("data:")){const n=document.createElement("link");n.href=s,n.rel=e,"preconnect"!==e&&(n.as="script",n.fetchPriority=i?"high":"low"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(n.crossOrigin=!0),t.crossOrigin&&(n.crossOrigin=t.crossOrigin),t.integrity&&(n.integrity=t.integrity),t.nonce&&(n.nonce=t.nonce),o.appendChild(n),this.trash.push(n),i=!1}}),document.head.appendChild(o)}W(){this.trash.forEach(t=>t.remove())}async T(){try{document.readyState="interactive"}catch(t){}this.fauxDomReadyFired=!0;try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(document,"DOMContentLoaded"),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this.K(),this.J(window,"DOMContentLoaded"),window.dispatchEvent(new Event("rocket-DOMContentLoaded"))}catch(t){console.error(t)}}async A(){try{document.readyState="complete"}catch(t){}try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(window,"load"),window.dispatchEvent(new Event("rocket-load")),await this.K(),window.rocketonload&&window.rocketonload(),await this.K(),this.allJQueries.forEach(t=>t(window).trigger("rocket-jquery-load")),await this.K(),this.J(window,"pageshow");const t=new Event("rocket-pageshow");t.persisted=this.persisted,window.dispatchEvent(t),await this.K(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted})}catch(t){console.error(t)}}async K(){Date.now()-this.lastBreath>45&&(await this.X(),this.lastBreath=Date.now())}async X(){return document.hidden?new Promise(t=>setTimeout(t)):new Promise(t=>requestAnimationFrame(t))}B(t,e=window){return e===document&&"readystatechange"===t||(e===document&&"DOMContentLoaded"===t||(e===window&&"DOMContentLoaded"===t||(e===window&&"load"===t||e===window&&"pageshow"===t)))}static run(){(new RocketLazyLoadScripts).t()}}RocketLazyLoadScripts.run()})();
+</script>
+  
+  <title>The Complete Guide to Hot Tub Pumps</title>
+<link data-rocket-preload as="style" data-wpr-hosted-gf-parameters="family=Poppins:wght@400;700&display=swap" href="https://www.swimuniversity.com/wp-content/cache/fonts/1/google-fonts/css/f/1/0/8ec424fac59c5dcee7a176c2c1d40.css" rel="preload">
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="6675d13f95cc866ba3b35bf7-|49"></script><link data-wpr-hosted-gf-parameters="family=Poppins:wght@400;700&display=swap" href="https://www.swimuniversity.com/wp-content/cache/fonts/1/google-fonts/css/f/1/0/8ec424fac59c5dcee7a176c2c1d40.css" media="print" onload="this.media=&#039;all&#039;" rel="stylesheet">
+<noscript data-wpr-hosted-gf-parameters=""><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&#038;display=swap"></noscript>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="profile" href="https://gmpg.org/xfn/11" />
+  <link rel="pingback" href="https://www.swimuniversity.com/xmlrpc.php" />
+  <link rel="shortcut icon" href="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/favicon.ico" />
+  <meta name="theme-color" content="#275A86">
+  <meta name='ir-site-verification-token' value='-2027506002' />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <meta name="apple-itunes-app" content="app-id=6479329322">
+  <meta name="google-play-app" content="app-id=com.poolcare.app">
+  <script type="text/rocketlazyloadscript" data-rocket-src="https://kit.fontawesome.com/0255be20a2.js" crossorigin="anonymous" data-rocket-defer defer></script>
+  
+<!-- Search Engine Optimization by Rank Math PRO - https://rankmath.com/ -->
+<meta name="description" content="If you don&#039;t know your hot tub pump essentials yet, you&#039;ll wish you did when your jets suddenly quit. Get the scoop on spa pumps before problems start."/>
+<meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://www.swimuniversity.com/hot-tub-pump/" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="The Complete Guide to Hot Tub Pumps" />
+<meta property="og:description" content="If you don&#039;t know your hot tub pump essentials yet, you&#039;ll wish you did when your jets suddenly quit. Get the scoop on spa pumps before problems start." />
+<meta property="og:url" content="https://www.swimuniversity.com/hot-tub-pump/" />
+<meta property="og:site_name" content="Swim University" />
+<meta property="article:publisher" content="https://facebook.com/swimuniversity" />
+<meta property="article:author" content="http://www.facebook.com/swimuniversity" />
+<meta property="article:section" content="Hot Tub Equipment" />
+<meta property="og:updated_time" content="2026-03-15T13:27:39-04:00" />
+<meta property="og:image" content="https://www.swimuniversity.com/wp-content/uploads/2015/11/TroubleshootPumpMotor-Main.jpg" />
+<meta property="og:image:secure_url" content="https://www.swimuniversity.com/wp-content/uploads/2015/11/TroubleshootPumpMotor-Main.jpg" />
+<meta property="og:image:width" content="640" />
+<meta property="og:image:height" content="380" />
+<meta property="og:image:alt" content="hot tub pump" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="article:published_time" content="2020-12-08T07:00:31-05:00" />
+<meta property="article:modified_time" content="2026-03-15T13:27:39-04:00" />
+<meta property="og:video" content="https://www.youtube.com/embed/7o2gbvl8Mnw" />
+<meta property="og:video" content="https://www.youtube.com/embed/A9wULw93izo" />
+<meta property="ya:ovs:upload_date" content="2020-12-08EST07:00:31-05:00" />
+<meta property="ya:ovs:allow_embed" content="true" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="The Complete Guide to Hot Tub Pumps" />
+<meta name="twitter:description" content="If you don&#039;t know your hot tub pump essentials yet, you&#039;ll wish you did when your jets suddenly quit. Get the scoop on spa pumps before problems start." />
+<meta name="twitter:site" content="@swimuniversity" />
+<meta name="twitter:creator" content="@swimuniversity" />
+<meta name="twitter:image" content="https://www.swimuniversity.com/wp-content/uploads/2015/11/TroubleshootPumpMotor-Main.jpg" />
+<meta name="twitter:label1" content="Written by" />
+<meta name="twitter:data1" content="Matt Giovanisci" />
+<meta name="twitter:label2" content="Time to read" />
+<meta name="twitter:data2" content="14 minutes" />
+<script type="application/ld+json" class="rank-math-schema-pro">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.swimuniversity.com/#organization","name":"Swim University\u00ae","sameAs":["https://facebook.com/swimuniversity","https://twitter.com/swimuniversity","https://pinterest.com/swimuniversity","https://youtube.com/swimuniversity","https://www.instagram.com/swimuniversity","https://www.tiktok.com/@swimuniversity"],"logo":{"@type":"ImageObject","@id":"https://www.swimuniversity.com/#logo","url":"https://www.swimuniversity.com/wp-content/uploads/SwimU-Logo-2017-transparent.png","contentUrl":"https://www.swimuniversity.com/wp-content/uploads/SwimU-Logo-2017-transparent.png","caption":"Swim University","inLanguage":"en-US","width":"784","height":"301"}},{"@type":"WebSite","@id":"https://www.swimuniversity.com/#website","url":"https://www.swimuniversity.com","name":"Swim University","alternateName":"SwimU","publisher":{"@id":"https://www.swimuniversity.com/#organization"},"inLanguage":"en-US"},{"@type":"ImageObject","@id":"https://www.swimuniversity.com/wp-content/uploads/hot-tub-pump.png","url":"https://www.swimuniversity.com/wp-content/uploads/hot-tub-pump.png","width":"800","height":"450","caption":"The Complete Guide to Hot Tub Pumps","inLanguage":"en-US"},{"@type":"BreadcrumbList","@id":"https://www.swimuniversity.com/hot-tub-pump/#breadcrumb","itemListElement":[{"@type":"ListItem","position":"1","item":{"@id":"https://www.swimuniversity.com","name":"Homepage"}},{"@type":"ListItem","position":"2","item":{"@id":"https://www.swimuniversity.com/hot-tub-care/hot-tub-equipment/","name":"Hot Tub Equipment"}},{"@type":"ListItem","position":"3","item":{"@id":"https://www.swimuniversity.com/hot-tub-pump/","name":"The Complete Guide to Hot Tub Pumps"}}]},{"@type":"WebPage","@id":"https://www.swimuniversity.com/hot-tub-pump/#webpage","url":"https://www.swimuniversity.com/hot-tub-pump/","name":"The Complete Guide to Hot Tub Pumps","datePublished":"2020-12-08T07:00:31-05:00","dateModified":"2026-03-15T13:27:39-04:00","isPartOf":{"@id":"https://www.swimuniversity.com/#website"},"primaryImageOfPage":{"@id":"https://www.swimuniversity.com/wp-content/uploads/hot-tub-pump.png"},"inLanguage":"en-US","breadcrumb":{"@id":"https://www.swimuniversity.com/hot-tub-pump/#breadcrumb"}},{"@type":"Person","@id":"https://www.swimuniversity.com/hot-tub-pump/#author","name":"Matt Giovanisci","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=96&amp;d=wp_user_avatar&amp;r=g","url":"https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=96&amp;d=wp_user_avatar&amp;r=g","caption":"Matt Giovanisci","inLanguage":"en-US"},"sameAs":["https://www.swimuniversity.com","http://www.facebook.com/swimuniversity","https://twitter.com/@swimuniversity"],"worksFor":{"@id":"https://www.swimuniversity.com/#organization"}},{"headline":"The Complete Guide to Hot Tub Pumps","description":"If you don&#039;t know your hot tub pump essentials yet, you&#039;ll wish you did when your jets suddenly quit. Get the scoop on spa pumps before problems start.","datePublished":"2020-12-08T07:00:31-05:00","dateModified":"2026-03-15T13:27:39-04:00","keywords":"hot tub pump","image":{"@id":"https://www.swimuniversity.com/wp-content/uploads/hot-tub-pump.png"},"author":{"@id":"https://www.swimuniversity.com/hot-tub-pump/#author","name":"Matt Giovanisci"},"@type":"Article","name":"The Complete Guide to Hot Tub Pumps","articleSection":"Hot Tub Equipment","@id":"https://www.swimuniversity.com/hot-tub-pump/#schema-3451180","isPartOf":{"@id":"https://www.swimuniversity.com/hot-tub-pump/#webpage"},"publisher":{"@id":"https://www.swimuniversity.com/#organization"},"inLanguage":"en-US","mainEntityOfPage":{"@id":"https://www.swimuniversity.com/hot-tub-pump/#webpage"}},{"@type":"VideoObject","name":"The Complete Guide to Hot Tub Pumps","description":"Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.","uploadDate":"2020-12-08T07:00:31-05:00","thumbnailUrl":"https://www.swimuniversity.com/wp-content/uploads/hot-tub-pump.png","embedUrl":"https://www.youtube.com/embed/7o2gbvl8Mnw","isFamilyFriendly":"True","@id":"https://www.swimuniversity.com/hot-tub-pump/#schema-3451181","isPartOf":{"@id":"https://www.swimuniversity.com/hot-tub-pump/#webpage"},"publisher":{"@id":"https://www.swimuniversity.com/#organization"},"inLanguage":"en-US","mainEntityOfPage":{"@id":"https://www.swimuniversity.com/hot-tub-pump/#webpage"}},{"@type":"VideoObject","name":"The Complete Guide to Hot Tub Pumps","description":"Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.","uploadDate":"2020-12-08T07:00:31-05:00","thumbnailUrl":"https://www.swimuniversity.com/wp-content/uploads/hot-tub-pump.png","embedUrl":"https://www.youtube.com/embed/A9wULw93izo","isFamilyFriendly":"True","@id":"https://www.swimuniversity.com/hot-tub-pump/#schema-3451182","isPartOf":{"@id":"https://www.swimuniversity.com/hot-tub-pump/#webpage"},"publisher":{"@id":"https://www.swimuniversity.com/#organization"},"inLanguage":"en-US","mainEntityOfPage":{"@id":"https://www.swimuniversity.com/hot-tub-pump/#webpage"}}]}</script>
+<!-- /Rank Math WordPress SEO plugin -->
+
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="Swim University &raquo; The Complete Guide to Hot Tub Pumps Comments Feed" href="https://www.swimuniversity.com/hot-tub-pump/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.swimuniversity.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.swimuniversity.com%2Fhot-tub-pump%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.swimuniversity.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.swimuniversity.com%2Fhot-tub-pump%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-family--poppins: Poppins, sans-serif;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-poppins-font-family{font-family: var(--wp--preset--font-family--poppins) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='lasso-live-css' href='https://www.swimuniversity.com/wp-content/cache/background-css/1/www.swimuniversity.com/wp-content/plugins/lasso/admin/assets/css/lasso-live.min.css?ver=1787933501&wpr_t=1787919375' media='all' />
+<link rel='stylesheet' id='lasso-table-frontend-css' href='https://www.swimuniversity.com/wp-content/plugins/lasso/admin/assets/css/lasso-table-frontend.min.css?ver=1787933501' media='all' />
+<link data-minify="1" rel='stylesheet' id='swimuniversity-calculators-css' href='https://www.swimuniversity.com/wp-content/cache/min/1/wp-content/plugins/swimuniversity-calculators/css/style.css?ver=1787779435' media='all' />
+<link rel='stylesheet' id='bootstrap_grid_css-css' href='https://www.swimuniversity.com/wp-content/themes/swimuniversity/css/bootstrap-grid.min.css?ver=7.1' media='all' />
+<link data-minify="1" rel='stylesheet' id='main_css-css' href='https://www.swimuniversity.com/wp-content/cache/background-css/1/www.swimuniversity.com/wp-content/cache/min/1/wp-content/themes/swimuniversity/style.css?ver=1787779435&wpr_t=1787919375' media='all' />
+<link data-minify="1" rel='stylesheet' id='tablepress-default-css' href='https://www.swimuniversity.com/wp-content/cache/min/1/wp-content/plugins/tablepress-premium/css/build/default.css?ver=1787779435' media='all' />
+<link data-minify="1" rel='stylesheet' id='tablepress-datatables-buttons-css' href='https://www.swimuniversity.com/wp-content/cache/min/1/wp-content/plugins/tablepress-premium/modules/css/build/datatables.buttons.css?ver=1787779435' media='all' />
+<link data-minify="1" rel='stylesheet' id='tablepress-datatables-columnfilterwidgets-css' href='https://www.swimuniversity.com/wp-content/cache/min/1/wp-content/plugins/tablepress-premium/modules/css/build/datatables.columnfilterwidgets.css?ver=1787779435' media='all' />
+<link data-minify="1" rel='stylesheet' id='tablepress-datatables-fixedheader-css' href='https://www.swimuniversity.com/wp-content/cache/min/1/wp-content/plugins/tablepress-premium/modules/css/build/datatables.fixedheader.css?ver=1787779435' media='all' />
+<link data-minify="1" rel='stylesheet' id='tablepress-datatables-fixedcolumns-css' href='https://www.swimuniversity.com/wp-content/cache/min/1/wp-content/plugins/tablepress-premium/modules/css/build/datatables.fixedcolumns.css?ver=1787779435' media='all' />
+<link data-minify="1" rel='stylesheet' id='tablepress-datatables-scroll-buttons-css' href='https://www.swimuniversity.com/wp-content/cache/min/1/wp-content/plugins/tablepress-premium/modules/css/build/datatables.scroll-buttons.css?ver=1787779435' media='all' />
+<link data-minify="1" rel='stylesheet' id='tablepress-responsive-tables-css' href='https://www.swimuniversity.com/wp-content/cache/min/1/wp-content/plugins/tablepress-premium/modules/css/build/responsive-tables.css?ver=1787779435' media='all' />
+<style id="rocket-lazyload-inline-css">
+.rll-youtube-player{position:relative;padding-bottom:56.23%;height:0;overflow:hidden;max-width:100%;}.rll-youtube-player:focus-within{outline: 2px solid currentColor;outline-offset: 5px;}.rll-youtube-player iframe{position:absolute;top:0;left:0;width:100%;height:100%;z-index:100;background:0 0}.rll-youtube-player img{bottom:0;display:block;left:0;margin:auto;max-width:100%;width:100%;position:absolute;right:0;top:0;border:none;height:auto;-webkit-transition:.4s all;-moz-transition:.4s all;transition:.4s all}.rll-youtube-player img:hover{-webkit-filter:brightness(75%)}.rll-youtube-player .play{height:100%;width:100%;left:0;top:0;position:absolute;background:var(--wpr-bg-96fca37f-9f1e-4555-9a62-1c1e3d8f742c) no-repeat center;background-color: transparent !important;cursor:pointer;border:none;}
+/*# sourceURL=rocket-lazyload-inline-css */
+</style>
+<script id="facebook-signal-js-extra" type="6675d13f95cc866ba3b35bf7-text/javascript">
+var facebookSignalConfig = {"cookieName":"wc_facebook_signals_state","ajaxUrl":"https://www.swimuniversity.com/wp-admin/admin-ajax.php","signalsAction":"fbpix_set_pixel_signals","signalsNonce":"fffffea30e"};
+//# sourceURL=facebook-signal-js-extra
+</script>
+<script type="text/rocketlazyloadscript" id="facebook-signal-js" data-rocket-src="https://www.swimuniversity.com/wp-content/plugins/official-facebook-pixel/core/../js/facebook_signal.js?ver=5.2.2" data-rocket-defer defer></script>
+<link rel="https://api.w.org/" href="https://www.swimuniversity.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.swimuniversity.com/wp-json/wp/v2/posts/10230" /><link rel='shortlink' href='https://www.swimuniversity.com/?p=10230' />
+<style type="text/css">:root{
+			--lasso-main: #275a86 !important;
+			--lasso-title: #275a86 !important;
+			--lasso-button: #df7b01 !important;
+			--lasso-secondary-button: #df7b01 !important;
+			--lasso-button-text: white !important;
+			--lasso-background: white !important;
+			--lasso-pros: #3ea863 !important;
+			--lasso-cons: #e06470 !important;
+		}</style>
+			<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript">
+				// Notice how this gets configured before we load Font Awesome
+				let lassoFontAwesomeJS = "" == 1
+				// console.log("lassoFontAwesomeJS", lassoFontAwesomeJS)
+				window.FontAwesomeConfig = { autoReplaceSvg: lassoFontAwesomeJS }
+			</script>
+		
+<!-- Meta Pixel Code -->
+<script type="text/rocketlazyloadscript" data-rocket-type='text/javascript'>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+</script>
+<!-- End Meta Pixel Code -->
+<script type="text/rocketlazyloadscript" data-rocket-type='text/javascript'>FacebookSignal.init({"held":false,"ajaxUrl":"https:\/\/www.swimuniversity.com\/wp-admin\/admin-ajax.php","releaseAction":"fbpix_release_signals","pixelId":"414516845384280","attribution":{},"capig":"1"});FacebookSignal.initPixel("414516845384280",{},{"agent":"wordpress_0_fbl4b-7.1-5.2.2","includeCapiIntegration":true});</script><script type="text/rocketlazyloadscript" data-rocket-type='text/javascript'>
+    fbq('track', 'PageView', []);
+  </script><script type="text/rocketlazyloadscript" async id="google_gtagjs" data-rocket-src="https://www.swimuniversity.com/?local_ga_js=bc55921702930261f2c1d67ae4e8c97e"></script>
+<script type="text/rocketlazyloadscript" id="google_gtagjs-inline">
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-2E163Y9KE5', {'anonymize_ip': true} );
+</script>
+<style class="wp-fonts-local">
+@font-face{font-family:Poppins;font-style:normal;font-weight:100;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiGyp8kv8JHgFVrLPTecnFBGPaTSQ.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:normal;font-weight:200;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiByp8kv8JHgFVrLFj_V15vFP-KUEg.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:normal;font-weight:300;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiByp8kv8JHgFVrLDz8V15vFP-KUEg.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiEyp8kv8JHgFVrFJXUc1NECPY.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:normal;font-weight:500;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiByp8kv8JHgFVrLGT9V15vFP-KUEg.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:normal;font-weight:600;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiByp8kv8JHgFVrLEj6V15vFP-KUEg.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:normal;font-weight:700;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiByp8kv8JHgFVrLCz7V15vFP-KUEg.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:normal;font-weight:800;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiByp8kv8JHgFVrLDD4V15vFP-KUEg.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:normal;font-weight:900;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiByp8kv8JHgFVrLBT5V15vFP-KUEg.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:italic;font-weight:100;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiAyp8kv8JHgFVrJJLmE3tAOvODSVFF.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:italic;font-weight:200;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiDyp8kv8JHgFVrJJLmv1plFd2PQEhcqw.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:italic;font-weight:300;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiDyp8kv8JHgFVrJJLm21llFd2PQEhcqw.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:italic;font-weight:400;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiGyp8kv8JHgFVrJJLecnFBGPaTSQ.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:italic;font-weight:500;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiDyp8kv8JHgFVrJJLmg1hlFd2PQEhcqw.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:italic;font-weight:600;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiDyp8kv8JHgFVrJJLmr19lFd2PQEhcqw.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:italic;font-weight:700;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiDyp8kv8JHgFVrJJLmy15lFd2PQEhcqw.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:italic;font-weight:800;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiDyp8kv8JHgFVrJJLm111lFd2PQEhcqw.woff2') format('woff2');}
+@font-face{font-family:Poppins;font-style:italic;font-weight:900;font-display:fallback;src:url('https://www.swimuniversity.com/wp-content/uploads/fonts/pxiDyp8kv8JHgFVrJJLm81xlFd2PQEhcqw.woff2') format('woff2');}
+</style>
+<link rel="icon" href="https://www.swimuniversity.com/wp-content/uploads/Swim-University-Site-Icon-150x150.png" sizes="32x32" />
+<link rel="icon" href="https://www.swimuniversity.com/wp-content/uploads/Swim-University-Site-Icon-300x300.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.swimuniversity.com/wp-content/uploads/Swim-University-Site-Icon-300x300.png" />
+<meta name="msapplication-TileImage" content="https://www.swimuniversity.com/wp-content/uploads/Swim-University-Site-Icon-300x300.png" />
+<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript><style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://www.swimuniversity.com/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-list-inline-css">
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:1.25em 2.375em}
+/*# sourceURL=https://www.swimuniversity.com/wp-includes/blocks/list/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://www.swimuniversity.com/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id="wp-block-embed-inline-css">
+.wp-block-embed.alignleft,.wp-block-embed.alignright,.wp-block[data-align=left]>[data-type="core/embed"],.wp-block[data-align=right]>[data-type="core/embed"]{max-width:360px;width:100%}.wp-block-embed.alignleft .wp-block-embed__wrapper,.wp-block-embed.alignright .wp-block-embed__wrapper,.wp-block[data-align=left]>[data-type="core/embed"] .wp-block-embed__wrapper,.wp-block[data-align=right]>[data-type="core/embed"] .wp-block-embed__wrapper{min-width:280px}.wp-block-cover .wp-block-embed{min-height:240px;min-width:320px}.wp-block-group.is-layout-flex .wp-block-embed{flex:1 1 0%;min-width:0}.wp-block-embed{overflow-wrap:break-word}.wp-block-embed :where(figcaption){margin-bottom:1em;margin-top:.5em}.wp-block-embed iframe{max-width:100%}.wp-block-embed__wrapper{position:relative}.wp-embed-responsive .wp-has-aspect-ratio .wp-block-embed__wrapper:before{content:"";display:block;padding-top:50%}.wp-embed-responsive .wp-has-aspect-ratio iframe{bottom:0;height:100%;left:0;position:absolute;right:0;top:0;width:100%}.wp-embed-responsive .wp-embed-aspect-21-9 .wp-block-embed__wrapper:before{padding-top:42.85%}.wp-embed-responsive .wp-embed-aspect-18-9 .wp-block-embed__wrapper:before{padding-top:50%}.wp-embed-responsive .wp-embed-aspect-16-9 .wp-block-embed__wrapper:before{padding-top:56.25%}.wp-embed-responsive .wp-embed-aspect-4-3 .wp-block-embed__wrapper:before{padding-top:75%}.wp-embed-responsive .wp-embed-aspect-1-1 .wp-block-embed__wrapper:before{padding-top:100%}.wp-embed-responsive .wp-embed-aspect-9-16 .wp-block-embed__wrapper:before{padding-top:177.77%}.wp-embed-responsive .wp-embed-aspect-1-2 .wp-block-embed__wrapper:before{padding-top:200%}
+/*# sourceURL=https://www.swimuniversity.com/wp-includes/blocks/embed/style.min.css */
+</style>
+
+<style id="wpr-lazyload-bg-container"></style><style id="wpr-lazyload-bg-exclusion"></style>
+<noscript>
+<style id="wpr-lazyload-bg-nostyle">.lasso-amazon-prime{--wpr-bg-60807a4e-b7a5-4439-9ca7-05683f5cb875: url('https://www.swimuniversity.com/wp-content/plugins/lasso/admin/assets/images/amazon-prime.png');}.lasso-amazon-info{--wpr-bg-e35c0a7f-1d3e-4629-af21-1305372411b1: url('https://www.swimuniversity.com/wp-content/plugins/lasso/admin/assets/images/amazon-info.svg');}.bubbles-bg:before{--wpr-bg-be607458-7fbe-442a-ba14-5b2412d6583d: url('https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/bubbles.svg');}.yellow-bubbles-bg:before{--wpr-bg-c498f597-8d15-4bcb-92a5-a0c0882643b1: url('https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/bubbles.svg');}.rll-youtube-player .play{--wpr-bg-96fca37f-9f1e-4555-9a62-1c1e3d8f742c: url('https://www.swimuniversity.com/wp-content/plugins/wp-rocket/assets/img/youtube.png');}</style>
+</noscript>
+<script type="6675d13f95cc866ba3b35bf7-application/javascript">const rocket_pairs = [{"selector":".lasso-amazon-prime","style":".lasso-amazon-prime{--wpr-bg-60807a4e-b7a5-4439-9ca7-05683f5cb875: url('https:\/\/www.swimuniversity.com\/wp-content\/plugins\/lasso\/admin\/assets\/images\/amazon-prime.png');}","hash":"60807a4e-b7a5-4439-9ca7-05683f5cb875","url":"https:\/\/www.swimuniversity.com\/wp-content\/plugins\/lasso\/admin\/assets\/images\/amazon-prime.png"},{"selector":".lasso-amazon-info","style":".lasso-amazon-info{--wpr-bg-e35c0a7f-1d3e-4629-af21-1305372411b1: url('https:\/\/www.swimuniversity.com\/wp-content\/plugins\/lasso\/admin\/assets\/images\/amazon-info.svg');}","hash":"e35c0a7f-1d3e-4629-af21-1305372411b1","url":"https:\/\/www.swimuniversity.com\/wp-content\/plugins\/lasso\/admin\/assets\/images\/amazon-info.svg"},{"selector":".bubbles-bg","style":".bubbles-bg:before{--wpr-bg-be607458-7fbe-442a-ba14-5b2412d6583d: url('https:\/\/www.swimuniversity.com\/wp-content\/themes\/swimuniversity\/images\/bubbles.svg');}","hash":"be607458-7fbe-442a-ba14-5b2412d6583d","url":"https:\/\/www.swimuniversity.com\/wp-content\/themes\/swimuniversity\/images\/bubbles.svg"},{"selector":".yellow-bubbles-bg","style":".yellow-bubbles-bg:before{--wpr-bg-c498f597-8d15-4bcb-92a5-a0c0882643b1: url('https:\/\/www.swimuniversity.com\/wp-content\/themes\/swimuniversity\/images\/bubbles.svg');}","hash":"c498f597-8d15-4bcb-92a5-a0c0882643b1","url":"https:\/\/www.swimuniversity.com\/wp-content\/themes\/swimuniversity\/images\/bubbles.svg"},{"selector":".rll-youtube-player .play","style":".rll-youtube-player .play{--wpr-bg-96fca37f-9f1e-4555-9a62-1c1e3d8f742c: url('https:\/\/www.swimuniversity.com\/wp-content\/plugins\/wp-rocket\/assets\/img\/youtube.png');}","hash":"96fca37f-9f1e-4555-9a62-1c1e3d8f742c","url":"https:\/\/www.swimuniversity.com\/wp-content\/plugins\/wp-rocket\/assets\/img\/youtube.png"}]; const rocket_excluded_pairs = [];</script><meta name="generator" content="WP Rocket 3.23.3.3" data-wpr-features="wpr_lazyload_css_bg_img wpr_delay_js wpr_defer_js wpr_lazyload_images wpr_lazyload_iframes wpr_image_dimensions wpr_minify_css wpr_cdn wpr_preload_links wpr_host_fonts_locally wpr_desktop" /></head>
+
+<body id="swimu_body" class="wp-singular post-template-default single single-post postid-10230 single-format-standard wp-theme-swimuniversity lasso-v363">
+
+<!-- NAVIGATION -->
+<header id="navbar" class="blue500-bg pt-16 pb-16">
+	<div data-rocket-location-hash="6005da2017e5fd3302f88d75d9af55c2" class="container">
+		<div class="row align-items-center justify-content-between">
+			<div class="col">
+				<nav class="d-flex align-items-center">
+					<a href="/"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-logo.svg" alt="Swim University" width="150" height="60"></a>
+					<a href="/swimming-pool-care/" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">Pool Care</a>
+					<a href="/hot-tub-care/" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">Hot Tubs</a>
+					<a href="https://shop.swimuniversity.com/?utm_source=Website&utm_medium=Link&utm_campaign=Header" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">Shop</a>
+					<a href="/app/" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">App</a>
+					<a href="/about/" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">About</a>
+				</nav>
+			</div>
+
+			<div class="col-4">
+				<nav class="d-flex align-items-center justify-content-end">
+					<a href="https://shop.swimuniversity.com/cart" class="align-middle mr-20 lg-hide"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/cart.svg" alt="Cart" width="20" height="20" class="d-block"></a>
+					<a href="/find/" class="align-middle mr-20 lg-hide"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/search.svg" alt="Search" width="20" height="20" class="d-block"></a>
+					<a href="https://products.swimuniversity.com/login" class="gray100 no-underline small glow mr-20 lg-hide">Login</a>
+					<button class="btn btn-xs btn-orange hover-down lg-hide hot-tub-newsletter-form-trigger">Join Now</button>
+					<button onclick="if (!window.__cfRLUnblockHandlers) return false; openNav()" class="gray100 no-underline small font-weight-bold hide show-lg" data-cf-modified-6675d13f95cc866ba3b35bf7-="">Menu&nbsp;&nbsp;<img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/hamburger.svg" alt="Mobile" width="30" height="20"></button>
+				</nav>
+			</div>
+		</div>
+	</div>
+</header>
+
+
+<!-- MOBILE -->
+<div data-rocket-location-hash="924c6f27d1f6e9f8b2c9090e8fc218fb" id="mobile" class="mobile">
+	<div data-rocket-location-hash="12b8c9713f8d49c60fb8de2da0460a76" class="container">
+		<div data-rocket-location-hash="f7154914635a13d4ab9fe2eaf14b35ac" class="row align-items-center justify-content-between mb-20">
+			<div class="col">
+				<a href="/"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2060'%3E%3C/svg%3E" alt="Swim University" width="60" height="60" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-icon.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-icon.svg" alt="Swim University" width="60" height="60"></noscript></a>
+			</div>
+			<div class="col text-right">
+				<button class="closebtn" onclick="if (!window.__cfRLUnblockHandlers) return false; closeNav()" data-cf-modified-6675d13f95cc866ba3b35bf7-=""><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2028%2028'%3E%3C/svg%3E" alt="Close" width="28" height="28" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/close.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/close.svg" alt="Close" width="28" height="28"></noscript></button>
+			</div>
+		</div>
+
+		<div data-rocket-location-hash="1cad36e4ccac81e0954735ad1d568233" class="row align-items-center mb-28">
+			<div class="col search-input">
+				<form role="search" method="get" id="searchform" action="https://www.swimuniversity.com/">
+					<input type="text" value="" name="s" id="s" placeholder="Search" class="form-control" />
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2020%2020'%3E%3C/svg%3E" alt="Search Icon" width="20" height="20" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/search-800.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/search-800.svg" alt="Search Icon" width="20" height="20"></noscript>
+				</form>
+			</div>
+		</div>
+
+		<div data-rocket-location-hash="43f656ce58bcf0c4c5384f8e00d9c8a1" class="row align-items-center mb-28">
+			<div class="col text-center">
+				<a href="https://shop.swimuniversity.com/cart" class="d-block muted-bg rounded no-underline py-16 px-20">
+					<img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/cart.svg" alt="Cart Icon" width="20" height="20" class="d-block mx-auto mb-4">
+					<span class="gray100 smaller mb-0">Cart</span>
+				</a>
+			</div>
+			<div class="col text-center smaller gray100">
+				<a href="https://products.swimuniversity.com/login" class="d-block muted-bg rounded no-underline py-16 px-20">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2020%2020'%3E%3C/svg%3E" alt="Login Icon" width="20" height="20" class="d-block mx-auto mb-4" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/login.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/login.svg" alt="Login Icon" width="20" height="20" class="d-block mx-auto mb-4"></noscript>
+					<span class="gray100 smaller mb-0">Login</span>
+				</a>
+			</div>
+			<div class="col text-center smaller gray100">
+				<button class="hot-tub-newsletter-form-trigger d-block muted-bg rounded no-underline py-16 px-20 w-100">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2020%2020'%3E%3C/svg%3E" alt="Join Icon" width="20" height="20" class="d-block mx-auto mb-4" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/join.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/join.svg" alt="Join Icon" width="20" height="20" class="d-block mx-auto mb-4"></noscript>
+					<span class="gray100 smaller mb-0">Join</span>
+				</button>
+			</div>
+		</div>
+
+		<div data-rocket-location-hash="ca722c0fa35488ed8b185d1aa84c8a90" class="row">
+			<div class="col-12 mb-20">
+				<a href="/swimming-pool-care/" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="Pool Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/pool.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/pool.svg" alt="Pool Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">Pool Care</span>
+				</a>
+			</div>
+			<div class="col-12 mb-20">
+				<a href="/hot-tub-care/" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="Hot Tub Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/hot-tub.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/hot-tub.svg" alt="Hot Tub Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">Hot Tubs</span>
+				</a>
+			</div>
+			<div class="col-12 mb-20">
+				<a href="https://shop.swimuniversity.com/?utm_source=Website&utm_medium=Link&utm_campaign=Mobile-Header" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="Shop Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/shop.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/shop.svg" alt="Shop Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">Shop</span>
+				</a>
+			</div>
+			<div class="col-12 mb-20">
+				<a href="/app/" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="App Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/app.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/app.svg" alt="App Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">App</span>
+				</a>
+			</div>
+			<div class="col-12">
+				<a href="/about/" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="About Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/about.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/about.svg" alt="About Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">About</span>
+				</a>
+			</div>
+		</div>
+
+	</div>
+</div>
+<div data-rocket-location-hash="ec487a12ac8dc2d887151048e78a148e" id="overlay" class="overlay"></div>
+
+<!-- OFFER -->
+<section data-rocket-location-hash="b56ef73033a069ea09855a82271e77dd" class="blue500-bg bubbles-bg wave-bottom pb-40">
+    <div data-rocket-location-hash="33b7ba25e0e241a35e27033a28962b24" class="container pt-20 pb-40">
+		                        <!-- REPLACES EMAIL OPT-IN WITH COURSE OFFER IF THEY CAME FROM AN EMAIL -->
+	<div data-rocket-location-hash="594a52a10427f030d834004561f68e80" class="row align-items-center text-md-center">
+		<div class="col-md">
+			<div class="h2 gray100 mb-12">Save Time And Money With Our FREE Hot Tub Cheat Sheet</div>
+			<div class="gray100 mb-20 d-md-block d-none">Download this FREE printable cheat sheet to keep your hot tub clean and clear. You’ll never worry about your hot tub again with this easy-to-use guide.</div>
+			<button class="btn btn-lg btn-orange hover-down spa-form-trigger">Send Me The Cheat Sheets</button>
+		</div>
+		<div class="col-md-4 d-md-block d-none">
+			<a class="spa-form-trigger hover-down htcs">
+				<img width="800" height="800" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E" alt="Hot Tub Care Cheat Sheet" class="img-fluid" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/Hot-Tub-Cheat-Sheet-Stack.png"><noscript><img width="800" height="800" src="https://www.swimuniversity.com/wp-content/uploads/Hot-Tub-Cheat-Sheet-Stack.png" alt="Hot Tub Care Cheat Sheet" class="img-fluid"></noscript>
+			</a>
+		</div>
+	</div>
+            </div>
+</section>
+
+<!-- ARTICLE-->
+<article data-rocket-location-hash="79b4aed770698cc76cfb80e465a1d24d" class="mt-20 mb-60 container-800">
+    <h1>The Complete Guide to Hot Tub Pumps</h1>
+    <div data-rocket-location-hash="a57325459cc495f91ef5cf492ea9d49f" class="byline">
+    <div data-rocket-location-hash="ee0314f4ab9f4aa8dd1b31af6becaec7" class="byline-rail">
+        <!-- Author -->
+        <a href="/about/" class="byline-author no-underline hover-down" rel="author">
+                            <img alt='Matt Giovanisci' src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3C/svg%3E" data-lazy-srcset='https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=64&#038;d=wp_user_avatar&#038;r=g 2x' class='avatar avatar-32 photo circle byline-avatar no-hover' height='32' width='32' decoding='async' data-lazy-src="https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=32&#038;d=wp_user_avatar&#038;r=g"/><noscript><img alt='Matt Giovanisci' src='https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=32&#038;d=wp_user_avatar&#038;r=g' srcset='https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=64&#038;d=wp_user_avatar&#038;r=g 2x' class='avatar avatar-32 photo circle byline-avatar no-hover' height='32' width='32' decoding='async'/></noscript>                        <span class="byline-name">Matt Giovanisci</span>
+        </a>
+
+        <span class="byline-divider"></span>
+
+        <!-- Updated Date -->
+        <span class="byline-meta">
+            <span class="byline-date-long">Updated March 15, 2026</span>
+            <span class="byline-date-short">Mar 15, 2026</span>
+        </span>
+
+        <span class="byline-divider"></span>
+
+        <!-- Read Time -->
+        <span class="byline-meta byline-read-time">13 min read</span>
+
+                    <span class="byline-divider byline-divider-tags"></span>
+
+            <!-- Categories & Tags -->
+            <span class="byline-tags">
+                                    <a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-equipment/" class="category-chip category-chip-sm category-chip-outline">Hot Tub Equipment</a>
+                            </span>
+            </div>
+</div>
+    <p class="wp-block-paragraph">You turn on your spa and hear a screeching sound. Your jets kick on, but barely any water comes through them. Or the unimaginable—you turn on your spa, and absolutely nothing happens.</p>
+
+
+
+<p class="wp-block-paragraph">It&#8217;s important to know how to spot signs of trouble, what steps to take to circumvent preventable problems, and what to do when they crop up.</p>
+
+
+
+<div data-rocket-location-hash="4088db7174c173f4bd417b4ccf1ff0ef" class="wp-block-affiliate-plugin-lasso"><div data-rocket-location-hash="7492c78d23a912a1159348afd879a0ce" id="lasso-anchor-id-38386-674301" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div class="lasso-display lasso-splash lasso-url-handbook ">
+
+		<!-- BADGE -->
+					<div class="lasso-badge">
+				Top Pick			</div>
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_self" href="https://shop.swimuniversity.com/products/hot-tub-handbook?utm_source=Website&utm_medium=Lasso&utm_campaign=Article" data-lasso-box-trackable="true" data-lasso-id="674301" data-lasso-lid="38386" data-lasso-name="The Hot Tub Handbook" title="The Hot Tub Handbook" rel="">
+				<img fetchpriority="high" decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="The hot tub handbook" title="The Complete Guide To Hot Tub Pumps 1" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/The-Hot-Tub-Handbook-Front.png"><noscript><img fetchpriority="high" decoding="async" class="rocket-lazyload" src="https://www.swimuniversity.com/wp-content/uploads/The-Hot-Tub-Handbook-Front.png" height="500" width="500" alt="The hot tub handbook" title="The Complete Guide To Hot Tub Pumps 1"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_self" href="https://shop.swimuniversity.com/products/hot-tub-handbook?utm_source=Website&utm_medium=Lasso&utm_campaign=Article" data-lasso-box-trackable="true" data-lasso-id="674301" data-lasso-lid="38386" data-lasso-name="The Hot Tub Handbook" title="The Hot Tub Handbook" rel="">
+						The Hot Tub Handbook					</a>
+											
+
+			
+						<div class="clear"></div>
+							<div class="lasso-description">
+					<p>Learn how to keep your hot tub clear while saving money so you can enjoy more soaking time without big costs. The Hot Tub Handbook covers every type of hot tub on earth.</p>				</div>
+			
+			
+			<a class="lasso-button-1" target="_self" href="https://shop.swimuniversity.com/products/hot-tub-handbook?utm_source=Website&utm_medium=Lasso&utm_campaign=Article" data-lasso-box-trackable="true" data-lasso-id="674301" data-lasso-lid="38386" data-lasso-name="The Hot Tub Handbook" title="The Hot Tub Handbook" rel="">
+				Get The Book			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+											</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+</div>
+
+
+
+<h2 class="wp-block-heading">What&#8217;s in a Hot Tub Pump?</h2>
+
+
+
+<p class="wp-block-paragraph">Before you try to fix or replace a malfunctioning pump, familiarize yourself with the specifications of your hot tub pump. Most pumps have a label on the side listing the most important technical aspects, such as horsepower (HP) and speeds. Other specs, such as discharge type and size, can be determined just by looking at your pump.</p>
+
+
+
+<h3 class="wp-block-heading">Variable or Single Speed</h3>
+
+
+
+<p class="wp-block-paragraph">Every hot tub needs a pump that can power the jets and circulate the water. This means it needs both high and low speeds, which are measured in revolutions per minute (RPM). When a single pump can switch between high and low speeds, it&#8217;s called a variable-speed or two-speed pump.</p>
+
+
+
+<p class="wp-block-paragraph">Some hot tubs have single-speed pumps, but in those cases, there are two pumps. One is called the <em>circulation pump</em>, which runs at a much lower speed and <a data-lasso-id="540474" data-lasso-name="Hot Tub Circulation Pump" data-lasso-lid="33951" href="https://www.amazon.com/dp/B06XCSN2XR/?tag=swimunive-20" target="_blank" rel="nofollow noopener">uses less energy</a> than any other pumps. Circ pumps, as they&#8217;re commonly called, only move between 25 and 35 gallons per minute (GPM).</p>
+
+
+
+<p class="wp-block-paragraph">Even small variable-speed pumps typically move 100 GPM or more. The most powerful variable-speed hot tub pumps can move as much as 260 GPM.</p>
+
+
+
+<p class="wp-block-paragraph">The second pump would function at a higher speed to power the jets in your tub. These can be single or variable speed. Some two–speed pumps can even be configured for single-speed use in a spa that has a circ pump.</p>
+
+
+
+<p class="wp-block-paragraph"><div data-rocket-location-hash="ce02d69b1e3fd973d6b14178a56b854c" id="lasso-anchor-id-33951-649601" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div data-rocket-location-hash="a287b47d05357b473844ea4ce60ba821" class="lasso-display lasso-splash lasso-url-amzn-laing-e5-74427-spa-circulation-pump-120v-240v-link-2-2 ">
+
+		<!-- BADGE -->
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_blank" href="https://www.amazon.com/dp/B06XCSN2XR/?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649601" data-lasso-lid="33951" data-lasso-name="Hot Tub Circulation Pump" title="Hot Tub Circulation Pump" rel="nofollow noopener">
+				<img decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="Hot tub circulation pump" title="The Complete Guide To Hot Tub Pumps 2" data-lazy-src="https://m.media-amazon.com/images/I/41S68MRXCIL._SL500_.jpg"><noscript><img decoding="async" class="rocket-lazyload" src="https://m.media-amazon.com/images/I/41S68MRXCIL._SL500_.jpg" height="500" width="500" alt="Hot tub circulation pump" title="The Complete Guide To Hot Tub Pumps 2"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_blank" href="https://www.amazon.com/dp/B06XCSN2XR/?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649601" data-lasso-lid="33951" data-lasso-name="Hot Tub Circulation Pump" title="Hot Tub Circulation Pump" rel="nofollow noopener">
+						Hot Tub Circulation Pump					</a>
+											
+
+			
+							<div class="lasso-price">
+																<i class="lasso-amazon-prime"></i>
+									</div>
+						<div class="clear"></div>
+			
+			
+			<a class="lasso-button-1" target="_blank" href="https://www.amazon.com/dp/B06XCSN2XR/?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649601" data-lasso-lid="33951" data-lasso-name="Hot Tub Circulation Pump" title="Hot Tub Circulation Pump" rel="nofollow noopener">
+				Buy Now On Amazon			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+						<span>If you click this link and buy, we earn a commission at no additional cost to you.</span>					</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+</p>
+
+
+
+<h3 class="wp-block-heading">Wet and Dry Ends</h3>
+
+
+
+<p class="wp-block-paragraph">If water were to enter the motor portion of your spa pump, it could destroy the pump completely. In order to keep it moving water without frying the motor parts, every pump has a <em>wet end</em> and a <em>dry end</em>.</p>
+
+
+
+<p class="wp-block-paragraph">As you can surely guess, the wet end houses the impeller which pushes water through your spa circulation system. The dry end contains the motor in a sealed housing that protects it from moisture. Each end contains parts that can malfunction and cause pump problems.</p>
+
+
+
+<p class="wp-block-paragraph">For example, if your impeller gets stuck due to residue, you&#8217;ll see flow problems. If there is a short in the motor wiring, it could cause your breaker to trip, seemingly at random. When one component has a problem, it&#8217;s possible to repair each end separately. But most of the time, it&#8217;s less expensive to just replace the broken pump entirely.</p>
+
+
+
+<h3 class="wp-block-heading">Voltage</h3>
+
+
+
+<p class="wp-block-paragraph">The motor in your spa pump needs power to function. It&#8217;s important to determine whether yours requires 110–120 volts or 220–240 volts. If your pump has only two wires powering it, it&#8217;s 110–120 volts. If your pump has only three wires powering it, it’s 110–120 volts. The three wires are typically green. white, and black.</p>
+
+
+
+<p class="wp-block-paragraph">If it has four wires, then it&#8217;s 220–240 volts. The wires would be green, white, black, and red. If your pump has a label on the side, the voltage should also be listed there.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Tip:</strong> When replacing your hot tub pump, save the power cord from your old pump (if it&#8217;s operational) to use on the new one. Even if your new pump comes with a power cord, it&#8217;s always good to have a spare.</p>
+
+
+
+<h3 class="wp-block-heading">Horsepower</h3>
+
+
+
+<p class="wp-block-paragraph">Just like the imaginary horses in your car engine, the horsepower (HP) in your hot tub pump refers to how much power it provides. Spa pumps vary widely from ¾ HP all the way up to 5 HP.</p>
+
+
+
+<p class="wp-block-paragraph">However, you can&#8217;t just pop a 5 HP pump into any spa and expect stellar jet action. That power must be accommodated by appropriate plumbing. Too much power through too-small pipes will limit power and could even cause leaks.</p>
+
+
+
+<p class="wp-block-paragraph">You&#8217;ll also find that the HP rating on pumps can <a data-lasso-id="526720" href="https://www.inyopools.com/blog/why-your-spa-pumps-hp-is-a-lie/" target="_blank" rel="noopener">be a bit bloated</a>, especially if yours is marked with <em>SPL</em>, which means it has a special (read: inflated) rating. This process of noting the HP a pump can achieve in the factory—but not in your spa—is called <em>up-rating</em>.</p>
+
+
+
+<h3 class="wp-block-heading">Discharge</h3>
+
+
+
+<p class="wp-block-paragraph">The location on your pump where water exits is the <em>discharge orientation</em>, and it will either be in the center (on top) or <a data-lasso-id="536062" data-lasso-name="Hot Tub Replacement Pump" data-lasso-lid="33950" href="https://www.amazon.com/LINGXIAO-WUA400-II-Pumps-220-240V-Jacuzzi/dp/B0BN13794S/ref=sr_1_2_sspa?tag=swimunive-20" target="_self" rel="noopener">on the side</a>. Most pumps let you turn discharge to orient it however your spa requires. You&#8217;ll be able to tell which one your pump is just by looking at it.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Tip:</strong>Some pump brands use non-universal fittings for the discharge. If this is the case with your new pump, you&#8217;ll need to replace the unions when you install the pump.</p>
+
+
+
+<p class="wp-block-paragraph"><div data-rocket-location-hash="3de9378b3ad41328842cd5922bbbc0a3" id="lasso-anchor-id-33950-655604" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div data-rocket-location-hash="e21d11a2855bdea7accfd2c1530a9259" class="lasso-display lasso-splash lasso-url-amzn-hydromaster-two-speed-side-discharge-hot-tub-pump-56-frame-4-hp-240v-link ">
+
+		<!-- BADGE -->
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_self" href="https://www.amazon.com/LINGXIAO-WUA400-II-Pumps-220-240V-Jacuzzi/dp/B0BN13794S/ref=sr_1_2_sspa?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="655604" data-lasso-lid="33950" data-lasso-name="Hot Tub Replacement Pump" title="Hot Tub Replacement Pump" rel="noopener">
+				<img decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="Hot tub replacement pump" title="The Complete Guide To Hot Tub Pumps 3" data-lazy-src="https://m.media-amazon.com/images/I/41yqjL64FlL._SL500_.jpg"><noscript><img decoding="async" class="rocket-lazyload" src="https://m.media-amazon.com/images/I/41yqjL64FlL._SL500_.jpg" height="500" width="500" alt="Hot tub replacement pump" title="The Complete Guide To Hot Tub Pumps 3"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_self" href="https://www.amazon.com/LINGXIAO-WUA400-II-Pumps-220-240V-Jacuzzi/dp/B0BN13794S/ref=sr_1_2_sspa?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="655604" data-lasso-lid="33950" data-lasso-name="Hot Tub Replacement Pump" title="Hot Tub Replacement Pump" rel="noopener">
+						Hot Tub Replacement Pump					</a>
+											
+
+			
+							<div class="lasso-price">
+																<i class="lasso-amazon-prime"></i>
+									</div>
+						<div class="clear"></div>
+							<div class="lasso-description">
+					<p>This is a 2-speed pump that takes 240 volts and pumps out 4 horsepower.</p>				</div>
+			
+			
+			<a class="lasso-button-1" target="_self" href="https://www.amazon.com/LINGXIAO-WUA400-II-Pumps-220-240V-Jacuzzi/dp/B0BN13794S/ref=sr_1_2_sspa?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="655604" data-lasso-lid="33950" data-lasso-name="Hot Tub Replacement Pump" title="Hot Tub Replacement Pump" rel="noopener">
+				Buy Now On Amazon			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+						<span>If you click this link and buy, we earn a commission at no additional cost to you.</span>					</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+</p>
+
+
+
+<h3 class="wp-block-heading">Frame Size</h3>
+
+
+
+<p class="wp-block-paragraph">The housing around your pump includes pre-drilled holes where it will be bolted into place inside your spa. The holes are farther apart or closer together depending on the size of the frame, so if you choose the wrong size frame, you won&#8217;t be able to attach it properly.</p>
+
+
+
+<p class="wp-block-paragraph">Hot tub pump frames are either 48 or 56. You should be able to find one of those numbers on your pump&#8217;s sticker. If not, you can simply measure between the bolts on the frame, or on the motor. If the bolts are closer than 4 inches, it&#8217;s a <a data-lasso-id="536063" data-lasso-name="Hot Tub Pump" data-lasso-lid="33949" href="https://www.amazon.com/LINGXIAO-SPA-Pump-Speed-48WUA1001C-II/dp/B0BMZFSQ11/ref=d_pd_day0_vft_none_sccl_2_1/143-3237199-8188669?tag=swimunive-20" target="_blank" rel="nofollow noopener">48 frame</a>. If the distance is more than 4 inches, it&#8217;s a <a data-lasso-id="536064" data-lasso-name="Waterway Plastics 3722021-1D Executive Spa Pump - 56 Frame - 5 HP - 230V" data-lasso-lid="33948" href="https://www.amazon.com/Waterway-Plastics-3722021-1D-Executive-230-volt/dp/B000A4RKTK?tag=swimunive-20" target="_self" rel="noopener">56 frame</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><div data-rocket-location-hash="fec079e5b7f56b197c1ba7a036d81dd4" id="lasso-anchor-id-33948-649603" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div data-rocket-location-hash="02bfa56b4a909965e78bf33465370385" class="lasso-display lasso-splash lasso-url-amzn-waterway-plastics-3722021-1d-executive-spa-pump-56-frame-5-hp-230v-link ">
+
+		<!-- BADGE -->
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_self" href="https://www.amazon.com/Waterway-Plastics-3722021-1D-Executive-230-volt/dp/B000A4RKTK?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649603" data-lasso-lid="33948" data-lasso-name="Waterway Plastics 3722021-1D Executive Spa Pump - 56 Frame - 5 HP - 230V" title="Waterway Plastics 3722021-1D Executive Spa Pump - 56 Frame - 5 HP - 230V" rel="noopener">
+				<img decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="Waterway plastics 3722021-1d executive spa pump - 56 frame - 5 hp - 230v" title="The Complete Guide To Hot Tub Pumps 4" data-lazy-src="https://m.media-amazon.com/images/I/41lqIgRtOhL._SL500_.jpg"><noscript><img decoding="async" class="rocket-lazyload" src="https://m.media-amazon.com/images/I/41lqIgRtOhL._SL500_.jpg" height="500" width="500" alt="Waterway plastics 3722021-1d executive spa pump - 56 frame - 5 hp - 230v" title="The Complete Guide To Hot Tub Pumps 4"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_self" href="https://www.amazon.com/Waterway-Plastics-3722021-1D-Executive-230-volt/dp/B000A4RKTK?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649603" data-lasso-lid="33948" data-lasso-name="Waterway Plastics 3722021-1D Executive Spa Pump - 56 Frame - 5 HP - 230V" title="Waterway Plastics 3722021-1D Executive Spa Pump - 56 Frame - 5 HP - 230V" rel="noopener">
+						Waterway Plastics 3722021-1D Executive Spa Pump - 56 Frame - 5 HP - 230V					</a>
+											
+
+			
+							<div class="lasso-price">
+																<i class="lasso-amazon-prime"></i>
+									</div>
+						<div class="clear"></div>
+							<div class="lasso-description">
+									</div>
+			
+			
+			<a class="lasso-button-1" target="_self" href="https://www.amazon.com/Waterway-Plastics-3722021-1D-Executive-230-volt/dp/B000A4RKTK?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649603" data-lasso-lid="33948" data-lasso-name="Waterway Plastics 3722021-1D Executive Spa Pump - 56 Frame - 5 HP - 230V" title="Waterway Plastics 3722021-1D Executive Spa Pump - 56 Frame - 5 HP - 230V" rel="noopener">
+				Buy Now			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+						<span>If you click this link and buy, we earn a commission at no additional cost to you.</span>					</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+</p>
+
+
+
+<h2 class="wp-block-heading">How to Prime Your Hot Tub Pump</h2>
+
+
+
+<p class="wp-block-paragraph">When you add water to an empty spa, air can get stuck in your circulation system. Priming your pump pushes that air out so water can circulate correctly. You&#8217;ll need to prime your pump before using it the first time, after refills, and as needed in between.</p>
+
+
+
+<p class="wp-block-paragraph">Even self-priming pumps may sometimes need a helping hand. As the priming process differs slightly from model to model, you&#8217;ll want to check your manual for specifics. The two basic methods are easy to do.</p>
+
+
+
+<h3 class="wp-block-heading">Control Panel Priming</h3>
+
+
+
+<p class="wp-block-paragraph">With the push of a button (or a few pushes of a few buttons, really), you can get your pump ready to rock.</p>
+
+
+
+<ol class="wp-block-list">
+<li>Find priming mode on your control panel (if it&#8217;s available).</li>
+
+
+
+<li>Turn your jets on low for 10–20 seconds.</li>
+
+
+
+<li>Switch your jets to high for another 10–20 seconds.</li>
+
+
+
+<li>Repeat until the water pressure is normal and jets are working without any gurgling or air bubbles.</li>
+</ol>
+
+
+
+<h3 class="wp-block-heading">Manual Priming</h3>
+
+
+
+<p class="wp-block-paragraph">If the first method didn&#8217;t work, you can use your pump&#8217;s bleeder valve to get rid of air.</p>
+
+
+
+<ol class="wp-block-list">
+<li>Flip your circuit breaker to avoid accidental contact with electricity from your pump.</li>
+
+
+
+<li>Access your hot tub pump and close the gate valve on the discharge side.</li>
+
+
+
+<li>Slowly turn the bleeder valve until you hear air hissing out.</li>
+
+
+
+<li>Once the sound stops, tighten the valve back up. If you don&#8217;t tighten it, water can leak here and cause problems, so be sure to replace it properly.</li>
+
+
+
+<li>Turn your breaker and spa back on to check the jets.</li>
+</ol>
+
+
+
+<h2 class="wp-block-heading">More Priming Tips</h2>
+
+
+
+<p class="wp-block-paragraph">If you&#8217;re still having problems after priming your pump, you can try a few other tactics:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Give your <a data-lasso-id="536065" data-lasso-name="Hot Tub Filter Cleaner Soak" data-lasso-lid="34393" href="https://www.amazon.com/dp/B09F7QNF51/?tag=swimunive-20" target="_blank" rel="nofollow noopener">filter a good cleaning</a> and check for other water flow issues such as clogs or possibly even leaks.</li>
+
+
+
+<li>Double-check your water level to make sure the tub is filled properly. If the water level is too low, you may have problems with water flow.</li>
+
+
+
+<li>Don’t give up after one priming try. Sometimes it takes multiple tries through each of the priming steps to properly prime the pump.</li>
+
+
+
+<li>Never run your pump for more than <strong>2 minutes</strong> if you aren’t sure that it&#8217;s filled with water. This could damage the pump.</li>
+</ul>
+
+
+<div data-rocket-location-hash="33b3bb826a152cfb27c9badef271623b" id="lasso-anchor-id-34393-661552" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div data-rocket-location-hash="e729e73060664a9bc0ebdfac846577a2" class="lasso-display lasso-splash lasso-url-amzn-hot-tub-filter-cleanse ">
+
+		<!-- BADGE -->
+					<div class="lasso-badge">
+				Top Pick			</div>
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_blank" href="https://www.amazon.com/dp/B09F7QNF51/?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="661552" data-lasso-lid="34393" data-lasso-name="Hot Tub Filter Cleaner Soak" title="Hot Tub Filter Cleaner Soak" rel="nofollow noopener">
+				<img decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="Hot tub filter cleaner soak" title="The Complete Guide To Hot Tub Pumps 5" data-lazy-src="https://m.media-amazon.com/images/I/41-osdA7UyL._SL500_.jpg"><noscript><img decoding="async" class="rocket-lazyload" src="https://m.media-amazon.com/images/I/41-osdA7UyL._SL500_.jpg" height="500" width="500" alt="Hot tub filter cleaner soak" title="The Complete Guide To Hot Tub Pumps 5"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_blank" href="https://www.amazon.com/dp/B09F7QNF51/?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="661552" data-lasso-lid="34393" data-lasso-name="Hot Tub Filter Cleaner Soak" title="Hot Tub Filter Cleaner Soak" rel="nofollow noopener">
+						Hot Tub Filter Cleaner Soak					</a>
+											
+
+			
+							<div class="lasso-price">
+																<i class="lasso-amazon-prime"></i>
+									</div>
+						<div class="clear"></div>
+							<div class="lasso-description">
+					<p>Soak your hot tub filters in this deep-cleaning solution, rinse with water, and your filters will look brand new in 24 hours! </p>				</div>
+			
+			
+			<a class="lasso-button-1" target="_blank" href="https://www.amazon.com/dp/B09F7QNF51/?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="661552" data-lasso-lid="34393" data-lasso-name="Hot Tub Filter Cleaner Soak" title="Hot Tub Filter Cleaner Soak" rel="nofollow noopener">
+				Buy Now On Amazon			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+						<span>If you click this link and buy, we earn a commission at no additional cost to you.</span>					</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+
+
+
+
+<h2 class="wp-block-heading">Troubleshooting Your Hot Tub Pump</h2>
+
+
+
+<p class="wp-block-paragraph">When something is clearly going awry with your pump, you can try a few simple things to narrow down—or even fix—the problem on your own.</p>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<div class="rll-youtube-player" data-src="https://www.youtube.com/embed/7o2gbvl8Mnw" data-id="7o2gbvl8Mnw" data-query="feature=oembed" data-alt="HOT TUB Pump Not Working? 6 Common Problems &amp; Fixes"></div><noscript><iframe title="HOT TUB Pump Not Working? 6 Common Problems &amp; Fixes" width="500" height="281" src="https://www.youtube.com/embed/7o2gbvl8Mnw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></noscript>
+</div></figure>
+
+
+
+<h3 class="wp-block-heading">Pump Won&#8217;t Prime</h3>
+
+
+
+<p class="wp-block-paragraph">If you hear gurgling, bubbling noises, it may indicate trapped air trying to escape your jets. This most commonly occurs right after refilling your spa. If you don&#8217;t hear those noises, the more likely cause is debris in your filtration system, leaving your hot tub gasping for air.</p>
+
+
+
+<p class="wp-block-paragraph">Clean your leaf trap and filter first, then try priming the pump. If the problem persists, you can &#8220;burp&#8221; the rest of the air out of your spa by turning the jets on and off.</p>
+
+
+
+<ol class="wp-block-list">
+<li>Turn down the heat so it won&#8217;t keep trying to run.</li>
+
+
+
+<li>Open all the jets fully.</li>
+
+
+
+<li>Run the jets on high for about 15 seconds.</li>
+
+
+
+<li>Repeat the jet bursts three times, increasing the run time by 10–15 seconds each time.</li>
+
+
+
+<li>When air bubbles out of the jets, leave them on until the bubbling stops.</li>
+</ol>
+
+
+
+<h3 class="wp-block-heading">No Water Pressure</h3>
+
+
+
+<p class="wp-block-paragraph">Water not moving properly? Trapped air, lack of pressure, or a pump that won&#8217;t prime may be the culprit. All of those problems can sometimes be solved by simply making sure nothing is physically impeding your circulation system.</p>
+
+
+
+<p class="wp-block-paragraph">First, clean your filter and leaf traps. If you&#8217;ve noticed seriously poor pressure, fully <a data-lasso-id="526721" href="https://www.swimuniversity.com/drain-clean-hot-tub/" target="_blank" rel="noopener">drain and clean your hot tub</a>. Be sure to start with a <a data-keyword-location-id="28" data-lasso-id="662020" data-lasso-name="Hot Tub Jet Cleaner (Detox)" data-lasso-lid="34963" href="https://www.amazon.com/dp/B07D6SYWXP/?tag=swimunive-20" target="_blank" rel="nofollow noopener">line flush product</a> to purge your circulation system of any gunk. Also, make sure all the jets are fully open before you begin the cleaning process.</p>
+
+
+
+<p class="wp-block-paragraph">Fresh water, <a data-lasso-id="536066" data-lasso-name="Hot Tub Jet Cleaner (Detox)" data-lasso-lid="34963" href="https://www.amazon.com/dp/B07D6SYWXP/?tag=swimunive-20" target="_blank" rel="nofollow noopener">a deep clean</a>, and dedication to water maintenance and hot tub cover use can go a long way toward preventing spa problems and solving water pressure issues. But if you haven&#8217;t found any physical reason for your water pressure to struggle, your pump might need further inspection.</p>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<div class="rll-youtube-player" data-src="https://www.youtube.com/embed/A9wULw93izo" data-id="A9wULw93izo" data-query="feature=oembed" data-alt="How to Drain and Refill a HOT TUB"></div><noscript><iframe title="How to Drain and Refill a HOT TUB" width="500" height="281" src="https://www.youtube.com/embed/A9wULw93izo?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></noscript>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph"><div data-rocket-location-hash="e295a242570dbd8aa210ef7e4e369e1d" id="lasso-anchor-id-35124-661541" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div data-rocket-location-hash="d386a8e8dd8b443bca37402d8017c5ba" class="lasso-display lasso-splash lasso-url-amzn-hot-tub-kit ">
+
+		<!-- BADGE -->
+					<div class="lasso-badge">
+				Our Top Pick			</div>
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_blank" href="https://www.amazon.com/dp/B08C2NCQ4D?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="661541" data-lasso-lid="35124" data-lasso-name="Hot Tub Cleaning Kit" title="Hot Tub Cleaning Kit" rel="nofollow noopener">
+				<img decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="Hot tub cleaning kit" title="The Complete Guide To Hot Tub Pumps 6" data-lazy-src="https://m.media-amazon.com/images/I/51d0jPOyryL._SL500_.jpg"><noscript><img decoding="async" class="rocket-lazyload" src="https://m.media-amazon.com/images/I/51d0jPOyryL._SL500_.jpg" height="500" width="500" alt="Hot tub cleaning kit" title="The Complete Guide To Hot Tub Pumps 6"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_blank" href="https://www.amazon.com/dp/B08C2NCQ4D?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="661541" data-lasso-lid="35124" data-lasso-name="Hot Tub Cleaning Kit" title="Hot Tub Cleaning Kit" rel="nofollow noopener">
+						Hot Tub Cleaning Kit					</a>
+											
+
+			
+							<div class="lasso-price">
+																<i class="lasso-amazon-prime"></i>
+									</div>
+						<div class="clear"></div>
+							<div class="lasso-description">
+					<p>Our hot tub kit makes taking care of your water easy. It includes&nbsp;<span style="color: var(--color-text)">Hot Tub Weekly Cleanse</span>,<span style="color: var(--color-text)"> Detox</span>, and Filter Cleanse to use every 3-4 months for deep cleaning.</p>				</div>
+			
+			
+			<a class="lasso-button-1" target="_blank" href="https://www.amazon.com/dp/B08C2NCQ4D?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="661541" data-lasso-lid="35124" data-lasso-name="Hot Tub Cleaning Kit" title="Hot Tub Cleaning Kit" rel="nofollow noopener">
+				Buy Now On Amazon			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+						<span>If you click this link and buy, we earn a commission at no additional cost to you.</span>					</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+</p>
+
+
+
+<h3 class="wp-block-heading">Motor Turns On and Off</h3>
+
+
+
+<p class="wp-block-paragraph">A common symptom of a motor in its death throes is random power loss. If the temperamental motor doesn&#8217;t start behaving with a simple breaker reset, it could be faulty wiring or the motor itself.</p>
+
+
+
+<p class="wp-block-paragraph">If you&#8217;re comfortable doing so, you can <a data-lasso-id="536067" data-lasso-name="Digital Multimeter with Ohm Volt Amp and Diode Voltage" data-lasso-lid="34318" href="https://www.amazon.com/AstroAI-Digital-Multimeter-Voltage-Tester/dp/B01ISAMUA6?tag=swimunive-20" target="_self" rel="noopener">use a multimeter</a> to check whether the wiring is actually delivering steady power to the motor. If it&#8217;s not, you&#8217;ll need to clean off any corrosion, or possibly even replace the wiring. If the wiring is corroded, look for leaks.</p>
+
+
+
+<p class="wp-block-paragraph">If the problem appears to be internal, you&#8217;ll may need to replace the motor entirely. As always, if you&#8217;re not experienced in handling electrical repairs, have a pro test your motor and replace the wiring for you.</p>
+
+
+
+<p class="wp-block-paragraph"><div data-rocket-location-hash="dcb0764f78e11b009efac848cc128946" id="lasso-anchor-id-34318-649605" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div data-rocket-location-hash="bfe5d6f97b2e8456c047297667aa4f60" class="lasso-display lasso-splash lasso-url-amzn-astro-ai-digital-multimeter-link ">
+
+		<!-- BADGE -->
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_self" href="https://www.amazon.com/AstroAI-Digital-Multimeter-Voltage-Tester/dp/B01ISAMUA6?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649605" data-lasso-lid="34318" data-lasso-name="Digital Multimeter with Ohm Volt Amp and Diode Voltage" title="Digital Multimeter with Ohm Volt Amp and Diode Voltage" rel="noopener">
+				<img decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="Digital multimeter with ohm volt amp and diode voltage" title="The Complete Guide To Hot Tub Pumps 7" data-lazy-src="https://m.media-amazon.com/images/I/51jMJWeBkbL._SL500_.jpg"><noscript><img decoding="async" class="rocket-lazyload" src="https://m.media-amazon.com/images/I/51jMJWeBkbL._SL500_.jpg" height="500" width="500" alt="Digital multimeter with ohm volt amp and diode voltage" title="The Complete Guide To Hot Tub Pumps 7"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_self" href="https://www.amazon.com/AstroAI-Digital-Multimeter-Voltage-Tester/dp/B01ISAMUA6?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649605" data-lasso-lid="34318" data-lasso-name="Digital Multimeter with Ohm Volt Amp and Diode Voltage" title="Digital Multimeter with Ohm Volt Amp and Diode Voltage" rel="noopener">
+						Digital Multimeter with Ohm Volt Amp and Diode Voltage					</a>
+											
+
+			
+							<div class="lasso-price">
+																<i class="lasso-amazon-prime"></i>
+									</div>
+						<div class="clear"></div>
+							<div class="lasso-description">
+									</div>
+			
+			
+			<a class="lasso-button-1" target="_self" href="https://www.amazon.com/AstroAI-Digital-Multimeter-Voltage-Tester/dp/B01ISAMUA6?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649605" data-lasso-lid="34318" data-lasso-name="Digital Multimeter with Ohm Volt Amp and Diode Voltage" title="Digital Multimeter with Ohm Volt Amp and Diode Voltage" rel="noopener">
+				Buy Now			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+						<span>If you click this link and buy, we earn a commission at no additional cost to you.</span>					</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+</p>
+
+
+
+<h3 class="wp-block-heading">Motor Runs, But Nothing Happens</h3>
+
+
+
+<p class="wp-block-paragraph">If you can turn everything on, but your water isn&#8217;t circulating, you could have a stuck impeller or a clog somewhere in your circulation system. Grinding noises are a hallmark sign your impeller isn&#8217;t rotating properly due to residue or electrical issues.</p>
+
+
+
+<p class="wp-block-paragraph">Clean your filter and leaf traps. Flip your GFCI (ground fault circuit interrupter) to cut off all power to your pump, then check out your impeller. If you find anything gunking it up, clean it off, and try your pump again.</p>
+
+
+
+<p class="wp-block-paragraph">A damaged impeller may also fail to turn properly, which may require you to replace the impeller itself. Otherwise, your motor may be irreparable and need to be completely replaced.</p>
+
+
+
+<h3 class="wp-block-heading">Pump Doesn&#8217;t Operate</h3>
+
+
+
+<p class="wp-block-paragraph">If you can&#8217;t turn your pump on, you can&#8217;t enjoy your spa. Is your control panel inoperable, too? You&#8217;ve got no power coming to your spa.<br>Simple. Reset your breaker!</p>
+
+
+
+<ol class="wp-block-list">
+<li>Locate your breaker box (usually a metal box mounted on a post or the side of your home, a few feet away from your spa).</li>
+
+
+
+<li>Open it up, and note whether the <a data-lasso-id="526722" href="https://www.swimuniversity.com/hot-tub-tripping-breaker/" target="_blank" rel="noopener">hot tub breaker</a> has tripped on its own already, as this could indicate other problems in your spa or with the breaker itself.</li>
+
+
+
+<li>Flip it off, then back on again.</li>
+
+
+
+<li>Try to start up your pump. If you&#8217;re lucky, this might be all you need to do.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">If the breaker flips when you start up your pump, disconnect the pump and reset the breaker.</p>
+
+
+
+<p class="wp-block-paragraph">If it does <em>not</em> trip without the pump connected, you know the problem is caused by the pump.</p>
+
+
+
+<p class="wp-block-paragraph">If it <em>does</em> trip, your pump is probably fine, but you&#8217;ll need to troubleshoot the breaker itself or call a pro to take a look at your spa&#8217;s electrical components.</p>
+
+
+
+<h3 class="wp-block-heading">Water Leaks</h3>
+
+
+
+<p class="wp-block-paragraph">Of course you want water <em>inside</em> your hot tub. But water inside your spa <em>cabinet</em> or near your GFCI is far less of a good thing. Leaks may cause your hot tub pump to malfunction. They can also trip the hot tub breaker, fry your motor, and rust or corrode electrical components.</p>
+
+
+
+<p class="wp-block-paragraph">Leaks can start out slow inside your cabinet and remain unnoticed until they&#8217;re a huge problem. Make a habit of looking for moisture around pump seals before the problem grows.</p>
+
+
+
+<p class="wp-block-paragraph">Grab a flashlight, open your spa cabinet and take a look around. If you see any moisture, locate the source. It could be as simple as a worn out union. You may also find a crack in the spa or your impeller housing. Cracks are more likely if your hot tub has recently experienced a freeze.</p>
+
+
+
+<p class="wp-block-paragraph">You&#8217;ll not only want to repair the source of the leak, but check to see whether water has destroyed any electrical components inside your spa. You may need to <a data-lasso-id="536069" data-lasso-name="Contact Cleaner" data-lasso-lid="34053" href="https://amazon.com/dp/B00AF0OFVU?tag=swimunive-20" target="_blank" rel="nofollow sponsored noopener">clean off some corrosion</a> or replace wiring to get your pump working properly again.</p>
+
+
+
+<p class="wp-block-paragraph"><div data-rocket-location-hash="5815e4a08aa18ea57cecfec8052bbeba" id="lasso-anchor-id-34053-649607" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div data-rocket-location-hash="3e251de8d3aa7f33de5b66e8de30fff7" class="lasso-display lasso-splash lasso-url-amzn-crc-industries-03130-qd-contact-cleaner-link ">
+
+		<!-- BADGE -->
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_blank" href="https://amazon.com/dp/B00AF0OFVU?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649607" data-lasso-lid="34053" data-lasso-name="Contact Cleaner" title="Contact Cleaner" rel="nofollow noopener sponsored">
+				<img decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="Contact cleaner" title="The Complete Guide To Hot Tub Pumps 8" data-lazy-src="https://m.media-amazon.com/images/I/41SfBx1851L._SL500_.jpg"><noscript><img decoding="async" class="rocket-lazyload" src="https://m.media-amazon.com/images/I/41SfBx1851L._SL500_.jpg" height="500" width="500" alt="Contact cleaner" title="The Complete Guide To Hot Tub Pumps 8"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_blank" href="https://amazon.com/dp/B00AF0OFVU?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649607" data-lasso-lid="34053" data-lasso-name="Contact Cleaner" title="Contact Cleaner" rel="nofollow noopener sponsored">
+						Contact Cleaner					</a>
+											
+
+			
+							<div class="lasso-price">
+																<i class="lasso-amazon-prime"></i>
+									</div>
+						<div class="clear"></div>
+							<div class="lasso-description">
+					<p>A fast-drying contact cleaner spray that safely removes dirt, oil, and moisture from electronics, switches, and other sensitive electrical parts.</p>				</div>
+			
+			
+			<a class="lasso-button-1" target="_blank" href="https://amazon.com/dp/B00AF0OFVU?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649607" data-lasso-lid="34053" data-lasso-name="Contact Cleaner" title="Contact Cleaner" rel="nofollow noopener sponsored">
+				Buy On Amazon			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+						<span>If you click this link and buy, we earn a commission at no additional cost to you.</span>					</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+</p>
+
+
+
+<h2 class="wp-block-heading">Pump it Up!</h2>
+
+
+
+<p class="wp-block-paragraph">If your hot tub pump is beyond repair, <a data-lasso-id="536070" data-lasso-name="Hot Tub Replacement Pump" data-lasso-lid="33950" href="https://www.amazon.com/LINGXIAO-WUA400-II-Pumps-220-240V-Jacuzzi/dp/B0BN13794S/ref=sr_1_2_sspa?tag=swimunive-20" target="_self" rel="noopener">a replacement</a> will get your hot, bubbly spa water pumping once again. Not all pumps are created equal. In fact, some won&#8217;t even fit where your old pump did. Others have brand-specific connectors.</p>
+
+
+
+<p class="wp-block-paragraph">Make sure you know what to look for to choose the best replacement hot tub pump.</p>
+
+
+
+<p class="wp-block-paragraph"><div data-rocket-location-hash="f6b765eab1c57cdd0ed4893ef822b7f1" id="lasso-anchor-id-33950-649602" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div data-rocket-location-hash="cc5b8a2aec1c8919f0b46b254228e2ab" class="lasso-display lasso-splash lasso-url-amzn-hydromaster-two-speed-side-discharge-hot-tub-pump-56-frame-4-hp-240v-link ">
+
+		<!-- BADGE -->
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_self" href="https://www.amazon.com/LINGXIAO-WUA400-II-Pumps-220-240V-Jacuzzi/dp/B0BN13794S/ref=sr_1_2_sspa?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649602" data-lasso-lid="33950" data-lasso-name="Hot Tub Replacement Pump" title="Hot Tub Replacement Pump" rel="noopener">
+				<img decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="Hot tub replacement pump" title="The Complete Guide To Hot Tub Pumps 3" data-lazy-src="https://m.media-amazon.com/images/I/41yqjL64FlL._SL500_.jpg"><noscript><img decoding="async" class="rocket-lazyload" src="https://m.media-amazon.com/images/I/41yqjL64FlL._SL500_.jpg" height="500" width="500" alt="Hot tub replacement pump" title="The Complete Guide To Hot Tub Pumps 3"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_self" href="https://www.amazon.com/LINGXIAO-WUA400-II-Pumps-220-240V-Jacuzzi/dp/B0BN13794S/ref=sr_1_2_sspa?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649602" data-lasso-lid="33950" data-lasso-name="Hot Tub Replacement Pump" title="Hot Tub Replacement Pump" rel="noopener">
+						Hot Tub Replacement Pump					</a>
+											
+
+			
+							<div class="lasso-price">
+																<i class="lasso-amazon-prime"></i>
+									</div>
+						<div class="clear"></div>
+							<div class="lasso-description">
+					<p>This is a 2-speed pump that takes 240 volts and pumps out 4 horsepower.</p>				</div>
+			
+			
+			<a class="lasso-button-1" target="_self" href="https://www.amazon.com/LINGXIAO-WUA400-II-Pumps-220-240V-Jacuzzi/dp/B0BN13794S/ref=sr_1_2_sspa?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649602" data-lasso-lid="33950" data-lasso-name="Hot Tub Replacement Pump" title="Hot Tub Replacement Pump" rel="noopener">
+				Buy Now On Amazon			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+						<span>If you click this link and buy, we earn a commission at no additional cost to you.</span>					</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+</p>
+
+
+
+<h3 class="wp-block-heading">What Size Hot Tub Pump Do I Need?</h3>
+
+
+
+<p class="wp-block-paragraph">If you&#8217;re wondering how you&#8217;ll determine which size spa pump you need just by looking at the old one, don&#8217;t sweat it. First, look for the sticker on your old pump to determine the specifications. If there isn&#8217;t one, you can get the information yourself.</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Frame Size:</strong> Measure between the bolts. Remember, fewer than 4 inches is a 48 frame, and greater than 4 inches is a 56 frame.</li>
+
+
+
+<li><strong>Speed:</strong> Determine how many GPM you need for your jets to function optimally by multiplying the number of jets your spa has by their flow rating. You may also contact your spa manufacturer for these details.
+<ul class="wp-block-list">
+<li>If you can adjust jet intensity and circulation you have a variable-speed pump. These pumps will also show two different amperages on the data sticker.</li>
+
+
+
+<li>If you have separate circulation and jet settings (two pumps), your pump is likely single speed.</li>
+</ul>
+</li>
+
+
+
+<li><strong>Voltage:</strong> If your pump has two wires in the power supply, it&#8217;s 110–120 volts. If it has four wires, you need a 220–240 volt pump.</li>
+
+
+
+<li><strong>HP:</strong> Overdoing it with HP can cause trouble, so stick closely to your original pump&#8217;s horsepower. The general rule of thumb is not to increase by more than 1 HP over the original.</li>
+
+
+
+<li><strong>Plumbing Size:</strong> Measure the diameter of the PVC pipes going to your pump discharge and intake to determine which size unions you need.</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">Installing Your New Spa Pump</h3>
+
+
+
+<p class="wp-block-paragraph">If you make sure you buy the correct replacement pump, and you don&#8217;t have any other problems with your spa, installing the replacement pump <a data-lasso-id="526723" href="https://lesliespool.com/blog/installing-a-new-spa-pump.html" target="_blank" rel="noopener">is fairly simple</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Important:</strong> Be sure to flip the breaker before you begin so you won&#8217;t get shocked. Safety first!</p>
+
+
+
+<ol class="wp-block-list">
+<li>Close the valves or drain your spa, so all the water won&#8217;t run out when you remove the pump.</li>
+
+
+
+<li>Be prepared with some towels or a <a data-lasso-id="536071" data-lasso-name="Wet/Dry Shop Vac with Blower (5 HP)" data-lasso-lid="34271" href="https://www.amazon.com/dp/B0D2D3CGV8/?tag=swimunive-20" target="_blank" rel="nofollow noopener">Shop-Vac</a> because a few gallons from the pipes <em>will</em> flow out.</li>
+
+
+
+<li>Detach the copper grounding wire.</li>
+
+
+
+<li>Loosen the intake and discharge fittings.</li>
+
+
+
+<li>Remove the bolts in the frame.</li>
+
+
+
+<li>Gently move the pump so you can reach the wires and detach them.</li>
+
+
+
+<li>Wire the new pump properly.</li>
+
+
+
+<li>Tighten the fittings, first replacing unions and O-rings if necessary.</li>
+
+
+
+<li>Bolt the frame in place</li>
+
+
+
+<li>Refill your spa and test out your new pump.</li>
+</ol>
+
+
+<div data-rocket-location-hash="72f422e2a6c2db192b47a5dd6400b88c" id="lasso-anchor-id-34271-649609" class="lasso-container">
+    <!-- LASSO DISPLAY BOX (https://getlasso.co) -->
+	<div data-rocket-location-hash="aa73b46769e2ab4dc02df0f298b10270" class="lasso-display lasso-splash lasso-url-amzn-shop-vac-2 ">
+
+		<!-- BADGE -->
+		
+		<!-- LASSO TITLE, PRICE, DESC, AND IMAGE -->
+		<div class="lasso-box-1">
+			<a class="lasso-image" target="_blank" href="https://www.amazon.com/dp/B0D2D3CGV8/?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649609" data-lasso-lid="34271" data-lasso-name="Wet/Dry Shop Vac with Blower (5 HP)" title="Wet/Dry Shop Vac with Blower (5 HP)" rel="nofollow noopener">
+				<img decoding="async" class="rocket-lazyload" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E" height="500" width="500" alt="Wet/dry shop vac with blower (5 hp)" title="The Complete Guide To Hot Tub Pumps 10" data-lazy-src="https://m.media-amazon.com/images/I/41Ic9dj1xNL._SL500_.jpg"><noscript><img decoding="async" class="rocket-lazyload" src="https://m.media-amazon.com/images/I/41Ic9dj1xNL._SL500_.jpg" height="500" width="500" alt="Wet/dry shop vac with blower (5 hp)" title="The Complete Guide To Hot Tub Pumps 10"></noscript>
+			</a>
+		</div>
+
+		<!-- BUTTONS -->
+		<div class="lasso-box-2">
+																<a class="lasso-title" target="_blank" href="https://www.amazon.com/dp/B0D2D3CGV8/?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649609" data-lasso-lid="34271" data-lasso-name="Wet/Dry Shop Vac with Blower (5 HP)" title="Wet/Dry Shop Vac with Blower (5 HP)" rel="nofollow noopener">
+						Wet/Dry Shop Vac with Blower (5 HP)					</a>
+											
+
+			
+							<div class="lasso-price">
+																<i class="lasso-amazon-prime"></i>
+									</div>
+						<div class="clear"></div>
+							<div class="lasso-description">
+					<p>A shop-vac is essential for removing water from your hot tub or pool for winterizing and general cleaning.</p>				</div>
+			
+			
+			<a class="lasso-button-1" target="_blank" href="https://www.amazon.com/dp/B0D2D3CGV8/?tag=swimunive-20" data-lasso-box-trackable="true" data-lasso-id="649609" data-lasso-lid="34271" data-lasso-name="Wet/Dry Shop Vac with Blower (5 HP)" title="Wet/Dry Shop Vac with Blower (5 HP)" rel="nofollow noopener">
+				Buy Now On Amazon			</a>
+
+						
+
+			<div class="lasso-end">
+									<div class="lasso-disclosure">
+						<span>If you click this link and buy, we earn a commission at no additional cost to you.</span>					</div>
+								<div class="lasso-date">
+									</div>
+			</div>
+		</div>
+			</div>
+</div>
+
+
+
+
+<h2 class="wp-block-heading">Don&#8217;t Be A Chump, Take Care Of Your New Pump</h2>
+
+
+
+<p class="wp-block-paragraph">Your hot tub pump is the thing that makes your spa a spa, rather than just a big bathtub you share with others—<em>awkward</em>. It&#8217;s natural for them to wear out and need to be replaced over time, but if you take care of your pump, it&#8217;ll keep your jets massaging for a good, long time.</p>
+
+
+
+<p class="wp-block-paragraph">Also, remember to keep up with cleaning debris from your spa and leaf basket, balance your water chemistry regularly, and avoid ever letting your hot tub freeze up. When you notice something amiss, repair it right away so problems won&#8217;t have the chance to compound. Make those simple practices part </p></article>
+
+<!-- AUTHOR -->
+<section data-rocket-location-hash="fd2caf43ea2b58e7cd17131a6656e841" class="mb-60">
+    <div data-rocket-location-hash="6b32dfd689feed53862eaa5d949e601b" class="container-800">
+        <a href="/about/" class="rounded border gray200-bg p-40 mb-40 no-underline d-block hover-down" title="Article by Matt Giovanisci" rel="author">
+	<div class="row align-items-center text-md-center gray600">
+		<div class="col-md-3">
+			<img alt='Matt Giovanisci, Founder and CEO of Swim University' src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20150%20150'%3E%3C/svg%3E" data-lazy-srcset='https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=300&#038;d=wp_user_avatar&#038;r=g 2x' class='avatar avatar-150 photo circle img-fluid border no-hover' height='150' width='150' decoding='async' data-lazy-src="https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=150&#038;d=wp_user_avatar&#038;r=g"/><noscript><img alt='Matt Giovanisci, Founder and CEO of Swim University' src='https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=150&#038;d=wp_user_avatar&#038;r=g' srcset='https://secure.gravatar.com/avatar/49582e39725371bc8b0a5cd7d3b85dae1704e7a4910cad91bab4a044ba8cd391?s=300&#038;d=wp_user_avatar&#038;r=g 2x' class='avatar avatar-150 photo circle img-fluid border no-hover' height='150' width='150' decoding='async'/></noscript>		</div>
+		<div class="col-md">
+			<div class="h3 mb-0 no-underline">Matt Giovanisci</div>
+			<p class="mb-0">Matt is the founder of Swim University. He's been in the pool and spa industry since 1993. His mission is to make pool and hot tub care easy. Each year, he continues to help people with water chemistry, cleaning, troubleshooting, and more.</p>
+		</div>
+	</div>
+</a>
+    </div>
+</section>
+
+<!-- PRODUCTS  -->
+<section data-rocket-location-hash="f43d0f105b53a8705cb46b7990848115" class="mb-40">
+    <div data-rocket-location-hash="3cdddf4f5533a88f24dd7e276ac11aeb" class="container">
+        <div data-rocket-location-hash="70a1bc4eef9a78eeee57a47fbe41a038" class="row align-items-center text-md-center mb-20">
+            <div class="col-md">
+                <h2>Featured Products</h2>
+            </div>
+            <div class="col-md-4 text-right text-md-center small">
+                <a href="https://shop.swimuniversity.com/?utm_source=Website&utm_medium=Link&utm_campaign=Article">Shop All</a>
+            </div>
+        </div>
+        <div data-rocket-location-hash="392678e0f2884d96c97a2e3ac592c83d" class="row align-items-center text-center">
+            <div class="col-md mb-20">
+                <div data-rocket-location-hash="20550b6e3f23676779ae56a270e7b506" class="row">
+                    <a href="https://shop.swimuniversity.com/products/pool-care-handbook/?utm_source=Website&utm_medium=Image&utm_campaign=Article" class="col no-underline hover-down">
+                        <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20250%20250'%3E%3C/svg%3E" class="img-fluid rounded mb-4" width="250" height="250" alt="The Pool Care Handbook" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/pool-care-handbook.png"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/pool-care-handbook.png" class="img-fluid rounded mb-4" width="250" height="250" alt="The Pool Care Handbook"></noscript>
+                        <div class="h5 gray600">Pool Care Handbook</div>
+                    </a>
+                    <a href="https://shop.swimuniversity.com/products/pool-course/?utm_source=Website&utm_medium=Image&utm_campaign=Article" class="col no-underline hover-down">
+                        <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20250%20250'%3E%3C/svg%3E" class="img-fluid rounded mb-4" width="250" height="250" alt="The Pool Care Video Course" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/pool-care-video-course.png"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/pool-care-video-course.png" class="img-fluid rounded mb-4" width="250" height="250" alt="The Pool Care Video Course"></noscript>
+                        <div class="h5 gray600">Pool Care Video Course</div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md mb-20">
+                <div class="row">
+                <a href="https://shop.swimuniversity.com/products/hot-tub-handbook/?utm_source=Website&utm_medium=Image&utm_campaign=Article" class="col no-underline hover-down">
+                    <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20250%20250'%3E%3C/svg%3E" class="img-fluid rounded mb-4" width="250" height="250" alt="The Hot Tub Handbook" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/hot-tub-handbook.png"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/hot-tub-handbook.png" class="img-fluid rounded mb-4" width="250" height="250" alt="The Hot Tub Handbook"></noscript>
+                    <div class="h5 gray600">Hot Tub Handbook</div>
+                </a>
+                <a href="https://shop.swimuniversity.com/products/hot-tub-course/?utm_source=Website&utm_medium=Image&utm_campaign=Article" class="col no-underline hover-down">
+                    <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20250%20250'%3E%3C/svg%3E" class="img-fluid rounded mb-4" width="250" height="250" alt="The Hot Tub Video Course" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/hot-tub-video-course.png"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/products/hot-tub-video-course.png" class="img-fluid rounded mb-4" width="250" height="250" alt="The Hot Tub Video Course"></noscript>
+                    <div class="h5 gray600">Hot Tub Video Course</div>
+                </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- RECOMMENDATIONS -->
+<section data-rocket-location-hash="8c8bdb33d6c1a987d26b18a148cb862b" class="mb-40">
+    <div class="container">
+        <div data-rocket-location-hash="0843600fb0bb69f7d3bc6192b689d5c1" class="row align-items-center text-md-center mb-20">
+            <div class="col-md">
+                <h2>More Reading</h2>
+            </div>
+            <div class="col-md text-right text-md-center small">
+                See more in <a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-equipment">Hot Tub Equipment</a>
+            </div>
+        </div>
+        			<div class="row">
+							<a href="https://www.swimuniversity.com/how-much-cost-run-hot-tub/" class="col-md-4 post-card no-underline hover-down">
+    <img width="800" height="450" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20450'%3E%3C/svg%3E" alt="How Much Does It Cost to Run a Hot Tub?" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/how-much-does-it-cost-to-run-a-hot-tub.png"><noscript><img width="800" height="450" src="https://www.swimuniversity.com/wp-content/uploads/how-much-does-it-cost-to-run-a-hot-tub.png" alt="How Much Does It Cost to Run a Hot Tub?" class="img-fluid rounded"></noscript>
+    <h3 class="h5 gray700">How Much Does It Cost to Run a Hot Tub?</h3>
+    <p class="small gray600">The number one question before you buy a spa is, how much does it cost to run a hot tub? Learn the factors to take into account to answer that question.</p>
+</a>					<a href="https://www.swimuniversity.com/hot-tub-heater/" class="col-md-4 post-card no-underline hover-down">
+    <img width="800" height="450" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20450'%3E%3C/svg%3E" alt="The Complete Guide to Hot Tub Heaters" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/hot-tub-heater.png"><noscript><img width="800" height="450" src="https://www.swimuniversity.com/wp-content/uploads/hot-tub-heater.png" alt="The Complete Guide to Hot Tub Heaters" class="img-fluid rounded"></noscript>
+    <h3 class="h5 gray700">The Complete Guide to Hot Tub Heaters</h3>
+    <p class="small gray600">You've taken your last lukewarm soak. Choose the right hot tub heater, and enjoy fast, efficient, and always-comfortable soaking anytime and every time.</p>
+</a>					<a href="https://www.swimuniversity.com/hot-tub-control-panel/" class="col-md-4 post-card no-underline hover-down">
+    <img width="800" height="450" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20450'%3E%3C/svg%3E" alt="How Does a Hot Tub Control Panel Work?" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/hot-tub-control-panel.png"><noscript><img width="800" height="450" src="https://www.swimuniversity.com/wp-content/uploads/hot-tub-control-panel.png" alt="How Does a Hot Tub Control Panel Work?" class="img-fluid rounded"></noscript>
+    <h3 class="h5 gray700">How Does a Hot Tub Control Panel Work?</h3>
+    <p class="small gray600">Learn everything your need to know about your hot tub's control panel so you can control your hot tub and troubleshoot any issues that may come up.</p>
+</a>					<a href="https://www.swimuniversity.com/salt-water-hot-tub/" class="col-md-4 post-card no-underline hover-down">
+    <img width="1920" height="1080" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201920%201080'%3E%3C/svg%3E" alt="The Truth About Owning a Salt Water Hot Tub" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/Honest-Truth-About-Salt-Water-Hot-Tubs.png"><noscript><img width="1920" height="1080" src="https://www.swimuniversity.com/wp-content/uploads/Honest-Truth-About-Salt-Water-Hot-Tubs.png" alt="The Truth About Owning a Salt Water Hot Tub" class="img-fluid rounded"></noscript>
+    <h3 class="h5 gray700">The Truth About Owning a Salt Water Hot Tub</h3>
+    <p class="small gray600">Are they better? Before buying a salt water hot tub system, we'll bust several myths every hot tub owner needs to know.</p>
+</a>					<a href="https://www.swimuniversity.com/hot-tub-filtration/" class="col-md-4 post-card no-underline hover-down">
+    <img width="800" height="450" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20450'%3E%3C/svg%3E" alt="How Does a Hot Tub&#8217;s Filtration System Work?" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/how-does-a-hot-tub-work.png"><noscript><img width="800" height="450" src="https://www.swimuniversity.com/wp-content/uploads/how-does-a-hot-tub-work.png" alt="How Does a Hot Tub&#8217;s Filtration System Work?" class="img-fluid rounded"></noscript>
+    <h3 class="h5 gray700">How Does a Hot Tub&#8217;s Filtration System Work?</h3>
+    <p class="small gray600">Do you know how your hot tub's filtration system works? Let's take a look at what makes up the system and how it functions to clean your water.</p>
+</a>					<a href="https://www.swimuniversity.com/hot-tub-vacuum/" class="col-md-4 post-card no-underline hover-down">
+    <img width="1920" height="1080" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201920%201080'%3E%3C/svg%3E" alt="The Best Hot Tub Vacuums in 2026" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/Hot-Tub-Vacuums.jpg"><noscript><img width="1920" height="1080" src="https://www.swimuniversity.com/wp-content/uploads/Hot-Tub-Vacuums.jpg" alt="The Best Hot Tub Vacuums in 2026" class="img-fluid rounded"></noscript>
+    <h3 class="h5 gray700">The Best Hot Tub Vacuums in 2026</h3>
+    <p class="small gray600">A hot tub vacuum is a must-have tool for every spa owner. Here's how to buy the right one for you and the difference between each type.</p>
+</a>			</div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer data-rocket-location-hash="1d6f8110a5acd82867020b47a4e90a00" class="blue500-bg pt-60 pb-40 bubbles-bg wave-top">
+	<div data-rocket-location-hash="596dff75594479b201b995e458075b94" class="container pt-40 pb-40 gray100 text-md-center">
+
+		<!-- APP -->
+		<div data-rocket-location-hash="0028ce0439d0c795586c01dab2cd510d" class="mb-40">
+			<div data-rocket-location-hash="5696def852d949f9b47a2fa53e4de6b8" class="row align-items-center">
+				<div class="col-md mb-40">
+					<div class="h4 orange200">The Pool Care App</div>
+					<h3 class="h2 mb-12 gray100">Pool Help When You Need It.</h3>
+					<p class="mb-20 gray100">Enter your water test results into the app and get a custom treatment plan based on your pool profile. And you won’t be sold a bunch of chemicals you don't need.</p>
+					<ul class="buttons">
+						<li class="mb-12"><a href="https://apps.apple.com/app/apple-store/id6479329322?pt=121220476&ct=Sales%20Page&mt=8"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20150%2050'%3E%3C/svg%3E" class="img-fluid hover-down" width="150" height="50" alt="Download on the App Store" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/apple-badge.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/apple-badge.svg" class="img-fluid hover-down" width="150" height="50" alt="Download on the App Store"></noscript></a></li>
+						<li class="mb-12"><a href="https://play.google.com/store/apps/details?id=com.poolcare.app"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20169%2050'%3E%3C/svg%3E" class="img-fluid hover-down" width="169" height="50" alt="Download on the App Store" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/google-badge.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/google-badge.svg" class="img-fluid hover-down" width="169" height="50" alt="Download on the App Store"></noscript></a></li>
+					</ul>
+					<small class="gray100"><strong>Try it free for 7 days!</strong> After that, it's just $49.99 a year.</small>
+				</div>
+				<div class="col-md-4">
+					<a href="/app/" class="hover-down"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20400%20400'%3E%3C/svg%3E" alt="Holding a Phone With a Screenshot of The Pool Care App by Swim University" class="img-fluid" width="400" height="400" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/footer-app-dashboard.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/footer-app-dashboard.svg" alt="Holding a Phone With a Screenshot of The Pool Care App by Swim University" class="img-fluid" width="400" height="400"></noscript></a>
+				</div>
+			</div>
+		</div>
+
+		<!-- CATEGORIES -->
+		<div data-rocket-location-hash="3f62e1e5a1d793b3eaeddf1e16b0910e" class="row small">
+		<div class="col-md mb-40">
+			<ul class="footer-menu"><li id="menu-item-39224" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-39224"><a href="https://www.swimuniversity.com/swimming-pool-care/">Swimming Pool Care</a>
+<ul class="sub-menu">
+	<li id="menu-item-39225" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39225"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-water-chemistry/">Pool Water Chemistry</a></li>
+	<li id="menu-item-39226" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39226"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-equipment/">Pool Equipment</a></li>
+	<li id="menu-item-39227" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39227"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-maintenance/">Pool Maintenance</a></li>
+	<li id="menu-item-39228" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39228"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-troubleshooting/">Pool Troubleshooting</a></li>
+	<li id="menu-item-39229" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39229"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-opening/">Pool Opening</a></li>
+	<li id="menu-item-39231" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39231"><a href="https://pool-school.transistor.fm/">Pool School Podcast</a></li>
+</ul>
+</li>
+</ul>		</div>
+
+		<div class="col-md mb-40">
+			<ul class="footer-menu"><li id="menu-item-39233" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor menu-item-has-children menu-item-39233"><a href="https://www.swimuniversity.com/hot-tub-care/">Hot Tub Care</a>
+<ul class="sub-menu">
+	<li id="menu-item-39238" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39238"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-water-chemistry/">Hot Tub Water Chemistry</a></li>
+	<li id="menu-item-39235" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39235"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-maintenance/">Hot Tub Maintenance</a></li>
+	<li id="menu-item-39236" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-39236"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-equipment/">Hot Tub Equipment</a></li>
+	<li id="menu-item-39237" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39237"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-troubleshooting/">Hot Tub Troubleshooting</a></li>
+	<li id="menu-item-39234" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39234"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-winterization/">Hot Tub Winterization</a></li>
+	<li id="menu-item-39239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39239"><a href="https://hot-tubs-101.transistor.fm/">Hot Tubs 101 Podcast</a></li>
+</ul>
+</li>
+</ul>		</div>
+
+			<div class="col-md mb-40">
+				<ul class="footer-menu"><li id="menu-item-39241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-39241"><a href="https://shop.swimuniversity.com/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Shop</a>
+<ul class="sub-menu">
+	<li id="menu-item-39242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39242"><a href="https://shop.swimuniversity.com/products/pool-care-handbook/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Pool Care Handbook</a></li>
+	<li id="menu-item-39243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39243"><a href="https://shop.swimuniversity.com/products/pool-course/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Pool Care Video Course</a></li>
+	<li id="menu-item-39244" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39244"><a href="https://www.swimuniversity.com/app/">Pool Care App</a></li>
+	<li id="menu-item-39245" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39245"><a href="https://shop.swimuniversity.com/products/hot-tub-handbook/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Hot Tub Handbook</a></li>
+	<li id="menu-item-39246" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39246"><a href="https://shop.swimuniversity.com/products/hot-tub-course/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Hot Tub Video Course</a></li>
+	<li id="menu-item-39247" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39247"><a href="https://products.swimuniversity.com/login">Course Login</a></li>
+</ul>
+</li>
+</ul>			</div>
+
+			<div class="col-md mb-40">
+				<ul class="footer-menu"><li id="menu-item-39249" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-has-children menu-item-39249"><a href="https://www.swimuniversity.com">Company</a>
+<ul class="sub-menu">
+	<li id="menu-item-39251" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39251"><a href="https://www.swimuniversity.com/about/">About Us</a></li>
+	<li id="menu-item-39252" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39252"><a href="https://www.swimuniversity.com/brand/">Brand Assets</a></li>
+	<li id="menu-item-39439" class="menu-item menu-item-type-post_type_archive menu-item-object-update menu-item-39439"><a href="https://www.swimuniversity.com/updates/">What&#8217;s New</a></li>
+	<li id="menu-item-39255" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39255"><a href="https://www.swimuniversity.com/shipping-refunds/">Shipping &#038; Refunds</a></li>
+	<li id="menu-item-39250" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-39250"><a rel="privacy-policy" href="https://www.swimuniversity.com/privacy/">Privacy Policy</a></li>
+	<li id="menu-item-39256" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39256"><a href="https://www.swimuniversity.com/terms/">Terms of Use</a></li>
+	<li id="menu-item-39253" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39253"><a href="https://www.swimuniversity.com/data/">My Personal Data</a></li>
+	<li id="menu-item-39254" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39254"><a href="https://www.swimuniversity.com/disclosures/">User Agreement</a></li>
+	<li id="menu-item-39257" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39257"><a href="https://account.swimuniversity.com/">My Account</a></li>
+</ul>
+</li>
+</ul>			</div>
+		</div>
+
+
+
+		<!-- COPYRIGHT -->
+		<div class="row align-items-center">
+			<div class="col-lg-1 footer-icon">
+				<a href="/" class="hover-down">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2075%2075'%3E%3C/svg%3E" alt="Swim University" width="75" height="75" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-icon.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-icon.svg" alt="Swim University" width="75" height="75"></noscript>
+				</a>
+			</div>
+
+			<div class="col-lg-7 text-md-center mb-20">
+				<strong>&copy; 2006 - 2026 Swim University®. All Rights Reserved.</strong><br><em>We are a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for us to earn commissions by linking to Amazon.com and affiliated sites.</em>
+			</div>
+
+		<div class="col-lg-4 mb-20">
+			<div class="row align-items-center text-center">
+				<div class="col">
+					<a href="https://facebook.com/swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2025%2025'%3E%3C/svg%3E" alt="Swim University On Facebook" class="img-fluid" width="25" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/facebook.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/facebook.svg" alt="Swim University On Facebook" class="img-fluid" width="25" height="25"></noscript>
+					</a>
+				</div>
+				<div class="col">
+					<a href="https://www.tiktok.com/@swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2021%2025'%3E%3C/svg%3E" alt="Swim University on TikTok" class="img-fluid" width="21" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/tiktok.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/tiktok.svg" alt="Swim University on TikTok" class="img-fluid" width="21" height="25"></noscript>
+					</a>
+				</div>
+				<div class="col">
+					<a href="https://pinterest.com/swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2025%2025'%3E%3C/svg%3E" alt="Swim University on Pinterest" class="img-fluid" width="25" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/pinterest.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/pinterest.svg" alt="Swim University on Pinterest" class="img-fluid" width="25" height="25"></noscript>
+					</a>
+				</div>
+				<div class="col">
+					<a href="https://youtube.com/swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2035%2025'%3E%3C/svg%3E" alt="The Swim University YouTube Channel" class="img-fluid" width="35" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/youtube.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/youtube.svg" alt="The Swim University YouTube Channel" class="img-fluid" width="35" height="25"></noscript>
+					</a>
+				</div>
+				<div class="col">
+					<a href="https://instagram.com/swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2025%2025'%3E%3C/svg%3E" alt="Swim University On Instagram" class="img-fluid" width="25" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/instagram.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/instagram.svg" alt="Swim University On Instagram" class="img-fluid" width="25" height="25"></noscript>
+					</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+
+        <!-- Meta Pixel Event Code -->
+        <script type="text/rocketlazyloadscript" data-rocket-type='text/javascript'>window.addEventListener('DOMContentLoaded', function() {
+        (function () {
+            function runPixelCode( response ) {
+                if ( ! response || ! response.data || ! response.data.fb_pxl_code ) {
+                    return;
+                }
+
+                try {
+                    new Function( response.data.fb_pxl_code )();
+                } catch ( e ) {
+                    console && console.warn
+                        && console.warn( 'Meta Pixel response parsing failed. Please check if your pixel is connected.', e );
+                }
+            }
+
+            var radio = window.nfRadio
+                || ( window.Backbone && window.Backbone.Radio );
+            if ( radio && radio.channel ) {
+                radio.channel( 'forms' ).on( 'submit:response', runPixelCode );
+            }
+
+            if ( window.jQuery ) {
+                window.jQuery( document ).on(
+                    'nfFormSubmitResponse',
+                    function ( event, data ) {
+                        if ( data && data.response ) {
+                            runPixelCode( data.response );
+                        }
+                    }
+                );
+            }
+        })();
+        });</script>
+        <!-- End Meta Pixel Event Code -->
+                <!-- Meta Pixel Event Code -->
+        <script type="text/rocketlazyloadscript" data-rocket-type='text/javascript'>window.addEventListener('DOMContentLoaded', function() {
+        (function ( $ ) {
+            if ( ! $ || typeof document === 'undefined' ) {
+                return;
+            }
+            // WPForms triggers this jQuery event and passes the AJAX response object.
+            $( document ).on( 'wpformsAjaxSubmitSuccess', function ( event, data ) {
+                if ( data && data.data && data.data.fb_pxl_code ) {
+                    try {
+                        new Function( data.data.fb_pxl_code )();
+                    } catch ( e ) {
+                        console && console.warn && console.warn( 'Meta Pixel eval failed', e );
+                    }
+                }
+            } );
+        })( window.jQuery );
+        });</script>
+        <!-- End Meta Pixel Event Code -->
+        <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/swimuniversity/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+			<!-- Google tag (gtag.js) -->
+			<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://www.googletagmanager.com/gtag/js?id=UA-4491316-1" defer></script>
+			<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript" defer>
+				window.dataLayer = window.dataLayer || [];
+				function gtag(){dataLayer.push(arguments);}
+				gtag('js', new Date());
+
+				// ? multiple tracking ids
+									gtag('config', 'UA-4491316-1', {
+						'send_page_view': Boolean(),
+						'anonymize_ip': Boolean()
+					});
+							</script>
+						<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript">
+				(function () {
+					if (window.LS_AFF_IS_LOADED || window.__LS_SEQ_LOADER__) {
+						return;
+					}
+					window.__LS_SEQ_LOADER__ = true;
+
+					var lsSources = [
+						"https:\/\/js.codedrink.com\/snippet.min.js?ver=363.20260828",
+						"https:\/\/www.swimuniversity.com\/?1251edd49375e725e6196280746a968e=1&ver=363.20260828"					];
+
+					var lsScriptLoadTimeoutMs = 2500;
+					var lsIndex = 0, lsTimeoutMs = lsScriptLoadTimeoutMs;
+
+					function lsLoadNext() {
+						if (window.LS_AFF_IS_LOADED || lsIndex >= lsSources.length) {
+							return;
+						}
+
+						var lsUrl = lsSources[lsIndex++];
+						var lsScript = document.createElement('script');
+						lsScript.src = lsUrl;
+						lsScript.onerror = function () {
+							try { s.remove(); } catch (_) {}
+							if (!window.LS_AFF_IS_LOADED) lsLoadNext();
+						};
+						var lsTimer = setTimeout(function () {
+							if (!window.LS_AFF_IS_LOADED) {
+								try { s.remove(); } catch (_) {}
+								lsLoadNext();
+							}
+						}, lsTimeoutMs);
+						lsScript.onload = (function (orig) {
+							return function () {
+								clearTimeout(lsTimer);
+								if (orig) orig();
+							};
+						})(lsScript.onload);
+						(document.head || document.documentElement).appendChild(lsScript);
+					}
+
+					lsLoadNext();
+				})();
+			</script>
+			<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript">
+				(function(){
+					var lsInitialized = false;
+					function lsDoInit(detail){
+						if (lsInitialized) return;
+						lsInitialized = true;
+						try {
+							(detail && detail.init ? detail : (window.LSAFFEvents || {})).init({
+								'lsid': 'ls-25afa422f933f4d029ff922cb9fe5093',
+								'pid': '35981',
+								'ipa': '',
+								'performance': '1',
+								'matching': '1',
+								'mobile_deep_linking': '1',
+								'international_click': '1',
+							});
+						} catch (err) {}
+					}
+
+					var lsPollCount = 0;
+					var lsPollTimer = null;
+					function lsStartPolling(){
+						if (lsPollTimer) return;
+						lsPollTimer = setInterval(function(){
+							if (lsInitialized) { clearInterval(lsPollTimer); return; }
+							if (window.LSAFFEvents && typeof window.LSAFFEvents.init === 'function') {
+								lsDoInit(window.LSAFFEvents);
+								clearInterval(lsPollTimer);
+								return;
+							}
+							lsPollCount++;
+							if (lsPollCount > 50) { // ~5s at 100ms
+								clearInterval(lsPollTimer);
+							}
+						}, 100);
+					}
+
+					if (window.LSAFFEvents && typeof window.LSAFFEvents.init === 'function') {
+						lsDoInit(window.LSAFFEvents);
+					} else {
+						document.addEventListener('LSAFFEventLoaded', function(e){
+							lsDoInit(e.detail);
+						}, { once: true });
+						lsStartPolling();
+					}
+				})();
+			</script>
+			    <!-- Meta Pixel Event Code -->
+    <script type="text/rocketlazyloadscript" data-rocket-type='text/javascript'>
+        document.addEventListener( 'wpcf7mailsent', function( event ) {
+        if( "fb_pxl_code" in event.detail.apiResponse){
+            eval(event.detail.apiResponse.fb_pxl_code);
+        }
+        }, false );
+    </script>
+    <!-- End Meta Pixel Event Code -->
+        <div data-rocket-location-hash="292084bf8c2d958151b5984ed35b0ce0" id="fb-pxl-ajax-code"></div><script type="text/rocketlazyloadscript" id="lasso-copy-clipboard-js" data-rocket-src="https://www.swimuniversity.com/wp-content/plugins/lasso/admin/assets/js/lasso-copy-clipboard.min.js?ver=1787933501" data-rocket-defer defer></script>
+<script id="wpil-frontend-script-js-extra" type="6675d13f95cc866ba3b35bf7-text/javascript">
+var wpilFrontend = {"ajaxUrl":"/wp-admin/admin-ajax.php","postId":"10230","postType":"post","openInternalInNewTab":"0","openExternalInNewTab":"0","disableClicks":"0","openLinksWithJS":"0","trackAllElementClicks":"0","clicksI18n":{"imageNoText":"Image in link: No Text","imageText":"Image Title: ","noText":"No Anchor Text Found"}};
+//# sourceURL=wpil-frontend-script-js-extra
+</script>
+<script type="text/rocketlazyloadscript" id="wpil-frontend-script-js" data-rocket-src="https://www.swimuniversity.com/wp-content/plugins/link-whisper-premium/js/frontend.min.js?ver=1786719917" data-rocket-defer defer></script>
+<script type="text/rocketlazyloadscript" id="rocket-browser-checker-js-after">
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+//# sourceURL=rocket-browser-checker-js-after
+</script>
+<script id="rocket-preload-links-js-extra" type="6675d13f95cc866ba3b35bf7-text/javascript">
+var RocketPreloadLinksConfig = {"excludeUris":"/(?:.+/)?feed(?:/(?:.+/?)?)?$|/(?:.+/)?embed/|/(index.php/)?(.*)wp-json(/.*|$)|/refer/|/go/|/recommend/|/recommends/","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php|html|htm","siteUrl":"https://www.swimuniversity.com","onHoverDelay":"100","rateThrottle":"3"};
+//# sourceURL=rocket-preload-links-js-extra
+</script>
+<script type="text/rocketlazyloadscript" id="rocket-preload-links-js-after">
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+
+//# sourceURL=rocket-preload-links-js-after
+</script>
+<script id="rocket_lazyload_css-js-extra" type="6675d13f95cc866ba3b35bf7-text/javascript">
+var rocket_lazyload_css_data = {"threshold":"300"};
+//# sourceURL=rocket_lazyload_css-js-extra
+</script>
+<script id="rocket_lazyload_css-js-after" type="6675d13f95cc866ba3b35bf7-text/javascript">
+!function o(n,a,c){function l(t,e){if(!a[t]){if(!n[t]){var r="function"==typeof require&&require;if(!e&&r)return r(t,!0);if(u)return u(t,!0);throw(e=new Error("Cannot find module '"+t+"'")).code="MODULE_NOT_FOUND",e}r=a[t]={exports:{}},n[t][0].call(r.exports,function(e){return l(n[t][1][e]||e)},r,r.exports,o,n,a,c)}return a[t].exports}for(var u="function"==typeof require&&require,e=0;e<c.length;e++)l(c[e]);return l}({1:[function(e,t,r){{let r="undefined"==typeof rocket_pairs?[]:rocket_pairs,o=(("undefined"==typeof rocket_excluded_pairs?[]:rocket_excluded_pairs).map(t=>{var e=t.selector;document.querySelectorAll(e).forEach(e=>{e.setAttribute("data-rocket-lazy-bg-"+t.hash,"excluded")})}),document.querySelector("#wpr-lazyload-bg-container"));var a=rocket_lazyload_css_data.threshold||300;let n=new IntersectionObserver(e=>{e.forEach(t=>{t.isIntersecting&&r.filter(e=>t.target.matches(e.selector)).map(t=>{var e;t&&((e=document.createElement("style")).textContent=t.style,o.insertAdjacentElement("afterend",e),t.elements.forEach(e=>{n.unobserve(e),e.setAttribute("data-rocket-lazy-bg-"+t.hash,"loaded")}))})})},{rootMargin:a+"px"});function c(){0<(0<arguments.length&&void 0!==arguments[0]?arguments[0]:[]).length&&r.forEach(t=>{try{document.querySelectorAll(t.selector).forEach(e=>{"loaded"!==e.getAttribute("data-rocket-lazy-bg-"+t.hash)&&"excluded"!==e.getAttribute("data-rocket-lazy-bg-"+t.hash)&&(n.observe(e),(t.elements||=[]).push(e))})}catch(e){console.error(e)}})}c(),(()=>{let r=window.MutationObserver;return function(e,t){if(e&&1===e.nodeType)return(t=new r(t)).observe(e,{attributes:!0,childList:!0,subtree:!0}),t}})()(document.querySelector("body"),c)}},{}]},{},[1]);
+//# sourceURL=rocket_lazyload_css-js-after
+</script>
+<script type="6675d13f95cc866ba3b35bf7-text/javascript">window.lazyLoadOptions=[{elements_selector:"img[data-lazy-src],.rocket-lazyload,iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}},{elements_selector:".rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,}];window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://www.swimuniversity.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js" type="6675d13f95cc866ba3b35bf7-text/javascript"></script><script type="6675d13f95cc866ba3b35bf7-text/javascript">function lazyLoadThumb(e,alt,l){var t='<img data-lazy-src="https://i.ytimg.com/vi/ID/sddefault.jpg" alt="" width="640" height="480"><noscript><img src="https://i.ytimg.com/vi/ID/sddefault.jpg" alt="" width="640" height="480"></noscript>',a='<button class="play" aria-label="Play Youtube video"></button>';if(l){t=t.replace('data-lazy-','');t=t.replace('loading="lazy"','');t=t.replace(/<noscript>.*?<\/noscript>/g,'');}t=t.replace('alt=""','alt="'+alt+'"');return t.replace("ID",e)+a}function lazyLoadYoutubeIframe(){var e=document.createElement("iframe"),t="ID?autoplay=1";t+=0===this.parentNode.dataset.query.length?"":"&"+this.parentNode.dataset.query;e.setAttribute("src",t.replace("ID",this.parentNode.dataset.src)),e.setAttribute("frameborder","0"),e.setAttribute("allowfullscreen","1"),e.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"),this.parentNode.parentNode.replaceChild(e,this.parentNode)}document.addEventListener("DOMContentLoaded",function(){var exclusions=["swim-university-logo.svg","search.svg","cart.svg","hamburger.svg"];var e,t,p,u,l,a=document.getElementsByClassName("rll-youtube-player");for(t=0;t<a.length;t++)(e=document.createElement("div")),(u='https://i.ytimg.com/vi/ID/sddefault.jpg'),(u=u.replace('ID',a[t].dataset.id)),(l=exclusions.some(exclusion=>u.includes(exclusion))),e.setAttribute("data-id",a[t].dataset.id),e.setAttribute("data-query",a[t].dataset.query),e.setAttribute("data-src",a[t].dataset.src),(e.innerHTML=lazyLoadThumb(a[t].dataset.id,a[t].dataset.alt,l)),a[t].appendChild(e),(p=e.querySelector(".play")),(p.onclick=lazyLoadYoutubeIframe)});</script>
+<!-- JAVASCRIPT -->
+<!-- MOBILE NAVIGATION -->
+<script type="text/rocketlazyloadscript">
+function openNav() {
+  document.getElementById("mobile").classList.add('show');
+  
+  const overlay = document.getElementById("overlay");
+  overlay.classList.add('show');
+  setTimeout(() => overlay.classList.add('fade'), 10);
+}
+
+function closeNav() {
+  document.getElementById("mobile").classList.remove('show');
+  
+  const overlay = document.getElementById("overlay");
+  overlay.classList.remove('fade');
+  overlay.addEventListener(
+	  'transitionend',
+	  () => overlay.classList.remove('show'),
+	  { once: true }
+	);
+}
+</script>
+
+<!-- KLAVIYO -->
+<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript" async data-rocket-src="https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=UjJaA5"></script>
+<script type="text/rocketlazyloadscript" data-rocket-type="text/javascript">
+	// POOL CHEAT SHEET POPUP
+	const poolTrigger = document.querySelectorAll('.pool-form-trigger');
+	for (let i = 0; i < poolTrigger.length; i++) {
+		poolTrigger[i].addEventListener("click", function() {
+			window._klOnsite = window._klOnsite || []; 
+			window._klOnsite.push(['openForm', 'Vt2v7m']);
+		});
+	}
+	 
+	// SPA CHEAT SHEET POPUP
+	const spaTrigger = document.querySelectorAll('.spa-form-trigger');
+	for (let i = 0; i < spaTrigger.length; i++) {
+		  spaTrigger[i].addEventListener("click", function() {
+		  window._klOnsite = window._klOnsite || []; 
+		  window._klOnsite.push(['openForm', 'V2dFsr']);
+		  });
+	}
+	  
+	// SALT CHEAT SHEET POPUP
+	const saltTrigger = document.querySelectorAll('.salt-form-trigger');
+	for (let i = 0; i < saltTrigger.length; i++) {
+		saltTrigger[i].addEventListener("click", function() {
+			  window._klOnsite = window._klOnsite || []; 
+			  window._klOnsite.push(['openForm', 'SCyvsp']);
+		});
+	}
+	
+	// POOL NEWSLETTER POPUP
+	const poolNewsTrigger = document.querySelectorAll('.pool-newsletter-form-trigger');
+	for (let i = 0; i < poolNewsTrigger.length; i++) {
+		poolNewsTrigger[i].addEventListener("click", function() {
+			  window._klOnsite = window._klOnsite || []; 
+			  window._klOnsite.push(['openForm', 'WmXLjn']);
+		});
+	}
+	
+	// HOT TUB NEWSLETTER POPUP
+	const hotNewsTrigger = document.querySelectorAll('.hot-tub-newsletter-form-trigger');
+	for (let i = 0; i < hotNewsTrigger.length; i++) {
+		hotNewsTrigger[i].addEventListener("click", function() {
+			  window._klOnsite = window._klOnsite || []; 
+			  window._klOnsite.push(['openForm', 'TGKJjL']);
+		});
+	}
+</script>
+
+<!-- LAZY LOAD VIDEO -->
+<script type="text/rocketlazyloadscript" async defer>
+	!function(){for(var t=document.querySelectorAll(".youtube"),e=0;e<t.length;e++)t[e].addEventListener("click",function(){var t=document.createElement("iframe");t.setAttribute("frameborder","0"),t.setAttribute("allow","accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"),t.setAttribute("allowfullscreen",""),t.setAttribute("width",this.dataset.width),t.setAttribute("height",this.dataset.height),t.setAttribute("src","https://www.youtube.com/embed/"+this.dataset.embed+"?rel=0&showinfo=0&autoplay=1"),this.innerHTML="",this.appendChild(t)})}();
+</script>
+
+
+<!-- RESPONSIVE TABLE LABELS -->
+<script type="text/rocketlazyloadscript">
+document.querySelectorAll('table').forEach(function(table) {
+	var headers = [];
+	table.querySelectorAll('thead th').forEach(function(th) {
+		headers.push(th.innerText.trim());
+	});
+	if (!headers.length) return;
+	table.querySelectorAll('tbody tr').forEach(function(row) {
+		row.querySelectorAll('td').forEach(function(td, i) {
+			if (i > 0 && headers[i]) td.setAttribute('data-cell', headers[i]);
+		});
+	});
+});
+</script>
+
+<!-- SMOOTH SCROLL -->
+<script type="text/rocketlazyloadscript">
+	document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+		anchor.addEventListener('click', function (e) {
+			e.preventDefault();
+	
+			document.querySelector(this.getAttribute('href')).scrollIntoView({
+				behavior: 'smooth'
+			});
+		});
+	});
+</script>
+
+<!-- RANK MATH TOC ACCORDION -->
+<script type="text/rocketlazyloadscript">
+document.addEventListener('DOMContentLoaded', function () {
+	var toc = document.getElementById('rank-math-toc');
+	if ( ! toc ) return;
+	var trigger = toc.firstElementChild;
+	var nav = toc.querySelector('nav');
+	if ( ! trigger || ! nav ) return;
+
+	trigger.setAttribute('role', 'button');
+	trigger.setAttribute('tabindex', '0');
+	trigger.setAttribute('aria-expanded', 'false');
+
+	function toggleToc() {
+		var open = toc.classList.toggle('is-open');
+		trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+	}
+
+	trigger.addEventListener('click', toggleToc);
+	trigger.addEventListener('keydown', function (e) {
+		if ( e.key === 'Enter' || e.key === ' ' ) {
+			e.preventDefault();
+			toggleToc();
+		}
+	});
+});
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script type="text/rocketlazyloadscript" async data-rocket-src="https://www.googletagmanager.com/gtag/js?id=AW-1063655084"></script>
+<script type="text/rocketlazyloadscript">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-1063655084');
+</script>
+<script type="6675d13f95cc866ba3b35bf7-text/javascript">var rocket_beacon_data = {"ajax_url":"https:\/\/www.swimuniversity.com\/wp-admin\/admin-ajax.php","nonce":"6fd6534bf1","url":"https:\/\/www.swimuniversity.com\/hot-tub-pump","is_mobile":false,"width_threshold":1600,"height_threshold":700,"delay":500,"debug":null,"status":{"atf":true,"lrc":true,"preload_fonts":true,"preconnect_external_domain":true},"elements":"img, video, picture, p, main, div, li, svg, section, header, span","lrc_threshold":1800,"preload_fonts_exclusions":["api.fontshare.com","cdn.fontshare.com"],"processed_extensions":["woff2","woff","ttf"],"external_font_exclusions":[],"preconnect_external_domain_elements":["link","script","iframe"],"preconnect_external_domain_exclusions":["static.cloudflareinsights.com","rel=\"profile\"","rel=\"preconnect\"","rel=\"dns-prefetch\"","rel=\"icon\""]}</script><script data-name="wpr-wpr-beacon" src='https://www.swimuniversity.com/wp-content/plugins/wp-rocket/assets/js/wpr-beacon.min.js' async type="6675d13f95cc866ba3b35bf7-text/javascript"></script><script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="6675d13f95cc866ba3b35bf7-|49" defer></script></body>
+</html>
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me -->

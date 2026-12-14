@@ -32,7 +32,7 @@ reassure = "We'll never share your info with anyone."
 interests_summary = "Choose which projects you receive"
 
 [header]
-nav = [["Gurus", "gurus/"], ["Shop", "shop.html"]]
+nav = [["Gurus", "gurus/"], ["Biography", "animated-biography/"], ["Shop", "shop.html"]]
 join_button = "Join the List"
 
 # The two main categories, side by side in the header, each gathering the

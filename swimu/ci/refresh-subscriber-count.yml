@@ -1,0 +1,39 @@
+# The back-end event that makes the subscriber rise permanent.
+#
+# When this site goes live, copy this file into the repo's
+# .github/workflows/ and add the repository secret BUTTONDOWN_API_KEY
+# (Buttondown → Settings → API). Every 33 minutes — and whenever the
+# site is rebuilt — it asks Buttondown for the true subscriber count,
+# writes it into mailing/subscriber-count.json, rebuilds, and
+# publishes. The front-end's optimistic +1 clears the moment the
+# published count catches up: the number is then real, held by the
+# site itself, permanent.
+
+name: Refresh subscriber count
+on:
+  schedule:
+    - cron: "*/33 * * * *"
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the true count from Buttondown
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+        run: |
+          COUNT=$(curl -s -H "Authorization: Token $BUTTONDOWN_API_KEY" \
+            "https://api.buttondown.com/v1/subscribers?type=regular&page_size=1" \
+            | python3 -c "import json,sys; print(json.load(sys.stdin).get('count', 0))")
+          echo "{\"count\": $COUNT}" > swimu/mailing/subscriber-count.json
+      - name: Commit if the number moved
+        run: |
+          git config user.name "subscriber-count"
+          git config user.email "actions@users.noreply.github.com"
+          git add swimu/mailing/subscriber-count.json
+          git diff --cached --quiet || git commit -m "The subscriber count breathes"
+          git push
+      # The repo's publish workflow rebuilds and deploys on push,
+      # carrying the fresh count into the page and subscribers.json.

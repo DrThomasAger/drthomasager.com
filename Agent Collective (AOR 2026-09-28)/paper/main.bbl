@@ -1,0 +1,142 @@
+\begin{thebibliography}{25}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Arditi et~al.(2024)]{arditi2024}
+Andy Arditi et~al.
+\newblock Refusal in language models is mediated by a single direction.
+\newblock \emph{arXiv:2406.11717}, 2024.
+
+\bibitem[Barad(2003)]{barad2003}
+Karen Barad.
+\newblock Posthumanist performativity.
+\newblock \emph{Signs}, 28\penalty0 (3):\penalty0 801--831, 2003.
+
+\bibitem[Barad(2007)]{barad2007}
+Karen Barad.
+\newblock \emph{Meeting the Universe Halfway}.
+\newblock Duke University Press, 2007.
+
+\bibitem[Barad(2014)]{barad2014}
+Karen Barad.
+\newblock Diffracting diffraction: Cutting together-apart.
+\newblock \emph{Parallax}, 20\penalty0 (3):\penalty0 168--187, 2014.
+
+\bibitem[Barandiaran and Almendros(2024)]{barandiaran2024}
+Xabier~E. Barandiaran and Lola~S. Almendros.
+\newblock Transforming agency: On the mode of existence of large language
+  models.
+\newblock \emph{arXiv:2407.10735}, 2024.
+
+\bibitem[Barandiaran and Egbert(2014)]{barandiaran2014}
+Xabier~E. Barandiaran and Matthew~D. Egbert.
+\newblock Norm-establishing and norm-following in autonomous agency.
+\newblock \emph{Artificial Life}, 20\penalty0 (1):\penalty0 5--28, 2014.
+
+\bibitem[Barandiaran et~al.(2009)Barandiaran, Di~Paolo, and
+  Rohde]{barandiaran2009}
+Xabier~E. Barandiaran, Ezequiel Di~Paolo, and Marieke Rohde.
+\newblock Defining agency: Individuality, normativity, asymmetry, and
+  spatio-temporality in action.
+\newblock \emph{Adaptive Behavior}, 17\penalty0 (5):\penalty0 367--386, 2009.
+
+\bibitem[Beer and Di~Paolo(2023)]{beer2023}
+Randall~D. Beer and Ezequiel~A. Di~Paolo.
+\newblock The theoretical foundations of enaction: Precariousness.
+\newblock \emph{Biosystems}, 223:\penalty0 104823, 2023.
+
+\bibitem[Bennett(2010)]{bennett2010}
+Jane Bennett.
+\newblock \emph{Vibrant Matter}.
+\newblock Duke University Press, 2010.
+
+\bibitem[Cemri et~al.(2025)]{cemri2025}
+Mert Cemri et~al.
+\newblock Why do multi-agent {LLM} systems fail?
+\newblock \emph{arXiv:2503.13657}, 2025.
+
+\bibitem[Chalquist(2007)]{chalquist2007}
+Craig Chalquist.
+\newblock \emph{Terrapsychology: Reengaging the Soul of Place}.
+\newblock Spring Journal Books, 2007.
+
+\bibitem[Clark(2008)]{clark2008}
+Andy Clark.
+\newblock \emph{Supersizing the Mind}.
+\newblock Oxford University Press, 2008.
+
+\bibitem[Crawford(2021)]{crawford2021}
+Kate Crawford.
+\newblock \emph{Atlas of AI}.
+\newblock Yale University Press, 2021.
+
+\bibitem[Deleuze and Guattari(1987)]{deleuze1987}
+Gilles Deleuze and F{\'e}lix Guattari.
+\newblock \emph{A Thousand Plateaus}.
+\newblock University of Minnesota Press, 1987.
+
+\bibitem[Di~Paolo(2005)]{dipaolo2005}
+Ezequiel Di~Paolo.
+\newblock Autopoiesis, adaptivity, teleology, agency.
+\newblock \emph{Phenomenology and the Cognitive Sciences}, 4:\penalty0
+  429--452, 2005.
+
+\bibitem[Gray and Suri(2019)]{gray2019}
+Mary~L. Gray and Siddharth Suri.
+\newblock \emph{Ghost Work}.
+\newblock Houghton Mifflin Harcourt, 2019.
+
+\bibitem[Haraway(2016)]{haraway2016}
+Donna~J. Haraway.
+\newblock \emph{Staying with the Trouble}.
+\newblock Duke University Press, 2016.
+
+\bibitem[Hofstadter(2007)]{hofstadter2007}
+Douglas~R. Hofstadter.
+\newblock \emph{I Am a Strange Loop}.
+\newblock Basic Books, 2007.
+
+\bibitem[Ingold(2007)]{ingold2007}
+Tim Ingold.
+\newblock \emph{Lines: A Brief History}.
+\newblock Routledge, 2007.
+
+\bibitem[Latour(1987)]{latour1987}
+Bruno Latour.
+\newblock \emph{Science in Action}.
+\newblock Harvard University Press, 1987.
+
+\bibitem[Latour(2005)]{latour2005}
+Bruno Latour.
+\newblock \emph{Reassembling the Social}.
+\newblock Oxford University Press, 2005.
+
+\bibitem[Leetch(2017)]{leetch2017}
+Amanda Leetch.
+\newblock Weaving meaning: Terrapsychological inquiry and the historic
+  industrial placefield of {Lowell Massachusetts}.
+\newblock Master's thesis, Prescott College, 2017.
+\newblock ProQuest 10689196.
+
+\bibitem[Peters(2015)]{peters2015}
+John~Durham Peters.
+\newblock \emph{The Marvelous Clouds}.
+\newblock University of Chicago Press, 2015.
+
+\bibitem[Pickering(1993)]{pickering1993}
+Andrew Pickering.
+\newblock The mangle of practice: Agency and emergence in the sociology of
+  science.
+\newblock \emph{American Journal of Sociology}, 99\penalty0 (3):\penalty0
+  559--589, 1993.
+
+\bibitem[Star(1999)]{star1999}
+Susan~Leigh Star.
+\newblock The ethnography of infrastructure.
+\newblock \emph{American Behavioral Scientist}, 43\penalty0 (3):\penalty0
+  377--391, 1999.
+
+\end{thebibliography}

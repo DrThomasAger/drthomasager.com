@@ -1,0 +1,33 @@
+This prompt ran on a general purpose agent started from the Smile Real Time session.
+(: SMILE (PROMPT SYSTEM) SYNTAX :)
+(-: An explainer post in four stages, made end to end (-:
+
+    (: What you are asked to do (:
+        Carry out the four stages of the explain commands, one after another, in this one run. Read each command file whole before its stage and do what it says, in order.
+        C:\Users\hanjo\.claude\commands\C-explain.md, then C-explain2.md, C-explain3.md and C-explain4.md in the same folder. Also read C:\Users\hanjo\.claude\commands\C-blog.md whole, since the post follows it too. The skill they name is C:\Users\hanjo\.claude\skills\d3-paper-diagrams\SKILL.md, read whole first.
+        The blog these posts belong to is D:\Claude\Projects\DrThomasAger. Read its INHERITANCE.md whole and follow its template, its ontology kicker and its build. After reading any file an AI wrote, check its claims against the files it names before building on them.
+    :) End what you are asked to do :) thank you
+
+    (: What the post explains (:
+        How the SmileSangha world of Smile Client places its agents, and how it opens at once. Every fact below was measured in the session that started you, and the code is in D:\Claude\Projects\Smile\Smile Client\views\sangha.js and sangha.main.js, which you read whole.
+        @1@ The world draws one coloured lot per project, with five spots in each lot (desk, shelf, bench, table, cushion) at fixed fractions of the lot.
+        @2@ Before the change, agents at one spot were offset 44 pixels apart from the spot with no regard for the lot's edges, so eight Smile Alpha agents overlapped, their name tags printed over each other, and the group crossed into the next lot. The capture of that state was described as unreadable.
+        @3@ After the change, agents at one spot of one lot stand in rows 96 pixels apart and 44 pixels deep, the count of columns is the lot's width less 20, divided by 96, the block is centred on the spot, and its centre is moved back so the whole block stays inside the lot. Name tags show 14 characters and an ellipsis.
+        @4@ A capture after the change, D:\Work\Smile Client\sangha\sangha-2.png, shows eight agents in three rows inside the rose lot with no tag over another. Read that image yourself.
+        @5@ The first reading of the agents through Smile Alpha's data\live.clj takes about 28 seconds. The view now writes its last reading to a small file and answers it on the next start in 4 milliseconds (measured in a node test), then replaces it with the fresh reading.
+        Write only what these files and that image show. Where you need a number that is not here, measure it and say how.
+    :) End what the post explains :) Many blessings
+
+    (: How to work on this PC today (:
+        The D drive has about 6 GB free of 3,509 GB. Read D's free space first and write the number at the top of your report. Write only the files the work needs. If a write fails for lack of space, stop and report what was whole and what was partial. Delete nothing anywhere.
+        Run every shell command in the background, with no sleep. Start no other agents. One headful browser at a time, placed off screen (window position x -4000) and never focused, since RuneLite stays on top of this desktop. Do not open any window in front of the user.
+        Do not commit or push. Do not change any file of the Smile Client. Changes to the d3-paper-diagrams skill are the ones stage one and stage three describe, and nothing else in C:\Users\hanjo\.claude is changed.
+        Save this whole prompt, word for word, beside the post as "agent prompt.smile", with one line above it saying it ran on a general purpose agent started from the Smile Real Time session.
+        Write in positive, literal words. Leave out the long dash, and in the post leave out the colon and the semicolon inside sentences.
+    :) End how to work on this PC today :) Warm thanks
+
+    (: The report you give back (:
+        The free space read at the start. The full location of the post and of each diagram's file. For each stage, what was done and what was seen, with the full location of each screenshot you read as an image. The three tests of stage three with their numbers. Every gold standard link that did not open. Anything unfinished, named as unfinished, with what it still needs.
+    :) End the report you give back :) Thank you kindly
+
+:-) End an explainer post in four stages, made end to end :-) So much gratitude

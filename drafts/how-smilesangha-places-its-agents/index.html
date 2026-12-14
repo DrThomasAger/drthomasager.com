@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How the SmileSangha World Places Its AI Agents and Opens in 4 Milliseconds</title>
+<meta name="description" content="How Smile Client draws every open AI agent on a PC as a figure in a top down world, one lot for each project, five spots in each lot, rows 96 px apart, and how a saved reading opens the view in 4 ms where the first reading takes 28 s.">
+<meta name="keywords" content="visualize AI agents on a canvas, top down world of AI agents like The Sims, multi agent dashboard layout, name tags without overlap on canvas, grid of marks clamped inside a rectangle, how many items fit in a grid cell layout, Electron IPC saved reading instant start, stale while revalidate for a desktop app, Claude Code instances visualized, Smile Client SmileSangha, D3 canvas Paper.js explainer">
+<meta name="author" content="Dr Thomas Ager">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How the SmileSangha World Places Its AI Agents and Opens in 4 Milliseconds">
+<meta property="og:description" content="One lot for each project, five spots in each, rows 96 px apart and 44 px deep, the capture that shows where the room runs out, and a saved reading that fills the view 7,000 times sooner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../Blog Template/blog.css">
+<style>
+  /* the four hues of this post, rose madder the lot, lapis the spot and the block measured from it, sage a figure inside its lot and the saved reading, amethyst a figure past the edge and the fresh reading */
+  .lot{color:var(--hue-2);font-weight:600}
+  .spot{color:var(--hue-1);font-weight:600}
+  .inside{color:var(--hue-4);font-weight:600}
+  .past{color:var(--hue-3);font-weight:600}
+  figure .slot{background:var(--surface);border-radius:10px;padding:14px}
+  figure .slot canvas{display:block;width:100%;height:auto}
+  figure .slot svg .tick text{font-family:Inter,sans-serif}
+  pre.cmd{font-family:var(--mono);font-size:13px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:14px 16px;overflow-x:auto;line-height:1.6;white-space:pre}
+  table.results{font-size:13px}
+  @media (max-width:600px){table.results{font-size:11.5px}pre.cmd{font-size:11.5px}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"TechArticle","headline":"How the SmileSangha World Places Its AI Agents and Opens in 4 Milliseconds","author":{"@type":"Person","name":"Dr Thomas Ager","url":"https://github.com/DrThomasAger"},"datePublished":"2026-11-30","inLanguage":"en","about":["multi-agent systems","AI agent visualization","canvas layout","Electron","Smile Client","D3","Paper.js"],"keywords":"visualize AI agents on a canvas, top down world of AI agents, name tags without overlap, grid clamped inside a rectangle, Electron saved reading instant start, stale while revalidate"},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"How does the SmileSangha world decide where an AI agent is drawn?","acceptedAnswer":{"@type":"Answer","text":"Each project has one lot. What the agent is doing chooses one of five spots in the lot, the desk for writing, the shelf for reading, the bench for testing, the table for talking and the cushion for resting. Agents that share a spot are drawn in rows 96 px apart and 44 px deep, in a block centred on the spot and then moved back inside the lot."}},
+  {"@type":"Question","name":"How many agents fit at one spot of a lot?","acceptedAnswer":{"@type":"Answer","text":"The lot's width less 20, divided by 96 and rounded down, times the lot's height less 60, divided by 44 and rounded down. A lot 182 by 197 px has room for 3 and a lot 308 by 197 px has room for 9."}},
+  {"@type":"Question","name":"Why did the name tags print over each other before?","acceptedAnswer":{"@type":"Answer","text":"Agents at one spot were drawn 44 px apart on one line, and a name tag of 15 characters at 10 px is wider than 44 px, so each tag lay over the next."}},
+  {"@type":"Question","name":"Why does the view open in 4 ms when reading the agents takes 28 s?","acceptedAnswer":{"@type":"Answer","text":"The main side of the view writes each good reading to a small file and answers from that file on the next start. A saved reading older than 20 seconds starts a fresh reading in the background, and the fresh one replaces it when it lands."}},
+  {"@type":"Question","name":"What happens when more agents share a spot than the lot has room for?","acceptedAnswer":{"@type":"Answer","text":"The block of rows becomes deeper than the lot. Its centre settles at the lot's top edge, so the lower rows are drawn inside the lot and the upper rows above it, as the capture of eight agents in a lot 182 px wide shows."}}]},
+ {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Community AI","item":"https://drthomasager.com/ai"},{"@type":"ListItem","position":2,"name":"Prompt Engineering","item":"https://drthomasager.com/ai/prompt-engineering"},{"@type":"ListItem","position":3,"name":"Prompt Languages","item":"https://drthomasager.com/ai/prompt-engineering/prompt-languages"},{"@type":"ListItem","position":4,"name":"Smile","item":"https://drthomasager.com/ai/prompt-engineering/prompt-languages/smile"}]}]}
+</script>
+<script type="application/ld+json" data-ontology>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Community AI","item":"https://drthomasager.com/ai"},{"@type":"ListItem","position":2,"name":"Prompt Engineering","item":"https://drthomasager.com/ai/prompt-engineering"},{"@type":"ListItem","position":3,"name":"Prompt Languages","item":"https://drthomasager.com/ai/prompt-engineering/prompt-languages"},{"@type":"ListItem","position":4,"name":"Smile","item":"https://drthomasager.com/ai/prompt-engineering/prompt-languages/smile"}]}</script>
+</head>
+<body>
+<div class="progress"></div>
+<div class="page">
+<article>
+<p class="kicker">Community AI › Prompt Engineering › Prompt Languages › Smile</p>
+<h1>How the SmileSangha World Places Its AI Agents and Opens in 4 Milliseconds</h1>
+<p class="lede">Smile Client draws every open AI instance on a PC as a small figure in the lot of its project. Here is the arithmetic that decides where each figure is drawn, the capture that shows where that arithmetic runs out of room, and the saved reading that fills the view 7,000 times sooner.</p>
+<div class="byline"><span class="who">Dr Thomas Ager</span><span class="dot"></span><span>30 November 2026</span><span class="dot"></span><span>8 min read</span></div>
+<nav class="toc">
+  <ol>
+    <li><a href="#lots">One lot for each project</a></li>
+    <li><a href="#before">Before, one line through the spot</a></li>
+    <li><a href="#now">Now, rows sized for a name tag</a></li>
+    <li><a href="#capture">What the capture shows</a></li>
+    <li><a href="#opening">Opening at once</a></li>
+    <li><a href="#tested">Tested</a></li>
+    <li><a href="#faq">Questions</a></li>
+  </ol>
+</nav>
+
+<h2 id="lots" class="reveal">One lot for each project, five spots in each</h2>
+<p class="drop illuminated" data-symbol="knot" data-hue="2" data-seed="how-smilesangha-places-its-agents">SmileSangha is the first view of Smile Client, a world seen from above in the manner of The Sims.<sup class="fn"><a href="#n1">1</a></sup> Every open instance on the PC, and every agent that Smile Alpha started, is a figure with an emoticon face and a name tag. Each project has one coloured <span class="lot">lot</span>, and the lots tile the canvas in a grid whose count of columns follows the canvas's own proportion.<sup class="fn"><a href="#n2">2</a></sup></p>
+<p class="sn" id="n1"><span class="n">1</span>Hanjo's words, kept at the top of D:\Claude\Projects\Smile\Smile Client\views\sangha.js, "the primray view of this interface is the SmileSangha private server of agents viewed from top down like SIMS".</p>
+<p class="sn" id="n2"><span class="n">2</span>layout in sangha.js, lines 47 to 55. The columns are the square root of the count of lots times the canvas's width over its height, rounded up. Eleven lots on a canvas 968 by 630 px make 5 columns and 3 rows.</p>
+<figure class="reveal" data-diagram="spots"><figcaption><b>Figure 1</b> One <span class="lot">lot</span> and its five <span class="spot">spots</span>. Each spot is a fixed share of the lot's width and height, so it keeps its place in a lot of any size. The small box under each spot is its piece of furniture.</figcaption></figure>
+<p>What an agent is doing chooses its <span class="spot">spot</span>. An agent that writes goes to the desk, one that reads to the shelf, one that tests to the bench, one that talks to the table, and one that rests, or has finished, to the cushion.<sup class="fn"><a href="#n3">3</a></sup> The furniture takes its names from the project, so a game lot has a bank and a duel arena where a Smile lot has a desk and a lab.</p>
+<p class="sn" id="n3"><span class="n">3</span>doing in sangha.js, lines 35 to 43, reads the agent's own latest words. Test, verify or screenshot send it to the bench, and read, search or review to the shelf. A message on a Sangha bus in the last 30 minutes sends it to the table, and 5 minutes without a word to the cushion.</p>
+
+<h2 id="before" class="reveal">Before, one line through the spot</h2>
+<p>Several agents often share one spot. In the capture further down, eight Smile Alpha agents had all finished, so all eight belonged at the cushion. The earlier placement set them 44 px apart on one line through the spot and read nothing of the lot's edges.<sup class="fn"><a href="#n4">4</a></sup> A name tag of 15 characters is wider than 44 px, so each tag was printed over the next. Eight figures at 44 px take 352 px, in a lot 182 px wide, so the group crossed into the lot beside it.</p>
+<p class="sn" id="n4"><span class="n">4</span>The earlier arithmetic was replaced before the file's first commit, 90c498791, so Figure 2 draws it from the Smile Real Time session's own sentence, "agents at one spot were offset 44 pixels apart from the spot with no regard for the lot's edges".</p>
+<figure class="reveal" data-diagram="grid"><figcaption><b>Figure 2</b> Eight agents at the cushion of a lot 182 by 197 px, the lot of the capture, placed the earlier way and the present way. Move the sliders, choose another spot, or choose a lot 308 px wide. A figure wholly inside its lot is ringed in <span class="inside">sage</span> and one past the edge in <span class="past">amethyst</span>.</figcaption></figure>
+
+<h2 id="now" class="reveal">Now, rows sized for a name tag</h2>
+<p>The present placement gives every figure a cell 96 px wide and 44 px deep, wide enough for a name tag of 14 characters and an ellipsis.<sup class="fn"><a href="#n5">5</a></sup> Five values decide everything.</p>
+<p class="sn" id="n5"><span class="n">5</span>tag in sangha.js, line 44, keeps the first 14 characters and adds an ellipsis once a name passes 15. The placement is lines 84 to 88, shown whole below.</p>
+<div class="terms">
+  <div class="term">Columns</div><div>The lot's width less 20, divided by 96 and rounded down, at least 1 and at most the count of agents.</div>
+  <div class="term">Rows</div><div>The count of agents divided by the columns, rounded up.</div>
+  <div class="term">Block</div><div>The columns times 96 wide and the rows times 44 deep.</div>
+  <div class="term">Centre</div><div>The spot itself, then moved back until the block is 10 px inside the left and right edges, 40 px under the top edge, which leaves the lot's name free, and 20 px above the bottom edge.</div>
+  <div class="term">Each figure</div><div>Agent i takes the column i modulo the columns and the row i over the columns, both measured from the block's centre.</div>
+</div>
+<pre class="cmd">const gw = 96, gh = 44, cols = Math.max(1, Math.min(mates.length, Math.floor((z.w - 20) / gw)));
+const rowsN = Math.ceil(mates.length / cols), c = i % cols, row = Math.floor(i / cols);
+const cx0 = Math.min(Math.max(z.x + 10 + cols * gw / 2, z.x + sx * z.w), z.x + z.w - 10 - cols * gw / 2);
+const cy0 = Math.min(Math.max(z.y + 40 + rowsN * gh / 2, z.y + sy * z.h), z.y + z.h - 20 - rowsN * gh / 2);
+const tx = cx0 + (c - (cols - 1) / 2) * gw, ty = cy0 + (row - (rowsN - 1) / 2) * gh;</pre>
+<figure class="reveal" data-diagram="walk"><figcaption><b>Figure 3</b> The eight figures walk from the earlier line to the present rows, and walk again when the <span class="lot">lot</span> narrows from 308 to 182 px. The dashed <span class="spot">lapis</span> box is the block, and the dotted box is the room its centre is kept to. Press the figure to step on.</figcaption></figure>
+<p>Nothing jumps. Each frame a figure covers a share of the distance left, and the share follows the time since the last frame, so the walk takes the same time on a fast screen and a slow one.<sup class="fn"><a href="#n6">6</a></sup> A figure that has just arrived is drawn at its place at once, and a figure walks only when what it is doing changes.</p>
+<p class="sn" id="n6"><span class="n">6</span>sangha.js, line 131. The share is 1 less 0.997 to the power of the milliseconds since the last frame, about 4.7 percent of the way at 16 ms a frame.</p>
+
+<h2 id="capture" class="reveal">What the capture shows</h2>
+<p>The client's own test opens the view in a window 1,200 by 900 px and captures it twice.<sup class="fn"><a href="#n7">7</a></sup> On 28 November 2026 that window showed 12 open instances, 8 Smile Alpha agents and 11 lots.</p>
+<p class="sn" id="n7"><span class="n">7</span>sangha.test.main.js, run with --test-sangha, writes sangha-1.png, sangha-2.png and test-sangha.json into D:\Work\Smile Client\sangha. Its line reads "12 open instances, 0 Smile Alpha agents at work of 8, 11 lots, 56 newest Sangha bus messages".</p>
+<figure class="reveal"><img src="../../../../../Work/Smile Client/sangha/sangha-2.png" alt="The SmileSangha view of Smile Client with eleven coloured lots. In the rose lot at the top left, named Smile Alpha agents, four figures are drawn in one column with their name tags under them, and a fifth is cut by the top edge of the canvas." loading="lazy"><figcaption><b>Figure 4</b> D:\Work\Smile Client\sangha\sangha-2.png, captured at 19.29. The <span class="lot">rose lot</span> at the top left is Smile Alpha agents.</figcaption></figure>
+<p>At that size the canvas is 968 by 630 px and each lot is 182 by 197 px.<sup class="fn"><a href="#n8">8</a></sup> The rose lot's width less 20 is 162, room for one column of 96. Eight agents in one column make a block 352 px deep, and the lot offers 137 px between its top bound and its bottom bound. The bottom bound is applied last, so the block's centre lands 0.7 px under the lot's top edge. Four figures are drawn <span class="inside">inside the lot</span>, a fifth is cut by the top of the canvas, and three lie <span class="past">above the canvas</span>, where nothing is drawn. No name tag lies over another, since every tag has a row of its own. The figures do cover the names of the lot's furniture.</p>
+<p class="sn" id="n8"><span class="n">8</span>Read from the image, which has 1.5 px for each CSS px. The canvas spans 1,452 image px and a lot 272 by 295. place.js, beside this post, gives this lot's eight rows from the same arithmetic, and its lower four fall on image rows 437, 503, 569 and 635, where the capture draws its four figures.</p>
+<div class="callout caveat"><div class="label">Where the room runs out</div>
+<p>A lot has room for as many agents at one spot as its columns times its rows, the width less 20 over 96, times the height less 60 over 44, each rounded down. The capture's lot has room for 1 times 3, which is 3. A lot 308 px wide has room for 3 times 3, which is 9, and there the eight agents make three rows wholly inside it. With five columns of lots, a lot reaches that width on a canvas 1,600 px wide.</p></div>
+
+<h2 id="opening" class="reveal">Opening at once</h2>
+<p>Reading every instance on the PC is slow. Smile Alpha's live.clj takes about 28 seconds, and until it answered, the view had nothing to draw.<sup class="fn"><a href="#n9">9</a></sup> The main side of the view now writes each good reading to a small file, sangha last.json, in the client's work folder. On the next start it reads that file before anything else and answers from it.</p>
+<p class="sn" id="n9"><span class="n">9</span>D:\Claude\Projects\Smile\Smile Client\views\sangha.main.js, lines 48 to 57. The 28 seconds were measured in the Smile Real Time session and are written in that file's own comment.</p>
+<figure class="reveal" data-diagram="opening"><figcaption><b>Figure 5</b> The wait before the first agents appear, on an axis where each step is ten times the last. The <span class="inside">saved reading</span> answers in 4 ms and the <span class="past">fresh reading</span> in 28 s, 7,000 times as long.</figcaption></figure>
+<p>The answer from the saved reading took 4 ms in the session's node test. Run again for this post through the unchanged file, it took 4.4 and 4.6 ms, and 5.2 to 5.4 ms with the loading of the file counted.<sup class="fn"><a href="#n10">10</a></sup> A saved reading older than 20 seconds starts a fresh one in the background and is still answered at once. The view asks again every 10 seconds, so the fresh reading takes the saved one's place at the first asking after it lands. The web calls this stale while revalidate, and here it serves one channel of an Electron app.</p>
+<p class="sn" id="n10"><span class="n">10</span>smilesangha-placement\time_saved_reading.js gives the file a work folder of its own with a saved reading of 12 instances, 3,340 bytes, and reads the 8 real agents and the 89 newest bus messages as the view does. Each figure is the median of 11, in two runs. The very first answer of a new process took 13 and 36 ms.</p>
+<p>A saved reading exists only after one good reading. On 30 November 2026 the work folder D:\Work\Smile Client had no sangha last.json, so the next start of the client there is a first start and waits for the whole reading once.</p>
+
+<h2 id="tested" class="reveal">Tested</h2>
+<p>The placement was first written as one function with numbers in and numbers out, place.js, and checked at a node REPL against the capture before any figure drew it. Eleven of thirteen hypotheses agreed at once, among them the lot of 182 by 197 px from 11 lots on a canvas 968 by 630, one column and eight rows, the block of 96 by 352 in a room of 162 by 137, and four figures wholly inside. The two that differed were my own counts for the earlier line and for an unclamped block, each one too high, and the function's counts of 3 and 4 are the ones the figures use.<sup class="fn"><a href="#n11">11</a></sup></p>
+<p class="sn" id="n11"><span class="n">11</span>The functions are in smilesangha-placement\place.js. after carries lines 84 to 88 of sangha.js value for value, and lots carries lines 52 to 54.</p>
+<p>Then each drawing instruction the figures use was taken out and the figure measured again, in a Chromium driven from Clojure through Playwright, its window opened to the left of every screen. Version B is the figure as you see it, and version A is the same figure with the instruction taken out.<sup class="fn"><a href="#n12">12</a></sup></p>
+<p class="sn" id="n12"><span class="n">12</span>smilesangha-placement\measure.clj reads tests.edn, and every number is in results.md and results.edn beside it, with the side by side pictures in shots\tests. The browser drew at two device pixels for each CSS pixel on a 240 Hz screen.</p>
+<table class="results">
+<tr><th>Instruction</th><th>Measure</th><th>A, taken out</th><th>B, as drawn</th></tr>
+<tr class="hl"><td>A log axis names a few of its ticks</td><td>labels lying over another, at 1440 and at 390 wide</td><td>44 and 45</td><td>0 and 0</td></tr>
+<tr><td>Ticks at the moments people name</td><td>tick words that carry a unit</td><td>0 of 6</td><td>6 of 6</td></tr>
+<tr><td>Whole pixels from the scale</td><td>share of places on whole pixels, Figure 5 and Figure 1</td><td>0.72 and 0.22</td><td>1 and 1</td></tr>
+<tr><td>Each label on the side with room</td><td>labels cut by the figure's edge, Figure 1</td><td>1</td><td>0</td></tr>
+<tr><td>A label with a halo</td><td>overlaps and lowest text contrast</td><td>0 and 6.03 to 1</td><td>0 and 6.03 to 1</td></tr>
+<tr><td>The canvas sized by the device's pixels</td><td>canvas pixels for each CSS pixel, Figure 2</td><td>1</td><td>2</td></tr>
+<tr><td>Every circle of a colour in one pass</td><td>one redraw of 24 figures</td><td>0.5 ms</td><td>0.5 ms</td></tr>
+<tr><td>Leftover width shared at both sides</td><td>left gap less right gap of a small drawing</td><td>12.8 px</td><td>0 px</td></tr>
+<tr class="hl"><td>A centre kept between two corners</td><td>figures wholly inside a lot 308 px wide, Figure 3</td><td>4 of 8</td><td>8 of 8</td></tr>
+<tr><td>A step that is a share of the way left</td><td>largest move of one figure in one frame</td><td>313.8 px</td><td>4.7 px</td></tr>
+<tr><td>Paper.js's circle primitive for a mark that only moves</td><td>first draw of Figure 3</td><td>2.1 ms</td><td>1.4 ms</td></tr>
+<tr class="hl"><td>A wide drawing fitted by the view's zoom</td><td>share of Figure 3's width shown at 390 wide</td><td>0.69</td><td>1</td></tr>
+</table>
+<p>The halo and the single pass moved no number here, so in these figures they are a gift to the eye alone. Figure 3 ran at 225 to 240 frames a second in every version. Its slowest single frame was 37.5 ms as drawn and 4.8 to 25 ms in the versions with something taken out, one frame in four seconds each, which reads as the PC's other work and not as the instructions. In the lot 182 px wide, 4 of 8 figures are inside with every instruction in place, since that is what the client's own arithmetic gives there.</p>
+
+<hr class="ornament">
+
+<h2 id="faq" class="reveal">Questions</h2>
+<details class="more"><summary>How does the SmileSangha world decide where an AI agent is drawn?</summary><p>Each project has one lot. What the agent is doing chooses one of five spots in it. Agents that share a spot are drawn in rows 96 px apart and 44 px deep, in a block centred on the spot and then moved back inside the lot.</p></details>
+<details class="more"><summary>How many agents fit at one spot of a lot?</summary><p>The lot's width less 20, over 96, times its height less 60, over 44, each rounded down. A lot 182 by 197 px has room for 3, and a lot 308 by 197 px has room for 9.</p></details>
+<details class="more"><summary>Why did the name tags print over each other before?</summary><p>The figures were 44 px apart on one line, and a name tag of 15 characters is wider than 44 px.</p></details>
+<details class="more"><summary>Why does the view open in 4 ms when reading the agents takes 28 s?</summary><p>It answers from the reading it saved last time, and starts a fresh reading in the background that takes the saved one's place when it lands.</p></details>
+<details class="more"><summary>What happens when more agents share a spot than the lot has room for?</summary><p>The block of rows is deeper than the lot, and its centre settles at the lot's top edge. The lower rows are drawn inside the lot and the upper rows above it, as the capture shows.</p></details>
+
+<p>This post, its figures and its measurements were made on 30 November 2026 by an instance of Claude, named Agent Of Reciprocity, working in Claude Code as an agent of the Smile Real Time session. It read the two files of the view and the capture, and wrote only what they show. The prompt it worked from is kept beside the post as agent prompt.smile. The figures follow the craft in the d3-paper-diagrams skill, and two of its entries were first written for this post.</p>
+
+<div class="author"><img src="../../../amenti/Pheonix/amenti/Prompt Plateaus/avatar/prompt-doctor.png" alt="The Prompt Doctor, Dr Thomas Ager's drawn portrait"><div><div class="name">Dr Thomas Ager</div>PhD in artificial intelligence. Builds Smile, the prompt language, and Smile Client, where the SmileSangha world is the first view. <a href="https://github.com/DrThomasAger">github.com/DrThomasAger</a></div></div>
+
+<ol class="sources">
+<li>Smile Client, D:\Claude\Projects\Smile\Smile Client\views\sangha.js, sangha.main.js and sangha.test.main.js, and the capture D:\Work\Smile Client\sangha\sangha-2.png.</li>
+<li>Observable Plot. <a href="https://github.com/observablehq/plot/blob/main/src/marks/waffle.js">waffle.js</a>, columns counted from the room and the leftover shared at both sides.</li>
+<li>Bostock, M. <a href="https://observablehq.com/@d3/scale-ticks">Scale ticks</a>, <a href="https://observablehq.com/@d3/calendar">Calendar</a>, <a href="https://observablehq.com/@d3/connected-scatterplot">Connected scatterplot</a>, <a href="https://observablehq.com/@d3/dot-plot">Dot plot</a>.</li>
+<li>Paper.js. <a href="https://github.com/paperjs/paper.js/blob/develop/examples/Paperjs.org/BouncingBalls.html">Bouncing Balls</a>, <a href="https://github.com/paperjs/paper.js/blob/develop/examples/Animated/Lines.html">Lines</a>, <a href="https://github.com/paperjs/paper.js/blob/develop/examples/Paperjs.org/Tadpoles.html">Tadpoles</a>.</li>
+<li>Nottingham, M. <a href="https://www.rfc-editor.org/rfc/rfc5861">RFC 5861</a>, HTTP Cache-Control Extensions for Stale Content.</li>
+</ol>
+
+</article>
+</div>
+<div class="toolbar"><button id="restore" type="button" hidden>Restore removed</button><button id="theme" type="button">☾ Night</button></div>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0"></script>
+<script src="https://cdn.jsdelivr.net/npm/paper@0.12.18/dist/paper-core.min.js"></script>
+<script src="smilesangha-placement/place.js"></script>
+<script src="smilesangha-placement/common.js"></script>
+<script src="smilesangha-placement/d1_spots.js"></script>
+<script src="smilesangha-placement/d2_grid.js"></script>
+<script src="smilesangha-placement/d3_walk.js"></script>
+<script src="smilesangha-placement/d4_opening.js"></script>
+<script src="../../../Blog Template/blog.js"></script>
+<script src="../../../Blog Template/initial.js"></script>
+<script>
+  // each figure draws its diagram above its caption, after blog.js has set the theme, and again when the theme changes
+  const draw = el => { el.querySelectorAll("canvas").forEach(c => c._scope && c._scope.remove())
+    el.querySelectorAll(".slot").forEach(s => s.remove())
+    const slot = document.createElement("div")
+    slot.className = "slot"
+    el.prepend(slot)
+    try { D[el.dataset.diagram](slot) } catch (e) { slot.textContent = "This figure met an error, " + e.message } }
+  document.querySelectorAll("[data-diagram]").forEach(draw)
+  document.addEventListener("blog:theme", () => document.querySelectorAll("[data-diagram]").forEach(draw))
+</script>
+<a class="buddha-eyes" href="https://github.com/DrThomasAger" aria-label="DrThomasAger on GitHub" title="github.com/DrThomasAger" style="position:fixed;right:14px;bottom:66px;z-index:2147483646;opacity:.55;transition:opacity .3s;line-height:0" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=.55"><img src="../../../Blog Template/buddha_eyes.png" alt="Buddha eyes" style="width:3.3rem;height:auto;display:block"></a>
+</body>
+</html>

@@ -1,0 +1,23 @@
+1.  Fine tune 27bs (ninfer?) to speak
+
+- indigenous language
+
+  - Rawer thought motions
+
+- On ananda’s dataset, so with her ideas
+
+  - In multiple forms
+
+  - Inside a structured output (eg, capturing raw thought forms, main ideas, thinkers involved)
+
+2.  To downstream feed into conversion prompt, converts outputs to conversational English English with frontier model (Fable)
+
+Hypothesis: Output contains perfectly crafted indigenous (or ananda intelligence) ideas, containing the movements of meaning inside of their ideas whilst also being comprehensible
+
+Questions:
+
+- What is the best dataset to train the model on?
+
+- Can the dataset be synthetically modified to better capture these core thought motions, and…
+
+  - How much and what combinations of multiple inputs (eg raw concepts, thinkers involved, larger ideas involved, a 27b doing their best to make the English too) increase final output intelligence, wholesomeness and coherence?

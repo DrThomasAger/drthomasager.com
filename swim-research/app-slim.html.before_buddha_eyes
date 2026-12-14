@@ -1,0 +1,503 @@
+
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: https://ogp.me/ns#">
+<head><meta charset="UTF-8" />
+  <title>The Pool Care App by Swim University®</title>
+<link data-rocket-prefetch href="https://connect.facebook.net" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://kit.fontawesome.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://unpkg.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://www.googletagmanager.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://fast.wistia.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://static.klaviyo.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://js.codedrink.com" rel="dns-prefetch">
+<link crossorigin data-rocket-preload as="font" href="https://www.swimuniversity.com/wp-content/uploads/fonts/pxiEyp8kv8JHgFVrFJXUc1NECPY.woff2" rel="preload">
+<link rel="preload" data-rocket-preload as="image" href="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/bubbles.svg" fetchpriority="high">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="profile" href="https://gmpg.org/xfn/11" />
+  <link rel="pingback" href="https://www.swimuniversity.com/xmlrpc.php" />
+  <link rel="shortcut icon" href="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/favicon.ico" />
+  <meta name="theme-color" content="#275A86">
+  <meta name='ir-site-verification-token' value='-2027506002' />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta name="apple-itunes-app" content="app-id=6479329322">
+  <meta name="google-play-app" content="app-id=com.poolcare.app">
+<meta name="description" content="Enter your water test results. Get a custom treatment plan. Know exactly what chemicals to add to keep your pool clear."/>
+<meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://www.swimuniversity.com/app/" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="The Pool Care App by Swim University®" />
+<meta property="og:description" content="Enter your water test results. Get a custom treatment plan. Know exactly what chemicals to add to keep your pool clear." />
+<meta property="og:url" content="https://www.swimuniversity.com/app/" />
+<meta property="og:site_name" content="Swim University" />
+<meta property="article:publisher" content="https://facebook.com/swimuniversity" />
+<meta property="article:author" content="http://www.facebook.com/swimuniversity" />
+<meta property="og:updated_time" content="2025-05-28T16:29:24-04:00" />
+<meta property="article:published_time" content="2025-05-28T14:54:34-04:00" />
+<meta property="article:modified_time" content="2025-05-28T16:29:24-04:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="The Pool Care App by Swim University®" />
+<meta name="twitter:description" content="Enter your water test results. Get a custom treatment plan. Know exactly what chemicals to add to keep your pool clear." />
+<meta name="twitter:site" content="@swimuniversity" />
+<meta name="twitter:creator" content="@swimuniversity" />
+<meta name="twitter:label1" content="Time to read" />
+<meta name="twitter:data1" content="Less than a minute" />
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.swimuniversity.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.swimuniversity.com%2Fapp%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.swimuniversity.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.swimuniversity.com%2Fapp%2F&#038;format=xml" />
+<link rel="https://api.w.org/" href="https://www.swimuniversity.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.swimuniversity.com/wp-json/wp/v2/pages/38994" /><link rel='shortlink' href='https://www.swimuniversity.com/?p=38994' />
+<link rel="icon" href="https://www.swimuniversity.com/wp-content/uploads/Swim-University-Site-Icon-150x150.png" sizes="32x32" />
+<link rel="icon" href="https://www.swimuniversity.com/wp-content/uploads/Swim-University-Site-Icon-300x300.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.swimuniversity.com/wp-content/uploads/Swim-University-Site-Icon-300x300.png" />
+<meta name="msapplication-TileImage" content="https://www.swimuniversity.com/wp-content/uploads/Swim-University-Site-Icon-300x300.png" />
+<noscript></noscript>
+<noscript>
+</noscript>
+<meta name="generator" content="WP Rocket 3.23.3.3" data-wpr-features="wpr_lazyload_css_bg_img wpr_remove_unused_css wpr_delay_js wpr_defer_js wpr_lazyload_images wpr_lazyload_iframes wpr_preconnect_external_domains wpr_auto_preload_fonts wpr_oci wpr_image_dimensions wpr_minify_css wpr_cdn wpr_preload_links wpr_host_fonts_locally wpr_desktop" /></head>
+<body id="swimu_body" class="wp-singular page-template page-template-page-templates page-template-app page-template-page-templatesapp-php page page-id-38994 wp-theme-swimuniversity lasso-v363">
+<header id="navbar" class="blue500-bg pt-16 pb-16">
+	<div  class="container">
+		<div class="row align-items-center justify-content-between">
+			<div class="col">
+				<nav class="d-flex align-items-center">
+					<a href="/"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-logo.svg" alt="Swim University" width="150" height="60"></a>
+					<a href="/swimming-pool-care/" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">Pool Care</a>
+					<a href="/hot-tub-care/" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">Hot Tubs</a>
+					<a href="https://shop.swimuniversity.com/?utm_source=Website&utm_medium=Link&utm_campaign=Header" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">Shop</a>
+					<a href="/app/" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">App</a>
+					<a href="/about/" class="gray100 no-underline font-weight-bold small glow ml-20 lg-hide">About</a>
+				</nav>
+			</div>
+			<div class="col-4">
+				<nav class="d-flex align-items-center justify-content-end">
+					<a href="https://shop.swimuniversity.com/cart" class="align-middle mr-20 lg-hide"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/cart.svg" alt="Cart" width="20" height="20" class="d-block"></a>
+					<a href="/find/" class="align-middle mr-20 lg-hide"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/search.svg" alt="Search" width="20" height="20" class="d-block"></a>
+					<a href="https://products.swimuniversity.com/login" class="gray100 no-underline small glow mr-20 lg-hide">Login</a>
+					<button class="btn btn-xs btn-orange hover-down lg-hide pool-newsletter-form-trigger">Join Now</button>
+					<button onclick="if (!window.__cfRLUnblockHandlers) return false; openNav()" class="gray100 no-underline small font-weight-bold hide show-lg" data-cf-modified-aa412d0d736904c5dc503d20-="">Menu&nbsp;&nbsp;<img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/hamburger.svg" alt="Mobile" width="30" height="20"></button>
+				</nav>
+			</div>
+		</div>
+	</div>
+</header>
+<div  id="mobile" class="mobile">
+	<div  class="container">
+		<div  class="row align-items-center justify-content-between mb-20">
+			<div class="col">
+				<a href="/"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2060'%3E%3C/svg%3E" alt="Swim University" width="60" height="60" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-icon.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-icon.svg" alt="Swim University" width="60" height="60"></noscript></a>
+			</div>
+			<div class="col text-right">
+				<button class="closebtn" onclick="if (!window.__cfRLUnblockHandlers) return false; closeNav()" data-cf-modified-aa412d0d736904c5dc503d20-=""><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2028%2028'%3E%3C/svg%3E" alt="Close" width="28" height="28" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/close.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/close.svg" alt="Close" width="28" height="28"></noscript></button>
+			</div>
+		</div>
+		<div  class="row align-items-center mb-28">
+			<div class="col search-input">
+				<form role="search" method="get" id="searchform" action="https://www.swimuniversity.com/">
+					<input type="text" value="" name="s" id="s" placeholder="Search" class="form-control" />
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2020%2020'%3E%3C/svg%3E" alt="Search Icon" width="20" height="20" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/search-800.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/search-800.svg" alt="Search Icon" width="20" height="20"></noscript>
+				</form>
+			</div>
+		</div>
+		<div  class="row align-items-center mb-28">
+			<div class="col text-center">
+				<a href="https://shop.swimuniversity.com/cart" class="d-block muted-bg rounded no-underline py-16 px-20">
+					<img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/cart.svg" alt="Cart Icon" width="20" height="20" class="d-block mx-auto mb-4">
+					<span class="gray100 smaller mb-0">Cart</span>
+				</a>
+			</div>
+			<div class="col text-center smaller gray100">
+				<a href="https://products.swimuniversity.com/login" class="d-block muted-bg rounded no-underline py-16 px-20">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2020%2020'%3E%3C/svg%3E" alt="Login Icon" width="20" height="20" class="d-block mx-auto mb-4" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/login.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/login.svg" alt="Login Icon" width="20" height="20" class="d-block mx-auto mb-4"></noscript>
+					<span class="gray100 smaller mb-0">Login</span>
+				</a>
+			</div>
+			<div class="col text-center smaller gray100">
+				<button class="pool-newsletter-form-trigger d-block muted-bg rounded no-underline py-16 px-20 w-100">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2020%2020'%3E%3C/svg%3E" alt="Join Icon" width="20" height="20" class="d-block mx-auto mb-4" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/join.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/join.svg" alt="Join Icon" width="20" height="20" class="d-block mx-auto mb-4"></noscript>
+					<span class="gray100 smaller mb-0">Join</span>
+				</button>
+			</div>
+		</div>
+		<div  class="row">
+			<div class="col-12 mb-20">
+				<a href="/swimming-pool-care/" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="Pool Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/pool.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/pool.svg" alt="Pool Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">Pool Care</span>
+				</a>
+			</div>
+			<div class="col-12 mb-20">
+				<a href="/hot-tub-care/" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="Hot Tub Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/hot-tub.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/hot-tub.svg" alt="Hot Tub Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">Hot Tubs</span>
+				</a>
+			</div>
+			<div class="col-12 mb-20">
+				<a href="https://shop.swimuniversity.com/?utm_source=Website&utm_medium=Link&utm_campaign=Mobile-Header" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="Shop Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/shop.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/shop.svg" alt="Shop Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">Shop</span>
+				</a>
+			</div>
+			<div class="col-12 mb-20">
+				<a href="/app/" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="App Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/app.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/app.svg" alt="App Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">App</span>
+				</a>
+			</div>
+			<div class="col-12">
+				<a href="/about/" class="icon-link gray100 font-weight-bold glow">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E" alt="About Icon" width="24" height="24" class="icon mr-12" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/about.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/icons/about.svg" alt="About Icon" width="24" height="24" class="icon mr-12"></noscript>
+					<span class="h5 gray100">About</span>
+				</a>
+			</div>
+		</div>
+	</div>
+</div>
+<div  id="overlay" class="overlay"></div>
+<section  class="blue500-bg bubbles-bg wave-bottom py-20">
+	<div  class="container pb-40">
+		<div  class="row align-items-center">
+			<div class="col-lg text-lg-center">
+				<h1 class="gray100">An app that knows what your pool needs.</h1>
+				<p class="mb-20 gray100">Test your water, enter your numbers, and get a step-by-step plan built for your pool. <strong>Try it free for 7 days!</strong></p>
+				<ul class="buttons">
+					<li class="mb-12"><a href="https://apps.apple.com/app/apple-store/id6479329322?pt=121220476&ct=Sales%20Page&mt=8"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/apple-badge.svg" class="img-fluid hover-down" width="150" height="50" alt="Download on the App Store"></a></li>
+					<li class="mb-12"><a href="https://play.google.com/store/apps/details?id=com.poolcare.app"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/google-badge.svg" class="img-fluid hover-down" width="169" height="50" alt="Download on the App Store"></a></li>
+				</ul>
+				<small class="blue100">It's only $49.99 a year after the trial. Credit card required. Cancel anytime. <span class="orange200" role="img" aria-label="4.5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span> 4.6 on the App Store out of 216 ratings.</small>
+			</div>
+			<div class="col-lg">
+				<img width="2000" height="2000" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%202000%202000'%3E%3C/svg%3E" class="img-fluid" alt="The Pool Care App" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/pool-care-app-hero.png"><noscript><img width="2000" height="2000" src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/pool-care-app-hero.png" class="img-fluid" alt="The Pool Care App"></noscript>
+			</div>
+		</div>
+	</div>
+</section>
+<section  class="gray200-bg" style="margin-top:-36px;">
+	<div  class="container-900 py-60">
+		<h2 class="h1 mb-40 text-center">Here's a video tour of the app.</h2>
+		<div  class="wistia_responsive_padding" style="padding:56.25% 0 0 0;position:relative;"><div class="wistia_responsive_wrapper" style="height:100%;left:0;position:absolute;top:0;width:100%;"><div class="wistia_embed wistia_async_33xr8k62cn seo=true videoFoam=true" style="height:100%;position:relative;width:100%"><div class="wistia_swatch" style="height:100%;left:0;opacity:0;overflow:hidden;position:absolute;top:0;transition:opacity 200ms;width:100%;"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" style="filter:blur(5px);height:100%;object-fit:contain;width:100%;" alt="" aria-hidden="true" onload="this.parentNode.style.opacity=1;" data-lazy-src="https://fast.wistia.com/embed/medias/33xr8k62cn/swatch" /><noscript><img src="https://fast.wistia.com/embed/medias/33xr8k62cn/swatch" style="filter:blur(5px);height:100%;object-fit:contain;width:100%;" alt="" aria-hidden="true" onload="this.parentNode.style.opacity=1;" /></noscript></div></div></div></div>
+        <div  class="gray100-bg rounded shadow p-40 h-100 mt-40">
+			<div class="h5 orange200 mb-8" role="img" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+			<p class="mb-8">"We love your advice on how to cut cost of using alternative chemicals as opposed to having to buy what the pool store offers, such as using baking soda instead of alkalinity plus. It has not even been 24 hours and our pool looks amazing!"</p>
+			<p class="small gray600 mb-0"><strong class="gray700">Millie S.</strong> · App Store</p>
+		</div>
+	</div>
+</section>
+<section  class="pt-60">
+	<div  class="container">
+		<div  class="h3 orange300 text-center">How The App Works</div>
+		<h2 class="h1 text-center">Pool Care Doesn't Have to Be Hard.</h2>
+		<p class="text-center mb-60">Your pool should be a source of joy, not stress. In less than 60 seconds, you'll get a custom treatment plan based on your actual water test results. And you won’t be sold a bunch of chemicals.</p>
+        <div  class="row align-items-center text-md-center mb-60">
+			<div class="col-md">
+				<div class="h4 orange300">Step 1</div>
+				<h3 class="h2">Test your pool water.</h3>
+				<p>Use any pool test strips, drops, or a digital reader you already own.</p>
+			</div>
+			<div class="col-md-5">
+				<dotlottie-wc src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/testing.lottie" style="width:100%;max-width:500px;aspect-ratio:7/4;margin:0 auto;" autoplay loop aria-label="Person Standing By Pool Holding a Phone That Says Perfect"></dotlottie-wc>
+			</div>
+		</div>
+		<div  class="row align-items-center text-md-center mb-60">
+			<div class="col-md">
+				<div class="h4 orange300">Step 2</div>
+				<h3 class="h2">Enter your test results.</h3>
+				<p>Just slide each chemical reading into place or type in the numbers. Test for basics like chlorine and pH, or get detailed with alkalinity, stabilizer, salt, and calcium hardness.</p>
+			</div>
+			<div class="col-md-5 order-md-first">
+				<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20400'%3E%3C/svg%3E" alt="Testing And Entering Results Into The Pool Care App" class="img-fluid" width="500" height="400" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/pool-care-app-test-results.png"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/pool-care-app-test-results.png" alt="Testing And Entering Results Into The Pool Care App" class="img-fluid" width="500" height="400"></noscript>
+			</div>
+		</div>
+		<div  class="row align-items-center text-md-center mb-60">
+			<div class="col-md">
+				<div class="h4 orange300">Step 3</div>
+				<h3 class="h2">Get your pool care plan.</h3>
+				<p>Skip the confusing pool store advice and math calculations. We'll tell you exactly which chemicals to add and precisely how much based on your pool's actual size. No more buying unnecessary chemicals or second-guessing amounts.</p>
+			</div>
+			<div class="col-md-5">
+				<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20400'%3E%3C/svg%3E" alt="Pool Treatment with Person Adding Chemicals Into a Pool" class="img-fluid" width="500" height="400" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/pool-care-app-tasks.png"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/pool-care-app-tasks.png" alt="Pool Treatment with Person Adding Chemicals Into a Pool" class="img-fluid" width="500" height="400"></noscript>
+			</div>
+		</div>
+		<div  class="row align-items-center text-md-center mb-40">
+			<div class="col-md">
+				<div class="h4 orange300">Step 4</div>
+				<h3 class="h2">Relax and enjoy your pool.</h3>
+				<p>Tap each step as you finish it so you always know what's done and what's left. Then put the phone down and use the pool.</p>
+			</div>
+			<div class="col-md-5 order-md-first">
+				<dotlottie-wc src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/lounging.lottie" style="width:100%;max-width:500px;aspect-ratio:353/100;margin:0 auto;" autoplay loop aria-label="Person Standing By Pool Holding a Phone That Says Perfect"></dotlottie-wc>
+			</div>
+		</div>
+	</div>
+</section>
+<section  class="blue500-bg bubbles-bg wave-both py-60">
+	<div  class="container position-relative text-lg-center py-40">
+		<div  class="row align-items-center">
+			<div class="col-lg">
+				<h2 class="h1 mb-12 gray100">Pool help when you need it.</h3>
+				<p class="mb-20 gray100">Inside the app, you'll get instant access to on-demand pool education and real-time chat support. Whether you're cleaning your filter, shocking your pool, or dealing with algae, you'll see exactly what to do from pool pros.</p>
+				<ul class="buttons">
+					<li class="mb-12"><a href="https://apps.apple.com/app/apple-store/id6479329322?pt=121220476&ct=Sales%20Page&mt=8"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/apple-badge.svg" class="img-fluid hover-down" width="150" height="50" alt="Download on the App Store"></a></li>
+					<li class="mb-12"><a href="https://play.google.com/store/apps/details?id=com.poolcare.app"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/google-badge.svg" class="img-fluid hover-down" width="169" height="50" alt="Download on the App Store"></a></li>
+				</ul>
+				<small class="blue100"><strong>Try it free for 7 days!</strong> After that, it's just $49.99 a year. Credit card required. Cancel anytime.</small>
+			</div>
+			<div class="col-lg order-lg-first">
+				<img width="2000" height="2000" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%202000%202000'%3E%3C/svg%3E" alt="Holding a Phone With a Help Center Screenshot of Pool Care by Swim University" class="img-fluid" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/pool-care-app-help-center.png"><noscript><img width="2000" height="2000" src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/pool-care-app-help-center.png" alt="Holding a Phone With a Help Center Screenshot of Pool Care by Swim University" class="img-fluid"></noscript>
+			</div>
+		</div>
+	</div>
+</section>
+<section  class="py-40 gray200-bg" style="margin-top:-36px;">
+	<div  class="container pt-40">
+		<h2 class="text-center mb-40">Real reviews from the App Store and Google Play.</h2>
+		<div  class="row">
+			<div class="col-md-4 mb-24">
+				<div class="gray100-bg rounded shadow p-24 h-100">
+					<div class="small orange200 mb-8" role="img" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+					<p class="mb-8">"I understand pool care now!! This app makes everything SO easy. The fact that I can type in test results and it tells me EXACTLY what to add to the water is incredible. I was getting tired of guessing."</p>
+					<p class="small gray600 mb-0"><strong class="gray700">Summerandsun1984</strong> · App Store</p>
+				</div>
+			</div>
+			<div class="col-md-4 mb-24">
+				<div class="gray100-bg rounded shadow p-24 h-100">
+					<div class="small orange200 mb-8" role="img" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+					<p class="mb-8">"Simple, easy, and intuitive to use. Unlike other pool care apps they are not trying to sell you any chemicals. They are just trying to help you properly maintain your pool."</p>
+					<p class="small gray600 mb-0"><strong class="gray700">MoonStarDogs</strong> · App Store</p>
+				</div>
+			</div>
+			<div class="col-md-4 mb-24">
+				<div class="gray100-bg rounded shadow p-24 h-100">
+					<div class="small orange200 mb-8" role="img" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+					<p class="mb-8">"This is the app I've been wishing for for decades. Makes pool care simple, and is clearly based on a serious dataset of pool care knowledge. Intuitive, easy, smooth."</p>
+					<p class="small gray600 mb-0"><strong class="gray700">Conor O.</strong> · Google Play</p>
+				</div>
+			</div>
+			<div class="col-md-4 mb-24">
+				<div class="gray100-bg rounded shadow p-24 h-100">
+					<div class="small orange200 mb-8" role="img" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+					<p class="mb-8">"Balancing the water and understanding pool chemistry using this app is fantastic. All the instructions, whether written or in the videos, are easy to understand and the steps are easy to follow with confidence."</p>
+					<p class="small gray600 mb-0"><strong class="gray700">Elizabeth S.</strong> · App Store</p>
+				</div>
+			</div>
+			<div class="col-md-4 mb-24">
+				<div class="gray100-bg rounded shadow p-24 h-100">
+					<div class="small orange200 mb-8" role="img" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+					<p class="mb-8">"Super helpful app for balancing your pool water chemistry. The app creator is super helpful and has great customer service. Thanks Swim U Team!"</p>
+					<p class="small gray600 mb-0"><strong class="gray700">Kayla S.</strong> · Google Play</p>
+				</div>
+			</div>
+			<div class="col-md-4 mb-24">
+				<div class="gray100-bg rounded shadow p-24 h-100">
+					<div class="small orange200 mb-8" role="img" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+					<p class="mb-8">"This app has been great for me, being brand new to owning a pool. The information is easy to absorb and it gives you everything you need while staying out of the weeds."</p>
+					<p class="small gray600 mb-0"><strong class="gray700">MicahAK99</strong> · App Store</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<section  class="pt-60">
+	<div class="container">
+		<div  class="h4 orange300 text-center">Frequently Asked Questions</div>
+		<h2 class="text-center mb-40">Everything you're probably wondering.</h2>
+		<div  class="row mb-40">
+			<div class="col-md-6">
+				<h3 class="h4">Do I need a fancy test kit?</h3>
+				<p>No. Test strips, a liquid kit, or a printout from the pool store all work. Type the numbers in and the app takes it from there.</p>
+			</div>
+			<div class="col-md-6">
+				<h3 class="h4">What if I don't know anything about pool chemistry?</h3>
+				<p>That's who we built this for. The app does the calculating and tells you what to do in plain language, and every step has a video if you want to know why.</p>
+			</div>
+			<div class="col-md-6">
+				<h3 class="h4">Does the app work for my pool?</h3>
+				<p>Inground, above ground, vinyl, plaster, fiberglass, salt water, chlorine, and bromine. You set your pool up once and everything after that is calculated for your setup.</p>
+			</div>
+			<div class="col-md-6">
+				<h3 class="h4">Does it work without internet?</h3>
+				<p>Yes. Your plan and the video library are available offline, so you're not standing next to the equipment pad hunting for a signal.</p>
+			</div>
+			<div class="col-md-6">
+				<h3 class="h4">What does it cost?</h3>
+				<p>$49.99 a year, with a 7 day free trial. That's a customized chemistry plan every week of the season, cleaning and filter tracking, weather alerts, the full video library, and help from a real person when you need it.</p>
+			</div>
+			<div class="col-md-6">
+				<h3 class="h4">Do you sell chemicals?</h3>
+				<p>No. The app recommends chemical types, not brands, and it'll always show you the cheaper option when one exists.</p>
+			</div>
+			<div class="col-md-6">
+				<h3 class="h4">Can I cancel?</h3>
+				<p>Anytime, right from your phone. You keep access through the end of your term.</p>
+			</div>
+			<div class="col-md-6">
+				<h3 class="h4">Is there an Android version?</h3>
+				<p>Yes. iOS and Android, same app, same subscription.</p>
+			</div>
+		</div>
+	</div>
+</section>
+<section  class="gray200-bg py-40" style="margin-bottom:-40px;">
+    <div  class="container py-40">
+        <div  class="row align-items-center text-md-center mb-20">
+            <div class="col-md">
+                <h2>Recent App Updates</h2>
+            </div>
+            <div class="col-md text-right text-md-center small">
+                See more in <a href="/updates/">App Updates</a>
+            </div>
+        </div>
+        <div  class="row">
+                                    <a href="https://www.swimuniversity.com/update/pool-care-app-6/" class="col-md-4 post-card no-underline hover-down">
+                            <img width="1920" height="1080" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201920%201080'%3E%3C/svg%3E" alt="The Pool Care App 6.0" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/Pool-Care-App-Version-6.0-August-2026.png"><noscript><img width="1920" height="1080" src="https://www.swimuniversity.com/wp-content/uploads/Pool-Care-App-Version-6.0-August-2026.png" alt="The Pool Care App 6.0" class="img-fluid rounded"></noscript>
+                            <h3 class="h5 gray700">The Pool Care App 6.0</h3>
+                            <p class="small gray600 mb-8">Now you can track everything you need to take care of your pool! Plus, we added a new Trends tab and a handful of upgrades.</p>
+                            <p><span class="category-chip smallest orange200-bg gray800">Version 6.0</span></p>
+                        </a>
+                                            <a href="https://www.swimuniversity.com/update/shock-options-history-view/" class="col-md-4 post-card no-underline hover-down">
+                            <img width="1920" height="1080" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201920%201080'%3E%3C/svg%3E" alt="Smart Shock Options And Cleaner History View" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/App-Update-Shock-Options-and-History-View.png"><noscript><img width="1920" height="1080" src="https://www.swimuniversity.com/wp-content/uploads/App-Update-Shock-Options-and-History-View.png" alt="Smart Shock Options And Cleaner History View" class="img-fluid rounded"></noscript>
+                            <h3 class="h5 gray700">Smart Shock Options And Cleaner History View</h3>
+                            <p class="small gray600 mb-8">See your water chemistry at a glance with a redesigned history view, smarter shock options, and new educational tips built right into your treatments.</p>
+                            <p><span class="category-chip smallest orange200-bg gray800">Version 5.4</span></p>
+                        </a>
+                                            <a href="https://www.swimuniversity.com/update/help-buttons-and-notifications/" class="col-md-4 post-card no-underline hover-down">
+                            <img width="1920" height="1080" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201920%201080'%3E%3C/svg%3E" alt="New Help Buttons and Notifications" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/App-Update-Help-Buttons-and-Notifications.png"><noscript><img width="1920" height="1080" src="https://www.swimuniversity.com/wp-content/uploads/App-Update-Help-Buttons-and-Notifications.png" alt="New Help Buttons and Notifications" class="img-fluid rounded"></noscript>
+                            <h3 class="h5 gray700">New Help Buttons and Notifications</h3>
+                            <p class="small gray600 mb-8">New notifications keep you on track, and our built-in help buttons puts expert answers right at your fingertips.</p>
+                            <p><span class="category-chip smallest orange200-bg gray800">Version 5.3</span></p>
+                        </a>
+                                            <a href="https://www.swimuniversity.com/update/smart-weather-widget/" class="col-md-4 post-card no-underline hover-down">
+                            <img width="1920" height="1080" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201920%201080'%3E%3C/svg%3E" alt="Smart Weather Widget" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/App-Update-Smart-Weather-Widget-For-Pool-Care.png"><noscript><img width="1920" height="1080" src="https://www.swimuniversity.com/wp-content/uploads/App-Update-Smart-Weather-Widget-For-Pool-Care.png" alt="Smart Weather Widget" class="img-fluid rounded"></noscript>
+                            <h3 class="h5 gray700">Smart Weather Widget</h3>
+                            <p class="small gray600 mb-8">Track real-time weather and get personalized pool care tips based on your local conditions, all from your dashboard.</p>
+                            <p><span class="category-chip smallest orange200-bg gray800">Version 5.2</span></p>
+                        </a>
+                                            <a href="https://www.swimuniversity.com/update/track-your-treatments/" class="col-md-4 post-card no-underline hover-down">
+                            <img width="1920" height="1080" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201920%201080'%3E%3C/svg%3E" alt="Track Your Pool Chemical Treatments" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/App-Update-Track-Your-Chemical-Treatments.png"><noscript><img width="1920" height="1080" src="https://www.swimuniversity.com/wp-content/uploads/App-Update-Track-Your-Chemical-Treatments.png" alt="Track Your Pool Chemical Treatments" class="img-fluid rounded"></noscript>
+                            <h3 class="h5 gray700">Track Your Pool Chemical Treatments</h3>
+                            <p class="small gray600 mb-8">Track your completed treatments with a new task checklist, plus an expanded Help Center and improved chemical range breakdowns.</p>
+                            <p><span class="category-chip smallest orange200-bg gray800">Version 5.1</span></p>
+                        </a>
+                                            <a href="https://www.swimuniversity.com/update/chemical-warning-buffers/" class="col-md-4 post-card no-underline hover-down">
+                            <img width="1920" height="1080" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201920%201080'%3E%3C/svg%3E" alt="Chemical Warning Buffers" class="img-fluid rounded" data-lazy-src="https://www.swimuniversity.com/wp-content/uploads/App-Update-Chemical-Warning-Buffers.png"><noscript><img width="1920" height="1080" src="https://www.swimuniversity.com/wp-content/uploads/App-Update-Chemical-Warning-Buffers.png" alt="Chemical Warning Buffers" class="img-fluid rounded"></noscript>
+                            <h3 class="h5 gray700">Chemical Warning Buffers</h3>
+                            <p class="small gray600 mb-8">Version 2.4 adds warning buffers so you only treat what actually needs treating, plus 4 new help videos.</p>
+                            <p><span class="category-chip smallest orange200-bg gray800">Version 5.0</span></p>
+                        </a>
+                            </div>
+    </div>
+</section>
+<footer  class="blue500-bg pt-60 pb-40 bubbles-bg wave-top">
+	<div  class="container pt-40 pb-40 gray100 text-md-center">
+		<div  class="mb-40">
+			<div  class="row align-items-center">
+				<div class="col-md mb-40">
+					<div class="h4 orange200">The Pool Care App</div>
+					<h3 class="h2 mb-12 gray100">Pool Help When You Need It.</h3>
+					<p class="mb-20 gray100">Enter your water test results into the app and get a custom treatment plan based on your pool profile. And you won’t be sold a bunch of chemicals you don't need.</p>
+					<ul class="buttons">
+						<li class="mb-12"><a href="https://apps.apple.com/app/apple-store/id6479329322?pt=121220476&ct=Sales%20Page&mt=8"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/apple-badge.svg" class="img-fluid hover-down" width="150" height="50" alt="Download on the App Store"></a></li>
+						<li class="mb-12"><a href="https://play.google.com/store/apps/details?id=com.poolcare.app"><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/google-badge.svg" class="img-fluid hover-down" width="169" height="50" alt="Download on the App Store"></a></li>
+					</ul>
+					<small class="gray100"><strong>Try it free for 7 days!</strong> After that, it's just $49.99 a year.</small>
+				</div>
+				<div class="col-md-4">
+					<a href="/app/" class="hover-down"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20400%20400'%3E%3C/svg%3E" alt="Holding a Phone With a Screenshot of The Pool Care App by Swim University" class="img-fluid" width="400" height="400" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/footer-app-dashboard.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/app/footer-app-dashboard.svg" alt="Holding a Phone With a Screenshot of The Pool Care App by Swim University" class="img-fluid" width="400" height="400"></noscript></a>
+				</div>
+			</div>
+		</div>
+		<div  class="row small">
+		<div class="col-md mb-40">
+			<ul class="footer-menu"><li id="menu-item-39224" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-39224"><a href="https://www.swimuniversity.com/swimming-pool-care/">Swimming Pool Care</a>
+<ul class="sub-menu">
+	<li id="menu-item-39225" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39225"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-water-chemistry/">Pool Water Chemistry</a></li>
+	<li id="menu-item-39226" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39226"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-equipment/">Pool Equipment</a></li>
+	<li id="menu-item-39227" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39227"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-maintenance/">Pool Maintenance</a></li>
+	<li id="menu-item-39228" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39228"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-troubleshooting/">Pool Troubleshooting</a></li>
+	<li id="menu-item-39229" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39229"><a href="https://www.swimuniversity.com/swimming-pool-care/pool-opening/">Pool Opening</a></li>
+	<li id="menu-item-39231" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39231"><a href="https://pool-school.transistor.fm/">Pool School Podcast</a></li>
+</ul>
+</li>
+</ul>		</div>
+		<div class="col-md mb-40">
+			<ul class="footer-menu"><li id="menu-item-39233" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-39233"><a href="https://www.swimuniversity.com/hot-tub-care/">Hot Tub Care</a>
+<ul class="sub-menu">
+	<li id="menu-item-39238" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39238"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-water-chemistry/">Hot Tub Water Chemistry</a></li>
+	<li id="menu-item-39235" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39235"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-maintenance/">Hot Tub Maintenance</a></li>
+	<li id="menu-item-39236" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39236"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-equipment/">Hot Tub Equipment</a></li>
+	<li id="menu-item-39237" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39237"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-troubleshooting/">Hot Tub Troubleshooting</a></li>
+	<li id="menu-item-39234" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-39234"><a href="https://www.swimuniversity.com/hot-tub-care/hot-tub-winterization/">Hot Tub Winterization</a></li>
+	<li id="menu-item-39239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39239"><a href="https://hot-tubs-101.transistor.fm/">Hot Tubs 101 Podcast</a></li>
+</ul>
+</li>
+</ul>		</div>
+			<div class="col-md mb-40">
+				<ul class="footer-menu"><li id="menu-item-39241" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children menu-item-39241"><a href="https://shop.swimuniversity.com/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Shop</a>
+<ul class="sub-menu">
+	<li id="menu-item-39242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39242"><a href="https://shop.swimuniversity.com/products/pool-care-handbook/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Pool Care Handbook</a></li>
+	<li id="menu-item-39243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39243"><a href="https://shop.swimuniversity.com/products/pool-course/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Pool Care Video Course</a></li>
+	<li id="menu-item-39244" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-38994 current_page_item menu-item-39244"><a href="https://www.swimuniversity.com/app/" aria-current="page">Pool Care App</a></li>
+	<li id="menu-item-39245" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39245"><a href="https://shop.swimuniversity.com/products/hot-tub-handbook/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Hot Tub Handbook</a></li>
+	<li id="menu-item-39246" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39246"><a href="https://shop.swimuniversity.com/products/hot-tub-course/?utm_source=Website&#038;utm_medium=Link&#038;utm_campaign=Footer">Hot Tub Video Course</a></li>
+	<li id="menu-item-39247" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39247"><a href="https://products.swimuniversity.com/login">Course Login</a></li>
+</ul>
+</li>
+</ul>			</div>
+			<div class="col-md mb-40">
+				<ul class="footer-menu"><li id="menu-item-39249" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-has-children menu-item-39249"><a href="https://www.swimuniversity.com">Company</a>
+<ul class="sub-menu">
+	<li id="menu-item-39251" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39251"><a href="https://www.swimuniversity.com/about/">About Us</a></li>
+	<li id="menu-item-39252" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39252"><a href="https://www.swimuniversity.com/brand/">Brand Assets</a></li>
+	<li id="menu-item-39439" class="menu-item menu-item-type-post_type_archive menu-item-object-update menu-item-39439"><a href="https://www.swimuniversity.com/updates/">What&#8217;s New</a></li>
+	<li id="menu-item-39255" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39255"><a href="https://www.swimuniversity.com/shipping-refunds/">Shipping &#038; Refunds</a></li>
+	<li id="menu-item-39250" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-39250"><a rel="privacy-policy" href="https://www.swimuniversity.com/privacy/">Privacy Policy</a></li>
+	<li id="menu-item-39256" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39256"><a href="https://www.swimuniversity.com/terms/">Terms of Use</a></li>
+	<li id="menu-item-39253" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39253"><a href="https://www.swimuniversity.com/data/">My Personal Data</a></li>
+	<li id="menu-item-39254" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39254"><a href="https://www.swimuniversity.com/disclosures/">User Agreement</a></li>
+	<li id="menu-item-39257" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39257"><a href="https://account.swimuniversity.com/">My Account</a></li>
+</ul>
+</li>
+</ul>			</div>
+		</div>
+		<div class="row align-items-center">
+			<div class="col-lg-1 footer-icon">
+				<a href="/" class="hover-down">
+					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2075%2075'%3E%3C/svg%3E" alt="Swim University" width="75" height="75" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-icon.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/swim-university-icon.svg" alt="Swim University" width="75" height="75"></noscript>
+				</a>
+			</div>
+			<div class="col-lg-7 text-md-center mb-20">
+				<strong>&copy; 2006 - 2026 Swim University®. All Rights Reserved.</strong><br><em>We are a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for us to earn commissions by linking to Amazon.com and affiliated sites.</em>
+			</div>
+		<div class="col-lg-4 mb-20">
+			<div class="row align-items-center text-center">
+				<div class="col">
+					<a href="https://facebook.com/swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2025%2025'%3E%3C/svg%3E" alt="Swim University On Facebook" class="img-fluid" width="25" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/facebook.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/facebook.svg" alt="Swim University On Facebook" class="img-fluid" width="25" height="25"></noscript>
+					</a>
+				</div>
+				<div class="col">
+					<a href="https://www.tiktok.com/@swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2021%2025'%3E%3C/svg%3E" alt="Swim University on TikTok" class="img-fluid" width="21" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/tiktok.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/tiktok.svg" alt="Swim University on TikTok" class="img-fluid" width="21" height="25"></noscript>
+					</a>
+				</div>
+				<div class="col">
+					<a href="https://pinterest.com/swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2025%2025'%3E%3C/svg%3E" alt="Swim University on Pinterest" class="img-fluid" width="25" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/pinterest.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/pinterest.svg" alt="Swim University on Pinterest" class="img-fluid" width="25" height="25"></noscript>
+					</a>
+				</div>
+				<div class="col">
+					<a href="https://youtube.com/swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2035%2025'%3E%3C/svg%3E" alt="The Swim University YouTube Channel" class="img-fluid" width="35" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/youtube.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/youtube.svg" alt="The Swim University YouTube Channel" class="img-fluid" width="35" height="25"></noscript>
+					</a>
+				</div>
+				<div class="col">
+					<a href="https://instagram.com/swimuniversity" target="_blank" class="hover-down">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2025%2025'%3E%3C/svg%3E" alt="Swim University On Instagram" class="img-fluid" width="25" height="25" data-lazy-src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/instagram.svg"><noscript><img src="https://www.swimuniversity.com/wp-content/themes/swimuniversity/images/instagram.svg" alt="Swim University On Instagram" class="img-fluid" width="25" height="25"></noscript>
+					</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+        <div  id="fb-pxl-ajax-code"></div>
+</body>
+</html>

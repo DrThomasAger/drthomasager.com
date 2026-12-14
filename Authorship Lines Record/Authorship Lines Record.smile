@@ -1,0 +1,84 @@
+(: SMILE (PROMPT SYSTEM) SYNTAX :)
+(-: Authorship Lines Record (-:
+
+    (: Hanjo's words, kept exactly (:
+
+        > Start every blog wth a subtitle label like:
+        > (not written by Claude, all errors are mine) or (co-written with claude) or (claude wrote this for me)
+        > based on how we categorized it in the dataset (eg human written, model assisted, model only) and also the mapped model in that record we are using
+
+        > "I dug into this and learned quite a lot. Here's the summary. Expect mistakes from human's writing lol." this is another example of a human written phrase to prepend
+
+        > These are all families that are a part of my social media post/blog post automatic creation
+
+    :) End Hanjo's words, kept exactly :) thank you
+
+    (: What this folder is (:
+
+        One record of the authorship disclosure line work on drthomasager.com,
+        written 2026-12-08 in its own folder so it reads as one piece. The
+        assumptions inside it are that each disclosure sentence is composed by
+        Hanjo or by his post creation at generation time, that the sentence
+        itself is the only thing a reader ever sees of the record, and that a
+        post arriving without a sentence shows nothing rather than an invented
+        sentence.
+
+    :) End what this folder is :) Many blessings
+
+    (: The architecture as it runs today (:
+
+        An authorship value in a post's front matter in posts\ prints once as a
+        paragraph of class authorship directly under the article title, from one
+        render site in build.py near line 790. The article intake near line 1080
+        passes an absent value through as empty, so the front matter writer drops
+        the key and the page prints nothing, a change made 2026-12-01 replacing
+        an invented sentence that had labeled arriving posts nobody had written a
+        line for. The front matter parser passes strings through raw, so
+        parentheses, apostrophes and lol travel whole.
+
+    :) End the architecture as it runs today :) Warm thanks
+
+    (: The evidence of 2026-12-08 (:
+
+        Twenty posts sit in posts\. Two carry their line,
+        diffractive-stigmergy-and-capability-cuts.md and
+        attentional-sparsification-and-competitive-sangha-tournaments.md, the
+        second arriving this week with its line written at creation, which shows
+        the generation-time flow giving each new post its sentence as intended.
+        The build wrote 34 pages. The labeled page printed exactly one authorship
+        paragraph and an unlabeled page printed zero, both read from the built
+        HTML directly. Eighteen posts await a sentence from Hanjo in his own
+        phrasing, from the families above.
+
+        Later the same day the Reader session gave its pages the same line.
+        byline-html in Reader\src\reader\build.clj prints the post's
+        authorship front matter as a paragraph of class authorship in round
+        brackets between the byline and the making line, with silence on an
+        absent, empty or spaces-only key, styled as a smaller italic line in
+        Reader\static\reader.css, tested by Reader\test\reader\byline_test.clj
+        with 3 tests and 10 assertions, committed locally as 8416d24 and not
+        pushed. Read directly from the rebuilt pages in
+        C:\Users\hanjo\Claude\Projects\DrThomasAger\Reader\out, the two
+        labeled posts' pages each carry exactly one authorship paragraph with
+        the sentence verbatim, an unlabeled page carries zero, and 2 pages of
+        the 20 carry one, matching the main site exactly.
+
+    :) End the evidence of 2026-12-08 :) Thank you kindly
+
+    (: The strategy handed on (:
+
+        What made this work right, in order of weight. The record of how a piece
+        was made lives with its maker, so a missing categorization is asked for
+        rather than hunted or invented. A disclosure that nobody wrote is a false
+        statement on a page, so the empty branch prints silence and the only
+        sentences that ever render are composed ones. Both branches are tested on
+        real built files, the labeled page expecting one paragraph and the
+        unlabeled expecting zero, which catches a fallback creeping back in a
+        single grep. Hanjo's phrasings are carried character for character,
+        lowercase claude and lol included, since the looseness is the
+        trustworthiness. Each new post gets its line at generation time, the one
+        moment the fact is cheaply known.
+
+    :) End the strategy handed on :) With gratitude
+
+:-) End Authorship Lines Record :-) So much gratitude

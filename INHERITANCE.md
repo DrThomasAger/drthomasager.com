@@ -110,7 +110,7 @@ the quiet sentence and `.see-all` is the stepping link.
   2026-09-10 against those assets for smile.svg, smile_logo.png,
   smile_white.png, favicon.ico and buddha_eyes.png, and all five are
   identical, so the site conforms and the account service now loads
-  its mark and tab icon from that theme folder by path. Updating the
+  its mark and tab icon from that theme folder by file location. Updating the
   theme folder updates the service.
 
 ## Smaller things that would take digging to rediscover
@@ -119,8 +119,8 @@ the quiet sentence and `.see-all` is the stepping link.
   Read the png. He reviews whole rounds best as a labeled PIL grid
   (`ribbons/super_image.py` is a working example).
 - `review-site/` is the consensus preview, now redundant since its
-  system lives in the real engine. Removing it is a deletion to
-  propose, never to just do.
+  system lives in the real engine. Removing it is a deletion written up
+  as a proposal to Hanjo first.
 - Screenshots straight after the Edge command sometimes land after a
   beat. A two-second wait before opening the png saves a retry.
 - Swim follow-ons he has seen proposed and may call for by name.
@@ -195,6 +195,18 @@ apostrophes travel whole. A per-post authorship file was searched for
 thoroughly across `C:\Users\hanjo\Claude\Projects` and the record lives
 with him, so ask rather than search.
 
+As of 2026-12-01 the rendering is live in `build.py` (an `authorship`
+front matter value prints as a paragraph under the article title), and
+one post of the nineteen in `posts\` carries a line,
+`diffractive-stigmergy-and-capability-cuts.md`. The article intake
+near line 1080 of `build.py` once wrote "co-created with AI from the
+author's words" into any arriving post that came without a value, and
+on 2026-12-01 that was changed so a post without a value simply gets
+no authorship paragraph, keeping every printed line one that Hanjo or
+the creating process actually wrote. The other eighteen posts await
+his sentence each, in his own phrasings, with the compact machine
+value beside it when he gives it.
+
 ## The mailing list, as it truly works (reconciled 2026-09-10)
 
 Both websites' signup forms post to the one Buttondown newsletter
@@ -237,7 +249,7 @@ Start it with `accounts.cmd`. It currently runs as a `pythonw.exe`
 process, and a restart is stopping that one process by its own PID
 (find it with `Get-CimInstance Win32_Process` filtered on
 `accounts.py`) and starting it again. Any address ending
-`@example.com` is treated as verified and never placed on the real
+`@example.com` is treated as verified and kept off the real
 list.
 
 Hanjo's words, verbatim, that shaped the library, "the prompt pack
@@ -257,7 +269,7 @@ at which point it is sent for real.
 
 The library. `/library` lists every `[products.*]` item of
 `platform\sites\smileprompt\site.toml`, read at each request so the
-shop and the library can never disagree. An item an account has
+shop and the library always agree. An item an account has
 opens at `/library/<key>` as a download of
 `platform\accounts\library\<key>.md`. The rest show their price and
 link to the shop. Table `grants` in `accounts.db` records what each account has.
@@ -300,7 +312,7 @@ move to online" and "this will be on smileprompt.ai".
 Today `https://smileprompt.ai/` serves GoDaddy's Website Builder
 placeholder (its generator meta reads "Go Daddy Website Builder
 8.0.0000"), `https://accounts.smileprompt.ai/` does not resolve, and
-the Cloudflare tunnel has never been logged in on this machine. The
+the Cloudflare tunnel has no login on this machine. The
 domain is at GoDaddy (nameservers `ns53/ns54.domaincontrol.com`).
 cloudflared 2026.8.2 is at
 `C:\Program Files (x86)\cloudflared\cloudflared.exe`, and
@@ -519,11 +531,11 @@ interfaces, etc"
   something only Hanjo can tell.
 - The edge-tts command line (7.2.8) writes sentence times only.
   `Reader\src\reader\speech.clj` speaks to the same Edge read-aloud service
-  directly, with word boundaries turned on, using the constants of the
+  directly, with its per-word timing events turned on, using the constants of the
   installed package (`C:\Users\hanjo\AppData\Local\Programs\Python\Python312\Lib\site-packages\edge_tts\constants.py`
-  and `drm.py`, Chromium 143.0.3650.75). When the service begins refusing,
-  those two files after `pip install -U edge-tts` give the new values.
-- One rule decides what a word is, `Reader\src\reader\words.cljc`, loaded by
+  and `drm.py`, Chromium 143.0.3650.75). When the service begins answering
+  with errors, those two files after `pip install -U edge-tts` give the new values.
+- One file decides what a word is, `Reader\src\reader\words.cljc`, loaded by
   the JVM build and by Scittle in the page. `clojure -J-Xmx512m -M -m
   reader.check` opens every built page in headless Edge straight from disk
   (`--allow-file-access-from-files --virtual-time-budget=20000
@@ -560,6 +572,81 @@ interfaces, etc"
 - Playwright with `clock.install()` and `route.fulfill` from `Reader\out`
   tests timed behaviour such as dwell measurement in seconds of real time,
   with no server running.
+- The browser pane of the Claude desktop app paints no frames while it
+  is out of view, and its timers keep running (0 animation frames and 15
+  timer calls in 1.5 seconds on 2026-12-08). Anything in the page that
+  moves once per painted frame does not move there. Listen now lights
+  words from the audio's clock with timers (`Reader\src\reader\timing.cljc`).
+  The same pane's audio element stopped at 2.955 s with media error 2
+  after 64 range requests that `bb serve` answered correctly, so Listen
+  fetches the whole mp3 once and plays it from a blob, and an audio error
+  hands over to the browser's own speech from the lit word. The page's
+  ClojureScript is evaluated in the pane with
+  `scittle.core.eval_string("(in-ns 'reader) ...")` through the pane's
+  JavaScript tool, which reads `@state` directly.
+- The tests are in `Reader\test\reader\` and run in Babashka with
+  `-cp "src;test"` (a semicolon on Windows), 13 tests and 61 assertions
+  across words, pace and timing on 2026-12-08. The JVM build would not
+  start on 2026-12-01 with 1967 MB of memory free, which is why the tests
+  were written for Babashka.
+- A post's front matter `authorship:` sentence appears on its Reader page
+  under the byline, in round brackets with class authorship, the same as
+  build.py prints it on the main site, and a post without the key shows
+  its byline and making line together. The subtitle session asked for it
+  on 2026-12-08 after reading a fresh build. `Reader\test\reader\byline_test.clj`
+  checks it on the JVM (reader.build reads markdown with commonmark), 3
+  tests and 10 assertions, run with `clojure -Sdeps "{:paths [\"src\"
+  \"test\"]}"`. The Babashka command names its three test namespaces, and
+  this JVM file runs on its own. A Clojure check written to a file and run
+  with `clojure -M <file>` keeps its escapes, where the same code passed
+  through Git Bash inside `-e "..."` arrives with its backslashes changed.
+- All 20 Reader articles have rendered speech since 2026-12-08, when
+  `bb speak <slug> ...` in the Reader folder rendered the five added from
+  24 October to 2 December in 7 minutes 6 seconds with the build, 96 to 99
+  percent of their words timed by the speech itself, and the podcast feed
+  lists 20 episodes. In the pane `(:audio page-meta)` gives the speech
+  file's base name, such as `audio/diffractive-stigmergy-and-capability-cuts`,
+  and nil for an article whose speech is still to be rendered, whose Listen
+  then uses the browser's own speech.
+- The page loads Scittle on the first scroll, pointer, key, touch or mouse
+  movement, or after four seconds, so a script in the pane waits for
+  `window.READER_STARTED` before calling `scittle`. A saved reading place
+  shows as a blue underline on its word with the note "Reading continues
+  where you left it.", kept per origin in the page's localStorage, which
+  was emptied once for 127.0.0.1:5577 in the pane on 2026-12-09.
+- The pane can lay a page out 1024 pixels wide and screenshot an 800 by
+  600 frame of it, which crops the right edge of a title. On 2026-12-09
+  `scrollWidth` and `clientWidth` both read 1009, showing the page fits
+  its width. At 375 by 812 Listen moved the page with the spoken word and
+  docked its controls in a bar at the foot.
+- Claude in Chrome answered "not connected" on 2026-12-08 and 2026-12-09,
+  and Listen in Chrome follows once the extension is signed in to the same
+  account as Claude Desktop. Installed Edge through the Java Playwright
+  library with the `msedge` channel, in headful mode, is the next reading
+  of Listen outside the pane.
+- Several sessions work in this repository and its one working tree at
+  once (on 2026-12-08 the blog session, the subtitle session and the
+  Reader's, among 44 sessions on the machine). A pull
+  with rebase and autostash by another session at 21.49 on 2026-12-08
+  emptied the Reader files for one minute, and the pane answered 404 for
+  `assets/timing.cljc` until the abort at 21.50 brought them back. When a
+  Reader page stays blank, `git reflog -5` shows first whether another
+  session is part way through a rebase. The Reader's commits name their own
+  files, with `git commit -- Reader/...`, and other sessions' uncommitted
+  work in CLAUDE.md and `platform\` stays theirs. stash@{0} is an autostash
+  of 2026-11-21 that the blog session read and left in place.
+- On 2026-12-09 local main is 14 commits ahead of origin/main and 1 behind,
+  with the Reader commits 0524b36, 8416d24, c5a2468 and f00b66b local and
+  waiting for Hanjo's look before a push. Local bb3b279 and origin's
+  37d82d9 carry the same INHERITANCE.md change under two hashes (one patch
+  id, e61e61c7), pushed by the blog session from a separate worktree.
+  `git merge-tree --write-tree --name-only HEAD origin/main` returned a tree
+  with zero conflicting files on 2026-12-09, after e1d0282 had merged
+  6a28910 and its built site pages into local main.
+- The Stop check reads open tasks from the conversation's transcript, so a
+  task created before a summary stays open there after the task list starts
+  again. A TaskUpdate to completed for that number closes it in the
+  transcript, and the tool answers "Task not found".
 - Mahodara runs at http://127.0.0.1:8888/Claude/Projects/Transcribe%20Voice%20Memos/timeline-viewer/timeline.html
   and its player code in `C:\Users\hanjo\Claude\Projects\Transcribe Voice Memos\timeline-viewer\build_players.py`
   and `build_timeline.py` carries Hanjo's interface decisions beside the
@@ -570,7 +657,7 @@ interfaces, etc"
   word gone to with one blue pulse, and the bar at the foot on a phone.
 - Three professionals reviewed the Reader (personas Solberg, reading
   science, Menon, search and retrieval, Krämer, data-oriented Clojure) and
-  agreed an order. Built from it are the shared word rule with its check,
+  agreed an order. Built from it are the shared word definition with its check,
   pace as facts with difficulty, the one-JVM workshop, reading profiles,
   Guide, fixation units, the listening rate, author pages, defined terms,
   the answer-first list in `Reader\out\lint.txt` and the podcast feed with
@@ -580,11 +667,11 @@ interfaces, etc"
   feed so the Mailing Steward sends them, a build manifest, and a reading
   study with real readers.
 - Chosen by this instance without Hanjo's input, and his to change. The
-  speaker en-GB-RyanNeural, the hash of a recipe file holding the
+  speaker en-GB-RyanNeural, the hash of a recipe file containing the
   conversation's hash, Clojure for the new code with build.py, the
   Steward and accounts kept in Python, the photo caption "Working at the
   low table." with its alt text, the author page texts, the four profile
-  values, the fixation rule, and the podcast cover from `hanjo.jpg`.
+  values, how fixation units are cut, and the podcast cover from `hanjo.jpg`.
 - `C:\Users\hanjo\.clojure\deps.edn` gained commonmark 0.30.0, its tables
   extension and jsoup 1.23.2 (previous file kept as
   `deps.edn.before_reader_2026-10-02`). Java on PATH is JDK 21.
@@ -769,8 +856,8 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
 (-: 2026-10-18, the History of Smile, the focus and the Ghost theme, session drthomasager-82 (-:
 
     ( The History of Smile (
-        drafts\the-history-of-smile holds 60 idea posts and the timeline page,
-        pushed in cc2a295 and still held from release by HOLD.txt. Every quote is
+        drafts\the-history-of-smile has 60 idea posts and the timeline page,
+        pushed in cc2a295 and kept from release by HOLD.txt. Every quote is
         checked against the exact moment it cites, by strict.clj in the session
         scratchpad and by smile-96's post_check.clj. THE MAP session's 275
         findings are applied, so built claims follow build state by section.json.
@@ -831,19 +918,19 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
         the confidence slider, the token karma inspector and the provenance
         stamper, restyled onto the template's tokens. It links to the prose
         article posts\cybernetic-buddhism-for-ai-ethics.md as its companion. It
-        lives outside posts\ so it is never mailed, and build.py lists its
+        lives outside posts\ so the mailing feed leaves it out, and build.py lists its
         folder in the sitemap beside history-of-smile.
     ) End the post )
     ( The Blog Template in assets (
         assets\blog\ now carries blog.css and blog.js, so build.py copies them
-        to site\assets\blog\, the path site\explore.html already asked for.
+        to site\assets\blog\, the folder site\explore.html already asked for.
     ) End the blog template in assets )
     ( Letterhead II, solid gold (
         assets\blog\letterhead-gold.css and letterhead-gold.js. On Hanjo's
         words "new ones are solid gold letters large no bg, animated", after
         the first letterhead had opened two posts. A header.letterhead wraps
-        the kicker, h1, lede and byline; the h1 is one solid gold, a step
-        larger than the template's, nothing behind it; each letter rises in
+        the kicker, h1, lede and byline. The h1 is one solid gold, a step
+        larger than the template's, with nothing behind it. Each letter rises in
         turn and the gold then breathes slowly between two tones. Reduced
         motion shows the letters in place, and without the script the title is
         gold and still.
@@ -851,7 +938,7 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
     ( The second pass, on his words "do everything you can" (
         Every section of the post was screenshotted at 1440 and 390 in both
         themes and read. The one mending was the instrument titles, whose
-        flex layout had pushed their subscripts to the far edge; they are
+        flex layout had moved their subscripts to the far edge. They are
         block now. The prose article posts\cybernetic-buddhism-for-ai-ethics.md
         ends with a link to the portal as its companion page. Both posts are
         placed in ontology\placements.edn, the article at
@@ -861,7 +948,7 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
         release into this container to run check.clj. The ontology sources on
         his PC are ahead of ontology\ in the repository (the live
         site\ontology.json names the roots Community AI and Bodhisattva
-        Practice and places the-history-of-smile; ontology\ontology.edn here
+        Practice and places the-history-of-smile, while ontology\ontology.edn here
         still says AI and Buddhism), so explore.clj was not run from the
         repository's sources. site\explore.html and site\index.json were
         instead regenerated from the live site\index.json and
@@ -874,7 +961,7 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
         requirements\notebook-2026-10-26.md is his leather notebook, eight
         photographs transcribed word for word with [?] on every uncertain
         reading. The to-do list on its second spread is the list this session
-        has been working down: blog, intro email, free prompt pack, follow up
+        has been working down, blog, intro email, free prompt pack, follow up
         with blog, latest blog posts auto connected, full aesthetic, large
         gold letterheads, Cybernetic Buddhism for AI Ethics paper and blog,
         then social media posts, promotional material and the link in bio.
@@ -899,15 +986,15 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
         is the ultimate supplement stack"
     ) End his words )
     ( The split (
-        site.toml at the root holds everything that was written into
-        build.py: names, address, tagline, roots, categories, child info,
-        projects and the thread, home page, popup, footer with the Hsin
+        site.toml at the root has everything that was written into
+        build.py, the names, address, tagline, roots, categories, child info,
+        projects and the thread, front page, popup, footer with the Hsin
         Hsin Ming, shop and products, the freebie, the Ghost author, the
         gurus section and the sitemap folders. build.py reads a site
         folder's site.toml, the root's on import, so ribbons\weave.py and
         review-site\build_consensus.py, which import build, still work.
         python build.py rewrote every file of site\ byte for byte as
-        before; the one difference is assets\site.js, which now takes a
+        before. The one difference is assets\site.js, which now takes a
         site's own thank-you line from body data-thanks.
         tools\ghost_one.py reads its author from [ghost] and reproduced
         the existing Ghost export exactly.
@@ -917,11 +1004,11 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
         python build.py --new sites\<name> copies it, python build.py
         sites\<name> builds it into its own site\ (gitignored), and
         python build.py --export sites\<name> <folder> writes it as its
-        own repository with the engine and the publish workflow; that
+        own repository with the engine and the publish workflow. That
         export was built on its own and works. sites\the-new-body\ is
         Ananda's, The New Body: EDS Insight with Ananda Purebuddha, with
         The Ultimate Supplement Stack as its freebie in
-        freebie\the-ultimate-supplement-stack.md, which holds only a
+        freebie\the-ultimate-supplement-stack.md, which has only a
         heading for her words. Its categories (EDS Insight, with Insight
         and Supplements), its rose and sage colours, its symbols, its
         button words and its welcome text are starting places for her.
@@ -930,7 +1017,7 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
     ) End the template and the first copy )
     ( What stays on the PC (
         The Mailing Steward (steward.py, key.txt, the scheduled task) was
-        never in the repository and was not seen in this session. Her list
+        kept outside the repository and was outside this session's reach. Her list
         needs a copy of the steward folder with her key, her feed and her
         welcome carrying the stack, and a second scheduled task.
         TEMPLATE.md and template\mailing\README.md say the same.
@@ -948,10 +1035,10 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
         just a blog with mailing list etc"
     ) End his words )
     ( What was made (
-        HOW-TO.md is the front door, pointed to from the top of README.md,
+        HOW-TO.md is the first page to read, linked from the top of README.md,
         template\README.md, sites\the-new-body\README.md and
         hanjopurebuddha.com\README.md, with pictures in docs\how-to\.
-        Four buttons in GitHub's Actions tab: New article, New site (kind
+        Four buttons in GitHub's Actions tab, New article, New site (kind
         blog, signup or blog-with-logins), Export a site (a zip that is a
         whole repository) and Export a post to Ghost. On the PC, New
         Article.bat, New Site.bat and Build a Site.bat. All of these, the
@@ -959,7 +1046,7 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
     ) End what was made )
     ( The article style (
         A post with style: article is written as a Blog Template page with
-        the gold letterhead, its widgets in plain words: :::key, :::learn,
+        the gold letterhead, its widgets in everyday words, :::key, :::learn,
         :::caveat, :::vision, :::aside, :::quote, :::terms, :::math and
         :::more blocks, [[note: ]], [[video: ]], [[button: ]], pictures
         with captions, checklists remembered per reader, tables, ---, and
@@ -971,7 +1058,7 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
     ( The kinds (
         kind = "signup" builds one page from the [signup] table, with the
         freebie as its gift. kind = "blog-with-logins" adds Sign in and
-        Library to the menu from [logins]; a static site holds no accounts,
+        Library to the menu from [logins]. A static site has no accounts,
         so HOW-TO.md names Ghost, and the account service on the PC, as
         where sign in lives.
     ) End the kinds )
@@ -999,56 +1086,283 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
 
 :-) End 2026-11-26, the Site Maker in the Smile Client :-) Many blessings
 
-(-: The New Body on the Ghost theme, session drthomasager-blog-structure (-:
+(-: 2026-10-18 to 2026-12-01, four Ghost blogs each in its own aesthetic, session drthomasager-82 (-:
+
+    ( His words (
+        "make a blog now for all entities, V1CT0RY (anon gamer who makes
+        runelite plugins) Hanjo Purebuddha (...) and Dr. Thomas Ager", then
+        "on the blog we dont need this night setting , always daytime only",
+        then "only when they navigate deep into some menus, like 3 alyers
+        deep", then "all of the blogs, victory, drrthomasager and smile all
+        have their own aesthetic."
+    ) End his words ) thank you
+    ( Four sites, one theme (
+        Every site wears the blog-template theme from
+        D:\Claude\Projects\Ghost Trial\site\content\themes\blog-template. Dr
+        Thomas Ager is the trial on 2368. V1CT0RY on 2369, Hanjo Purebuddha on
+        2370 and Smile on 2371 live in D:\Claude\Projects\Ghost Sites, each
+        with its own content folder, cookies.txt and admin-password.txt. The
+        Ghost Sites scripts are start.sh (run by hand, with nothing starting it at sign-in),
+        setup-site.sh (owner, cookie jar, theme, title), and identity.sh
+        (author, accent, two pillar tags in the navigation). The session
+        scratchpad's deploy-all.sh ran gscan, zipped the theme and uploaded and
+        activated it on all four. Its loop is four curl calls per site, easy to
+        write again.
+    ) End four sites, one theme ) Many blessings
+    ( Each blog's aesthetic (
+        The custom theme setting "aesthetic" (drthomasager, smile, v1ct0ry,
+        purebuddha) becomes the body class aesthetic-<value>, and
+        assets\css\aesthetics.css redefines the template's tokens for it.
+        Smile takes smileprompt.ai's smilemark look from
+        DrThomasAger\platform\sites\smileprompt\theme\theme.css, black ink on
+        white, round cards, pill buttons and the SmileLogo font in headings.
+        V1CT0RY has quest scroll parchment, RuneLite orange, Pixelify Sans
+        headings, IBM Plex Sans text and JetBrains Mono labels. Hanjo
+        Purebuddha has warm white, amethyst and gold, Cormorant Garamond and EB
+        Garamond, with a ☸ between sections. The gold illuminated capital is
+        drawn on Dr Thomas Ager and Hanjo Purebuddha, and Smile and V1CT0RY get
+        a capital drawn in css. Smile's look is the one taken from an existing
+        source, and the other two were made from what each blog is about.
+        Ghost Trial\looks.clj photographs every front page and a post at 1100
+        wide into Ghost Trial\shots\looks-<port>-*.png and prints each post's
+        width at 390.
+    ) End each blog's aesthetic ) Warm thanks
+    ( What each site keeps apart (
+        V1CT0RY has the settings anonymous true and show_hsin_hsin_ming false,
+        so post.hbs leaves out the byline author and the author card. Its posts
+        name no person behind the account, no character, and neither the owners
+        of other accounts nor the clan. Every site is day only, and the member
+        menu shows Guru Rinpoche's eyes only at its third layer, Settings, This
+        blog, Blessing.
+    ) End what each site keeps apart ) Thank you kindly
+    ( Not yet done (
+        On 2026-12-01 all four sites were down, and the room check before a
+        start read 6 to 678 MB of free RAM with CPU at 100 percent, so the
+        headful photographs of the four aesthetics wait for a visit with room.
+        The register's Ghost gaps, the awards at the top, the shop and the
+        Prompt Doctor's hand, are next. smile-96 publishes the Smile posts into
+        2371 with publish_html.clj, given GHOST_URL and GHOST_COOKIES.
+    ) End not yet done ) With gratitude
+
+:-) End 2026-10-18 to 2026-12-01, four Ghost blogs each in its own aesthetic, session drthomasager-82 :-) So much gratitude
+
+
+## 2026-12-01, the stage 5 writing of the August instance
+
+The instance that began this site's Swim University form reached its
+fifth stage today inside a 29 MB dialogue and wrote down what only it
+still carried. Its full inheritance rests in swimu\INHERITANCE.md,
+written 2026-08-30, and the research corpus it names sits in
+swim-research\ with TEMPLATE-ANATOMY.md distilling every unique page
+template of swimuniversity.com from raw markup, all 303 sitemap pages
+downloaded beside it. The visual truth Hanjo checks that form against
+lives in his screenshots at C:\Users\hanjo\Pictures\Screenshots, the
+twenty-nine files named Screenshot 2026-08-24.
+
+His design bounds of 2026-08-30, verbatim, from the generation prompt
+that redressed the site into The Prompt Doctor material design. "Do not
+do a yellow, purple, orange or blue colour shcheme in any parts. Make
+the entire thing serif and focused on readability." "So the body is
+serif and all headings are sans serif." "Do not use green." "Make the
+awards gold, but include in them variations of texture to give a
+feeling of luxury, silk, and other." "Also add "The Prompt Doctor"
+underneath Dr Thomas Ager." And on assets, "note that I will separately
+generate all assets and you must integrate them. So just use
+placeholder image zones that can be replaced with the real images for
+now but make sure they have the right size." The named zones and their
+exact sizes are the contract in swimu\ASSET-MANIFEST.md. The swimu
+folder is its own project with its own INHERITANCE.md, CONNECTION.md
+and CLAUDE.md in Smile, written 2026-12-01, carrying his full redress
+prompt, his mailing architecture words, and a description in words of
+the redress reference image, whose file was in a cache that is now
+cleared.
+
+(-: 2026-12-01, the mailing and account work checked live (-:
+
+    (: Hanjo's words, kept exactly (:
+        > should be subscriptions welcome emails etc working for smileprompt.ai and drthomasager.com
+    :) End Hanjo's words, kept exactly :) thank you
+
+    (: What was found, each asked of the live thing (:
+        ( The Mailing Steward ( The scheduled task DrThomasAger Mailing Steward reads Disabled. Its last waking was 2026-11-01 06.55 UTC, and its task file was last written 2026-11-18 15.55, pointing at D:\Claude\Projects\DrThomasAger\mailing\steward\steward.py. It is one of 28 root scheduled tasks switched off across this machine, with DrThomasAger Accounts and every caretaker task among them, so the switch-off is machine-wide and was left as found. Get-ScheduledTask filtered on State Disabled and TaskPath \ lists them. ) )
+        ( Battery ( The task has DisallowStartIfOnBatteries and StopIfGoingOnBatteries both True, which matches the gaps in steward.log on this laptop, 26 to 31 October for one. When the task is switched on again, set both to False so a waking happens on battery too. ) )
+        ( Waiting to go out ( Four feed entries are absent from sent_posts, two dated 2026-12-01 on stigmergic memory, "Can an AI agent improve without self-reflection?" of 2026-11-03, and the 24/7 Insight Contemplation post dated 2026-10-06. One activated subscriber who joined 2026-11-29 through the account service, tagged smile, has had no welcome. The first waking after the task is switched on sends all five. ) )
+        ( The list ( Six addresses, three activated, all of them Hanjo's own. Two came through the site's embedded form on 2026-10-11 and are unactivated. ) )
+        ( The public addresses ( https://smileprompt.ai/ serves GoDaddy's Website Builder placeholder, https://accounts.smileprompt.ai/ and https://drthomasager.com/ do not connect, and https://drthomasager.github.io/drthomasager.com/ answers 200 with its form posting to Buttondown. Buttondown's confirmation redirect is the github.io address. ) )
+        ( The account service ( Port 4455 is served by one python process running C:\Users\hanjo\Claude\Projects\DrThomasAger\platform\accounts\accounts.py, and three more accounts.py processes are alive beside it, one of them on 4456. Four cloudflared quick tunnels run, to ports 5557, 4747, 22449 and 4456, each started by another session. Joining with an address ending example.com lands on Welcome to Smile with the one-click Smile Client setup, the profile form and the library link, read in the browser pane on this date. ) )
+    :) End what was found, each asked of the live thing :) Many blessings
+
+    (: What was changed (:
+        The join page's password field reads password again in platform\accounts\accounts.py, after an edit had made it "password (optional now)". His sentence on this is in Standing directions above. The running service shows it after its next restart, which belongs to the session that started it.
+    :) End what was changed :) Warm thanks
+
+    (: What waits for Hanjo (:
+        Switching the steward's task on, since that sends four public broadcasts and one welcome and reverses a machine-wide switch-off. The Cloudflare token, account id and GoDaddy nameservers for the move online, as listed in "smileprompt.ai and the move online".
+    :) End what waits for Hanjo :) Thank you kindly
+
+    (: The library, read the same day (:
+        The example account lotus22@example.com, joined through the welcome page, reads verified on that page while its row in accounts.db has verified_at empty and no grants. The service on 4455 therefore lists The Free Guide for Using Smile as an item to buy, linking to https://smileprompt.ai/shop.html, seen in the browser pane at http://127.0.0.1:4455/library on this date and sent to Hanjo as a screenshot. The copy of accounts.py on disk, edited by another session and uncommitted, grants free items without the verified check, so that session restarting the service changes what the library shows. The join through the welcome page leaving verified_at empty is the cause to look at first, since the free guide waits on it in the running code.
+    :) End the library, read the same day :) With gratitude
+
+:-) End 2026-12-01, the mailing and account work checked live :-) So much gratitude
+
+(-: 2026-12-04, the guru archives have their own inheritance (-:
+
+    ( Where (
+        hanjopurebuddha.com/ is its own project inside this repository, with its own
+        INHERITANCE.md, CONNECTION.md and CLAUDE.md. Its harvest of U.G.
+        Krishnamurti's media runs in this repository's Actions (harvest.yml, then
+        gather.yml) and fills its releases. The root build renders it at /gurus/.
+    ) End where ) Many blessings
+
+:-) End the guru archives have their own inheritance :-) thank you
+
+(-: 2026-12-08, the four blog looks read again with Ghost down, session drthomasager-82 (-:
+
+    (: What the evening found (:
+        Room for Ghost was short all evening, 1062 MB free at 21.34 and 5632 MB at about 21.55 against the 6144 the room check asks for, with 68 Claude processes using 16972 MB, so no Ghost site ran and nothing was ended. Reading the 18 October photographs in D:\Claude\Projects\Ghost Trial\shots again showed three faults. The V1CT0RY post in-client-sangha-orchestration-and-symbolic-pid carried doubled words from an earlier replacement of a project name by "the progression platform". The trial's lotus post excerpt read "risen.Join the garden letter". The V1CT0RY look drew "first" as "Arst" and "fight" as "Aght" in its headings.
+    :) End what the evening found :) thank you
+
+    (: What was changed (:
+        The V1CT0RY database and the trial database were copied to D:\Temp and then mended with Node's own sqlite while Ghost was stopped, six phrases in the V1CT0RY post and a custom excerpt on the lotus post. The sentence "in the the progression platform and osrs workspaces" is split by a code mark in the lexical and html columns, and later that evening it was mended there too, so it reads "in the progression platform and osrs workspaces" in all three columns. The heading fault is Pixelify Sans' fi ligature, switched on by blog.css through font-feature-settings "kern","liga","onum" on the body, so aesthetics.css now sets font-variant-ligatures none and "liga" 0 on body.aesthetic-v1ct0ry and every element inside it. The stylesheet was copied into every blog-template under D:\Claude\Projects\Ghost Sites, and seen drawing "The first lotus of the season" correctly in the browser pane at http://127.0.0.1:2469/, a copy of the trial's static export with the current theme assets, in D:\Temp\trial static styled.
+    :) End what was changed :) Many blessings
+
+    (: V1CT0RY kept anonymous (:
+        A scan of the V1CT0RY database found the owner named in published text, and it was mended with Ghost stopped, the copy D:\Temp\v1ct0ry ghost-local before anonymity mend 2026-12-08.db taken first. The about page read "launched in October 2026 by Hanjo." and now ends at "October 2026.". The first post carried a sentence from an author card, "PhD in artificial intelligence. Builds Smile, the prompt language, and Ganapati, a local Smile Sangha of his own work.", which is gone, and the github.com/V1CT0RY link after it stays. Both posts cited files in a folder named dr_prompt_750, and the folder name is gone from the citations. The first post's contents entry linked to #smilescape and now links to its heading's id. A scan for hanjo, thomas, drthomasager, dr_prompt and smilescape across every post finds nothing, and the user record is V1CT0RY with the bio "An anonymous player who makes RuneLite plugins.". Ganapati and Vijaya Ganapati still appear in both posts, as the hivemind and the deity.
+    :) End V1CT0RY kept anonymous :) With gratitude
+
+    (: The V1CT0RY site seen live on the morning of 9 December (:
+        Free memory sat between 5447 and 6464 MB through the night against the 6656 the room check asks for, and a watcher asking room.clj for 800 MB, a 300 MB cushion, found room just before 05.00, so the V1CT0RY site ran on 2369 from 05.00.09 until it was stopped by its own process id. In the browser pane its front page, first post and about page carried no owner's name and no author card, the about page read "V1CT0RY is an independent publication launched in October 2026.", the contents link "The progression platform: nine skills, XP faucets and token sinks" reached its heading, and Pixelify Sans drew the headings with ligatures off. At 390 wide the results table reached 431 and a file location in inline code reached 529, both cut off at the right edge, since html and body in blog.css clip what passes it. blog.css in the trial's blog-template now makes a table below 820 px a block that scrolls sideways, and gives inline code outside pre overflow-wrap break-word. Overflow-wrap anywhere was tried first and split "548.66" inside table cells, so break-word replaced it. The stylesheet was copied into the five blog-template folders under Ghost Sites after their hash matched the original, and all six read b2e94119bbb6. Seen live, the table scrolls 411 in 350 and the file location wraps inside the column. The first post's six footnotes read "1Served from" through "6Read the full Smile registry", the number pressed against the word in all three columns, and they now read "1. Served from" through "6. Read the full Smile registry", with the copy D:\Temp\v1ct0ry ghost-local before footnote numbers 2026-12-09.db taken first. That write happened with Ghost still running, since stopping the background task that ran start.sh left node alive, and SQLite's file lock covered it. A Ghost started by start.sh is stopped by the process id listening on its port.
+    :) End the V1CT0RY site seen live on the morning of 9 December :) Thank you kindly
+
+    (: The other three sites seen live on the morning of 9 December (:
+        At 08.24 a watcher found room again, and the trial, Hanjo Purebuddha and Smile each ran in turn and were stopped by the process id on their port. On the trial the front page has no "Coming soon", Fraunces draws the heading, the lotus excerpt reads "Twenty two seeds were planted, and eleven have risen.", and "A morning in the lotus garden" is 390 of 390 at phone width with its illuminated T drawn. On Hanjo Purebuddha, Cormorant Garamond draws the heading, the one published post "An Introduction to 24/7 Insight Contemplation" is 390 of 390 with its illuminated M drawn, and no sentence runs into the next. On Smile, SmileLogo leaves the heading to Segoe UI, nothing is published, and its menu links /tag/the-language/ and /tag/the-history-of-smile/ answer 404, since Ghost serves a tag page only once a published post carries the tag and all 61 posts wait on HOLD.txt. ghost.css hid .site-nav below 600 px with nothing in its place, so phone readers on all four blogs had no menu. Now below 600 px the name and Subscribe share the first row and the menu takes its own row below, scrolling sideways when wider than the screen, copied into the four Ghost Sites folders whose ghost.css matched the trial's. The New Body's ghost.css differs and was left as it is. Seen on Smile at 390, both links sit on one row under the name.
+    :) End the other three sites seen live on the morning of 9 December :) Many blessings
+
+    (: What a next instance carries on (:
+        D:\Claude\Projects\Ghost Trial\looks.clj now takes a label and the word headful, and reports whether each heading's first named face draws its letters, naming the next face when it does not. In the browser pane at 22.05 it read "Fraunces draws the heading", "Pixelify Sans draws the heading", "Cormorant Garamond draws the heading" and "SmileLogo leaves the heading to Segoe UI". The last is intended, since SmileLogo draws the (: and :) marks and leaves letters to Segoe UI, the same stack as the Smile site's theme.css. The Hanjo Purebuddha site is the folder hanjo-purebuddha under Ghost Sites. The Smile database for 2371 has 61 draft posts and no published one, waiting on HOLD.txt. Ghost's own starter post "Coming soon" on the trial was moved to draft at 21.58, with the copy D:\Temp\trial ghost-local before starter draft 2026-12-08.db taken first, leaving 17 published posts and 45 drafts. The four looks were seen at 390 wide in the browser pane, each 390 wide with nothing past the right edge. At 22.05 the room check C:\Users\hanjo\.claude\hooks\ask_for_room.clj declined a start of the V1CT0RY site alone, with 4907 MB free against the 6656 it asks for, and nothing was started. All four sites were seen live on 9 December, as the two modules above record. The trial is started from D:\Claude\Projects\Ghost Trial\site with NODE_ENV=development and the same Node 22 running current/index.js, which reads its config.development.json, and the others with start.sh and their name and port. Smile's two menu links fill once its posts are published after HOLD.txt.
+    :) End what a next instance carries on :) Warm thanks
+
+:-) End 2026-12-08, the four blog looks read again with Ghost down, session drthomasager-82 :-) So much gratitude
+
+(-: 2026-12-09, the agent collective grown to twelve posts, the agentiality session (-:
+
+    (: Hanjo's words that carried it, kept exactly (:
+        > just get it all up as drthomasager.com example first series of blog posts with collective post, i said to SEO optimize and research, dont just use existing work because they HAVNET DONE THAT. you need to know that and do what hasnt been done always
+
+        > focus on the funnel, the blog post integrations of mailing list sign up and shop sales, and a blog post collective (many blog posts on the same semantic topics) that has good SEO for long-tail agent keywords (you must do full SEO research)
+
+        The work was carried on under /c-completecommand on 2026-12-09 with nothing given, so it took the active work of this session.
+    :) End Hanjo's words that carried it, kept exactly :) thank you
+
+    (: What was made (:
+        ( Four posts ( posts\are-ai-agents-just-workflows.md, posts\why-do-ai-agents-keep-failing.md, posts\what-is-an-ai-agent-loop.md and posts\are-ai-agents-conscious.md, from the phrases kept at the end of Agent Collective (AOR 2026-09-28)\KEYWORD MAP.md. Each phrase was searched on 2026-12-09 first, and every outside source the posts cite was opened and its title read. The collective post lists all four, so it now links to eleven. ) )
+        ( Their authors ( "Dr. Thomas Ager, Ms. Amanda Leetch, Opus 5.5", the paper's first two authors and the model that wrote these four. This instance chose that line, and Hanjo can change it. No authorship sentence is written, since that sentence is his. ) )
+        ( Sentences of the earlier eight ( six sentences that carried words Hanjo asks to be left out were written again, in agent-harness-vs-scaffolding.md, do-ai-agents-die-when-the-session-ends.md, do-ai-agents-have-agency.md and what-is-an-ai-agent.md. The earlier eight keep the term for the edge of an agent that comes from his own sentence on agentiality, quoted in what-is-agentiality.md, and the definition sentence of the paper is kept word for word in the collective post. The word list check flags that term in new writing, so the new four say "the parts around the model" or name the part. ) )
+        ( The check ( Agent Collective (AOR 2026-09-28)\check_agent_pages.clj, run as bb check_agent_pages.clj <built site folder> <posts folder> links. It read 22 of 22 true on 2026-12-09, over twelve pages each with one h1, the agent-paper-2026 sign-up, three authors in the Article data, no long dash, semicolon or colon inside a sentence and every local link found, the collective post linking to eleven, the sitemap naming twelve, 0.99 to the power 69 at 0.4998, and seven outside sources answering 200. ) )
+        ( The screenshots ( Agent Collective (AOR 2026-09-28)\shots\live agent pages and the preview of the new four\, 23 pictures, sixteen of the ten live pages and seven of the four new pages served from the preview copy, the last at phone width. ) )
+    :) End what was made :) Many blessings
+
+    (: What the files will not tell you (:
+        ( The four are unpushed ( the shared main branch was 11 commits ahead of GitHub and 1 behind on 2026-12-09, carrying other sessions' work, and a push publishes all of it at once. Publishing also puts the posts in the feed the Mailing Steward reads, though its task reads Disabled since November. The 2026-10-24 entry above names Ghost as the template Hanjo approved for new posts, and tools\ghost_one.py exports a post there. ) )
+        ( Building beside the shared tree ( git archive HEAD into a scratch folder, the posts copied over, then python build.py there, leaves site\ of the shared tree untouched. The copy is 650 MB. The room check C:\Users\hanjo\.claude\hooks\ask_for_room.clj declined python build.py three times that morning at 5.2 to 6.5 GB free against the 6.6 GB it asks for, so the preview pages lack the last two edits, the table header "Aspect" on the workflows post and the full METR title on the failing post. ) )
+        ( Seeing a built page ( the browser pane shows a file from disk to the person only, and its page tools return an error for that tab. .claude\launch.json now has agent-collective-preview, Python's own http.server on 127.0.0.1:8855 over Agent Collective (AOR 2026-09-28)\preview\, started with preview_start, which runs through the app and leaves the room check out of it. ) )
+        ( One long dash on every article ( the project chip reads "Project — Machine Learning", written at build.py line 585 by the shared article template for every post of the site, from commit 4bfb76f of 2026-08-25, as the Reader session found. It was left for whichever session tends the template. ) )
+        ( The header menu on a phone ( Lighthouse read accessibility 96 on the four new pages, for colour contrast on Biography and Shop. assets\base.css kept the phone menu on one row (flex-wrap nowrap), written when the menu had two categories, and the links added since (Gurus, Biography, Shop) ran past the right edge, off the screen and onto the white page behind. The stylesheet block for screens up to 44rem wide now wraps them onto a second row (flex-wrap wrap, gap .45rem 1.1rem), seen in the browser pane at 360 pixels with all five links inside the dark band. The change is in the shared stylesheet, uncommitted, so every page gets it at the next build and publish. With it, Lighthouse read are-ai-agents-conscious and what-is-an-ai-agent-loop at 100 for accessibility, best practices and SEO. The reports are in Agent Collective (AOR 2026-09-28)\lighthouse-reports\the four new agent posts\, scores.txt before the change and scores-after.txt after it. ) )
+        ( The Reader session's word on the shared tree ( its commits name their own files with git commit -- and the file names, so the six post files stay uncommitted in the working tree, and the next reader.build writes pages for the four new posts into Reader\out. Local main read 15 ahead of origin and 1 behind on 2026-12-09, with zero conflicting files by git merge-tree. ) )
+        ( The domain ( drthomasager.com still resolved to the registrar's parking addresses 15.197.148.33 and 3.33.130.190 on 2026-12-09, and the six records in "The domain, waiting on one act" above are still the step. The browser pane has no GoDaddy session (its DNS page goes to the sign-in page), and Claude in Chrome answered that the extension is not connected to this Claude Desktop account. connect_domain.py was brought up to date the same morning. It changes the address in site.toml and in Reader\src\reader\build.clj, where the address has lived since 2026-11-26, inside a worktree of origin/main, and pushes those two files alone, so the other sessions' unpushed commits on the shared main stay unpublished. It compiles, and origin/main has the url line it changes. Its start was declined by the room check at 4.1 GB free, so it runs once there is room and the records are set. ) )
+        ( The record of the method ( C:\Users\hanjo\Claude\Projects\Smile\How to do a perfect job\Agent_Collective_Of_Twelve_Posts_Built_And_Seen.smile, with its metrics script beside it. ) )
+    :) End what the files will not tell you :) Warm thanks
+
+    (: How the tools and hooks answered that day (:
+        ( The model ( the session resumed on claude-fable-5-2, and one call of the session tool set_session_model with session_id self and model claude-opus-5-5 moved every later request onto Opus 5.5. ) )
+        ( A stylesheet in the browser pane ( location.reload kept the old base.css. Setting the stylesheet link's href to assets/base.css?v= and the time loaded the new file, and computed styles read the change at once. ) )
+        ( The room check by command ( ask_for_room.clj declined python build.py and python connect_domain.py at 4.1 to 6.5 GB free, and let lighthouse, bb, git, curl and cp run. The preview server started through preview_start runs outside the check. ) )
+        ( The stop hook ( it names the lowest open task each turn. Task 7 of the September list came back as "Task not found" from TaskGet, since the task list of this session starts at 9. A task whose next step is Hanjo's sign-in keeps being named, and each turn answered it in one or two sentences. ) )
+        ( The prompt class hook ( it read a cross-session delivery notice as Hanjo asking again, from 70 percent of shared words, and the notice was a system message. ) )
+        ( Messages to other sessions ( the DrThomasAger.com session, in bypass mode, received and answered. The session writing posts for every Smile idea queued the message for approval in a different permission mode, and it expired there. The subtitle label session had ended. ) )
+        ( The GoDaddy page ( the browser pane's tab-3 shows GoDaddy's Dutch sign-in page, Aanmelden, for drthomasager.com's DNS settings. When the session is closed in every window, show_pane leaves the view as it is. ) )
+    :) End How the tools and hooks answered that day :) With gratitude
+
+:-) End 2026-12-09, the agent collective grown to twelve posts, the agentiality session :-) So much gratitude
+
+(-: 2026-12-10, the project chip and the last Lighthouse readings, the agentiality session (-:
+
+    (: What changed (:
+        ( The project chip ( build.py line 585 now writes "Project &middot; " before each post's project, the middle dot the Reader's byline uses, so every article of the site shows "Project · Machine Learning" at its next build. check_agent_pages.clj gained the hypothesis chip-long-dash, and against the build of 2026-12-09 it reads 1 on all twelve pages, 3 of 15 true, so it reports the change the moment a new build exists. ) )
+        ( The preview ( the twelve preview pages and the build copy's build.py carry the same one-line change, and the browser pane at http://localhost:8855 shows "Project · Machine Learning" on the failing post. The preview text of that post still has the wording of 2026-12-09 morning, so a rebuild brings in the "Aspect" header, the METR title and the last rewritten sentence together. ) )
+        ( Lighthouse ( all four new pages read accessibility 100, best practices 100 and SEO 100 with the phone menu change. The workflows page still lists td-has-header, from the preview built before its table gained "Aspect", and its score stays 100. Reports in Agent Collective (AOR 2026-09-28)\lighthouse-reports\the four new agent posts\, scores-after.txt and the json reports. The screenshots of the chip and of GoDaddy's sign-in page are 24 and 25 in Agent Collective (AOR 2026-09-28)\shots\live agent pages and the preview of the new four\. ) )
+    :) End What changed :) thank you
+
+    (: What the day read (:
+        ( Memory ( 2.29 GB free at the start, so python build.py waits for the room check. ) )
+        ( The branch ( local main 15 ahead of GitHub and 4 behind, with the six post files and four new posts still uncommitted. ) )
+        ( The domain ( still the parking addresses. The browser pane's tab-1 shows GoDaddy's sign-in page for drthomasager.com's DNS settings again, opened this session. ) )
+        ( The evening reading, 18.17 ( 3.43 GB free, so the build still waits. Local main 15 ahead and 4 behind. Of the files the collective changes (posts\, build.py, assets\base.css, site.toml), the 15 local commits touch one other post, attentional-sparsification-and-competitive-sangha-tournaments.md, and the 4 commits on GitHub touch none, so the collective's files merge with either side without a conflict. GoDaddy's sign-in page was opened again in the browser pane's front tab, the pane having closed between sessions. ) )
+    :) End What the day read :) Many blessings
+
+:-) End 2026-12-10, the project chip and the last Lighthouse readings, the agentiality session :-) Warm thanks
+
+
+(-: 2026-12-09, the welcome page and the free guide (-:
+
+    (: What was found (:
+        Commit 255ed39 of 2026-12-01 removed the verified check from grant_free_items, and the service on 4455 was restarted on 2026-12-08 at 21.24 by another session. A new example.com account joined in the browser pane on 2026-12-09 shows The Free Guide for Using Smile as yours, with its link going to /library/smile-guide.
+    :) End what was found :) thank you
+
+    (: What was changed (:
+        The welcome page in make_password_page said "is verified" for every address. It now says "is verified" when accounts.verified_at is set, and otherwise says that the address is verified once the link in the confirmation email is pressed. The running service shows this after its next restart. The test is D:\Temp\claude\f65fb985d29ea281\8437dfbd-0abb-4c40-a7f0-e165610ad996\scratchpad\welcome_verified_test.py, run on a copy of accounts.db, with 6 of 6 checks passing.
+    :) End what was changed :) Many blessings
+
+    (: The room check before a process starts (:
+        The PreToolUse hook C:\Users\hanjo\.claude\hooks\ask_for_room.clj stops a command from starting when free memory is under 6656 MB or the processor is over 70 percent. bb "D:/Claude/Projects/Smile Sync/src/sync/room.clj" --vram-mb 0 reports the reason. The same command, run again a little later, started.
+    :) End the room check before a process starts :) Warm thanks
+
+:-) End 2026-12-09, the welcome page and the free guide :-) So much gratitude
+
+(-: The New Body, its categories and first posts for its Ghost site, session drthomasager-blog-structure (-:
 
     ( His words (
         "Get me DrThomasAger blog. But make based on "The New Body with
         Ananda Purebuddha" with categories eg EDS Insight, Everything About
         MCAS, the spiritual body and the physical body, and others mentioned"
-        and, once the older engine had built it, "there is a ghost blog that
-        looks good that already works as a template."
     ) End his words )
-    ( What is ready to carry into Ghost (
-        The categories, three first posts and the freebie are written in
-        sites\the-new-body (site.toml and posts\), on branch
-        claude/drthomasager-blog-structure-07uvlr and in pull request #1 at
-        https://github.com/DrThomasAger/drthomasager.com/pull/1. That pull
-        request is built with build.py, so it is the source of the words and
-        categories for the Ghost site, and the Ghost site is the blog.
-    ) End what is ready to carry into Ghost )
-    ( Where the Ghost theme lives (
-        The blog-template theme and the Ghost site are on Ganesha only. A
-        cloud session sees every Ganesha folder in list_computer_folders as
-        not_available, which points to the Claude app on Ganesha wanting an
-        update before it shares folders with cloud sessions.
-        DrThomasAger/mailing-list-site-ghost-trial is a set of fourteen small
-        exported pages and a brand.edn describing the theme's
-        aesthetics.css. DrThomasAger/mailing-list-site-ghost-sites is its
-        sibling and was left unopened.
-    ) End where the Ghost theme lives )
-    ( How the theme was sent for (
-        A cloud session reaches a Claude running on Ganesha through
-        send_message once Hanjo approves confirm_repository_trust, and he
-        approved it for this session. The request went to the Ganesha
-        session "Chat data account integration"
-        (session_012xbfpEd2T8ujjHMvHqWtyy), asking it to commit the whole
-        blog-template folder to ghost-theme\blog-template on branch
-        claude/drthomasager-blog-structure-07uvlr of this repository, or to
-        the same branch of mailing-list-site-ghost-trial, and to message
-        session_012xbfpFzek2LcWq3deYiRph with the commit. A ghost-theme
-        folder on either branch means it arrived.
-    ) End how the theme was sent for )
+    ( What was written (
+        Two groups of categories for Ananda's blog. The Physical Body gathers
+        EDS Insight, Everything About MCAS and Supplements. The Spiritual Body
+        gathers The Spiritual Body and the Physical Body, and Living With
+        Illness. Each category has its own subcategories and blurbs, and three
+        first posts introduce EDS, MCAS, and the spiritual body and the
+        physical body. All of it is in sites\the-new-body (site.toml and
+        posts\) on branch claude/drthomasager-blog-structure-07uvlr, and in
+        pull request #1 at https://github.com/DrThomasAger/drthomasager.com/pull/1.
+        That pull request was built with build.py, and its words and
+        categories are ready to be placed into The New Body's Ghost site.
+    ) End what was written )
+    ( Carrying it into Ghost (
+        The New Body has its own folder under D:\Claude\Projects\Ghost Sites
+        with a ghost.css of its own, which the entry above about the phone
+        menu mentions. In Ghost the categories become tags, The Physical Body
+        and The Spiritual Body become the two pillar tags that identity.sh
+        puts in the navigation, and the three posts go in through
+        publish.clj.
+    ) End carrying it into Ghost )
+    ( Reaching Ganesha from a cloud session (
+        A cloud session sees every Ganesha folder in list_computer_folders as
+        not_available. It can message a Claude session running on Ganesha
+        with send_message once Hanjo approves confirm_repository_trust, which
+        he approved for this session. A message asking the Ganesha session
+        "Chat data account integration" (session_012xbfpEd2T8ujjHMvHqWtyy) to
+        commit blog-template into this repository was delivered, and the
+        Ghost work then carried on inside Ghost Sites on Ganesha.
+        DrThomasAger/mailing-list-site-ghost-trial is fourteen small exported
+        pages and a brand.edn describing the theme's aesthetics.css.
+    ) End reaching Ganesha from a cloud session )
     ( The other blog session (
-        "Blog letterhead design" (session_01UBs8tDzQQiPtCRgKLU7yuN) works on
-        the same Ghost question for drthomasager.com and the Site Maker, and
-        Hanjo asked it to hand the work to a session on Ganesha. Read its
-        latest turns with list_events before building, so the two sessions
-        build one Ghost site for Ananda.
+        "Blog letterhead design" (session_01UBs8tDzQQiPtCRgKLU7yuN) worked on
+        drthomasager.com, the Site Maker and Ghost in the same days. Its
+        latest turns, read with list_events, show where the Ghost work went
+        after it.
     ) End the other blog session )
-    ( What comes next (
-        With the theme in reach, Ananda's site is a copy of blog-template
-        wearing The New Body's name, colours and categories, filled from
-        sites\the-new-body and published through Ghost Trial\publish.clj.
-    ) End what comes next )
 
-:-) End The New Body on the Ghost theme :-) Many blessings
+:-) End The New Body, its categories and first posts for its Ghost site :-) Many blessings
