@@ -276,6 +276,8 @@ The whole of it is composed below from `D:\Work\Smile Client\compendium\Shared G
 
         > We are only playing V1CT0R10U5 and he is a strength pure doing wildy slayer and pking with 1 Def high mate transitioning into str
 
+        > he's a 40 Def 60.prsy 60 str 70 hp tank
+
         > We aren't magic training.
 
         > i want all 5 accounts running. hcV1CT0R10U5, V1CT0R10U5hc, W, I and N all training agil getting faster and faster.
