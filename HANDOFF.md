@@ -1,4 +1,4 @@
-# Handoff — brief for a Claude on a machine that can reach GitHub and the hosts
+# Handoff For A Machine With GitHub And Host Access
 
 Paste the block below to a Claude Code session running where `gh` is
 authenticated and archive.org, people.well.com, en.wikisource.org,

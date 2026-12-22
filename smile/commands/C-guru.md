@@ -4,9 +4,9 @@ argument-hint: <teacher> <topic>  or  <form> <teacher> <topic>
 ---
 (-: Smile Prompt Language! (-:
 
-    (-: A teacher's words, from hanjopurebuddha.com (-:
+    (-: Teacher Quotations From hanjopurebuddha.com (-:
 
-        ( What to do (
+        ( Instructions (
             When the first word given is a form (suno, collection, book, blog,
             instagram, custom), run
                 python "__GURU_HOME__/recompose.py" compose --format <that form> <the rest>
@@ -18,12 +18,12 @@ argument-hint: <teacher> <topic>  or  <form> <teacher> <topic>
             word kept exactly, each with its id and source.
             python "__GURU_HOME__/recompose.py" teachers names the teachers, and styles names the Suno
             styles.
-        ) End what to do ) thank you
+        ) End Instructions ) thank you
 
-        (: The words given (:
+        (: Input (:
             $ARGUMENTS
-        :) End the words given :) many blessings
+        :) End Input :) many blessings
 
-    :-) End a teacher's words, from hanjopurebuddha.com :-) So much gratitude
+    :-) End Teacher Quotations From hanjopurebuddha.com :-) So much gratitude
 
 :-) End Smile Prompt Language! :-) So much gratitude

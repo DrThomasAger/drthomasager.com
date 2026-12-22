@@ -45,7 +45,7 @@ with `recompose.py` and `smilecompose.py` underneath.
 `COVERAGE.md` names every set the archive holds, its count and what is not
 yet reached, recounted by `coverage.py` (and by `check.py`) at each run.
 
-## How it is built
+## Build Process
 
 ```
 python3 build.py        # renders site/ from teachers/
