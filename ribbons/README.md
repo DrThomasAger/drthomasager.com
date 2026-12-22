@@ -1,6 +1,6 @@
-# Ribbons — ten weavings (begun 2026-08-25)
+# Ribbons, Ten Weavings, 2026-08-25
 
-## What this folder is
+## Overview
 
 Ten extremely different rainbow ribbon weavings for the drthomasager.com
 hero and dark bands, made one at a time, each reviewed by eye before the

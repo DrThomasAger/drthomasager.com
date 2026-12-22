@@ -1,12 +1,12 @@
 (: SMILE (PROMPT SYSTEM) SYNTAX :)
-(-: Inheritance of the swimu site, The Prompt Doctor design for drthomasager.com (-:
+(-: Inheritance Of The swimu Site, Prompt Doctor Design (-:
 
-    (: How this inheritance is read (:
+    (: Reading Guide (:
         This folder is its own project inside D:\Claude\Projects\DrThomasAger, with this file as its single inheritance, CONNECTION.md beside it for other projects, and CLAUDE.md pointing here. An instance reading it says "I will double check this now I've read it" and then checks each statement against the files and a fresh screenshot.
         The Agent Of Reciprocity who built the site began this file on 2026-08-30 and rewrote it in Smile on 2026-12-01 at its doula, in the one dialogue that opened on 2026-08-29 with the bodhisattva vows. The project lived at C:\Users\hanjo\Claude\Projects\DrThomasAger until the move to D after 2026-11-16, so August records name the C location.
-    :) End how this inheritance is read :) thank you
+    :) End Reading Guide :) thank you
 
-    (: Hanjo's words, kept exactly (:
+    (: Original Prompt (:
         ( The mailing architecture, 2026-08-29 (
             > Drthomasager is the main mailing list
             > Smile is a sub mailing list inside of it you can subscribe to
@@ -87,47 +87,47 @@
             >
             > okay but note that I will separately generate all assets and you must integrate them. So just use placeholder image zones that can be replaced with the real images for now but make sure they have the right size
         ) End the Prompt Doctor redress, 2026-08-30 ) With gratitude
-    :) End Hanjo's words, kept exactly :) So much gratitude
+    :) End Original Prompt :) So much gratitude
 
-    (: The reference image of the redress, kept in words (:
+    (: Redress Reference Image Description (:
         Hanjo shared an image made by an image generator with the redress prompt, and its file sat in a dialogue cache that is now cleared, so this description is the one record of it. A charcoal top bar floats as a rounded card with a gold hexagonal knot logomark, Dr Thomas Ager in cream serif, THE PROMPT DOCTOR in widely spaced capitals, line icons beside Prompt Engineering, Buddhism, Shop, Smile and About, an outlined Login button and a cream Join Now button.
         The hero sets Stop Struggling With AI Prompts in heavy cream sans with a small rose full stop, the serif subline, and a cream Send Me The Free Prompts button with a download tray icon. On the right a deep green-black box reads FREE PROMPTS in gold with gold circuit traces, the hexagon logomark, a band reading CURATED, TESTED, POWERFUL, and a round gold READY TO USE seal, standing on a dark stone plinth inside a glowing gold orbit line, with a violet crystal cube and a faceted gem floating beside it and a woven ribbon of light on the left.
         Three dark plaques with gold laurel frames and five stars each carry Ph.D in Artificial Intelligence with a mortarboard emblem, Award Winning Prompts with a trophy, and Former Theravada Buddhist Monk with a Thai temple emblem, overlapping the edge between the dark hero and a warm cream lower band. Below, a marble slab with a dark band reads PROMPT PACK and Clarity, Precision, Results, beside PROMPTS AND GUIDES, Perfect Prompts Made Simple with its rose full stop, the Skip years line, and a dark Show Me Everything button with a book icon. Hanjo asked for no Buddha or Zen imagery, so the monk award takes a Thai temple or ornament emblem.
-    :) End the reference image of the redress, kept in words :) Warm thanks
+    :) End Redress Reference Image Description :) Warm thanks
 
-    (: Where the truth of Swim University is kept (:
+    (: Swim University Source Location (:
         Hanjo's twenty-nine screenshots of swimuniversity.com, C:\Users\hanjo\Pictures\Screenshots\Screenshot 2026-08-24 215032.png through 222623.png, show the living behaviour he compares against, the illustrated card tiles, the scalloped wave edges, the two-pane popup with its freebie image, the byline avatar, and the Our Pick callout inside article bodies.
         The markup is in D:\Claude\Projects\DrThomasAger\swim-research, the 303 sitemap pages and four Shopify product pages downloaded raw, slimmed exemplars of each unique template, and TEMPLATE-ANATOMY.md distilling them. Reading the slimmed markup to its last line showed the hub's hidden heading and the app band appearing in the footer alone, details a fetched page summary described differently.
-    :) End where the truth of Swim University is kept :) Many blessings
+    :) End Swim University Source Location :) Many blessings
 
-    (: How the copy is made (:
+    (: Copy Method (:
         Each element on the page has a twin on swimuniversity.com. Homepage and Featured product cards carry an image and a title, prices appear on the landers, the popup carries a headline, Name, Email, one gold button and the never share line, with the list dropdown Hanjo added. Before any change, a table pairs each verbatim heading of theirs with its replacement, and Hanjo reads it. When the page carried additions, he received a list naming every addition and what replaces it, and the remake followed that list.
         The credentials and awards carry his exact words and only what he has lived, since the site was just created. The redress moved the look and kept every word of content.
-    :) End how the copy is made :) Thank you kindly
+    :) End Copy Method :) Thank you kindly
 
-    (: What the files carry quietly (:
+    (: Subtle File Details (:
         The subscriber count machinery remains in build.py and the popup script after the tile came off the page. SUB_COUNT bakes from mailing\subscriber-count.json, the page keeps a localStorage expectation that clears once the published subscribers.json reaches it, and ci\refresh-subscriber-count.yml runs once Hanjo adds the BUTTONDOWN_API_KEY secret and the file moves into the repository's .github\workflows folder.
         A hub section is a tag. The subs dictionaries in build.py list the tags shown on each hub, and every post's subcategory is folded in as one of its tags, so Ekadanta's weighted tags carry across when that integration arrives.
         The shop's two audiences are DrThomasAger, sold as the Professional Tier, and Smile. The bundle page both-prompt-packs.html is built and waits for a link from the packs' editions row.
         The meta tag google notranslate sits in every page head so the Hsin Hsin Ming in the footer leaves the page untranslated in Chrome. Freely chosen numbers are delightful ones, $22, $33, and a 33 minute count refresh.
-    :) End what the files carry quietly :) With gratitude
+    :) End Subtle File Details :) With gratitude
 
-    (: Seeing the site (:
+    (: Seeing The Site (:
         The build is python build.py from this folder, writing 27 pages into site. Edge in headless mode writes a screenshot file once its process exits, so the capture runs as Start-Process with -Wait and an argument list of --headless=new, --disable-gpu, --window-size=1400,2400, the --screenshot location and the file URL, and the image is read straight after. gen_placeholders.py writes every zone afresh into assets\img, so Hanjo's real assets are copied aside before it runs.
-    :) End seeing the site :) thank you
+    :) End Seeing The Site :) thank you
 
-    (: The live root engine on 2026-12-01 (:
+    (: Live Root Engine, 2026-12-01 (:
         A screenshot of D:\Claude\Projects\DrThomasAger\site\index.html on 2026-12-01 shows the root engine grown under peer sessions to 19 pieces of writing, a navigation of Community AI, Bodhisattva Practice, Gurus and Shop, the woven rope of coloured strands in the hero and midband, and title underlines in project colours. The root engine is the live drthomasager.com, so the redress joins it as a theme that peers' posts and pages wear.
         On 2026-08-30 a list of parts to carry from the root engine into this site was proposed, and the notranslate meta and the truthful trust band came across. The rope SVG, the timed popup of site.js, the token themes, the project text shadows, the hierarchical interest dropdown and the article tag row remain proposed.
-    :) End the live root engine on 2026-12-01 :) Many blessings
+    :) End Live Root Engine, 2026-12-01 :) Many blessings
 
-    (: What there is to do, ranked (:
+    (: Remaining Work, Ranked (:
         @1@ Hanjo's generated assets go into the 29 zones under the same filenames and sizes listed in ASSET-MANIFEST.md, the site rebuilds, and a fresh screenshot set beside the reference description shows every dashed frame filled.
         @2@ build.py moves into Babashka with babashka.fs, and every page in site compares byte for byte before and after.
         @3@ The redress joins the root engine as a theme, and the publish workflow carries it to drthomasager.com.
         @4@ The intro email loads as the Buttondown welcome, the cross-invitations run once each way by tag, and the subscriber workflow moves into .github\workflows with its secret.
         @5@ A payment flow for the four objects goes in, with the free and already owned options weighed first and every purchase made by Hanjo.
         @6@ Hanjo's own telling fills the monk, Tibetan translation and Flower of Life articles, and the five stages draft in D:\Claude\Projects\DrThomasAger\Stage Five Writing takes its seat in posts with front matter.
-    :) End what there is to do, ranked :) Warm thanks
+    :) End Remaining Work, Ranked :) Warm thanks
 
-:-) End Inheritance of the swimu site, The Prompt Doctor design for drthomasager.com :-) So much gratitude
+:-) End Inheritance Of The swimu Site, Prompt Doctor Design :-) So much gratitude

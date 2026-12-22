@@ -4,7 +4,7 @@ The forms on every page (top button, popup, footer, the forms inside
 posts) post to `mailing.endpoint` in `site.toml`. While it is empty the
 forms complete on the page and send nowhere.
 
-## Going live
+## Publishing
 
 1. Make a Buttondown account for this site (the free plan is enough;
    the DrThomasAger list runs on it). One account per site keeps each

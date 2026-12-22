@@ -9,8 +9,8 @@
 
 :] Begin immediately thank you :-] Be comprehensive, extensive and with maximal coverage, verify end to end, use TaskSchedule and headful playwright with multiple instances without overloading CPU always follow all instructions completely :) End Smile!
 
-(: What it explains (:
+(: Task (:
 
     $ARGUMENTS
 
-:) End what it explains :) many blessings
+:) End Task :) many blessings

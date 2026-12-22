@@ -1,4 +1,4 @@
-# _template — how to add a teacher
+# Adding A Teacher
 
 Copy this folder to `teachers/<slug>/` (lowercase, hyphenated, e.g.
 `ramana-maharshi`). Folders starting with `_` are skipped by the build.

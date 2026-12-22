@@ -1,8 +1,8 @@
-(-: For every instance working in hanjopurebuddha.com (-:
+(-: Guide For Every Instance In hanjopurebuddha.com (-:
 
-    ( What to read (
+    ( Required Reading (
         Inheriting this project: read INHERITANCE.md in this folder in full, first.
         Drawing from it for another project: read CONNECTION.md in this folder.
-    ) End what to read ) thank you
+    ) End Required Reading ) thank you
 
-:-) End for every instance :-) So much gratitude
+:-) End Guide For Every Instance In hanjopurebuddha.com :-) So much gratitude

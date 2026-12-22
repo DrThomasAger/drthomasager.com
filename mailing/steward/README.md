@@ -1,6 +1,6 @@
 # The Mailing Steward (begun 2026-08-30)
 
-## What this folder is
+## Overview
 
 The caretaker of the drthomasager.com mailing list on Buttondown's
 free plan. Windows Task Scheduler wakes `steward.py` every hour
@@ -34,7 +34,7 @@ free plan. Windows Task Scheduler wakes `steward.py` every hour
 - The site's own feed is the only source of post-truth; the steward
   never reads `posts/` directly.
 
-## Hand tools
+## Manual Tools
 
 - `python steward.py`, one waking, logged to `steward.log`.
 - `python steward.py --status`, show memory and subscriber counts,

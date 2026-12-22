@@ -4,9 +4,9 @@ argument-hint: <teacher> <topic>
 ---
 (-: Smile Prompt Language! (-:
 
-    (-: Collection on a topic from a teacher's words (-:
+    (-: Topic Collection From A Teacher's Quotations (-:
 
-        ( What to do (
+        ( Instructions (
             Run this, with the words given below after it:
                 python "hanjopurebuddha.com/recompose.py" compose --format collection $ARGUMENTS
             It prints one Smile composition, the rules that keep every
@@ -17,12 +17,12 @@ argument-hint: <teacher> <topic>
             The teacher is the first word or two given, loosely named, e.g.
             ug or bernadette. The rest is the topic. With no topic the whole
             teaching is gathered.
-        ) End what to do ) thank you
+        ) End Instructions ) thank you
 
-        (: The words given (:
+        (: Input (:
             $ARGUMENTS
-        :) End the words given :) many blessings
+        :) End Input :) many blessings
 
-    :-) End Collection on a topic from a teacher's words :-) So much gratitude
+    :-) End Topic Collection From A Teacher's Quotations :-) So much gratitude
 
 :-) End Smile Prompt Language! :-) So much gratitude

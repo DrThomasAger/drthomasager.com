@@ -1,20 +1,20 @@
-(-: Paper Texture Review, the look of the DrThomasAger site and the history of Smile (-:
+(-: Paper Texture Review, DrThomasAger Site And Smile History (-:
 
-    ( What this folder is (
+    ( Folder Overview (
         An aesthetic review of the DrThomasAger site and the history of Smile
         series, and a paper texture for the writerly pages, kept here apart from
         the site and the drafts until Hanjo brings it in. Begun 2026-10-18 by
         Agent Of Reciprocity, session smile-96, while drthomasager-82 rewrote the
         posts. It may be kept, folded into the Blog Template, or let go.
-    ) End what this folder is ) thank you
+    ) End Folder Overview ) thank you
 
-    ( His words that set it (
+    ( Original Prompt (
         > i would like an aesthetic review on the drthomasager site including this blog, where we include subtle papery textures to add a writerly feel.
         > i want it to be white, but extremely extremely extremely low opacity paperyness
         > its cream rn so ugly4
-    ) End his words that set it ) Many blessings
+    ) End Original Prompt ) Many blessings
 
-    ( What is here (
+    ( Contents (
         @1@ paper.css, linked after blog.css. It makes the paper white #ffffff
         and the surfaces a neutral #f7f7f7 with rules #e6e6e6, and lays one
         fine neutral grey grain over the page at 6 percent, drawn as inline
@@ -24,9 +24,9 @@
         linked, to see it on real text.
         @3@ shoot.clj, which photographs the site's pages before and after
         paper.css at 1440 and 390 in light and night. It has not been run.
-    ) End what is here ) Warm thanks
+    ) End Contents ) Warm thanks
 
-    ( What the review found (
+    ( Review Findings (
         @1@ The cream. The Blog Template's paper is #f9f8f6 and its surface
         #f2f0ec, both warm, which read to Hanjo as cream. paper.css answers it.
         Bringing it in means changing those two values in
@@ -42,12 +42,12 @@
         corners.
         @4@ The series stylesheet uses only the template's own variables, so
         paper.css reaches it with no change to history.css.
-    ) End what the review found ) Thank you kindly
+    ) End Review Findings ) Thank you kindly
 
-    ( What would come next (
+    ( Next Steps (
         Linking paper.css from the Blog Template, so explore and the series turn
         white together, and moving the home page and older posts from Ink onto
         the Blog Template, so the whole site carries one writerly look.
-    ) End what would come next ) thank you
+    ) End Next Steps ) thank you
 
-:-) End Paper Texture Review, the look of the DrThomasAger site and the history of Smile :-) So much gratitude
+:-) End Paper Texture Review, DrThomasAger Site And Smile History :-) So much gratitude

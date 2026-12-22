@@ -1,6 +1,6 @@
-# Review Site — the consensus system, standing apart (2026-08-25)
+# Review Site, Consensus System, 2026-08-25
 
-## What this folder is
+## Overview
 
 A complete second build of the website carrying the professional-review
 consensus (Kavčič / Gyaltsen / Ostrowski), so it can be seen whole and
@@ -20,7 +20,7 @@ then deleted or transferred. Nothing here touches `../build.py`,
    thread; the five hues never appear larger than a chip.
 6. No captioning of the palette anywhere in the interface.
 
-## How it works
+## Process
 
 `build_consensus.py` imports the real engine (`../build.py`), overrides
 only the palette, the rope generator, and the output folder, appends

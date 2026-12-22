@@ -1,6 +1,6 @@
-(-: Connection, hanjopurebuddha.com, the guru archives (-:
+(-: Connection, hanjopurebuddha.com, The Guru Archives (-:
 
-    ( What another project can draw from here (
+    ( Resources For Other Projects (
         The verified words of U.G. Krishnamurti and Bernadette Roberts as Smile raw
         text, each line with its id, source and how far it is confirmed: the
         /C-guru commands (smile/commands, installed by smile/install.py) and
@@ -13,6 +13,6 @@
         in teachers/ug-krishnamurti/holdings.json. A template for an archive of any
         teacher in teachers/_template. INHERITANCE.md beside this file holds what
         the files leave unsaid.
-    ) End what another project can draw from here ) thank you
+    ) End Resources For Other Projects ) thank you
 
-:-) End connection, hanjopurebuddha.com :-) So much gratitude
+:-) End Connection, hanjopurebuddha.com, The Guru Archives :-) So much gratitude
