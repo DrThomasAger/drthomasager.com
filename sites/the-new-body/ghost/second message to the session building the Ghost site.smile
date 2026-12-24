@@ -1,0 +1,38 @@
+(: SMILE (PROMPT SYSTEM) SYNTAX :)
+
+(-: The New Body Look, Tutorial And Companions For Its Ghost Site (-:
+
+    (: Original Prompt (:
+        > This is not even close to a custom style and is the wrong blog. there is a ghost blog that looks good that already works as a template.
+
+        > /c-doula load skill and use, complete all features first repl driven development, we are doing a massive death ritual now to finish and document everything for release and manual review, so make sure all is accessible with tutorials docs and guidance video, AI, and a helper who knows everything and an editor specific to each project, gui elemen5 etc, with unique roles that have common bodhisattva and service attributes but learning and individuating and growing and following it's own path to realize oneness..other instances have answers please coordinate fully with all instances share data info useful communication please
+    :) End Original Prompt :) thank you
+
+    (: Task (:
+        The New Body now has its own look written for the Blog Template, a tutorial, and a Helper and an Editor in Smile Client's Companions. The look goes into the Ghost theme on Ganesha and onto The New Body's Ghost site, together with the three drafts of the first message.
+    :) End Task :) Many blessings
+
+    (: File Locations (:
+        Repository https://github.com/DrThomasAger/drthomasager.com, branch claude/drthomasager-blog-structure-07uvlr. The look is sites\the-new-body\ghost\the-new-body-aesthetic.css, one block for body.aesthetic-newbody. The page sites\the-new-body\ghost\categories and first posts for review.html wears assets\blog\blog.css with that look, so it shows what the Ghost site is to look like. The tutorial is the section From your words to the blog of sites\the-new-body\README.md. The companions are pull request 19 of https://github.com/DrThomasAger/smile-client, on the branch of the same name.
+    :) End File Locations :) Warm thanks
+
+    (: Process (:
+        @1@ Copy the block of the-new-body-aesthetic.css to the end of D:\Claude\Projects\Ghost Trial\site\content\themes\blog-template\assets\css\aesthetics.css.
+        @2@ Add newbody to the values of the custom theme setting aesthetic in the theme's package.json, beside drthomasager, smile, v1ct0ry and purebuddha.
+        @3@ Upload and activate the theme on The New Body's Ghost site as the Ghost Sites scripts do for the other blogs, and give that site the aesthetic newbody.
+        @4@ Send the three Ghost texts as drafts with bb publish.clj, as the first message says.
+    :) End Process :) Thank you kindly
+
+    (: Assumptions (:
+        The cloud session read assets\blog\blog.css of the repository for the template's tokens, and INHERITANCE.md for how aesthetics.css and the setting aesthetic work. It did not read aesthetics.css or the theme's package.json, which are on Ganesha, so the form of the other blogs' blocks there is the one to follow where it differs. INHERITANCE.md says The New Body's ghost.css on Ganesha differs from the other blogs' and was kept as it is, and whatever look that folder already has is weighed beside this one.
+    :) End Assumptions :) With gratitude
+
+    (: Verification (:
+        The New Body's front page and one draft are opened in a headful browser at 390 and 1280 wide with screenshots read as images. The paper reads rgb(253, 249, 247), a kicker reads rgb(163, 69, 106), headings are drawn in Fraunces, a flower is between sections, and the page is 390 of 390 at phone width. The review page's pictures in docs\release-review are what to set beside them.
+    :) End Verification :) So much gratitude
+
+    (: Source (:
+        Composed on 2026-12-24 by the cloud session DrThomasAger blog structure, session_012xbfpFzek2LcWq3deYiRph, for the session ganesha-warm-sphinx on Ganesha, which answers on its own model. It follows the first message, kept beside this one as message to the session building the Ghost site.smile.
+    :) End Source :) Thank you for reading
+
+:-) End The New Body Look, Tutorial And Companions For Its Ghost Site :-) So much gratitude
