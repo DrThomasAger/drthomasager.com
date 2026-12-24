@@ -38,10 +38,30 @@ video.
 ![The animist horizon parser](portal-2-the-animist-horizon-parser.jpg)
 ![The steering simulator](portal-3-the-steering-simulator.jpg)
 
+## The New Body, from a second cloud session
+
+Ananda's blog The New Body has its categories and its three first posts
+written and ready for its Ghost site, made between 26 November and
+24 December 2026. **Watch**
+[the-new-body-review-walk.mp4](the-new-body-review-walk.mp4), 40 s, or open
+the page it walks, `sites/the-new-body/ghost/categories and first posts for review.html`.
+
+| # | Feature | Where | Site | How to see it | Checked |
+|---|---|---|---|---|---|
+| 10 | The New Body's categories, two groups, five categories and twelve subcategories, with the three names Hanjo asked for kept as he wrote them | `sites/the-new-body/site.toml` | Ghost tags | the review page, where each name composed in the session has the mark Starting Place | headful walk 24 Dec, 5 of 5 true, `new-body-walk-checks.json` |
+| 11 | Three first posts as the text `Ghost Trial\publish.clj` reads, each a draft with its category, subcategory and group as tags | `sites/the-new-body/ghost/what-is-eds.md`, `what-is-mcas.md`, `the-spiritual-body-and-the-physical-body.md`, written by `to_ghost_text.clj` | Ghost | open any of the three | `bb to_ghost_text_test.clj`, 12 tests and 32 checks true, 24 Dec |
+| 12 | One page for reading all of it on a phone, day only | `sites/the-new-body/ghost/categories and first posts for review.html`, written by `review_page.clj` | records | the walk video and the pictures below | `bb review_page_test.clj`, 8 tests and 23 checks true, 24 Dec |
+
+<img src="new-body-1-the-categories.jpg" alt="The categories of The New Body at phone width" width="300"> <img src="new-body-2-the-first-posts.jpg" alt="The first posts of The New Body at phone width" width="300">
+
 ## What waits on the PC
 
 - **The New Body on Ghost**, with The Ultimate Supplement Stack as its freebie,
-  from `D:\Claude\Projects\Ghost Sites`.
+  from `D:\Claude\Projects\Ghost Sites`. Its three first posts are ready as
+  Ghost texts in `sites/the-new-body/ghost`, and a second Smile message with
+  their location went to the same PC session on 24 December and read
+  delivered. That message is kept beside them as
+  `message to the session building the Ghost site.smile`.
 - **The Site Maker on Ghost**, so one description gives a new Ghost site.
 
 Both went to the PC session *ganesha-warm-sphinx* on 24 December, in one
@@ -55,3 +75,9 @@ Template Is Ghost", has the detail.
 serves the built site on port 8877, walks the portal in a shown browser
 window with a caption for each part, and writes the video, the pictures and
 the checks. Under Linux it runs inside `xvfb-run`.
+
+`docs/release-review/walks/new-body-review-walk.mjs <sites/the-new-body/ghost> <out folder>`
+serves the review page on port 8844 and walks it the same way at phone
+width. Its recording has the page in the top left 390 by 844 of the frame,
+and `ffmpeg -i new-body-review-walk.webm -vf "crop=390:844:0:0,scale=780:1688:flags=lanczos" -c:v libx264 -pix_fmt yuv420p -movflags +faststart the-new-body-review-walk.mp4`
+makes the video kept here.
