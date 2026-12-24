@@ -1,0 +1,89 @@
+;; (: Turns each post of The New Body into the text Ghost Trial\publish.clj reads (:
+;;     bb to_ghost_text.clj from this folder writes one <slug>.md here for every post in ..\posts.
+;;     The front matter has title, slug, excerpt, tags, date, written and status draft, one key and
+;;     value a line, the same keys as Cybernetic Buddhism for AI Ethics\ghost\to_ghost_text.clj writes.
+;;     The first tag is the category from ..\site.toml, then the subcategory, then the group the
+;;     category belongs to, then the post's own tags. The slug is the post's file name.
+;;     A [[join: ...]] line belongs to the older build.py site and is left out, since the Ghost theme
+;;     has its own Subscribe. The posts in ..\posts are only read.
+;; :) End turns each post into the text publish.clj reads :) thank you
+(require '[babashka.fs :as fs] '[clojure.string :as str])
+
+(def here (fs/parent (fs/absolutize *file*)))
+(def site (fs/parent here))
+
+(defn groups-of
+  "site.toml text -> {category group}, read from the [roots] table."
+  [toml]
+  (let [roots (second (re-find #"(?s)\n\[roots\]\n(.*?)\n\[" (str "\n" toml)))]
+    (into {} (for [l (str/split-lines (or roots ""))
+                   :let [[_ group cats] (re-matches #"\"([^\"]+)\"\s*=\s*\[(.*)\]\s*" l)]
+                   :when group
+                   [_ cat] (re-seq #"\"([^\"]+)\"" cats)]
+               [cat group]))))
+
+(defn categories-of
+  "site.toml text -> {subcategory category}, read from the [categories.\"A\".subs.\"B\"] headers."
+  [toml]
+  (into {} (for [[_ cat sub] (re-seq #"(?m)^\[categories\.\"([^\"]+)\"\.subs\.\"([^\"]+)\"\]" toml)]
+             [sub cat])))
+
+(defn front-and-body
+  "post text -> [front matter as a map of strings, body]."
+  [s]
+  (let [[_ fm body] (re-matches #"(?s)---\n(.*?)\n---\n(.*)" s)]
+    [(into {} (for [l (str/split-lines fm)
+                    :let [[_ k v] (re-matches #"(\w+):\s*(.*)" l)]
+                    :when k]
+                [k (str/trim v)]))
+     body]))
+
+(defn tags-for
+  "Category, subcategory, group, then the post's own tags, each once, whatever its letter case."
+  [m category-of group-of]
+  (let [sub (m "subcategory")
+        cat (category-of sub)
+        own (map str/trim (str/split (or (m "tags") "") #","))]
+    (->> (concat [cat sub (group-of cat)] own)
+         (remove str/blank?)
+         (reduce (fn [seen t] (if (some #(= (str/lower-case %) (str/lower-case t)) seen) seen (conj seen t))) []))))
+
+(defn ghost-body
+  "The post's body with every [[join: ...]] line left out, ending in one newline."
+  [body]
+  (str (->> (str/split-lines body)
+            (remove #(re-matches #"\s*\[\[join:.*\]\]\s*" %))
+            (str/join "\n")
+            str/trimr)
+       "\n"))
+
+(defn ghost-text
+  "One post as the text publish.clj reads."
+  [slug m body category-of group-of]
+  (str "---\n"
+       "title: " (m "title") "\n"
+       "slug: " slug "\n"
+       "excerpt: " (m "description") "\n"
+       "tags: " (str/join ", " (tags-for m category-of group-of)) "\n"
+       "date: " (m "date") "\n"
+       (when (m "written") (str "written: " (m "written") "\n"))
+       "status: draft\n"
+       "---\n"
+       (ghost-body body)))
+
+(defn convert-all
+  "Writes <slug>.md beside this script for every post, and returns what it wrote."
+  []
+  (let [toml (slurp (fs/file site "site.toml") :encoding "UTF-8")
+        category-of (categories-of toml)
+        group-of (groups-of toml)]
+    (vec (for [p (sort (fs/glob (fs/path site "posts") "*.md"))
+               :let [slug (str/replace (str (fs/file-name p)) #"\.md$" "")
+                     [m body] (front-and-body (slurp (fs/file p) :encoding "UTF-8"))
+                     out (fs/file here (str slug ".md"))]]
+           (do (spit out (ghost-text slug m body category-of group-of) :encoding "UTF-8")
+               {:slug slug :tags (tags-for m category-of group-of)})))))
+
+(when (= *file* (System/getProperty "babashka.file"))
+  (doseq [{:keys [slug tags]} (convert-all)]
+    (println "Wrote" (str slug ".md") "with tags" (str/join ", " tags))))

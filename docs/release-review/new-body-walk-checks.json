@@ -1,0 +1,34 @@
+[
+  {
+    "ok": true,
+    "n": "nothing on the page is wider than the phone window",
+    "m": [
+      375,
+      390
+    ]
+  },
+  {
+    "ok": true,
+    "n": "five categories are drawn",
+    "m": 5
+  },
+  {
+    "ok": true,
+    "n": "the three names asked for have no mark",
+    "m": [
+      "EDS Insight",
+      "Everything About MCAS",
+      "The Spiritual Body and the Physical Body"
+    ]
+  },
+  {
+    "ok": true,
+    "n": "three drafts are drawn",
+    "m": 3
+  },
+  {
+    "ok": true,
+    "n": "no error on the page",
+    "m": []
+  }
+]
