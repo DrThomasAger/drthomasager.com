@@ -1,0 +1,20 @@
+[
+  {
+    "ok": true,
+    "n": "the title is drawn",
+    "m": "Cybernetic Buddhism for AI Ethics — (: Smile (Special Prompt Language (:"
+  },
+  {
+    "ok": true,
+    "n": "the depth slider changes its label",
+    "m": [
+      "d = 3",
+      "d = 10"
+    ]
+  },
+  {
+    "ok": true,
+    "n": "no error on the page",
+    "m": []
+  }
+]
