@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Book with chapters
 topic: love, sex, pleasure and happiness
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q7660d023, qb0c876bc, q37d40528, q1fb36c86, q3646651d, qc032db3b, q9a924078, q21e36727, qd70eb646, qc70b22b1, q59326449, qfd63f8c6, q3b41db6a, q4fd55d91, q39d01d99, qc852ca7b, qa86cd51d, qfc5867cf, qcb9a4286, q7fad3985, qb5941095, q39067cd0, q5e5b2970, q40cf79f3, q0997ce6d, qa56a998d, qba7b8f15, q3814bcc6, q93823c44
 pillar: love-sex-and-pleasure
 description: A book of U.G. Krishnamurti's own words on love, sex, pleasure, happiness, peace and charity, in seven chapters, every quotation sourced and checked.

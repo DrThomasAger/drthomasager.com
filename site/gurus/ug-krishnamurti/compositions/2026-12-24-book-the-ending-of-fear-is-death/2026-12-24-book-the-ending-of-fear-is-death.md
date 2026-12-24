@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Book with chapters
 topic: fear and death
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qc774741b, q4f2c81d1, q1676a73f, qd70eb646, q3148c69a, q086ab55c, qe06bf8ca, qe27976db, q95f072f5, qd42e2a22, q39d01d99, qa86cd51d, q71efd67f, q5f1205b6, qbdce9d7f, q25e43852, q190abbe4, q181d741b, q6fe326b5, qbd6fe67c, qbb683516, q1a68f39e, qa56a998d, q37d40528, qad57ce7d, qc0edce3e, qe646b0ed, q4b30cd75, qc94ba81d, q118b8994, q64b3e681, q1c893a18, qd2169deb, q68c996ce, q1e9233a1, qd9402af0, q77f34910, q41a1cd4e, qb87a576d
 pillar: fear-and-death
 description: A book of U.G. Krishnamurti's verified words on fear, death, sorrow and courage, in eight chapters, from the self born of fear to his last days.

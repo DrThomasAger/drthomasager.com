@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: the biology of enlightenment
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q8d5ee424, qe646b0ed, qc0edce3e, q4b30cd75, q37d40528, qad57ce7d, qdc4e8ecb, q7a1ee58c, q2c9515a2, q2878603e, q39067cd0, q7f2ee6c3, q42bd7292, q59326449, q092c85d7
 pillar: the-body
 description: U.G. Krishnamurti said his 1967 change was biological, a calamity in the body and never a spiritual attainment. His own words on the biology of enlightenment.

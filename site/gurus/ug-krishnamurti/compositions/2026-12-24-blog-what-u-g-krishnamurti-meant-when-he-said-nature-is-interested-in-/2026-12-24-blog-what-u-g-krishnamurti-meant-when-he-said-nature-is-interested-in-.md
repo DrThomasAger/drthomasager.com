@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: nature, survival and reproduction
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q42bd7292, q7f2ee6c3, qb2f92764, q0997ce6d, qc70b22b1, q59326449, q870d1afa, q66516e8f, q4895987b, q1985d54c, qbb683516, q1a68f39e, q6fe326b5, qbe66ba38, qde44a012, q93823c44, qcd6ff1c7, qbb1ee524
 pillar: the-body
 description: U.G. Krishnamurti said nature is interested in only two things, to survive and to reproduce. His own words on the body, cells, sex, culture and purpose.

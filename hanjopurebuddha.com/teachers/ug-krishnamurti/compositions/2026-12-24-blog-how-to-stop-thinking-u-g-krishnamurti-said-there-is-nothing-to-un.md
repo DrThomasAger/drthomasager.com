@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: thought and the mind
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q1c893a18, q00193fb7, q62dd75b6, q07528773, q2c9515a2, q181d741b, q7f620b02, q3987c101, qd05c2db1, q64ffef08, q9c460863, q03c8d952, q9cf31b1c, qe646b0ed, qc94ba81d, q01ae8cf2, q93a61f20, q6f33cc13, q77d45a2c, q71efd67f, qbe66ba38, q77f34910, qd9a45360
 pillar: thought-and-the-mind
 description: Can you stop thinking? U.G. Krishnamurti said no, that meditation is self-centred, and that there is nothing to understand. His verified words on not knowing.

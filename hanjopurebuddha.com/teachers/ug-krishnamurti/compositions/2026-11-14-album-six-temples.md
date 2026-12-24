@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Album
 topic: six Indian enlightenment traditions and their deities
 date: 2026-11-14
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes:
 ---
 

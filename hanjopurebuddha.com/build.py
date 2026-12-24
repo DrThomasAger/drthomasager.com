@@ -86,6 +86,7 @@ def md_lite(text):
     lists, blockquotes, tables, links, emphasis, code."""
     import html as _h
     out, para, lst, quote, table = [], [], None, [], []
+    ordered = False
     def inline(s):
         s = _h.escape(s)
         s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
@@ -96,9 +97,9 @@ def md_lite(text):
         s = re.sub(r"(?<![\"'>=])(https?://[^\s<)]+)", r'<a href="\1" target="_blank" rel="noopener">\1</a>', s)
         return s
     def flush():
-        nonlocal para, lst, quote, table
+        nonlocal para, lst, quote, table, ordered
         if para: out.append("<p>" + inline(" ".join(para)) + "</p>"); para = []
-        if lst: out.append("<ul>" + "".join(f"<li>{inline(i)}</li>" for i in lst) + "</ul>"); lst = None
+        if lst: tag = "ol" if ordered else "ul"; out.append(f"<{tag}>" + "".join(f"<li>{inline(i)}</li>" for i in lst) + f"</{tag}>"); lst = None
         if quote: out.append("<blockquote><p>" + inline(" ".join(quote)) + "</p></blockquote>"); quote = []
         if table:
             rows = [r for r in table if not re.match(r"^\|?\s*-", r)]
@@ -117,9 +118,11 @@ def md_lite(text):
         elif line.startswith(">"):
             if para or lst or table: flush()
             quote.append(line.lstrip(">").strip())
-        elif re.match(r"^\s*[-*] ", line):
-            if para or quote or table: flush()
-            lst = (lst or []) + [re.sub(r"^\s*[-*] ", "", line)]
+        elif re.match(r"^\s*(?:[-*]|\d+\.) ", line):
+            num = bool(re.match(r"^\s*\d+\. ", line))
+            if para or quote or table or (lst and num != ordered): flush()
+            ordered = num
+            lst = (lst or []) + [re.sub(r"^\s*(?:[-*]|\d+\.) ", "", line)]
         elif not line.strip():
             flush()
         else:
@@ -469,7 +472,6 @@ def build_teacher(folder, out_root=None):
     common = {"__NAME__": name, "__DATES__": dates, "__ONELINE__": one, "__FONT_LINK__": font_link(meta), "/*__TEACHER_STYLE__*/": teacher_style(meta)}
     fc = forum_conf(meta)
     home_url = page_url(slug)
-    author = SITE_CONF.get("author") or ""
     about = {"@type": "Person", "name": name, **({"sameAs": meta["same_as"]} if meta.get("same_as") else {})}
 
     # compositions, read first so the theme pages and the quote pages can name them
@@ -487,7 +489,7 @@ def build_teacher(folder, out_root=None):
         first = body.lstrip().splitlines()[0] if body.strip() else ""
         if first.lstrip("# ").strip() == title.strip():
             body = body.lstrip()[len(first):].lstrip("\n")
-        comps.append({"name": cname, "title": title, "format": fm.get("format", ""), "topic": fm.get("topic", ""), "date": fm.get("date", ""), "model": fm.get("model", ""),
+        comps.append({"name": cname, "title": title, "format": fm.get("format", ""), "topic": fm.get("topic", ""), "date": fm.get("date", ""), "model": " and ".join(a.strip() for a in (fm.get("authors") or ", ".join(SITE_CONF.get("authors") or [])).split(", ")),
                       "pillar": fm.get("pillar", ""), "description": fm.get("description") or plain_text(body), "keywords": fm.get("keywords", ""), "file": f, "body": body})
     pillars = read_pillars(folder, quotes, comps)
     pmap = {p["slug"]: p for p in pillars}
@@ -589,7 +591,7 @@ def build_teacher(folder, out_root=None):
         kind = LD_TYPE.get(c["format"], "CreativeWork")
         ld = [{"@context": "https://schema.org", "@type": kind, ("headline" if kind == "BlogPosting" else "name"): c["title"], "description": c["description"],
                "datePublished": c["date"], "url": curl, "about": about, "inLanguage": "en", **({"keywords": c["keywords"]} if c["keywords"] else {}),
-               **({"author": {"@type": "Person", "name": author}} if author else {}), **({"isPartOf": {"@type": "CollectionPage", "name": p["title"], "url": page_url(slug, f"themes/{p['slug']}/")}} if p else {})},
+               "author": [{"@type": "Person" if i == 0 else "Organization", "name": a} for i, a in enumerate(SITE_CONF.get("authors") or [])], **({"isPartOf": {"@type": "CollectionPage", "name": p["title"], "url": page_url(slug, f"themes/{p['slug']}/")}} if p else {})},
               crumbs_ld([(name, home_url)] + ([("Themes", page_url(slug, "themes/")), (p["title"], page_url(slug, f"themes/{p['slug']}/"))] if p else []) + [(c["title"], curl)])]
         faq = faq_of(c["body"])
         if faq:

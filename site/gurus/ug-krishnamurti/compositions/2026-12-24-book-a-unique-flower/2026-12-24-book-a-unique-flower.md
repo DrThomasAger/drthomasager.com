@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Book with chapters
 topic: the body and its intelligence
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q37d40528, qad57ce7d, qe646b0ed, q8d5ee424, qc0edce3e, q4b30cd75, qdc4e8ecb, q7a1ee58c, q2878603e, q42bd7292, q7f2ee6c3, q0997ce6d, q1a17d2c4, qb2f92764, q39067cd0, q59326449, qc70b22b1, qc852ca7b, q66516e8f, q7f620b02, qcc9c525e, q441961c4, qa095f585, q7969abd0, q6f67c3f2, qb324ba7b, q4b9ab831, q8017e676, q762cadb3, q6fe326b5, q1676a73f, qbb683516, q1a68f39e, qb87a576d, q8233c2a7, q870d1afa, qde44a012, qbe66ba38, q4895987b, q1985d54c, q85310fad, q93823c44, qb4728a46, q3987c101, qc94ba81d
 pillar: the-body
 description: A book of U.G. Krishnamurti's own words on the body in eight chapters, from the calamity of 1967 to the senses, doctors, death and nature's unique flowers.

@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: the self and the search, there is no self
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q1c8788f6, q00193fb7, q95f072f5, qd829349e, qd28dac6d, q69f83f72, qcb7d8a47, q6bc8c471, q05850b19, qc774741b, qde931de1, q086ab55c, q07528773, q62dd75b6, q39483a5d, qbe66ba38, qde44a012, q870d1afa, qb1981622
 pillar: the-self-and-the-search
 description: What U.G. Krishnamurti meant by there is no self, in his own words. Thought is you, the self is fear, and there is no Atman or self-realization to be found.

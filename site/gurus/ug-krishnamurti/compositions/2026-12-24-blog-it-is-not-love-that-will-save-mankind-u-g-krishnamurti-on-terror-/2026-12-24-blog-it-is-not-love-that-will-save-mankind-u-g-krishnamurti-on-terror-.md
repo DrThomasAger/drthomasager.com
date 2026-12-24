@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: love, terror and survival in society
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qa56a998d, q40cf79f3, qc032db3b, q0997ce6d, q3814bcc6, qba7b8f15, q2d12cceb, q5f1205b6, q8d5e7e71, qa96fd115, qcbb3c5aa, qbc15d529, qd74b2e4b, qcc769ade, qbee19952, qaccf09f3, q828c848c, qea9473ac
 pillar: society-culture-and-violence
 description: U.G. Krishnamurti said it is not love that will save mankind but the terror of extinction. His words on love as division, survival, God, nations and money.

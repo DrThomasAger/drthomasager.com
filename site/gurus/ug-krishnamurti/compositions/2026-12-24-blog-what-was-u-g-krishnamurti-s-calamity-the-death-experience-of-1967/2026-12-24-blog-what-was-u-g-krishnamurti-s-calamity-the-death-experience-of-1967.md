@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: the calamity as death
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q37d40528, qad57ce7d, qc0edce3e, qe646b0ed, q4b30cd75, q41a1cd4e, qc94ba81d, q2c9515a2, qfc6d0e49, q2878603e, qd70eb646, qc774741b, q6fe326b5, qbb683516, q181d741b, q77f34910
 pillar: fear-and-death
 description: In July 1967 U.G. Krishnamurti's body went through what he called the calamity, a physical death and return. His own words on what happened and why.

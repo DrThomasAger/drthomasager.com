@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: U.G. Krishnamurti and Jiddu Krishnamurti
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qb0c876bc, q87a66997, qe6277a45, q45036753, q2878603e, q37d40528, q55b7359d, q93a61f20, q01ae8cf2, qdcc7dd8b, qb7fe3c01, q406d4a93
 pillar: gurus-religion-and-god
 description: U.G. Krishnamurti and Jiddu Krishnamurti were not related. How they met in Adyar, why U.G. said he wasted seven years, and what happened at Saanen in 1967.

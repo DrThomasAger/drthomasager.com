@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Book with chapters
 topic: thought and the mind
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q6a9a1403, q7a1ee58c, q00193fb7, qdc4e8ecb, qb4728a46, q6bc8c471, q9c3dac12, q1c8788f6, q69f83f72, qd28dac6d, qe27976db, q95f072f5, qc774741b, qe06bf8ca, q62dd75b6, q07528773, q989dde8c, qf42bae73, q4f2c81d1, qbdce9d7f, q5f1205b6, q8d5e7e71, q762cadb3, q1985d54c, qbc15d529, qa96fd115, q118b8994, q64b3e681, qd2169deb, q1c893a18, q66516e8f, qd1cb605c, q241d3a5e, q71efd67f, q9e846fe8, q4c3e36cf, qd8034757, q044d9da9, qfb105fa5, qfd63f8c6, qc70b22b1, q01ae8cf2, q93a61f20, q3987c101, q7f620b02, q6f33cc13, q77d45a2c, q406d4a93, qd05c2db1, q64ffef08, q9c460863, q03c8d952, q9cf31b1c, q39483a5d, qc94ba81d, qbe66ba38, q77f34910
 pillar: thought-and-the-mind
 description: A book of U.G. Krishnamurti's verified words on thought, memory and the mind in eight chapters, from Mind is a Myth, Thought is Your Enemy and No Way Out.

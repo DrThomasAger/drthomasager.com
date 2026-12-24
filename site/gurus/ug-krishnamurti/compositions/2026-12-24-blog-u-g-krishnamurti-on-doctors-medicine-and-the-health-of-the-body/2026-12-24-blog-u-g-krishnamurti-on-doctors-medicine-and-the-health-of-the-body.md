@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: doctors, medicine and health
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q6f67c3f2, qb324ba7b, qa095f585, q7969abd0, q762cadb3, qcc9c525e, q441961c4, q4b9ab831, q8017e676, q4895987b, qa8d80bc5, q39067cd0, qb87a576d, q8233c2a7, q85310fad, q1a17d2c4
 pillar: the-body
 description: U.G. Krishnamurti said all doctors should be shot, yet advised no one to avoid a doctor. His own words on medicine, science, health and what the body needs.

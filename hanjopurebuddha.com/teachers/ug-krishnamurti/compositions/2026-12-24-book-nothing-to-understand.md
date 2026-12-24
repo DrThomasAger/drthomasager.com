@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Book with chapters
 topic: the self and the search
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q585101a0, q2c9515a2, q3b41db6a, qd829349e, q2959c7d4, qd28dac6d, q1c8788f6, q00193fb7, q95f072f5, qcb7d8a47, q6bc8c471, q05850b19, qc774741b, qde931de1, qe06bf8ca, q086ab55c, q3148c69a, q62dd75b6, qb5941095, qba6902b4, q7fad3985, q07528773, q64b3e681, qfd63f8c6, qb7fe3c01, q241d3a5e, q45036753, q85310fad, q406d4a93, qe6277a45, qb4eaccd2, q870d1afa, qde44a012, qb2f92764, qd1cb605c, qcb9a4286, qf440d043, q1e9233a1, q77f34910, qbe66ba38, q3173b5b8, qfc6d0e49, q16c5e496, qd05c2db1, q39483a5d, qad57ce7d, q8d5ee424, q7f2ee6c3, q1a17d2c4
 pillar: the-self-and-the-search
 description: A book of U.G. Krishnamurti's verified words on the self and the spiritual search, in eight chapters, from seven years of sadhana to the end of the search.

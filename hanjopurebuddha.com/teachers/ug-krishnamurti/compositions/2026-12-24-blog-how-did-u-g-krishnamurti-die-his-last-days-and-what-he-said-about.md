@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: death
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qb87a576d, q68c996ce, qa86cd51d, q41a1cd4e, q6fe326b5, qbd6fe67c, qbb683516, q1a68f39e, q25e43852, q190abbe4, qd2169deb, q7f620b02, qc0edce3e, qc94ba81d
 pillar: fear-and-death
 description: U.G. Krishnamurti died at Vallecrosia, Italy, on 22 March 2007 after refusing treatment. His last weeks, My Swan Song, and what he said about death.

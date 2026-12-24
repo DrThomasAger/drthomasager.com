@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Suno song
 topic: Six Temples, 4, Ganesha: the search
 date: 2026-11-14
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q406d4a93, q8305f222, q55b7359d, q2c9515a2, qd39fb8fe, qe06bf8ca, q45036753, q3173b5b8, q1e9233a1, qfc6d0e49, q39d01d99, q6f33cc13, q87a66997, qb7fe3c01, q85310fad, q241d3a5e, q68aa6bb3, q62dd75b6, qb5941095, q64b3e681, q08a43a02, qd05c2db1, qbddfe57f, qd9402af0, qcb9a4286
 ---
 

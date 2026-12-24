@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: the self and the search, seeking
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qfc6d0e49, q16c5e496, q2c9515a2, q3173b5b8, q3b41db6a, qcb9a4286, qad57ce7d, qe06bf8ca, q3148c69a, qd1cb605c, qb7fe3c01, q241d3a5e, q45036753, q85310fad, q406d4a93, qd05c2db1, q77f34910, qe6277a45, qbb1ee524, qde44a012
 pillar: the-self-and-the-search
 description: U.G. Krishnamurti on seeking and why the search ends. In his own words, the search kept him from the natural state and there is no such thing as enlightenment.

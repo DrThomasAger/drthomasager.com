@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: the natural state and the calamity
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qb0c876bc, q585101a0, q2c9515a2, q76f1764e, q2878603e, q092c85d7, q1fb36c86, qc0edce3e, q8d5ee424, qe646b0ed, q9aa9e10b, q4b30cd75, qdc4e8ecb, qfb105fa5, q9cf31b1c, q08a43a02, q93a61f20
 pillar: the-natural-state
 description: What happened to U.G. Krishnamurti in July 1967 in Saanen, the seven days he called the calamity, told through his own words on the body and the senses.

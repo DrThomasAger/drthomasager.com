@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Book with chapters
 topic: society, culture and violence
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q870d1afa, qde44a012, q9c3dac12, q77d45a2c, qd42e2a22, q6fe326b5, qa8d80bc5, qb2f92764, q8d5e7e71, q1985d54c, qf9704722, q762cadb3, qba7b8f15, q2d12cceb, qa96fd115, qcbb3c5aa, qb5941095, qc032db3b, q74cba27f, q3814bcc6, q5f1205b6, qa1859f82, q0997ce6d, qa56a998d, q40cf79f3, qb253e5d0, qac8b2fca, qfd63f8c6, q7f620b02, qd9a45360, q88d291eb, qbc15d529, qd74b2e4b, qcc769ade, qbee19952, qa095f585, qaccf09f3, q828c848c, qea9473ac, qb4eaccd2, q93823c44, q01ae8cf2
 pillar: society-culture-and-violence
 description: A book of U.G. Krishnamurti's own words on society, culture and violence, in eight chapters, from the single mold of culture to the human jungle and love.

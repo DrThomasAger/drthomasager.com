@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: culture and society
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q870d1afa, qde44a012, qd42e2a22, q6fe326b5, q9c3dac12, q77d45a2c, qb4eaccd2, qfd63f8c6, qb253e5d0, qac8b2fca, q7f620b02, q93823c44, qa8d80bc5, qb2f92764, q01ae8cf2, qbb1ee524
 pillar: society-culture-and-violence
 description: U.G. Krishnamurti on culture said nature makes unique individuals and culture forces them into a single mold. His words on society, morality and children.

@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: the natural state and the calamity
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qe646b0ed, q8d5ee424, q9cf31b1c, q2878603e, q76f1764e, q2c9515a2, q181d741b, q07528773, q7fad3985, qcb9a4286, qf440d043, q3173b5b8, q1e9233a1, q55b7359d, qb7fe3c01, qd39fb8fe, qbe66ba38, qde44a012, qc94ba81d, q37d40528, qad57ce7d, q9c460863
 pillar: the-natural-state
 description: Can you attain U.G. Krishnamurti's natural state? He said it is acausal and just happens, and that the search for it is what keeps a person out of it.

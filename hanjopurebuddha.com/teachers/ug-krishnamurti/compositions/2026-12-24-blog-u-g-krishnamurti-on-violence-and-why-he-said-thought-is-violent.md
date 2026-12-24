@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: violence and thought
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q1985d54c, q8d5e7e71, q762cadb3, qf9704722, qfd63f8c6, qba7b8f15, q2d12cceb, q5f1205b6, qb5941095, qa96fd115, qcbb3c5aa, qd74b2e4b, qbc15d529, q3814bcc6, qa56a998d
 pillar: society-culture-and-violence
 description: U.G. Krishnamurti on violence said human beings are violent because thought is violent. His words on the human jungle, meditation, religion and war, gathered.

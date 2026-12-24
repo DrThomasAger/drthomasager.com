@@ -4,8 +4,7 @@ teacher: bernadette-roberts
 format: Blog post
 topic: unitive state no-self
 date: 2026-11-04
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qe90c1adb, q19a3d246, qda52d28f, qd5f1bcc1, q78be2fac, q066e6835, qe5c7c65f
 ---
 
@@ -18,7 +17,7 @@ date: 2026-11-04
 readtime: 7
 glyph: ☸
 project: Buddhism
-authors: Dr. Thomas Ager, Opus 5.5
+authors: Dr. Thomas Ager, (:SMILE:)
 tags: Bernadette Roberts unitive state, what comes after union with God, Bernadette Roberts no-self explained, true self falling away Christian mysticism, The Path to No-Self Bernadette Roberts
 ---
 

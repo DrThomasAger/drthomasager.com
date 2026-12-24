@@ -33,6 +33,7 @@
         > it has a website right? link me the public website
         > Ok make it all online and link me
         > Do all now don't talk to me..split into{ new articles and books and content pillars based on theme, rank on SEO and have forum for discussing UG
+        > Authors are Dr. Thomas Ager, (:SMILE:) and Dr. Thomas Ager.
         "sino song" is a Suno song. "J" is Jiddu Krishnamurti, who is kept out of
         U.G.'s archive everywhere.
     ) End Original Prompts In Order ) Many blessings
@@ -164,8 +165,14 @@
         and one on the death experience. integrity.py now also lists
         composition_quotes_a_paraphrase, since a paraphrase in the archive is
         someone else's account of his words, and recompose.py names every id
-        it leaves out of a --select. Composition front matter names the model
-        as Claude.
+        it leaves out of a --select. Composition front matter names its authors.
+
+        > Authors are Dr. Thomas Ager, (:SMILE:) and Dr. Thomas Ager.
+
+        Every composition carries authors: Dr. Thomas Ager, (:SMILE:) in its
+        front matter, written by recompose.py save and the Compose page, shown
+        as "by Dr. Thomas Ager and (:SMILE:)" on its page and given as the
+        author list of its structured data (site.json authors).
     ) End Themes, Search And The Forum ) Warm thanks
 
     ( Open Items (

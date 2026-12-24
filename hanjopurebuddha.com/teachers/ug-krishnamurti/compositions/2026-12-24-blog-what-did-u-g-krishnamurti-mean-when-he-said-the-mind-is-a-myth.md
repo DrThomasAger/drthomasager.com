@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: thought and the mind
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q6bc8c471, q9c3dac12, q6a9a1403, q7a1ee58c, q00193fb7, q1c8788f6, qe27976db, q95f072f5, q69f83f72, qb4728a46, q4c3e36cf, q9e846fe8, q044d9da9, qdc4e8ecb, qfb105fa5, qd8034757, q62dd75b6, qa96fd115, qc94ba81d, q39483a5d
 pillar: thought-and-the-mind
 description: What U.G. Krishnamurti meant by mind is a myth. He said there is no individual mind, that thought is inherited memory, and the self is thought's continuity.
