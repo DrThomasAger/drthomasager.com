@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Instagram post
 topic: fear
 date: 2026-11-04
-model: claude-opus-5-5
-authorship: model: claude-opus-5-5
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qc774741b
 ---
 

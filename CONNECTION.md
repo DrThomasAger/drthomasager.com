@@ -48,6 +48,13 @@ INHERITANCE.md it lives.
   `Agent Collective (AOR 2026-09-28)\keywords\`, the Lighthouse scorer,
   and the five step test from a reachable page to a sign-up. Useful to
   any project that writes about agents or publishes a site.
+- **The agent collective at twelve posts** ("2026-12-09, the agent
+  collective grown to twelve posts"), four more answers through the
+  paper's definition, `Agent Collective (AOR 2026-09-28)\check_agent_pages.clj`
+  as a Babashka check any built post can pass through, the phone menu
+  wrapping in `assets\base.css`, and how the browser pane, the room
+  check and the stop hook answered. Useful to any project building
+  pages beside other sessions in one shared folder.
 - **The Reader, in Clojure** ("The Reader, in Clojure (2026-10-02)"),
   everything in `C:\Users\hanjo\Claude\Projects\DrThomasAger\Reader\`.
   A Clojure client for the Edge read-aloud service that returns the time
@@ -94,17 +101,18 @@ INHERITANCE.md it lives.
   with `208` personal videos kept offline on local drive storage).
   Full index in `C:\Users\hanjo\Claude\Projects\Ganesha Notes\CONNECTION.md`.
 
-(-: The ontology, for any project writing a post (-:
+(-: Post Ontology For Any Project (-:
 
     ( What to take ( A post anywhere that will appear on drthomasager.com takes its kicker and tags from ontology\ontology.edn. Add the post to ontology\placements.edn, run bb ontology/check.clj from this folder, and put the kicker and BreadcrumbList it prints into the post. ontology\index.json and ontology\ontology.json are the same data for MCPs and pages. Every blog post, and every page that lists or explores posts, wears the Blog Template in C:\Users\hanjo\Claude\Projects\Blog Template\, as ontology\explore.clj does. ) )
     ( An index page ( writes every post it lists into its own HTML as links, with a CollectionPage and ItemList in JSON-LD and a canonical address on https://drthomasager.github.io/drthomasager.com/, and its script filters what is already written, as ontology\explore.clj does. Its look is the writerly contents page there, typographic and quiet, with colour only where it carries a project's meaning. ) )
 
-:-) End the ontology, for any project writing a post :-) thank you
+:-) End Post Ontology For Any Project :-) thank you
 
-(: The New Body (:
+(: The New Body Categories And First Posts (:
     The categories and first posts for Ananda Purebuddha's blog The New Body
     (EDS Insight, Everything About MCAS, Supplements, The Spiritual Body and
     the Physical Body, Living With Illness) are in sites/the-new-body. The
-    entry "The New Body, its categories and first posts for its Ghost site" in INHERITANCE.md says
-    where its Ghost site is and how the categories become Ghost tags.
-:) End The New Body :)
+    entry "The New Body Categories And First Posts" in INHERITANCE.md says
+    which names are his, where its Ghost site is and how the categories
+    become Ghost tags.
+:) End The New Body Categories And First Posts :) Warm thanks

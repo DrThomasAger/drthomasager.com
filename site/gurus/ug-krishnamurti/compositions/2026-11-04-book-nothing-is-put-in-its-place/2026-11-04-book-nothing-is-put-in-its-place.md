@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Book with chapters
 topic: thought, the body, the self
 date: 2026-11-04
-model: claude-opus-5-5
-authorship: model: claude-opus-5-5
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q37d40528, qe646b0ed, qc0edce3e, q4b30cd75, qdc4e8ecb, qfb105fa5, q2c9515a2, q3b41db6a, qd829349e, qd28dac6d, q39483a5d, q7fad3985, q181d741b, q00193fb7, q6a9a1403, q7a1ee58c, q9e846fe8, q4c3e36cf, qd8034757, q7f620b02, q989dde8c, qf42bae73, q4f2c81d1, qf69919b2, q8d5e7e71, q762cadb3, q118b8994, q64b3e681, qd2169deb, qd1cb605c, q1c8788f6, qcb7d8a47, q95f072f5, qc774741b, q6bc8c471, q05850b19, q5e5b2970, qb4728a46, q7f2ee6c3, q0997ce6d, q1a17d2c4, qc70b22b1, q59326449, q6fe326b5, qbb683516, q1a68f39e, qd42e2a22, qa96fd115, q3814bcc6, qd74b2e4b, qbc15d529, q1985d54c, q406d4a93, q45036753, qd39fb8fe, q77f34910, qbe66ba38, qde44a012, qc94ba81d, q41a1cd4e
 ---
 

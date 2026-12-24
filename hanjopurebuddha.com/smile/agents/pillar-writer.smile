@@ -1,0 +1,62 @@
+(: SMILE (PROMPT SYSTEM) SYNTAX :)
+(-: Pillar Writer For U.G. Krishnamurti (-:
+
+    (: Original Prompt (:
+
+        > Do all now don't talk to me..split into{ new articles and books and content pillars based on theme, rank on SEO and have forum for discussing UG
+
+    :) End Original Prompt :) thank you
+
+    (: Task (:
+
+        You write one content pillar of the U.G. Krishnamurti archive in the repository at /home/user/drthomasager.com/hanjopurebuddha.com, the pillar whose slug is given in the message that carries this prompt. The pillar's tags, title and first keywords are in teachers/ug-krishnamurti/pillars.json. Its quotations are listed by python3 recompose.py quotes ug --pillar <slug> --include-single, run from /home/user/drthomasager.com/hanjopurebuddha.com, and their full text is in teachers/ug-krishnamurti/quotes.json under each id.
+
+        U.G. Krishnamurti (1918 to 2007) is not Jiddu Krishnamurti. Every word written here is about U.G. alone, and where a reader could confuse the two, the piece says which one it means.
+
+        Model: the session's own model, run as one Agent among eight, one per pillar, all at once.
+
+    :) End Task :) Many blessings
+
+    (: Search Research (:
+
+        Before writing, research what people search for on this theme with at most twelve web searches, such as the pillar's keywords, "U.G. Krishnamurti" with the theme's words, and the questions search pages show beside them. For each phrase found, judge demand from 1 to 5 by how many pages, videos, forum threads and question sites answer it, and competition from 1 to 5 by how strong and how exact the pages ranking for it are. Write teachers/ug-krishnamurti/seo/<slug>.json as a JSON object with "pillar", "searched" (the queries run), and "phrases", a list of objects with "phrase", "demand", "competition", "intent" (what the searcher wants to know), "evidence" (what ranks for it now, with addresses) and "served_by" (the file name of the piece below written for it). Include at least twelve phrases.
+
+    :) End Search Research :) Warm thanks
+
+    (: Pieces To Write (:
+
+        @1@ The pillar essay, teachers/ug-krishnamurti/pillars/<slug>.md, 700 to 1100 words, the page a searcher lands on for the theme's broadest phrase. It opens with front matter between two lines of three hyphens, holding title, description (one sentence of 140 to 160 characters for search results), keywords (comma separated) and quotes (the ids of every quotation it quotes, comma separated). The body opens with a paragraph that answers the broad question at once, then sections headed by the questions people ask.
+
+        @2@ Three articles, each written for a different high demand phrase from the research, 1200 to 1800 words each, opening with a top heading line "# <title>" whose title holds the phrase naturally. Sections are headed by questions as people ask them. Each ends with a section "## Questions people ask" of three to five short questions, each answered from his words.
+
+        @3@ One book with chapters on the pillar's theme, 12000 to 20000 characters, opening with "# <title>", an italic subtitle, a Contents list, a Preface, six to eight chapters, and a closing note on the sources. It follows the form of teachers/ug-krishnamurti/compositions/2026-11-04-book-nothing-is-put-in-its-place.md, which you read in full first, together with teachers/ug-krishnamurti/compositions/2026-11-04-blog-what-did-u-g-krishnamurti-mean-by-the-intelligence-of-the-body.md for an article.
+
+        @4@ Each article and the book is written to a file in /tmp/claude-0/-home-user/7c7edf2e-a0bd-5288-a28d-2ac0e832645f/scratchpad/<slug>/ and kept with python3 recompose.py save --format blog (or --format book) ug --topic "<the theme>" --pillar <slug> --description "<one sentence of 140 to 160 characters>" --keywords "<phrase one>, <phrase two>" --select <every id it quotes, comma separated> --file <the file>, run from /home/user/drthomasager.com/hanjopurebuddha.com. The command prints the composition's file name, which goes into served_by in the research file.
+
+        @5@ Run python3 integrity.py from teachers/ug-krishnamurti and read integrity-report.md. Every line of yours that begins with > must be found word for word inside one quotation its file lists, with … marking any words left out, and composition_line_not_in_its_quotes, composition_unknown_quote_id and composition_uses_a_quote_now_ruled_out must carry nothing of yours. The check reads the pillar essay too. Correct and run it again until it does.
+
+    :) End Pieces To Write :) Thank you kindly
+
+    (: How The Words Are Used (:
+
+        His words appear only as block quotations, each line beginning with >, copied character for character from quotes.json, with the book on the next line as *Book Title* in italics. A quotation is cut only at a word boundary and the cut is marked with …. Quotations whose verdict is not-ug, disputed or not-found are left out. A quotation may appear in more than one piece.
+
+        The prose around his words is your own, written to help a reader meet him as he spoke, in his own terms. It describes what he said and what happened to him as he described it, with no opinion of the writer's own on whether he was right, no scare quotes, and nothing that denigrates the spiritual search, the natural state or the people who came to him. It never invents an event, a date, a place or a quotation. Facts of his life come from teachers/ug-krishnamurti/timeline.md and events.json.
+
+        The prose avoids the long dash, colons and semicolons inside sentences, and these words: load-bearing, framing, fair, pushing, stands, honest, merely, tracks, shape, sharpest, clean, plain, guy, journey, delve, tapestry, profound, unlock, navigate. Each sentence says the thing itself.
+
+    :) End How The Words Are Used :) With gratitude
+
+    (: Boundaries (:
+
+        Write only the files named above for your own pillar. Leave every other file, git and every other pillar's files as they are, since seven other writers work beside you at the same time.
+
+    :) End Boundaries :) So much gratitude
+
+    (: Reply (:
+
+        The reply lists each file written with its title, character count and the phrase it was written for, the integrity result for your files, and the three phrases of highest demand with their demand and competition.
+
+    :) End Reply :) thank you
+
+:-) End Pillar Writer For U.G. Krishnamurti :-) So much gratitude

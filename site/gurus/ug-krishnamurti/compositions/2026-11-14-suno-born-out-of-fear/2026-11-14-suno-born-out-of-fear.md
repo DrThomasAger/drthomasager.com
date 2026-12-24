@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Suno song
 topic: Six Temples, 2, Kali: fear
 date: 2026-11-14
-model: claude-opus-5-5
-authorship: model: claude-opus-5-5
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qc774741b, qb1981622, qa56a998d, qd05c2db1, qbd6fe67c, q08218f4e, q6fe326b5, qa52816a8, qd70eb646, q086ab55c, q5f1205b6, qbdce9d7f, q3148c69a, qe06bf8ca, q7a1ee58c, qf69919b2, q4f2c81d1, q00193fb7, q07528773, q6f33cc13, q95f072f5, qd39fb8fe, qd28dac6d, q05850b19, q7fad3985, q6bc8c471, q62dd75b6
 ---
 

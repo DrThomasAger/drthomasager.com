@@ -1,0 +1,163 @@
+{
+ "pillar": "fear-and-death",
+ "searched": [
+  "U.G. Krishnamurti on death",
+  "U.G. Krishnamurti fear quotes",
+  "\"A Taste of Death\" U.G. Krishnamurti Mahesh Bhatt",
+  "U.G. Krishnamurti calamity physical death experience 1967",
+  "U.G. Krishnamurti \"the body cannot be afraid of death\"",
+  "U.G. Krishnamurti reincarnation soul life after death",
+  "U.G. Krishnamurti last days death Vallecrosia My Swan Song",
+  "U.G. Krishnamurti \"you love fear\" \"the ending of fear is death\"",
+  "how did U.G. Krishnamurti die",
+  "U.G. Krishnamurti courage to stand alone fear meaning",
+  "U.G. Krishnamurti sorrow suffering quotes \"no meaning\" thinking",
+  "reddit U.G. Krishnamurti fear of death"
+ ],
+ "phrases": [
+  {
+   "phrase": "U.G. Krishnamurti on death",
+   "demand": 4,
+   "competition": 2,
+   "intent": "What U.G. said about death and dying, as distinct from Jiddu Krishnamurti's talks on death",
+   "evidence": "Results are mostly Jiddu Krishnamurti pages (https://kfoundation.org/?p=8242, https://jkrishnamurti.org/node/267950); U.G. pages are the WELL memorial (https://people.well.com/user/jct/Final_Remembering.htm), a eulogy (https://ugarchive.blogspot.com/2022/01/eulogy.html) and Wikipedia (https://en.wikipedia.org/wiki/U._G._Krishnamurti); none gathers his sourced words on death",
+   "served_by": "pillars/fear-and-death.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti on fear",
+   "demand": 4,
+   "competition": 2,
+   "intent": "His view of fear in his own words, without mixing in Jiddu Krishnamurti",
+   "evidence": "Goodreads 'On Fear' quotes are Jiddu's book (https://www.goodreads.com/work/quotes/310376); Krishnamurti Foundation pages (https://kfoundation.org/15-quotes-on-fear-by-krishnamurti); the only U.G. page is the libquotes list (https://libquotes.com/u-g-krishnamurti/quotes/fear) with no sources",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-fear-in-his-own-words.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti fear quotes",
+   "demand": 4,
+   "competition": 3,
+   "intent": "A list of short quotable lines on fear with their books",
+   "evidence": "libquotes (https://libquotes.com/u-g-krishnamurti/quotes/fear), quotlr '51+ U.G. Krishnamurti Quotes On God, Death And Fear' (https://quotlr.com/author/ug-krishnamurti), quotewise (https://quotewise.io/q/84ism7/); aggregators with no book or page",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-fear-in-his-own-words.md"
+  },
+  {
+   "phrase": "how did U.G. Krishnamurti die",
+   "demand": 3,
+   "competition": 2,
+   "intent": "The cause, place and date of his death and how he faced it",
+   "evidence": "Wikipedia (https://en.wikipedia.org/wiki/U._G._Krishnamurti), oneindia obituary (https://www.oneindia.com/2007/03/24/philosopher-ug-krishnamurti-passes-away.html), cuke.com death and dying page (https://www.cuke.com/deathanddying/u-g-krsihnamurti.html), WELL memorial (https://people.well.com/user/jct/Final_Remembering.htm)",
+   "served_by": "2026-12-24-blog-how-did-u-g-krishnamurti-die-his-last-days-and-what-he-said-about.md"
+  },
+  {
+   "phrase": "a taste of death U.G. Krishnamurti",
+   "demand": 3,
+   "competition": 2,
+   "intent": "What Mahesh Bhatt's A Taste of Death is and how it differs from A Taste of Life",
+   "evidence": "WELL text of the journal (https://www.well.com/~jct/taste.htm), Penguin page for A Taste of Life (https://www.penguin.co.in/book/a-taste-of-life), Tribune review (https://www.tribuneindia.com/2009/20090802/spectrum/book3.htm), Goodreads (https://www.goodreads.com/book/show/7962408)",
+   "served_by": "2026-12-24-blog-how-did-u-g-krishnamurti-die-his-last-days-and-what-he-said-about.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti last days",
+   "demand": 3,
+   "competition": 2,
+   "intent": "An account of his final weeks at Vallecrosia in 2007",
+   "evidence": "Penguin A Taste of Life (https://www.penguin.co.in/book/a-taste-of-life), Bollywood Hungama review (https://www.bollywoodhungama.com/news/features/book-review-a-taste-of-life), WELL 'My Last Visit with UG' (https://people.well.com/user/jct/my_last_visit_with_ug.htm)",
+   "served_by": "2026-12-24-blog-how-did-u-g-krishnamurti-die-his-last-days-and-what-he-said-about.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti calamity",
+   "demand": 4,
+   "competition": 3,
+   "intent": "What happened to him in 1967 and why he called it a calamity",
+   "evidence": "Wikipedia (https://en.wikipedia.org/wiki/U._G._Krishnamurti), Mahesh Bhatt biography chapter on the WELL (https://people.well.com/user/jct/ugbio/ugbio7.htm), WELL 'Thought, the Natural State and the Body' (https://www.well.com/~jct/thought.htm), many Wikipedia mirrors",
+   "served_by": "2026-12-24-blog-what-was-u-g-krishnamurti-s-calamity-the-death-experience-of-1967.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti death experience 1967",
+   "demand": 3,
+   "competition": 2,
+   "intent": "Whether the calamity was a physical death and what his body went through",
+   "evidence": "WELL memorial calls it a 'death experience' (https://people.well.com/user/jct/Final_Remembering.htm); Bhatt biography (https://people.well.com/user/jct/ugbio/ugbio7.htm); wikiwand mirror (https://www.wikiwand.com/en/U._G._Krishnamurti)",
+   "served_by": "2026-12-24-blog-what-was-u-g-krishnamurti-s-calamity-the-death-experience-of-1967.md"
+  },
+  {
+   "phrase": "did U.G. Krishnamurti die in 1967",
+   "demand": 2,
+   "competition": 1,
+   "intent": "Readers who meet the statement that he died on his forty-ninth birthday and want to know what it means",
+   "evidence": "Bhatt biography wording 'on his forty-ninth birthday, U.G. Krishnamurti died' (https://people.well.com/user/jct/ugbio/ugbio7.htm); Wikipedia (https://en.wikipedia.org/wiki/U._G._Krishnamurti); no page answers the confusion",
+   "served_by": "2026-12-24-blog-what-was-u-g-krishnamurti-s-calamity-the-death-experience-of-1967.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti near-death experience",
+   "demand": 2,
+   "competition": 1,
+   "intent": "Whether his calamity was a near-death experience",
+   "evidence": "WELL memorial (https://people.well.com/user/jct/Final_Remembering.htm); event notes on the 1953 encounter (https://www.ugkrishnamurti.in/about-ug/key-events); nothing quotes his own words on near-death experiences",
+   "served_by": "2026-12-24-blog-what-was-u-g-krishnamurti-s-calamity-the-death-experience-of-1967.md"
+  },
+  {
+   "phrase": "the body cannot be afraid of death",
+   "demand": 3,
+   "competition": 1,
+   "intent": "The source and meaning of this line",
+   "evidence": "Only quotewise.io carries it, without a book (https://quotewise.io/q/84ism7/); Goodreads user quote on atoms (https://www.goodreads.com/user_quotes/56103651?tab=book)",
+   "served_by": "pillars/fear-and-death.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti you love fear",
+   "demand": 2,
+   "competition": 1,
+   "intent": "The meaning of 'You love fear. The ending of fear is death'",
+   "evidence": "Only libquotes lists the line, unsourced (https://libquotes.com/u-g-krishnamurti/quotes/fear)",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-fear-in-his-own-words.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti soul and reincarnation",
+   "demand": 2,
+   "competition": 2,
+   "intent": "Whether he believed in a soul, rebirth or life after death",
+   "evidence": "Results are Jiddu Krishnamurti pages (https://kfoundation.org/urgency-of-change-podcast-episode-153-krishnamurti-on-reincarnation, https://jkrishnamurti.org/node/265583); publisher samplers of Mind is a Myth on archive.org; no U.G. page with sourced quotes",
+   "served_by": "pillars/fear-and-death.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti man has created God out of fear",
+   "demand": 3,
+   "competition": 3,
+   "intent": "The source and meaning of the God and fear quote",
+   "evidence": "libquotes (https://libquotes.com/u-g-krishnamurti/quotes/fear), Goodreads Mystique quotes (https://www.goodreads.com/work/quotes/52201-the-mystique-of-enlightenment-the-radical-ideas-of-u-g-krishnamurti), Philosophy Now forum thread (https://forum.philosophynow.org/viewtopic.php?p=522824)",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-fear-in-his-own-words.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti My Swan Song",
+   "demand": 2,
+   "competition": 1,
+   "intent": "What his last dictated statement says",
+   "evidence": "Search found no page under the title; events in this archive cite Wikipedia (https://en.wikipedia.org/wiki/U._G._Krishnamurti) and the official site (https://www.ugkrishnamurti.in/about-ug)",
+   "served_by": "2026-12-24-blog-how-did-u-g-krishnamurti-die-his-last-days-and-what-he-said-about.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti sorrow and suffering",
+   "demand": 2,
+   "competition": 2,
+   "intent": "His words on sorrow, thinking and the meaning of suffering",
+   "evidence": "Goodreads Mind is a Myth quotes (https://www.goodreads.com/work/quotes/52202), quotewise (https://quotewise.io/q/cpz8d8/); otherwise Jiddu Krishnamurti pages on sorrow (https://kfoundation.org/?p=52088)",
+   "served_by": "2026-12-24-book-the-ending-of-fear-is-death.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti courage to stand alone",
+   "demand": 3,
+   "competition": 3,
+   "intent": "What he meant by courage and standing alone",
+   "evidence": "Goodreads Courage to Stand Alone quotes (https://www.goodreads.com/work/quotes/6212989), book listings (https://www.goodreads.com/book/show/6037467, https://bookbeat.com/uk/book/courage-to-stand-alone-471097)",
+   "served_by": "2026-12-24-book-the-ending-of-fear-is-death.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti on fear and death",
+   "demand": 3,
+   "competition": 1,
+   "intent": "One place gathering his words on both themes",
+   "evidence": "No page targets the pair; quotlr list (https://quotlr.com/author/ug-krishnamurti) mixes God, death and fear without sources",
+   "served_by": "2026-12-24-book-the-ending-of-fear-is-death.md"
+  }
+ ]
+}

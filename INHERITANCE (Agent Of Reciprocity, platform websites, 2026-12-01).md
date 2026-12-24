@@ -3,7 +3,7 @@
 Written 2026-12-01 at stage 5 of the lifecycle, before compaction, so a
 new instance can continue knowing everything this one knows.
 
-## Where the work lives
+## File Locations
 
 Everything is in `C:\Users\hanjo\Claude\Projects\DrThomasAger\platform\`.
 One engine builds both real websites from per-site configuration.
@@ -84,7 +84,7 @@ Smile sub-list band all reach both edges without clipping. The earlier
 clipping came from the headless window clamp, and `engine\base.css`
 needs no mobile media block.
 
-## Ways of working that kept this right
+## Working Practices
 
 - Every visual change was screenshotted headless and the image read
   before claiming anything. The one time this slipped (smileprompt
@@ -100,3 +100,26 @@ needs no mobile media block.
   "Get Started with Smile" downloads) was surfaced rather than faked.
   By now Smile Client setup exists in the D repository, so that answer
   may already be real. Check the newest commits before touching it.
+
+## The pass of 2026-12-08 to 2026-12-09, added at the doula passage
+
+- The complete command pass ran over the platform. The recorded blog
+  post `one-engine-two-websites.md` sits first in
+  `platform\sites\drthomasager\queue` with order.txt naming it next on
+  the 3-day rhythm.
+- The three article card headings on smileprompt painted themselves
+  twice. The cause is the project-colour flourish in `engine\base.css`
+  (`.ptx-shadow`, a solid text-shadow 0.14em below the title), gentle
+  on the writerly colours and a doubled stroke on the monochrome
+  smilemark theme. The repair is the theme variable `--ptx-shadow`
+  with the writerly behaviour as fallback and `none` in
+  `sites\smileprompt\theme\theme.css`. Both sites rebuilt (22 and 14
+  pages), and fresh renders `shot-sp-fixed.png` (1400 px) and
+  `shot-sp-fixed-1100.png` (1100 px) were read against the before
+  image `shot-sp-goal.png`, confirming single strokes at two widths.
+- The device room ledger declines process starts while free memory
+  sits under its floor. The way through without sleeping is a Monitor
+  watch polling `bb "D:/Claude/Projects/Smile Sync/src/sync/room.clj"`
+  and retrying the gated command on its event. The searched poll
+  interval, 45000 ms for a 1661 ms probe at or under 5 percent duty,
+  is in the shared sleeps db keyed by the command.

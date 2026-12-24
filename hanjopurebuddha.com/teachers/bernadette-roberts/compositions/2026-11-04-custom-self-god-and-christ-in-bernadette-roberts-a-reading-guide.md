@@ -4,8 +4,7 @@ teacher: bernadette-roberts
 format: Custom
 topic: self God Christ
 date: 2026-11-04
-model: claude-opus-5-5
-authorship: model: claude-opus-5-5
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qf3f06c8c, qd2978849, qa231a375, q9d30b69a, qa96340fd, qaacfa0c0
 ---
 

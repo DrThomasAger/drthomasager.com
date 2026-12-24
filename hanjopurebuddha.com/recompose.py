@@ -112,7 +112,10 @@ def title_of(text, fallback):
     return re.sub(r"[\"#*]", "", m.group(1)).strip() if m else fallback
 
 
-def save(slug, f, text, topic, model, qs, out="", to_posts=False):
+AUTHORS = "Dr. Thomas Ager, (:SMILE:)"  # Hanjo, 2026-12-24: "Authors are Dr. Thomas Ager, (:SMILE:) and Dr. Thomas Ager."
+
+
+def save(slug, f, text, topic, model, qs, out="", to_posts=False, extra_fm=None):
     today = datetime.date.today().isoformat()
     title = title_of(text, f"{f['name']} on {topic or 'the teaching'}")
     slugify = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:70]
@@ -126,8 +129,9 @@ def save(slug, f, text, topic, model, qs, out="", to_posts=False):
     comp = ROOT / "teachers" / slug / "compositions"
     comp.mkdir(exist_ok=True)
     path = pathlib.Path(out) if out else comp / f"{today}-{slugify(f['id'] + '-' + title)}.md"
-    fm = (f"---\ntitle: {title}\nteacher: {slug}\nformat: {f['name']}\ntopic: {topic}\ndate: {today}\nmodel: {model}\n"
-          f"authorship: model: {model}\nquotes: {', '.join(q['id'] for q in qs)}\n---\n\n")
+    fm = (f"---\ntitle: {title}\nteacher: {slug}\nformat: {f['name']}\ntopic: {topic}\ndate: {today}\nauthors: {AUTHORS}\n"
+          f"quotes: {', '.join(q['id'] for q in qs)}\n"
+          + "".join(f"{k}: {v}\n" for k, v in (extra_fm or {}).items() if v) + "---\n\n")
     path.write_text(fm + text.strip() + "\n", encoding="utf-8")
     return path
 
@@ -150,6 +154,9 @@ def main():
     ap.add_argument("--topic", default="", help="save: the topic it was written on")
     ap.add_argument("--to-posts", action="store_true")
     ap.add_argument("--out", default="")
+    ap.add_argument("--pillar", default="", help="save: the content pillar (theme) the piece belongs to")
+    ap.add_argument("--description", default="", help="save: one sentence for search results and the page's meta description")
+    ap.add_argument("--keywords", default="", help="save: the search phrases it is written for, comma separated")
     a = ap.parse_args()
     if a.action == "teachers":
         for t in teachers():
@@ -165,8 +172,17 @@ def main():
     topic = topic or a.topic
     meta, quotes = teacher_data(slug)
     sel = [s.strip() for s in a.select.split(",") if s.strip()]
+    if a.pillar and not sel:  # every quotation of one content pillar, by the tags pillars.json lists for it
+        pf = ROOT / "teachers" / slug / "pillars.json"
+        pil = next((p for p in json.loads(pf.read_text(encoding="utf-8"))["pillars"] if p["slug"] == a.pillar), None) if pf.exists() else None
+        if not pil:
+            sys.exit(f"no pillar {a.pillar!r} in {pf}")
+        sel = [q["id"] for q in quotes if set(q.get("tags") or []) & set(pil["tags"]) and q.get("verdict") not in ("not-ug", "disputed", "not-found")]
     qs = sc.pick(quotes, topic, sel, a.book, a.include_single,
                  a.max or (len(sel) if sel else f.get("default_max_quotes", 30)))  # a selection keeps every id given
+    left = [i for i in sel if i not in {q["id"] for q in qs}]
+    if left and not a.pillar:  # a paraphrase, a ruled-out line or an unknown id is left out, and says so
+        sys.stderr.write(f"left out, as a paraphrase, a line ruled out, or an unknown id: {', '.join(left)}\n")
     if a.action == "quotes":
         print(sc.face(f"{meta.get('name')}, the quotations given, {len(qs)} of them", "\n".join(sc.quote_line(q) for q in qs)))
         return
@@ -180,7 +196,8 @@ def main():
     if a.action == "save":
         if not a.file:
             sys.exit("save needs --file")
-        path = save(slug, f, pathlib.Path(a.file).read_text(encoding="utf-8"), topic, a.model, qs, a.out, a.to_posts)
+        path = save(slug, f, pathlib.Path(a.file).read_text(encoding="utf-8"), topic, a.model, qs, a.out, a.to_posts,
+                    {"pillar": a.pillar, "description": a.description, "keywords": a.keywords})
         print(f"kept {path}")
         return
     text = call_claude(F.get("system", ""), prompt, a.model, f.get("max_tokens", 8000))

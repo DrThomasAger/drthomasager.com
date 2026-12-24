@@ -27,7 +27,7 @@ the readings.
 The chapters after "How each request was met" are dated and in the order
 the work happened, each one adding to the one before.
 
-## His words, verbatim
+## Original Prompt
 
 > Integrate a reader (text to speech, also word by word w/o tts, with
 > reading speed optimized for what they naturally reead, stored to their
@@ -50,7 +50,7 @@ the work happened, each one adding to the one before.
 > Please review Mahodara for UX and design decision you can copy re:
 > interfaces, etc
 
-## What is here
+## Contents
 
 | Part | File | Runs as |
 |---|---|---|
@@ -96,7 +96,7 @@ The libraries are global, in `C:\Users\hanjo\.clojure\deps.edn`
 (commonmark 0.30.0, its tables extension, jsoup 1.23.2, added 2026-10-02
 with the previous file kept as `deps.edn.before_reader_2026-10-02`).
 
-## How each request was met
+## Requests And Results
 
 ### Listen
 
@@ -338,7 +338,7 @@ The review's agreed first step, built in auto mode.
   Lighthouse 100 in all five on the memory article with CLS 0, and 14 of
   14 articles agree in `reader.check`.
 
-## What was taken from Mahodara (2026-10-02)
+## Taken From Mahodara, 2026-10-02
 
 Hanjo asked, verbatim, "Please review Mahodara for UX and design decision
 you can copy re: interfaces, etc". Mahodara's player is in
@@ -484,7 +484,7 @@ Nothing below has been done. It is the order the work would go in.
    with the sitemap, and asking answer engines the long-tail questions
    to see which pages they cite.
 
-## What waits
+## Remaining Work
 
 - Hanjo seeing the pages, then the joining above.
 - Recipes for the six older posts, which need Hanjo to say how each

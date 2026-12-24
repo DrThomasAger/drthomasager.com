@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: the body intelligence
 date: 2026-11-04
-model: claude-opus-5-5
-authorship: model: claude-opus-5-5
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qe646b0ed, qbe66ba38, qde44a012, q7f2ee6c3, q59326449, q37d40528, qad57ce7d, qc0edce3e, q4b30cd75, q2878603e, q6fe326b5, qbb683516, q1a68f39e, qb4728a46, qfc6d0e49
 ---
 
@@ -18,7 +17,7 @@ date: 2026-11-04
 readtime: 7
 glyph: ☸
 project: Buddhism
-authors: Dr. Thomas Ager, Opus 5.5
+authors: Dr. Thomas Ager, (:SMILE:)
 tags: U.G. Krishnamurti intelligence of the body, U.G. Krishnamurti natural state physical condition, why U.G. Krishnamurti called it a calamity, the body cannot be afraid of death, U.G. Krishnamurti Mystique of Enlightenment quotes
 ---
 

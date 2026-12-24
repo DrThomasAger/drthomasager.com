@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Suno song
 topic: Six Temples, 6, Dakshinamurti: the natural state
 date: 2026-11-14
-model: claude-opus-5-5
-authorship: model: claude-opus-5-5
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q03c8d952, q76f1764e, q8305f222, q55b7359d, q9cf31b1c, q2878603e, q39483a5d, q6bc8c471, qd28dac6d, qd829349e, qe646b0ed, q45036753, qd39fb8fe, q2c9515a2, qfc6d0e49, q406d4a93, q07528773, q7fad3985, qb5941095, q62dd75b6, q1c8788f6, q00193fb7, q64b3e681, q85310fad, q4b30cd75, q7a1ee58c, qcc9c525e, q08a43a02, q39d01d99, q241d3a5e, qde44a012, qa1859f82, q05850b19, qbe66ba38, qf440d043
 ---
 

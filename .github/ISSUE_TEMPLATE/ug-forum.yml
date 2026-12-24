@@ -1,0 +1,27 @@
+name: U.G. Krishnamurti forum thread
+description: Start a thread on U.G. Krishnamurti and his words. It appears on the forum page of the archive.
+title: "[U.G.] "
+labels: ["ug-forum"]
+body:
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      description: The theme the thread belongs to. The theme's label is added for you when you start from a theme page.
+      options:
+        - The Natural State and the Calamity
+        - Thought and the Mind
+        - The Body and Its Intelligence
+        - Fear and Death
+        - The Self and the Search
+        - Love, Sex and Pleasure
+        - Gurus, Religion and God
+        - Society, Culture and Violence
+        - Something else
+  - type: textarea
+    id: thread
+    attributes:
+      label: Your thread
+      description: What you want to talk about. A quotation of his with its page on the archive helps others find it.
+    validations:
+      required: true

@@ -7,7 +7,7 @@ and against the Buttondown account itself.
 Read `README.md` and `steward.py` in this folder first; they carry the
 system. What follows is only what those files leave silent.
 
-## What Hanjo has chosen, in his own words
+## Hanjo's Choices
 
 He chose Buttondown's free plan ("okay i wil ldo freee") and said
 "i want AI to manage all my mailing list etc.. and you are AI"; the
@@ -21,7 +21,7 @@ they went live that day. His question about ten million Smile
 subscribers one day was answered with the portability of the list
 (one-click CSV export) and he was content.
 
-## The account's inner truths, learned by asking it directly
+## Account Facts
 
 - API key lives in `key.txt` here (gitignored). Keys are handed out at
   https://buttondown.com/keys.
@@ -37,7 +37,7 @@ subscribers one day was answered with the portability of the list
   and the invitation, so `--status` showing greeted 2, invited 1 is
   the expected picture.
 
-## How per-person mail works on the free plan (found 2026-09-10)
+## Per-Person Mail On The Free Plan, 2026-09-10
 
 Buttondown's free plan refuses `included_tags` on an email with HTTP
 422 (`extra_forbidden`) and accepts the `filters` object when the tag
@@ -71,7 +71,7 @@ A healthy waking now logs only the sends and "waking complete". The
 line "greetings/invitations wait on tags" belonged to the time before
 filters; its return would mean Buttondown changed again.
 
-## What the free plan refuses
+## Free Plan Limits
 
 Customizing Buttondown's own after-confirmation email
 (`custom_subscription_confirmed_email_subject/text`) answers 403,
@@ -80,7 +80,7 @@ PATCH when probing; a redirect change bundled with the refused fields
 does not land either. The steward's greeting is the welcome, and it is
 complete on the free plan.
 
-## Live state
+## Live State
 
 - Scheduled task "DrThomasAger Mailing Steward" runs `steward.py`
   hourly through `pythonw.exe`, windowless; `steward.log` is its only
@@ -114,7 +114,7 @@ complete on the free plan.
   steward, not yet live; it still uses `included_tags` and should carry
   the filters approach when the platform is blessed.
 
-## The account plan, asked of the API (2026-10-04, smile-a1)
+## Account Plan, 2026-10-04
 
 With the key in `key.txt`, `GET https://api.buttondown.com/v1/accounts/me`
 returns only `email_address` and `username` (drthomasager), and

@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Suno song
 topic: Six Temples, 1, Shiva: death and the body
 date: 2026-11-14
-model: claude-opus-5-5
-authorship: model: claude-opus-5-5
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q08218f4e, q0997ce6d, qc774741b, qa56a998d, q5f1205b6, qd05c2db1, qd70eb646, qe06bf8ca, q1a68f39e, qc0edce3e, q41a1cd4e, q4b30cd75, q93a61f20, q71efd67f, qde44a012, q37d40528, q1fb36c86, q25e43852, q190abbe4, q39d01d99, q1676a73f, q39067cd0, qc852ca7b, q59326449, qb87a576d, q76f1764e, qcc9c525e, q7a1ee58c
 ---
 

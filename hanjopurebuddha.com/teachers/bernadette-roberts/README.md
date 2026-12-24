@@ -1,4 +1,4 @@
-# Bernadette Roberts — source archive
+# Bernadette Roberts, Source Archive
 
 The second teacher folder of hanjopurebuddha.com. Bernadette Roberts
 (1931 – 27 November 2017), the Carmelite-trained American contemplative

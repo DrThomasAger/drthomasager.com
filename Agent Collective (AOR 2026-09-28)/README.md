@@ -8,7 +8,7 @@ builder `C:\Users\hanjo\Claude\Projects\DrThomasAger\build.py` was
 edited, which is the one part of this work that reaches outside the
 folder.
 
-## Hanjo's words, verbatim
+## Original Prompt
 
 > There is a thread somewhere working on a definition for agentiality and paper. Please pick that back up
 
@@ -26,7 +26,7 @@ folder.
 
 > oh please also optimize the page automatically according to google's SEO system until it has 100 score (maximum), you can run this programatically and keep improving the site that way.
 
-## Where the paper came from
+## Paper Source
 
 A claude.ai chat that began with Actor Network Theory. Its files were
 stored on 2026-09-27 by a Smile project instance in
@@ -40,7 +40,7 @@ That page says a publish kit and blog post were ready in a GitHub
 repository. Neither was found on this machine or in his GitHub
 account, so the posts here were written from the paper.
 
-## What is in this folder
+## Contents
 
 | File | What it is |
 |---|---|
@@ -56,7 +56,7 @@ account, so the posts here were written from the paper.
 | `paper\` | The LaTeX source with three authors and its compiled PDF |
 | `shots\` | Screenshots of the built pages |
 
-## What changed in the site builder
+## Site Builder Changes
 
 - An `AI Agents` category with `Agent Definitions` and `Agent Engineering`.
 - Posts accept `authors:` and `slug:` in their front matter.

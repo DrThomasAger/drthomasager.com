@@ -108,4 +108,7 @@
                                            :facets {:format [:research :essay] :tool [:clojure :babashka :playwright]
                                                     :method [:program-measured :hypotheses-first]
                                                     :project [:smile] :practice [:vow]
-                                                    :level [:engineer :practitioner] :evidence [:built :argued]}}}
+                                                    :level [:engineer :practitioner] :evidence [:built :argued]}}
+ "why-comfyui-ended-four-times-in-one-night" {:title "Why ComfyUI Ended Four Times in One Night, Read From Its Logs and Its Chats" :place :ai/ganapati
+   :url "D:/Work/V1CT0R10U5 Campaign/blog/index.html"
+   :facets {:format [:research] :tool [:babashka :clojure :d3 :playwright :claude-code] :method [:program-measured] :project [:ganapati :smile] :level [:engineer] :evidence [:measured]}}}

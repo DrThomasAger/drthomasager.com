@@ -4,8 +4,7 @@ teacher: bernadette-roberts
 format: Instagram post
 topic: silence
 date: 2026-11-04
-model: claude-opus-5-5
-authorship: model: claude-opus-5-5
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q5ed0c359
 ---
 

@@ -1,4 +1,4 @@
-# U.G. Krishnamurti — source archive
+# U.G. Krishnamurti, Source Archive
 
 The first teacher folder of hanjopurebuddha.com. Uppaluri Gopala
 Krishnamurti (9 July 1918 – 22 March 2007). Not Jiddu Krishnamurti.
@@ -50,7 +50,7 @@ else `primary-source` when a Wikisource, WELL, archive.org or
 ugkrishnamurti.in URL is among its sources, else `multi-source` when two or
 more hosts cite it, else `single-source`.
 
-## How it was gathered (2026-10-24)
+## Gathering, 2026-10-24
 
 The gathering session's network policy refused direct connections to every
 hosting site (the WELL, Wikisource, Wikiquote, the Internet Archive,

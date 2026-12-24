@@ -2,7 +2,7 @@
 
 Made 2026-10-06 by Agent Of Reciprocity 🪞🫱, session smile-ef in the Smile project, under /C-auto. Nothing here is pushed or published.
 
-## His words, verbatim
+## Original Prompt
 
 > Make a blog post/video "An Introduction to 24/7 Insight Contemplation Into The Nature Of Reality; Are you Already Doing This Ancient Lost Secret Technique?"
 
@@ -12,7 +12,7 @@ Made 2026-10-06 by Agent Of Reciprocity 🪞🫱, session smile-ef in the Smile 
 
 > Make sure you study the Ekadanta corpus and the writing of Cryst, CrystCult, CrystallizationCulture, Ananda Purebuddha, Hanjo Purebuddha, and verify it against all of the facebook comments, DMs, replies, posts, images, and discussions :)
 
-## What is where
+## File Locations
 
 - The post, `C:\Users\hanjo\Claude\Projects\DrThomasAger\posts\an-introduction-to-24-7-insight-contemplation-into-the-nature-of-reality.md`. Built by the Reader as `Reader\out\an-introduction-to-24-7-insight-contemplation-into-the-nature-of-reality-are-you-already-doing-this-ancient-lost-secret-technique.html` with Listen mode (Ryan, 12 min 38 s, 2,031 of 2,042 words timed by the speech) and episode 15 of the podcast feed `Reader\out\audio.xml`. `bb serve` in the Reader shows it on http://127.0.0.1:5577/.
 - `sources.md`, every canonical passage with its Pāli or Chinese, read from SuttaCentral and CBETA, the texts saved in `canon\`.

@@ -5,7 +5,7 @@ it is changed. It is the account service the platform README lists as
 module 5 and `../ACCOUNTS-DESIGN.md` designed; this is its first,
 smallest living piece.
 
-## Hanjo's words this was built from, verbatim
+## Original Prompt
 
 > you need to be able to sign up with jsut email, or email and password,
 > but if you login with just email it prompts you to make a password,
@@ -18,7 +18,7 @@ smallest living piece.
 > with just the buttons but disabled for everything you need my input
 > on, so just logging in with regular email etc
 
-## What it does
+## Purpose
 
 `accounts.cmd` starts `accounts.py`, serving `http://127.0.0.1:4455/`.
 
@@ -36,7 +36,7 @@ smallest living piece.
   `logins.ini` beside this file carries `[google]`, `[github]`,
   `[huggingface]` sections with `client_id` and `client_secret`.
 
-## What waits on input
+## Inputs Still Needed
 
 - `mail.ini` with `[smtp]` `host`, `port`, `user`, `password`, `sender`.
   Until it exists, every link is printed to the console and written to
@@ -58,7 +58,7 @@ smallest living piece.
 - Port 4455 is this service's; 4433 is the video session, 4444 the
   private image tool, 8090 Smile Chat's proxy.
 
-## Learned and changed later on 2026-09-10
+## Later Changes, 2026-09-10
 
 Hanjo's words: "i have a buttondown with all the mailing list etc setup"
 and "find all info u need urself and complete all tasks".

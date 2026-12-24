@@ -3,7 +3,7 @@
 Where every post lives, and the tags it is found by. Readers use it to search,
 sort and filter, and MCPs parse it from `index.json` and `ontology.json`.
 
-## Hanjo's words, as he typed them
+## Original Prompt
 
 > "AI Friends · a trial with every number" this is a bad ontology. update all blog making commands, advice, prompts etc so that yu write these as avalid hierarchjy with an agent reviewer LLM
 
@@ -23,7 +23,7 @@ sort and filter, and MCPs parse it from `index.json` and `ontology.json`.
   against the ontology and says what is right and what is to change. It runs
   only once Hanjo has read it and written `approved.txt` beside it.
 
-## How a post gets its place
+## Post Placement
 
 1. Choose the root the whole post is about, AI or Buddhism.
 2. Walk down to the most specific node whose definition the whole post fits.

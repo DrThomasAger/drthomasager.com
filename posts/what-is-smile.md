@@ -14,9 +14,9 @@ syntax — a smiling face opens a section held in goodwill, and the
 features of the face carry the grammar.
 
 ```
-(-: Section - A greeting to the reader (-:
+(-: Section - A Greeting To The Reader (-:
     Everything inside this face is held in kindness.
-:-) End section :-) thank you
+:-) End Section - A Greeting To The Reader :-) thank you
 ```
 
 The section above is a real Smile section. The mouth opens it, the

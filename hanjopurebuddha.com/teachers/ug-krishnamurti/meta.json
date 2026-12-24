@@ -28,5 +28,16 @@
  "instagram": "ug_krishnamurti_quotes",
  "rights": "released",
  "prompt_identity": "U.G. Krishnamurti (Uppaluri Gopala Krishnamurti, 1918–2007), the Indian speaker who refused to be a guru. Not Jiddu Krishnamurti.",
- "pronoun": "his"
+ "pronoun": "his",
+ "forum": {
+  "label": "ug-forum",
+  "theme_label_prefix": "ug-",
+  "template": "ug-forum.yml"
+ },
+ "seo_title": "U.G. Krishnamurti: quotes, books, talks, recordings and his life",
+ "same_as": [
+  "https://en.wikipedia.org/wiki/U._G._Krishnamurti"
+ ],
+ "birth_date": "1918-07-09",
+ "death_date": "2007-03-22"
 }
