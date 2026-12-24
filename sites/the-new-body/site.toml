@@ -48,7 +48,7 @@ join_button = "Join the List"
 
 [categories."EDS Insight"]
 slug = "eds-insight"
-blurb = "Ehlers-Danlos syndrome from the inside: joints, connective tissue and daily life."
+blurb = "Ehlers-Danlos syndrome from the inside, with joints, connective tissue and daily life."
 [categories."EDS Insight".subs."Understanding EDS"]
 children = []
 blurb = "What EDS is, how it shows up, and how it is diagnosed."
@@ -61,7 +61,7 @@ blurb = "The nervous system companions that often travel with EDS."
 
 [categories."Everything About MCAS"]
 slug = "everything-about-mcas"
-blurb = "Mast cell activation syndrome: triggers, reactions and calm."
+blurb = "Mast cell activation syndrome, its triggers, reactions and calm."
 [categories."Everything About MCAS".subs."MCAS Basics"]
 children = []
 blurb = "What mast cells do and what happens when they activate too easily."
@@ -70,7 +70,7 @@ children = []
 blurb = "Food, histamine, environment and finding your own triggers."
 [categories."Everything About MCAS".subs."Medication and Treatment"]
 children = []
-blurb = "Antihistamines, stabilisers and the paths people take."
+blurb = "Antihistamines, stabilisers and the approaches people take."
 
 [categories."Supplements"]
 slug = "supplements"
@@ -94,10 +94,10 @@ blurb = "Practices for resting in a body that hurts."
 
 [categories."Living With Illness"]
 slug = "living-with-illness"
-blurb = "Chronic illness as a path: rest, relationships, grief and joy."
+blurb = "Chronic illness as a way of practice, with rest, relationships, grief and joy."
 [categories."Living With Illness".subs."Daily Life"]
 children = []
-blurb = "Pacing, rest, and the small rhythms that hold a day."
+blurb = "Pacing, rest, and the small rhythms that carry a day."
 [categories."Living With Illness".subs."Heart and Mind"]
 children = []
 blurb = "The emotional and spiritual life of a body that is unwell."

@@ -1,14 +1,15 @@
 ---
 title: What Is EDS? A Gentle Introduction
-description: Ehlers-Danlos syndrome is a family of connective tissue conditions. Here is what that means for a body, in plain words.
+description: Ehlers-Danlos syndrome is a family of connective tissue conditions. Here is what that means for a body, in everyday words.
 subcategory: Understanding EDS
 date: 2026-11-26
 readtime: 4
 glyph: ❀
 project: The New Body
-tags: eds, hypermobility, connective tissue
+tags: hypermobility, connective tissue
+written: claude
 ---
-Connective tissue is the body's glue: it holds joints, skin, vessels and organs in their places. In Ehlers-Danlos syndrome that glue is made differently, so it stretches more and holds less.
+Connective tissue is the body's glue. It keeps joints, skin, vessels and organs in their places. In Ehlers-Danlos syndrome that glue is made differently, so it stretches further and gives less support.
 
 ## How it shows up
 
