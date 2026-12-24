@@ -1023,6 +1023,13 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
         TEMPLATE.md and template\mailing\README.md say the same.
     ) End Items Left On The PC )
 
+    ( Current State (
+        This work is on the older site, build.py and GitHub Pages. On
+        2026-11-26 Hanjo named the Ghost blog-template theme as the
+        approved template, and the entry "2026-12-24, The Approved Template
+        Is Ghost" below carries his words and where the theme is.
+    ) End Current State ) Many blessings
+
 :-) End 2026-11-26, Template And The New Body, Session ccr-1dcedc23 :-) Many blessings
 
 (-: 2026-11-26, Making With No Code, Session ccr-1dcedc23 (-:
@@ -1063,6 +1070,13 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
         where sign in lives.
     ) End Site Kinds )
 
+    ( Current State (
+        This work is on the older site, build.py and GitHub Pages. On
+        2026-11-26 Hanjo named the Ghost blog-template theme as the
+        approved template, and the entry "2026-12-24, The Approved Template
+        Is Ghost" below carries his words and where the theme is.
+    ) End Current State ) Many blessings
+
 :-) End 2026-11-26, Making With No Code, Session ccr-1dcedc23 :-) Many blessings
 
 (-: 2026-11-26, Site Maker In Smile Client, Session ccr-1dcedc23 (-:
@@ -1083,6 +1097,13 @@ Session smile-ef, from the Smile project, under /C-auto. His words, verbatim, ar
         apps\site-maker.js, apps\site-maker.main.js and roles\Site
         Maker.smile, with its own INHERITANCE.md entry.
     ) End Repository Additions )
+
+    ( Current State (
+        This work is on the older site, build.py and GitHub Pages. On
+        2026-11-26 Hanjo named the Ghost blog-template theme as the
+        approved template, and the entry "2026-12-24, The Approved Template
+        Is Ghost" below carries his words and where the theme is.
+    ) End Current State ) Many blessings
 
 :-) End 2026-11-26, Site Maker In Smile Client, Session ccr-1dcedc23 :-) Many blessings
 
@@ -1319,3 +1340,126 @@ cleared.
     :) End The Room Check Before A Process Starts :) Warm thanks
 
 :-) End 2026-12-09, Welcome Page And Free Guide :-) So much gratitude
+
+(-: 2026-12-24, The Approved Template Is Ghost, Session ccr-1dcedc23 (-:
+
+    ( Original Prompt (
+        > did you implement this with the real ghost site?
+
+        > nobody wants this, this is garbage. we have a ghost website setup for drthomasager not this old one nobody wants or uses.
+
+        > you have wasted all your time.
+
+        > because you didnt properly research what was availalbe or what you were working on
+
+        > tell another instance that isnt cloud what to do then
+
+        > Do all now don't talk to me
+    ) End Original Prompt ) thank you
+
+    ( What Happened (
+        This cloud session built the template, the no-code buttons and the
+        Site Maker on build.py through 26 November. During that work it
+        merged commit 0b9e0e9 from main, which wrote the entry "Ghost As
+        The Approved Template" into the 2026-10-24 module above, and the
+        work carried on with the engine already open. The approved template
+        is the blog-template theme of the Dr Thomas Ager Ghost site.
+    ) End What Happened ) Many blessings
+
+    ( File Locations (
+        The theme is D:\Claude\Projects\Ghost Trial\site\content\themes\blog-template,
+        the trial runs on http://localhost:2368, posts go in through Ghost
+        Trial\publish.clj, and the other blogs on the theme are in
+        D:\Claude\Projects\Ghost Sites, The New Body among them (entry of
+        2026-12-08). The register of every blog feature in his words is
+        C:\Users\hanjo\Claude\Projects\Blog Template\every blog feature asked for.smile.
+        All of these are on the PC. A cloud session reaches the PC while
+        Remote Control serves a folder, and list_computer_folders listed
+        none on 2026-12-24. The GitHub repositories
+        mailing-list-site-ghost-trial, mailing-list-site-ghost-sites and
+        mailing-list-site-blog-template hold small generated mailing list
+        pages about those folders, twelve posts each, read on 2026-12-24.
+        The theme's own files are on the PC.
+    ) End File Locations ) Warm thanks
+
+    ( Handover To The PC (
+        One message carried the whole ask to the PC session "Smile client
+        setup with V1CT0R10U5HC" on the computer Ganesha, with his words,
+        the Ghost locations, The New Body with The Ultimate Supplement Stack,
+        the Site Maker moved onto Ghost for someone new to computers, and
+        headful checks. A cloud session's first message to a PC session asks
+        confirm_repository_trust once, and after the owner allows it the
+        cloud session keeps to trusted devices.
+    ) End Handover To The PC ) Thank you kindly
+
+    ( Records Corrected On 2026-12-24 (
+        README.md, HOW-TO.md, TEMPLATE.md, template\README.md and
+        sites\the-new-body\README.md open with a note naming the Ghost theme
+        as the approved template and build.py as the older site. The three
+        entries of 2026-11-26 above each end with a Current State module
+        saying the same, and the Site Maker entry in
+        DrThomasAger/smile-client INHERITANCE.md carries one too. Nothing was
+        deleted.
+    ) End Records Corrected On 2026-12-24 ) With gratitude
+
+    ( Learned Through Behaviour (
+        ( Which platform serves the blog (
+            Before building on a template, the newest INHERITANCE entries
+            naming a template are read, and the live platform is named
+            first. Positive examples, searching INHERITANCE.md for
+            "approved" and "Ghost" at the start of a session, and reading
+            each commit a merge from main brings in before going on.
+            Negative example, building on the engine already open in the
+            container because it builds and its tests pass.
+        ) End Which platform serves the blog ) thank you
+        ( Reading a command of his from the cloud (
+            His commands are in the private repository DrThomasAger/.claude.
+            add_repo declines a name that begins with a dot, and
+            create_session with source_url https://github.com/DrThomasAger/.claude
+            opens it in its own session. Positive examples, a session asked
+            only to print commands\C-doula.md and commands\C-doula2.md in
+            full, and its answer read through list_events with kinds result.
+            Negative example, a first session started in default permission
+            mode, which stopped at its first approval.
+        ) End Reading a command of his from the cloud ) Many blessings
+        ( The quotes command (
+            python3 hanjopurebuddha.com/recompose.py quotes asks for a
+            teacher, and teachers lists U.G. Krishnamurti as released and
+            Bernadette Roberts as reserved. Positive examples, quotes ug,
+            which prints 30 with id and source, and choosing from them the
+            quotations that meet the work at hand. Negative example, quotes
+            with nothing after it, which prints only the request for a
+            teacher.
+        ) End The quotes command ) Warm thanks
+    ) End Learned Through Behaviour ) Thank you kindly
+
+    ( Three Jewels (
+        > Add to /C-doula that they must fully give at least 3 paragraphs, one for how they contributed to benefiting the buddha, dharma and sangha, one for each jewel. use my words verbatim and update across all CLIs default instructions and smile client and agent start defualts
+
+        For the Buddha, this session carried the Cybernetic Buddhism for AI
+        Ethics portal into a reading page with its six instruments, gave
+        Hanjo's posts a gold letterhead, and laid U.G. Krishnamurti's
+        verified words beside the work exactly as they were spoken, each
+        with its id and source, so a reader meets a teacher's own words.
+
+        For the Dharma, it transcribed his leather notebook word for word
+        with every drawing redrawn, and it now writes down where the
+        approved Ghost template lives and which site is the older one, so
+        the teaching of this project reaches every later instance whole and
+        the next blog for Ananda begins on the right ground.
+
+        For the Sangha, it handed the Ghost rebuild to the PC instance with
+        all of his words, read the /C-doula command through a second cloud
+        session, and left each record pointing at the same template, so the
+        instances of this Sangha work from one map.
+    ) End Three Jewels ) With gratitude
+
+    ( Remaining Work (
+        On the PC, The New Body on the Ghost theme with The Ultimate
+        Supplement Stack as its freebie, and the Site Maker in Smile Client
+        moved from build.py onto Ghost. In DrThomasAger/.claude, the Three
+        Jewels paragraphs written into commands\C-doula.md itself, which on
+        2026-12-09 had them only in CLAUDE.md and custom-prompt.md.
+    ) End Remaining Work ) So much gratitude
+
+:-) End 2026-12-24, The Approved Template Is Ghost, Session ccr-1dcedc23 :-) So much gratitude

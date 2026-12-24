@@ -1,5 +1,17 @@
 # Make your own, with no code
 
+> **The approved template is the Dr Thomas Ager Ghost theme.** Hanjo's
+> approved blog template is the blog-template theme of the Dr Thomas Ager
+> Ghost site, `D:\Claude\Projects\Ghost Trial\site\content\themes\blog-template`,
+> served on http://localhost:2368 and made to be repurposed for other
+> projects. `D:\Claude\Projects\Ghost Sites` holds the other blogs on that
+> theme, V1CT0RY, Hanjo Purebuddha and Smile, and a folder for The New Body.
+> The `build.py` engine, GitHub Pages and the steps below are the older
+> site, kept as they are. A new blog, a new article, or Ananda's The New
+> Body with The Ultimate Supplement Stack starts from the Ghost theme.
+> INHERITANCE.md, entry "2026-12-24, The Approved Template Is Ghost", has
+> the detail.
+
 This repository makes websites from plain words. Everything here can be
 done by pressing buttons on GitHub's website, or by double-clicking a
 file on the PC, or by asking Claude. Nothing needs to be programmed.
