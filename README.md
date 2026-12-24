@@ -11,6 +11,9 @@
 > Body with The Ultimate Supplement Stack starts from the Ghost theme.
 > INHERITANCE.md, entry "2026-12-24, The Approved Template Is Ghost", has
 > the detail.
+>
+> **Release and manual review:** [docs/release-review/README.md](docs/release-review/README.md)
+> lists every feature with where it is, how to see it and how it was checked.
 
 > **Make your own, with no code.** A new article full of widgets, a
 > one-page mailing list signup, a blog with a mailing list, or a blog

@@ -1465,6 +1465,10 @@ cleared.
         computer unreachable since 2026-12-19. It runs once Remote Control
         on Ganesha connects it again. Smile Client's AGENTS.md and GEMINI.md
         carry the Three Jewels section since commit 6840621.
+        docs\release-review\README.md lists every feature of this session for
+        release and manual review, with a captioned walk of the portal page,
+        and Smile Client's Companions app gives this project the Keeper Of
+        The Dr Thomas Ager Library and the Scribe Of The Dr Thomas Ager Pages.
     ) End Remaining Work ) So much gratitude
 
 :-) End 2026-12-24, The Approved Template Is Ghost, Session ccr-1dcedc23 :-) So much gratitude
