@@ -266,7 +266,7 @@ nav.tools { display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; margin: 
   function fileText() {
     const t = $('#out').value; if (fmt().id === 'blog') return t;
     const ov = Object.fromEntries(current.filter(q => overrides[q.id]).map(q => [q.id, overrides[q.id]]));
-    return '---\ntitle: ' + titleOf(t) + '\nteacher: ' + slug + '\nformat: ' + fmt().name + '\ntopic: ' + ($('#topic').value || '') + '\ndate: ' + today + '\nmodel: ' + $('#model').value + '\nauthorship: model: ' + $('#model').value + (fmt().id === 'suno' ? '\nstyle: ' + $('#style').value : '') + '\nquotes: ' + current.map(q => q.id).join(', ') + (Object.keys(ov).length ? '\noverrides: ' + JSON.stringify(ov) : '') + '\n---\n\n' + t + '\n';
+    return '---\ntitle: ' + titleOf(t) + '\nteacher: ' + slug + '\nformat: ' + fmt().name + '\ntopic: ' + ($('#topic').value || '') + '\ndate: ' + today + '\nauthors: Dr. Thomas Ager, (:SMILE:)' + (fmt().id === 'suno' ? '\nstyle: ' + $('#style').value : '') + '\nquotes: ' + current.map(q => q.id).join(', ') + (Object.keys(ov).length ? '\noverrides: ' + JSON.stringify(ov) : '') + '\n---\n\n' + t + '\n';
   }
   function fileName() { return today + '-' + slugify(fmt().id + '-' + titleOf($('#out').value)) + '.md'; }
   function pubLinks() {

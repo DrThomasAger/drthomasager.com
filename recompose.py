@@ -112,6 +112,9 @@ def title_of(text, fallback):
     return re.sub(r"[\"#*]", "", m.group(1)).strip() if m else fallback
 
 
+AUTHORS = "Dr. Thomas Ager, (:SMILE:)"  # Hanjo, 2026-12-24: "Authors are Dr. Thomas Ager, (:SMILE:) and Dr. Thomas Ager."
+
+
 def save(slug, f, text, topic, model, qs, out="", to_posts=False, extra_fm=None):
     today = datetime.date.today().isoformat()
     title = title_of(text, f"{f['name']} on {topic or 'the teaching'}")
@@ -126,8 +129,8 @@ def save(slug, f, text, topic, model, qs, out="", to_posts=False, extra_fm=None)
     comp = ROOT / "teachers" / slug / "compositions"
     comp.mkdir(exist_ok=True)
     path = pathlib.Path(out) if out else comp / f"{today}-{slugify(f['id'] + '-' + title)}.md"
-    fm = (f"---\ntitle: {title}\nteacher: {slug}\nformat: {f['name']}\ntopic: {topic}\ndate: {today}\nmodel: Claude\n"
-          f"authorship: model: Claude\nquotes: {', '.join(q['id'] for q in qs)}\n"
+    fm = (f"---\ntitle: {title}\nteacher: {slug}\nformat: {f['name']}\ntopic: {topic}\ndate: {today}\nauthors: {AUTHORS}\n"
+          f"quotes: {', '.join(q['id'] for q in qs)}\n"
           + "".join(f"{k}: {v}\n" for k, v in (extra_fm or {}).items() if v) + "---\n\n")
     path.write_text(fm + text.strip() + "\n", encoding="utf-8")
     return path

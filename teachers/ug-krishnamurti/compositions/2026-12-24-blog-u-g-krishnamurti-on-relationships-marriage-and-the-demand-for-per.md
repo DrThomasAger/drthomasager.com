@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: relationships and marriage
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q21e36727, qd70eb646, qc032db3b, q9a924078, qa86cd51d, q3646651d, q7660d023, q93823c44, q0997ce6d
 pillar: love-sex-and-pleasure
 description: U.G. Krishnamurti on relationships, love, romance and his own marriage to Kusuma Kumari, in his own words from Mind is a Myth and My Swan Song.

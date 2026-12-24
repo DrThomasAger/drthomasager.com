@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Suno song
 topic: Six Temples, 3, Krishna: love
 date: 2026-11-14
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q3646651d, qbd194c2e, q9a924078, q7660d023, q55b7359d, q21e36727, qc032db3b, q0997ce6d, qa52816a8, q086ab55c, q6fe326b5, q241d3a5e, qa86cd51d, q39067cd0, qc852ca7b, qe06bf8ca, qc70b22b1, q80ebe1ef, q71efd67f, qde44a012, qbc15d529, qb4eaccd2, qba7b8f15, q3814bcc6, q6f33cc13, q190abbe4, qd39fb8fe, qa56a998d, q6bc8c471
 ---
 

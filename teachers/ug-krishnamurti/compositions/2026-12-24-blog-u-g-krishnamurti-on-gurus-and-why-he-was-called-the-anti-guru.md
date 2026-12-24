@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: U.G. Krishnamurti on gurus
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qf1800473, qb7fe3c01, q241d3a5e, qd39fb8fe, q64ae758c, qa2698ac8, q08a43a02, qcc769ade, q585101a0, q45036753, q85310fad, q87a66997, qe6277a45, q55b7359d, q8305f222, q406d4a93, q6ae4e93f, q93a61f20, q181d741b, q8282292e
 pillar: gurus-religion-and-god
 description: U.G. Krishnamurti refused to be a guru and called the spiritual world a holy business. His own words on gurus, teachers, and why he was called the anti-guru.

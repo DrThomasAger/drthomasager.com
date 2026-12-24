@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: U.G. Krishnamurti on God and religion
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q5f1205b6, qbddfe57f, qa1859f82, qbdce9d7f, q4fd55d91, q69f83f72, q670510be, q4895987b, q8282292e, q9c3dac12, q1bec15ca, qd8034757, q2d12cceb, q3814bcc6, qd74b2e4b, q762cadb3, q39067cd0, q25e43852, q190abbe4, q55b7359d, qb5941095
 pillar: gurus-religion-and-god
 description: U.G. Krishnamurti said man created God out of fear and that religion gives man a cover. His own words on God, religion, belief, the soul and reincarnation.

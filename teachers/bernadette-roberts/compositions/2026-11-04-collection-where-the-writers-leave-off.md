@@ -4,8 +4,7 @@ teacher: bernadette-roberts
 format: Collection on a topic
 topic: no-self
 date: 2026-11-04
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qef5dd361, q066e6835, q5ed0c359, qfd33296f, qe5c7c65f, q825facb8, q19a3d246, qfaaff1e3
 ---
 

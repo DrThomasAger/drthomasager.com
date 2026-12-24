@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: the self and the search, meditation
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q585101a0, q2c9515a2, q62dd75b6, q07528773, qba6902b4, q7fad3985, qb5941095, qfd63f8c6, q7f2ee6c3, q3b41db6a, qcb9a4286, q64b3e681, qf440d043, q1e9233a1, q8d5ee424, qe6277a45
 pillar: the-self-and-the-search
 description: U.G. Krishnamurti on meditation, yoga and prayer, in his own words. He practised for years, then called every practice self-centred and a violent technique.

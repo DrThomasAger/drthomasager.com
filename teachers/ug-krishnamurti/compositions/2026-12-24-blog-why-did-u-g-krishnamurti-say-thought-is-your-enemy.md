@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: thought and the mind
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: q989dde8c, qf42bae73, qc774741b, qe06bf8ca, q4f2c81d1, qbdce9d7f, q5f1205b6, q8d5e7e71, q762cadb3, q1985d54c, qbc15d529, q66516e8f, qd1cb605c, q3987c101, q118b8994, q64b3e681, qd2169deb, qfd63f8c6, qc70b22b1, q241d3a5e, q406d4a93
 pillar: thought-and-the-mind
 description: Why U.G. Krishnamurti said thought is your enemy. In his verified words, thought is a protective mechanism that creates fear, violence and the self it guards.

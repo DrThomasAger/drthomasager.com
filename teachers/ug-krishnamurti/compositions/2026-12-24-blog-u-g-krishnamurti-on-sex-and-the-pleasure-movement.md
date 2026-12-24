@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: sex and the pleasure movement
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qc70b22b1, q4fd55d91, qc852ca7b, q59326449, q39067cd0, qfd63f8c6, q39d01d99, q37d40528, q3646651d, q21e36727
 pillar: love-sex-and-pleasure
 description: What U.G. Krishnamurti said about sex, desire and the pleasure movement, quoted exactly from No Way Out, Mind is a Myth and My Swan Song with sources.

@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: fear
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qc774741b, q4f2c81d1, qd70eb646, q3148c69a, q086ab55c, qe06bf8ca, qe27976db, q95f072f5, q5f1205b6, qa86cd51d, q6fe326b5, qbd6fe67c, q1676a73f, q181d741b, q1e9233a1, q77f34910, qa56a998d, qf69919b2
 pillar: fear-and-death
 description: U.G. Krishnamurti said the self is fear, born out of it and living in it, and that we love fear because its ending is death. His words on fear, sourced.

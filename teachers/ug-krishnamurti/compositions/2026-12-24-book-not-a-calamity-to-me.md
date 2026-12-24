@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Book with chapters
 topic: the natural state and the calamity
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qb0c876bc, q585101a0, q7660d023, q2c9515a2, q76f1764e, qc0edce3e, q8d5ee424, q9aa9e10b, q37d40528, q092c85d7, qad57ce7d, q1fb36c86, qe646b0ed, q4b30cd75, qdc4e8ecb, qfb105fa5, q9cf31b1c, q39483a5d, qc6b6c3b1, qbd194c2e, qfc6d0e49, q16c5e496, q69f83f72, qd28dac6d, qd829349e, q39d01d99, q3b41db6a, q4fd55d91, qc852ca7b, qfc5867cf, q68c996ce, q2878603e, q07528773, q7fad3985, qf440d043, q1e9233a1, q55b7359d, qd39fb8fe, q8305f222, q08a43a02, q93a61f20, qdcc7dd8b, q41a1cd4e, qb87a576d, qc94ba81d
 pillar: the-natural-state
 description: A book in eight chapters of U.G. Krishnamurti's own words on the calamity of 1967 and the natural state, from his Theosophist youth to My Swan Song.

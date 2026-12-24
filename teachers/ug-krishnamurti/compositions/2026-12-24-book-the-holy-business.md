@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Book with chapters
 topic: gurus, religion and God
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qb0c876bc, q1bec15ca, q9c3dac12, q585101a0, qb7fe3c01, q241d3a5e, qd39fb8fe, q45036753, q87a66997, qe6277a45, qa2698ac8, q08a43a02, qf1800473, q64ae758c, qcc769ade, q39067cd0, q5f1205b6, qbdce9d7f, q4fd55d91, q69f83f72, q670510be, q25e43852, q190abbe4, q8282292e, q4895987b, qd8034757, q01ae8cf2, qeee2e8cf, q181d741b, q2d12cceb, q3814bcc6, qd74b2e4b, q762cadb3, qea9473ac, q55b7359d, q93a61f20, q85310fad, q6ae4e93f, q406d4a93, qb5941095
 pillar: gurus-religion-and-god
 description: A book in eight chapters of U.G. Krishnamurti's own words on gurus, religion and God, from his Theosophist childhood to his refusal to leave anything behind.

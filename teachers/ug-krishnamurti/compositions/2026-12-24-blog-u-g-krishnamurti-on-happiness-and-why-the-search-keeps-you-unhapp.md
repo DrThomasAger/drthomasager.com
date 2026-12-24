@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: happiness and peace
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qfc5867cf, qcb9a4286, qa86cd51d, qc852ca7b, q4fd55d91, q39d01d99, q37d40528, q7fad3985, qb5941095, q39067cd0, q59326449, q21e36727, q3646651d
 pillar: love-sex-and-pleasure
 description: U.G. Krishnamurti said there is no happiness and that searching for it keeps you unhappy. His words on happiness, peace and enlightenment, with sources.

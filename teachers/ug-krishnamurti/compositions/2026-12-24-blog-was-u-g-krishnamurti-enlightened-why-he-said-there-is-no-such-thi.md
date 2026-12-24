@@ -4,8 +4,7 @@ teacher: ug-krishnamurti
 format: Blog post
 topic: the natural state and the calamity
 date: 2026-12-24
-model: Claude
-authorship: model: Claude
+authors: Dr. Thomas Ager, (:SMILE:)
 quotes: qc6b6c3b1, qbd194c2e, qfc6d0e49, q16c5e496, q69f83f72, qd28dac6d, q39483a5d, q39d01d99, q4fd55d91, qc852ca7b, qfc5867cf, qd829349e, q37d40528, qad57ce7d, qe646b0ed, q08a43a02, q55b7359d, qb7fe3c01, q87a66997, qd39fb8fe, q62dd75b6, q7fad3985, q03c8d952
 pillar: the-natural-state
 description: Was U.G. Krishnamurti enlightened? His own answer was that there is no such thing as enlightenment, only a physical state he named the natural state.
