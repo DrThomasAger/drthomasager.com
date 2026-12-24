@@ -4,8 +4,8 @@ teacher: bernadette-roberts
 format: Blog post
 topic: unitive state no-self
 date: 2026-11-04
-model: claude-opus-5-5
-authorship: model: claude-opus-5-5
+model: Claude
+authorship: model: Claude
 quotes: qe90c1adb, q19a3d246, qda52d28f, qd5f1bcc1, q78be2fac, q066e6835, qe5c7c65f
 ---
 

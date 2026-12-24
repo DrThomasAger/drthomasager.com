@@ -4,8 +4,8 @@ teacher: bernadette-roberts
 format: Suno song
 topic: silence no-self
 date: 2026-11-04
-model: claude-opus-5-5
-authorship: model: claude-opus-5-5
+model: Claude
+authorship: model: Claude
 quotes: q45d56e01, q5ed0c359, q9d30b69a, q4d3eaaf1, q889cddbc, qfd33296f, q61fe2ed4, qa96340fd
 ---
 

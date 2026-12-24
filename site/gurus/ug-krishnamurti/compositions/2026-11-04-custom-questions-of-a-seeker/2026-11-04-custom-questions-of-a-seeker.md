@@ -4,8 +4,8 @@ teacher: ug-krishnamurti
 format: Custom
 topic: questions seeker enlightenment
 date: 2026-11-04
-model: claude-opus-5-5
-authorship: model: claude-opus-5-5
+model: Claude
+authorship: model: Claude
 quotes: q4fd55d91, q39d01d99, qfc6d0e49, qc6b6c3b1, q55b7359d, qb7fe3c01, qd28dac6d, q39483a5d, qe646b0ed, q092c85d7, q2878603e, q08a43a02, q03c8d952, q6ae4e93f
 ---
 

@@ -1,0 +1,147 @@
+{
+ "pillar": "gurus-religion-and-god",
+ "searched": [
+  "U.G. Krishnamurti on gurus",
+  "U.G. Krishnamurti and Jiddu Krishnamurti difference relationship",
+  "U.G. Krishnamurti on God \"created God out of fear\"",
+  "U.G. Krishnamurti \"holy business\"",
+  "U.G. Krishnamurti anti-guru",
+  "U.G. Krishnamurti Ramana Maharshi \"can you take it\"",
+  "U.G. Krishnamurti religion quotes",
+  "\"U.G. Krishnamurti\" \"no copyright\" teaching",
+  "was U.G. Krishnamurti a guru or a fraud charlatan",
+  "U.G. Krishnamurti \"don't follow me I'm lost\" meaning",
+  "U.G. Krishnamurti on belief truth authority \"secondhand\"",
+  "U.G. Krishnamurti Theosophical Society Sivananda spiritual search why he left"
+ ],
+ "phrases": [
+  {
+   "phrase": "U.G. Krishnamurti and Jiddu Krishnamurti",
+   "demand": 5,
+   "competition": 4,
+   "intent": "Whether the two Krishnamurtis are the same person or related, and how their lives and teachings connect",
+   "evidence": "Wikipedia U.G. article and mirrors (https://en.wikipedia.org/wiki/U._G._Krishnamurti), Bhatt biography chapter on the WELL (https://people.well.com/user/jct/ugbio/ugbio4.htm), a blog comparison with date errors (https://pmpagm.blogspot.com/2026/06/jk-v-ugk.html); Krishnamurti Foundation pages for Jiddu crowd the results",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-and-jiddu-krishnamurti-two-men-with-one-name.md"
+  },
+  {
+   "phrase": "is U.G. Krishnamurti related to Jiddu Krishnamurti",
+   "demand": 4,
+   "competition": 3,
+   "intent": "A yes or no answer on family relation, then the story of their association",
+   "evidence": "Answered only in one line of Wikipedia (https://en.wikipedia.org/wiki/U._G._Krishnamurti) and its mirrors (https://www.wikiwand.com/en/U._G._Krishnamurti); no page built around the question",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-and-jiddu-krishnamurti-two-men-with-one-name.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti on gurus",
+   "demand": 4,
+   "competition": 3,
+   "intent": "What U.G. said about gurus and spiritual teachers, in his own words",
+   "evidence": "Results dominated by Jiddu Krishnamurti Foundation pages (https://kfoundation.org/krishnamurti-why-are-you-against-gurus-from-the-only-revolution), a Substack essay (https://thevale.substack.com/p/we-have-enough-gurus), Life Positive (https://www.lifepositive.com/what-do-you-need-a-guru-for)",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-gurus-and-why-he-was-called-the-anti-guru.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti anti-guru",
+   "demand": 4,
+   "competition": 3,
+   "intent": "Why he is called the anti-guru and what he refused",
+   "evidence": "Wikipedia (https://en.wikipedia.org/wiki/U._G._Krishnamurti), Encyclopedia.com (https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/krishnamurti-u-g), The Anti Guru publisher page (https://ca.biblio.com/9781461013082), spiritualteachers.org (https://www.spiritualteachers.org/u-g-krishnamurti/)",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-gurus-and-why-he-was-called-the-anti-guru.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti on God",
+   "demand": 4,
+   "competition": 2,
+   "intent": "Whether U.G. believed in God and what he said about God",
+   "evidence": "Quote aggregators only (https://libquotes.com/u-g-krishnamurti/quotes/created, https://quotlr.com/author/ug-krishnamurti), a philosophy forum thread (https://forum.philosophynow.org/viewtopic.php?p=522824); Jiddu's 'Krishnamurti on God' (https://kfoundation.org/?p=8174) competes for the name",
+   "served_by": "2026-12-24-blog-what-u-g-krishnamurti-said-about-god-and-religion.md"
+  },
+  {
+   "phrase": "man has created God out of fear",
+   "demand": 3,
+   "competition": 2,
+   "intent": "The source and meaning of the quotation",
+   "evidence": "Aggregators disagree on the book (https://libquotes.com/u-g-krishnamurti/quotes/fear, https://www.goodreads.com/work/quotes/6212984, https://nextory.com/at/book/the-mystique-of-enlightenment-1697645)",
+   "served_by": "2026-12-24-blog-what-u-g-krishnamurti-said-about-god-and-religion.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti religion quotes",
+   "demand": 3,
+   "competition": 2,
+   "intent": "A list of his sayings on religion with sources",
+   "evidence": "Goodreads quote pages (https://www.goodreads.com/work/quotes/52201), hindu-blog list (https://www.hindu-blog.com/2018/09/u-g-krishnamurti-quotes-and-teachings.html); Jiddu's '15 quotes on religion' (https://kfoundation.org/15-quotes-on-religion-by-krishnamurti) outranks them",
+   "served_by": "2026-12-24-blog-what-u-g-krishnamurti-said-about-god-and-religion.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti on belief and authority",
+   "demand": 2,
+   "competition": 1,
+   "intent": "What he said about belief, tradition and secondhand knowledge",
+   "evidence": "No page addresses it; results drift to Jiddu Krishnamurti (https://Www.wikipedia.org/wiki/J_Krishnamurti) and the Mind is a Myth introduction (https://people.well.com/user/jct/intro.html)",
+   "served_by": "2026-12-24-blog-what-u-g-krishnamurti-said-about-god-and-religion.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti holy business",
+   "demand": 2,
+   "competition": 1,
+   "intent": "What he meant by the holy business",
+   "evidence": "Only a biography line on the WELL (https://www.well.com/~jct/ugbio/ugbio2.htm) and The Sage and the Housewife on Wikisource (https://en.wikisource.org/wiki/The_Sage_and_the_Housewife)",
+   "served_by": "2026-12-24-book-the-holy-business.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti Ramana Maharshi",
+   "demand": 3,
+   "competition": 2,
+   "intent": "What happened when U.G. met Ramana Maharshi in 1939",
+   "evidence": "Wikipedia mirrors (https://static.hlt.bme.hu/semantics/external/pages/Rta/en.wikipedia.org/wiki/U._G.html, https://liquisearch.com/u_g_krishnamurti/quest), ugarchive blog (https://ugarchive.blogspot.com/2021/09/belief-and-beyond.html)",
+   "served_by": "2026-12-24-book-the-holy-business.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti Theosophical Society",
+   "demand": 2,
+   "competition": 2,
+   "intent": "His years in the Theosophical Society and why he left",
+   "evidence": "Bhatt biography chapters on the WELL (https://www.well.com/~jct/ugbio/ugbio3.htm, https://people.well.com/user/jct/ugbio/ugbio2.htm), Wikipedia (https://en.wikipedia.org/wiki/U._G._Krishnamurti), Heart of Yoga (https://heartofyoga.squarespace.com/blog/ug-krishnamurti)",
+   "served_by": "2026-12-24-book-the-holy-business.md"
+  },
+  {
+   "phrase": "don't follow me I'm lost",
+   "demand": 3,
+   "competition": 2,
+   "intent": "Who said it and what it means",
+   "evidence": "Goodreads (https://www.goodreads.com/work/quotes/6212994), Quotewise (https://quotewise.io/q/uf2k7i/); no page explains it",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-gurus-and-why-he-was-called-the-anti-guru.md"
+  },
+  {
+   "phrase": "was U.G. Krishnamurti a fraud",
+   "demand": 2,
+   "competition": 2,
+   "intent": "Whether he was sincere or a charlatan",
+   "evidence": "Patheos essay 'Saint, Mystic, Nihilist, or Charlatan?' (https://www.patheos.com/hindu/saint-mystic-ramesh-rao-01-27-2014?p=2), a Usenet critique (https://groups.google.com/g/noshonuts/c/drseuMGXdf0)",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-gurus-and-why-he-was-called-the-anti-guru.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti no copyright",
+   "demand": 2,
+   "competition": 2,
+   "intent": "The wording and meaning of his no-copyright notice",
+   "evidence": "Penguin Reader page (https://www.penguin.co.in/book/the-penguin-u-g-krishnamurti-reader/), Mind is a Myth intro on the WELL (https://people.well.com/user/jct/intro.html), DailyGood (https://www.dailygood.org/2003/11/06//)",
+   "served_by": "gurus-religion-and-god.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti on gurus, religion and God",
+   "demand": 3,
+   "competition": 2,
+   "intent": "One overview page of his words on gurus, religion and God",
+   "evidence": "No single page gathers the theme; the nearest are quote lists (https://quotlr.com/author/ug-krishnamurti) and Wikipedia (https://en.wikipedia.org/wiki/U._G._Krishnamurti)",
+   "served_by": "gurus-religion-and-god.md"
+  },
+  {
+   "phrase": "I have wasted seven years listening to you",
+   "demand": 1,
+   "competition": 1,
+   "intent": "The story of U.G.'s break with Jiddu Krishnamurti",
+   "evidence": "Bhatt biography on the WELL (https://people.well.com/user/jct/ugbio/ugbio4.htm) and Wikipedia's shorter 'I've wasted seven years' (https://en.wikipedia.org/wiki/U._G._Krishnamurti)",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-and-jiddu-krishnamurti-two-men-with-one-name.md"
+  }
+ ]
+}

@@ -4,8 +4,8 @@ teacher: bernadette-roberts
 format: Book with chapters
 topic: self and no-self
 date: 2026-11-04
-model: claude-opus-5-5
-authorship: model: claude-opus-5-5
+model: Claude
+authorship: model: Claude
 quotes: q230710f7, qf3f06c8c, q06b448b2, qe90c1adb, q78be2fac, q189739e1, q2b325f22, q885f4c3e, q8968c165, q93deb8f9, qfd33296f, q066e6835, q5ed0c359, qfaaff1e3, qdffeb96d, qd8821dc7, q825facb8, qd5f844f5, qe5c7c65f, qfc9565bd, q19a3d246, qd5f1bcc1, q8cae5ac0, q91b0441a, qd2978849, qa96340fd, q61fe2ed4, qd7225a8e, q008ac23e, qaacfa0c0, q9f3db5d3, q59a6748c, qc464e660, qc5b19862, qe87885fb, qda52d28f, qc6f04319, qe602ab0d, q47c6e999, qca48c952, qcee0d462, q9d30b69a, qebefbf9d
 ---
 

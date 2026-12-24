@@ -1,0 +1,147 @@
+{
+ "pillar": "the-self-and-the-search",
+ "searched": [
+  "U.G. Krishnamurti there is no self",
+  "U.G. Krishnamurti on meditation",
+  "U.G. Krishnamurti no way out",
+  "U.G. Krishnamurti the search for enlightenment ends",
+  "UG Krishnamurti meditation is evil quote yoga violent",
+  "UG Krishnamurti seeking reddit \"stop searching\"",
+  "UG Krishnamurti freedom from the self quotes",
+  "UG Krishnamurti \"don't follow me\" guru dependence",
+  "U.G. Krishnamurti self-realization atman moksha no such thing",
+  "U.G. Krishnamurti The Courage to Stand Alone summary",
+  "UG Krishnamurti searching for happiness you will remain unhappy",
+  "UG Krishnamurti \"you don't have to do a thing\" effort spiritual practice"
+ ],
+ "phrases": [
+  {
+   "phrase": "U.G. Krishnamurti there is no self",
+   "demand": 4,
+   "competition": 3,
+   "intent": "Whether U.G. denied the self, and what he meant by it, as distinct from Jiddu Krishnamurti and Buddhist teaching",
+   "evidence": "Wikipedia (https://en.wikipedia.org/wiki/U._G._Krishnamurti), Medium 'Who is UG Krishnamurti' (https://medium.com/original-philosophy/who-is-ug-krishnamurti-d1f23e801be0), WELL intro (https://people.well.com/user/jct/intro.html), organism.earth quote list (https://www.organism.earth/library/quotes/mystique-of-enlightenment); no page answers the question directly with sourced quotations",
+   "served_by": "2026-12-24-blog-what-u-g-krishnamurti-meant-when-he-said-there-is-no-self.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti on meditation",
+   "demand": 4,
+   "competition": 2,
+   "intent": "What U.G. said about meditation practice, and whether he recommended any",
+   "evidence": "Results are dominated by Jiddu Krishnamurti pages (https://kfoundation.org/?p=8252, https://jkrishnamurti.org/node/266590); no dedicated U.G. page ranks, Heart of Yoga blog is closest (https://heartofyoga.squarespace.com/blog/2021/3/12/the-influence-of-ug-krishnamurti-on-yoga)",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-meditation-yoga-and-prayer.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti no way out",
+   "demand": 4,
+   "competition": 4,
+   "intent": "Mostly the book No Way Out, its contents and where to read it; some want his view that there is no escape from the self",
+   "evidence": "Goodreads (https://www.goodreads.com/book/show/53529.No_Way_Out), Goodreads quotes (https://www.goodreads.com/work/quotes/6212984), retailers bookbeat, storytel, skoobe, Substack excerpt (https://thevale.substack.com/p/we-have-enough-gurus)",
+   "served_by": "the-self-and-the-search.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti on the spiritual search",
+   "demand": 3,
+   "competition": 3,
+   "intent": "An overview of his view of seeking, self and freedom in one place",
+   "evidence": "Wikipedia, encyclopedia.com (https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/krishnamurti-u-g), philarchive paper (https://philarchive.org/archive/LANKIO), WELL Remembering U.G. (https://people.well.com/user/jct/Final_Remembering.htm)",
+   "served_by": "the-self-and-the-search.md"
+  },
+  {
+   "phrase": "the search ends with the realization that there is no such thing as enlightenment",
+   "demand": 3,
+   "competition": 2,
+   "intent": "Source and meaning of his best known sentence on seeking",
+   "evidence": "Quote aggregators only, LibQuotes (https://libquotes.com/u-g-krishnamurti/quotes/search), quotepark (https://quotepark.com/fr/auteurs/ug-krishnamurti/), with no book citation",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-seeking-and-why-the-search-ends.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti on seeking",
+   "demand": 3,
+   "competition": 2,
+   "intent": "Whether he told people to stop seeking, and why the search fails",
+   "evidence": "Heart of Yoga introduction (https://heartofyoga.squarespace.com/blog/ug-krishnamurti), r/Krishnamurti mirror (https://reddit.sudovanilla.org/r/Krishnamurti) which covers Jiddu, kfoundation 'Seeking and the State of Search' (https://kfoundation.org/?p=57370) which is Jiddu",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-seeking-and-why-the-search-ends.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti self-realization",
+   "demand": 3,
+   "competition": 3,
+   "intent": "His rejection of moksha, atman and self-realization, in his words",
+   "evidence": "ugarchive blog 'Self-realisation with special reference to U.G. Krishnamurti' (https://ugarchive.blogspot.com/2021/09/self-realization-with-special-reference.html), WELL 'Thought, the Natural State and the Body' (https://www.well.com/~jct/thought.htm), Wikipedia",
+   "served_by": "2026-12-24-book-nothing-to-understand.md"
+  },
+  {
+   "phrase": "there is no self to realize U.G. Krishnamurti",
+   "demand": 2,
+   "competition": 2,
+   "intent": "Context and source of the sentence from The Mystique of Enlightenment",
+   "evidence": "archive.org copy of The Mystique of Enlightenment, Wikipedia quotation of the same passage, Medium overview",
+   "served_by": "2026-12-24-blog-what-u-g-krishnamurti-meant-when-he-said-there-is-no-self.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti meditation is evil",
+   "demand": 2,
+   "competition": 1,
+   "intent": "Whether he really said it and what he meant",
+   "evidence": "No page found with the exact sentence; Heart of Yoga blog reports 'violent techniques' (https://heartofyoga.squarespace.com/blog/2021/3/12/the-influence-of-ug-krishnamurti-on-yoga), Mark Whitwell's Medium memoir carries the oral remark",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-meditation-yoga-and-prayer.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti yoga meditation prayers mantras violent techniques",
+   "demand": 2,
+   "competition": 1,
+   "intent": "The source and sense of his remark that practices are violent",
+   "evidence": "Heart of Yoga blog only, secondary and unsourced (https://heartofyoga.squarespace.com/blog/2021/3/12/the-influence-of-ug-krishnamurti-on-yoga)",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-meditation-yoga-and-prayer.md"
+  },
+  {
+   "phrase": "Don't follow me, I'm lost U.G. Krishnamurti",
+   "demand": 3,
+   "competition": 2,
+   "intent": "Source of the quotation and his refusal of followers",
+   "evidence": "quotewise.io (https://quotewise.io/q/uf2k7i/) without book or context, lifepositive 'What do you need a guru for' (https://www.lifepositive.com/what-do-you-need-a-guru-for)",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-seeking-and-why-the-search-ends.md"
+  },
+  {
+   "phrase": "as long as you are searching for happiness you will remain unhappy",
+   "demand": 3,
+   "competition": 2,
+   "intent": "Source and meaning of the sentence on happiness and seeking",
+   "evidence": "Lost Coast Outpost column (https://lostcoastoutpost.com/2015/may/10/growing-old-ungracefully-nothing-do-nowhere-go), quotlr (https://quotlr.com/author/ug-krishnamurti), Jiddu Krishnamurti pages on happiness",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-meditation-yoga-and-prayer.md"
+  },
+  {
+   "phrase": "whatever you do to be free from the self is a self-centred activity",
+   "demand": 2,
+   "competition": 2,
+   "intent": "Why effort to end the self keeps the self going",
+   "evidence": "quotlr (https://quotlr.com/author/ug-krishnamurti), LibQuotes, no explanatory page",
+   "served_by": "2026-12-24-blog-what-u-g-krishnamurti-meant-when-he-said-there-is-no-self.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti The Courage to Stand Alone",
+   "demand": 3,
+   "competition": 4,
+   "intent": "What the book says, its origin in the 1982 Amsterdam talks, and its idea of courage",
+   "evidence": "Goodreads (https://www.goodreads.com/book/show/6037467), Hachette (https://www.hachette.co.uk/titles/u-g-krishnamurti/the-courage-to-stand-alone/9781908664280), WELL Chrystal introduction (https://people.well.com/user/jct/chrystal.html), retailer summaries",
+   "served_by": "2026-12-24-book-nothing-to-understand.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti you don't have to do a thing",
+   "demand": 2,
+   "competition": 2,
+   "intent": "His statement that no effort or practice is needed",
+   "evidence": "RedCircle podcast episode (https://redcircle.com/shows/law-of-attraction-explored/ep/e42727d2-2ba4-4ad2-9702-06dca446aac2), vishvasa transcript 'Stand alone' (https://vishvasa.github.io/english/prose/hindu/uppalUri-gopAla-kRShNamUrtiH/stand_alone)",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-meditation-yoga-and-prayer.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti a real guru frees you from himself",
+   "demand": 2,
+   "competition": 2,
+   "intent": "His view of gurus and dependence in the search",
+   "evidence": "lifepositive (https://www.lifepositive.com/what-do-you-need-a-guru-for), hinduismtoday 1986 (https://www.hinduismtoday.com/magazine/may-1986/1986-05-my-own-experience-of-sri-krishnamurthi/)",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-seeking-and-why-the-search-ends.md"
+  }
+ ]
+}

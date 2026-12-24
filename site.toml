@@ -221,4 +221,4 @@ canonical_base = "https://drthomasager.com/"
 [sections]
 gurus = "hanjopurebuddha.com"     # built into site/gurus/; leave empty for none
 # HTML posts published outside posts/, one folder each under site/, listed in the sitemap
-sitemap_folders = ["history-of-smile", "cybernetic-buddhism-smile-portal"]
+sitemap_folders = ["history-of-smile", "cybernetic-buddhism-smile-portal", "gurus"]

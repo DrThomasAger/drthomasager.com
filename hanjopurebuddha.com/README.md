@@ -3,6 +3,8 @@
 **Browse it live:** https://drthomasager.github.io/drthomasager.com/gurus/
 **Open source on GitHub:** https://github.com/DrThomasAger/drthomasager.com/tree/main/hanjopurebuddha.com
 **Download U.G. Krishnamurti's recordings, scans and photographs:** https://github.com/DrThomasAger/drthomasager.com/releases
+**U.G. Krishnamurti by theme, ranked by search:** https://drthomasager.github.io/drthomasager.com/gurus/ug-krishnamurti/themes/
+**Forum for discussing U.G.:** https://drthomasager.github.io/drthomasager.com/gurus/ug-krishnamurti/forum/
 
 Everything located of a teacher, in one place, every line traced to where it was found.
 
@@ -13,7 +15,9 @@ Everything located of a teacher, in one place, every line traced to where it was
 
 - **Every quotation traced.** Each carries its book, chapter and how far it is confirmed, from a primary text to a single source or disputed; words that are an editor's, an interviewer's or a reviewer's are marked and never quoted as the teacher's.
 - **Every recording, text and image catalogued**, with dates, places and sources, on a timeline of the teacher's life.
-- **Recomposed into new work.** 19 compositions so far, among them the album *Six Temples*, six Suno songs made only of U.G.'s words: collections, books, blog posts, Instagram posts and songs, each checked word for word against the quotations.
+- **Recomposed into new work.** 51 compositions so far, among them 24 articles and 8 books written theme by theme, and, among them the album *Six Temples*, six Suno songs made only of U.G.'s words: collections, books, blog posts, Instagram posts and songs, each checked word for word against the quotations.
+- **Eight themes.** U.G.'s quotations are split into eight themes, each with an essay, articles written for what people search, a book, every quotation on the theme, and a forum thread list. The themes are ranked by search demand against competition.
+- **A forum.** Threads are GitHub issues labelled `ug-forum` with a theme label, shown on the site and opened from it.
 - **Usable from anywhere.** The /C-guru commands bring a teacher's words into Claude Code, Pi and THE MAP Viewer's composer.
 - **A template.** Copy `teachers/_template` to add any teacher; the same pages, checks and compositions follow.
 - **Free to copy.** U.G. gave his words to everyone, and this archive's code and data are open.

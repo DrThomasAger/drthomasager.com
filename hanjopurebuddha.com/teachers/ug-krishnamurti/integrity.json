@@ -57,7 +57,7 @@
   "distinct_source_hosts": 381,
   "items_self_sourced_only": 354,
   "items_with_second_source": 391,
-  "compositions_checked": 13,
+  "compositions_checked": 53,
   "events_with_recorded_date_conflict": 7,
   "quotes_marked_duplicate": 8,
   "issue_counts": {

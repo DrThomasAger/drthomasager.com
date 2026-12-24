@@ -4,8 +4,8 @@ teacher: ug-krishnamurti
 format: Suno song
 topic: Six Temples, 5, the Buddha: thought
 date: 2026-11-14
-model: claude-opus-5-5
-authorship: model: claude-opus-5-5
+model: Claude
+authorship: model: Claude
 quotes: q6a9a1403, q00193fb7, qe27976db, qf69919b2, qd42e2a22, q7a1ee58c, q1c8788f6, q6f33cc13, q7fad3985, q6bc8c471, q77f34910, q62dd75b6, q07528773, qd2169deb, q1c893a18, q64b3e681, qd05c2db1, q4f2c81d1, qbdce9d7f, q989dde8c, q8282292e, q69f83f72, q4fd55d91, q39d01d99, q2c9515a2, qd39fb8fe, qb4728a46, q4c3e36cf, qc94ba81d, q01ae8cf2, q406d4a93
 ---
 
