@@ -9,6 +9,16 @@
   },
   {
     "ok": true,
+    "n": "the page wears The New Body look on the Blog Template",
+    "m": {
+      "body": "aesthetic-newbody",
+      "paper": "rgb(253, 249, 247)",
+      "rose": "rgb(163, 69, 106)",
+      "heading": true
+    }
+  },
+  {
+    "ok": true,
     "n": "five categories are drawn",
     "m": 5
   },

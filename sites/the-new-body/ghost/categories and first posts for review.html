@@ -1,71 +1,326 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The New Body Review</title>
-<style>body{margin:0;background:#fffdf9;color:#2b2326;font:17px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif}main{box-sizing:border-box;max-width:640px;margin:0 auto;padding:22px 16px 44px;overflow-wrap:anywhere}h1,h2,h3,h4{font-family:Georgia,'Times New Roman',serif;line-height:1.2;margin:0}h1{font-size:34px}h2{font-size:24px;margin:33px 0 11px;color:#3f7a63}h3{font-size:20px}h4{font-size:17px;margin:17px 0 4px}.by{margin:4px 0 0;color:#a8496a;font-weight:600}.lead{margin:11px 0 0}.rule{height:4px;margin:22px 0 0;border-radius:4px;background:linear-gradient(90deg,#e8a0b4,#8fc1a9)}.card{border:1px solid #e9d9de;border-radius:14px;background:#fff;padding:16px;margin:11px 0}.blurb{color:#5d4f54;margin:4px 0 0}li .blurb{display:block}ul{list-style:none;margin:11px 0 0;padding:0}li{padding:8px 0;border-top:1px solid #f1e6e9}.mark{display:inline-block;padding:1px 8px;border-radius:999px;background:#eef6f2;color:#3f7a63;font:600 11px/1.7 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;vertical-align:middle;white-space:nowrap}.mark.draft{background:#fbeef2;color:#a8496a}.tags{margin:8px 0 4px}.tags span{display:inline-block;margin:0 6px 6px 0;padding:1px 9px;border:1px solid #e9d9de;border-radius:999px;font-size:13px;color:#5d4f54}article p{margin:8px 0 0}footer{margin-top:33px;color:#5d4f54;font-size:14px}footer a{color:#a8496a}</style></head>
-<body><main>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The New Body Review</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+/* The base template for every blog.
+   Written 2026-10-07 by Agent Of Reciprocity on Hanjo's words "use your own
+   judgement to create some aesthjetically writerly and beautiful. this is the
+   base template for all blogs, not just osrs. not black and yellow".
+   README.md beside this file gives every choice and its source.
+
+   Proportion. Sizes and spaces step by φ (1.618) and √φ (1.272) from a 20 px
+   reading size. The reading line is 1.5, the 3:2 of the perfect fifth.
+   Colour. A soft neutral page, ink with a little violet in it, one lapis
+   accent for the page's own structure, and four hues a post gives meaning to
+   (--hue-1 to --hue-4). The page is light whatever the system theme, and the
+   night theme comes only from the reader's own toggle. */
+
+:root{
+  --s-2:calc(20px / 2.058);   /* 9.7  */
+  --s-1:calc(20px / 1.618);   /* 12.4 small caps, labels */
+  --s0:calc(20px / 1.272);    /* 15.7 captions, notes, UI */
+  --s1:20px;                  /* 20   body */
+  --s2:calc(20px * 1.272);    /* 25.4 lede, h3 */
+  --s3:calc(20px * 1.618);    /* 32.4 h2 */
+  --s4:calc(20px * 2.618);    /* 52.4 h1 */
+  --sp1:12px; --sp2:20px; --sp3:32px; --sp4:52px; --sp5:84px;
+  --measure:680px; --notes:250px;
+
+  --paper:#f9f8f6; --surface:#f2f0ec; --ink:#22212a; --ink-2:#5f5d68; --rule:#e3e0da;
+  --accent:#3d4fa1; --accent-soft:#e9ecf7;
+  --hue-1:#3d4fa1;  --hue-1-soft:#e9ecf7;   /* lapis */
+  --hue-2:#b4495e;  --hue-2-soft:#f6e8eb;   /* rose madder */
+  --hue-3:#6a4fb3;  --hue-3-soft:#efeaf8;   /* amethyst */
+  --hue-4:#3f7d68;  --hue-4-soft:#e6f0ec;   /* sage */
+
+  --display:"Fraunces","Iowan Old Style",Georgia,serif;
+  --serif:"Newsreader","Source Serif 4",Georgia,"Iowan Old Style",serif;
+  --sans:"Inter",system-ui,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  color-scheme:light;
+}
+:root[data-theme="night"]{
+  --paper:#151823; --surface:#1d2130; --ink:#e9e7f1; --ink-2:#a9a7b8; --rule:#2d3244;
+  --accent:#9eb1f3; --accent-soft:#232a42;
+  --hue-1:#9eb1f3; --hue-1-soft:#232a42;
+  --hue-2:#ef97a8; --hue-2-soft:#33232c;
+  --hue-3:#bba7f4; --hue-3-soft:#2a2540;
+  --hue-4:#93cfb8; --hue-4-soft:#1f3029;
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);overflow-x:clip;
+  font:400 var(--s1)/1.5 var(--serif);font-optical-sizing:auto;
+  font-kerning:normal;font-feature-settings:"kern","liga","onum";
+  text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;transition:background .4s,color .4s}
+::selection{background:var(--accent-soft)}
+
+/* the page: the text column, and the margin where notes live */
+.page{position:relative;max-width:calc(var(--measure) + var(--notes) + var(--sp5) + 2*var(--sp2));margin:0 auto;padding:var(--sp5) var(--sp2) var(--sp5)}
+.page>article{max-width:var(--measure);position:relative}
+@media(min-width:1150px){.page{padding-right:calc(var(--notes) + var(--sp5) + var(--sp2))}}
+
+/* the opening */
+.kicker{font:600 var(--s-1)/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 var(--sp2)}
+h1{font:500 var(--s4)/1.06 var(--display);font-variation-settings:"opsz" 144,"SOFT" 50;letter-spacing:-.02em;margin:0 0 var(--sp2);text-wrap:balance}
+.lede{font:300 var(--s2)/1.45 var(--serif);color:var(--ink-2);margin:0 0 var(--sp3);text-wrap:pretty}
+.byline{font:500 var(--s0)/1.4 var(--sans);color:var(--ink-2);display:flex;flex-wrap:wrap;gap:6px var(--sp1);align-items:center;margin-bottom:var(--sp4)}
+.byline .dot{width:3px;height:3px;border-radius:50%;background:var(--ink-2);opacity:.5}
+.byline .who{color:var(--ink)}
+
+/* the reading text */
+h2{font:500 var(--s3)/1.15 var(--display);font-variation-settings:"opsz" 72,"SOFT" 50;letter-spacing:-.012em;margin:var(--sp5) 0 var(--sp2);scroll-margin-top:var(--sp3);text-wrap:balance}
+h3{font:600 var(--s2)/1.25 var(--serif);margin:var(--sp4) 0 var(--sp1);scroll-margin-top:var(--sp3)}
+p{margin:0 0 var(--sp2);hyphens:auto;text-wrap:pretty}
+strong{font-weight:600}
+em{font-style:italic}
+a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--accent) 45%,transparent);text-decoration-thickness:1.5px;text-underline-offset:3px;transition:text-decoration-color .2s,color .2s}
+a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.drop::first-letter{float:left;font:500 calc(var(--s1)*1.5*2.618)/.82 var(--display);font-variation-settings:"opsz" 144,"SOFT" 100;color:var(--accent);padding:8px 12px 0 0}
+.hue-1{color:var(--hue-1)} .hue-2{color:var(--hue-2)} .hue-3{color:var(--hue-3)} .hue-4{color:var(--hue-4)}
+hr.ornament{border:0;margin:var(--sp5) 0 var(--sp4);text-align:center;height:auto}
+hr.ornament::before{content:"❦";color:var(--accent);font-size:var(--s2);opacity:.75}
+blockquote.pull{margin:var(--sp4) 0;padding:0 0 0 var(--sp3);border-left:2px solid var(--accent);font:italic 400 var(--s2)/1.4 var(--display);font-variation-settings:"opsz" 72,"SOFT" 100;color:var(--ink)}
+blockquote.pull cite{display:block;margin-top:var(--sp1);font:500 var(--s0)/1.4 var(--sans);font-style:normal;color:var(--ink-2)}
+
+/* figures */
+figure{margin:var(--sp4) 0}
+figure>video,figure>img,figure>svg,figure>canvas{width:100%;display:block;border-radius:10px;background:var(--surface)}
+figure.bleed{margin-left:-48px;margin-right:-48px}
+@media(max-width:820px){figure.bleed{margin-left:0;margin-right:0}}
+figcaption{font:italic 400 var(--s0)/1.5 var(--serif);color:var(--ink-2);margin-top:var(--sp1);text-wrap:pretty}
+figcaption b{font-style:normal;font-family:var(--sans);font-weight:600;font-size:var(--s-1);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-right:6px}
+
+/* the contents */
+nav.toc{margin:0 0 var(--sp4);padding:var(--sp2) var(--sp3);background:var(--surface);border-radius:12px;font:400 var(--s0)/1.7 var(--sans)}
+nav.toc .label{font:600 var(--s-1)/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:var(--sp1)}
+nav.toc ol{margin:0;padding-left:1.3em;columns:2;column-gap:var(--sp3)}
+@media(max-width:600px){nav.toc ol{columns:1}}
+nav.toc a{text-decoration:none}
+nav.toc li::marker{color:var(--accent);font-feature-settings:"tnum"}
+
+/* blocks: each kind has its own soft wash and a small label */
+.callout{position:relative;margin:var(--sp4) 0;padding:var(--sp3) var(--sp3) var(--sp2);border-radius:14px;background:var(--wash,var(--surface))}
+.callout .label{display:flex;align-items:center;gap:8px;font:600 var(--s-1)/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--tone,var(--ink-2));margin-bottom:var(--sp1)}
+.callout p:last-child{margin-bottom:var(--sp1)}
+.callout.key{--wash:var(--hue-1-soft);--tone:var(--hue-1)}
+.callout.learn{--wash:var(--hue-4-soft);--tone:var(--hue-4)}
+.callout.caveat{--wash:var(--hue-2-soft);--tone:var(--hue-2)}
+.callout.vision{--wash:var(--hue-3-soft);--tone:var(--hue-3)}
+.callout.aside{--wash:var(--surface);--tone:var(--ink-2)}
+.terms{display:grid;grid-template-columns:auto 1fr;gap:var(--sp1) var(--sp2);align-items:baseline;margin:0 0 var(--sp1)}
+.terms .term{font:600 var(--s0)/1.3 var(--sans);white-space:nowrap}
+@media(max-width:600px){.terms{grid-template-columns:1fr;gap:4px}.terms .term{margin-top:8px}}
+.math{font:italic 400 var(--s2)/1.2 var(--serif);text-align:center;margin:var(--sp2) 0}
+
+/* removable blocks */
+.removable>.x{position:absolute;top:14px;right:14px;width:30px;height:30px;border:0;border-radius:50%;background:transparent;color:var(--ink-2);font:400 18px/1 var(--sans);cursor:pointer}
+.removable>.x:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.gone{display:flex;justify-content:space-between;align-items:center;gap:var(--sp2);font:500 var(--s0)/1.4 var(--sans);color:var(--ink-2);border:1px dashed var(--rule);border-radius:12px;padding:12px var(--sp2);margin:var(--sp3) 0}
+.gone button{border:0;border-radius:99px;background:var(--surface);color:var(--ink);font:inherit;padding:6px 14px;cursor:pointer}
+
+/* expandable */
+details.more{margin:var(--sp3) 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+details.more+details.more{margin-top:calc(-1*var(--sp3) - 1px)}
+details.more summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:var(--sp2);padding:var(--sp2) 0;font:500 var(--s1)/1.35 var(--serif)}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::after{content:"";flex:0 0 10px;height:10px;border-right:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);transform:rotate(45deg) translate(-3px,-3px);transition:transform .3s}
+details.more[open] summary::after{transform:rotate(225deg)}
+details.more .body{padding:0 0 var(--sp2)}
+
+/* tables and code */
+table{width:100%;border-collapse:collapse;font:400 var(--s0)/1.5 var(--sans);margin:var(--sp3) 0;font-variant-numeric:tabular-nums}
+th{font-weight:600;text-align:left;padding:10px 8px;border-bottom:1.5px solid var(--ink)}
+td{padding:10px 8px;border-bottom:1px solid var(--rule)}
+td.n,th.n{text-align:right}
+tr.hl td{background:var(--accent-soft)}
+code{font:400 .84em/1 var(--mono);background:var(--surface);padding:2px 6px;border-radius:5px}
+
+/* sidenotes: beside their reference on a wide screen, opened in place on a narrow one */
+sup.fn{font:600 var(--s-1)/0 var(--sans);vertical-align:super;margin-left:1px}
+sup.fn a{color:var(--accent);text-decoration:none;cursor:pointer;padding:0 1px}
+.sn{font:400 13.5px/1.55 var(--sans);color:var(--ink-2)}
+.sn .n{color:var(--accent);font-weight:700;margin-right:6px}
+.sn a{color:inherit}
+.sn code{font-size:.9em}
+@media(min-width:1150px){
+  .sn{position:absolute;left:calc(var(--measure) + var(--sp4));width:var(--notes);transition:color .3s}
+  .sn.on{color:var(--ink)}
+}
+@media(max-width:1149px){
+  .sn{display:none;margin:calc(-1*var(--sp1)) 0 var(--sp2);padding:var(--sp1) var(--sp2);background:var(--surface);border-radius:10px}
+  .sn.open{display:block}
+}
+
+/* the close */
+.faq h3{font-size:var(--s1)}
+.author{display:grid;grid-template-columns:76px 1fr;gap:var(--sp2);align-items:center;margin-top:var(--sp5);padding:var(--sp3);background:var(--surface);border-radius:14px;font:400 var(--s0)/1.55 var(--sans)}
+.author img{width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:50% 18%;background:var(--paper)}
+.author .name{font:500 var(--s1)/1.3 var(--display);color:var(--ink)}
+.sources{font:400 var(--s0)/1.6 var(--serif);padding-left:1.3em}
+.sources li{margin-bottom:8px}
+.sources li::marker{color:var(--ink-2)}
+
+/* motion: a section rises in as it is reached, nothing stays hidden without it */
+.reveal{transition:opacity .9s ease,transform .9s ease}
+.anim .reveal:not(.seen){opacity:0;transform:translateY(14px)}
+@media (prefers-reduced-motion: reduce){.anim .reveal:not(.seen){opacity:1;transform:none}}
+
+/* reading aids */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--hue-1),var(--hue-3));z-index:9}
+.toolbar{position:fixed;right:18px;bottom:18px;display:flex;gap:8px;z-index:8}
+.toolbar button{font:500 var(--s-1)/1 var(--sans);letter-spacing:.04em;border:1px solid var(--rule);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(6px);color:var(--ink-2);padding:9px 14px;border-radius:99px;cursor:pointer}
+.toolbar button:hover{color:var(--ink)}
+
+/* a phone keeps the proportions one φ step down */
+@media(max-width:600px){
+  :root{--s4:calc(20px * 2.058);--s3:calc(20px * 1.272);--s2:20px;--s1:18px;--sp3:24px;--sp4:36px;--sp5:56px}
+  .page{padding-top:var(--sp4)}
+  .callout{padding:var(--sp2) var(--sp2) var(--sp1)}
+  .math{font-size:18px;white-space:nowrap}
+}
+
+/* The article widgets and the site parts an article page carries, worn in
+   the Blog Template's own tokens (blog.css). Written 2026-11-26 for
+   articles made with `style: article`; template/posts/every-widget.md
+   shows each one. */
+.home-link{display:flex;flex-wrap:wrap;gap:var(--sp2);margin:0 0 var(--sp4);font:500 var(--s0)/1.4 var(--sans)}
+.home-link a{text-decoration:none;color:var(--ink-2)}
+.home-link a:hover{color:var(--gold,var(--accent))}
+.article-body h2{scroll-margin-top:var(--sp3)}
+.btn-row{margin:var(--sp3) 0}
+.btn-link,.post-join .btn,.post-shop .btn{display:inline-block;font:600 var(--s0)/1 var(--sans);letter-spacing:.02em;
+  padding:14px 22px;border-radius:99px;background:var(--gold,var(--accent));color:var(--paper);text-decoration:none;border:0;cursor:pointer}
+.btn-link:hover,.post-join .btn:hover,.post-shop .btn:hover{color:var(--paper);filter:brightness(1.08)}
+figure.video{position:relative}
+figure.video iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;display:block;background:var(--surface)}
+li.check{list-style:none;margin-left:-1.2em}
+li.check label{display:flex;gap:10px;align-items:baseline;cursor:pointer}
+li.check input{width:18px;height:18px;accent-color:var(--gold,var(--accent));flex:0 0 auto;transform:translateY(3px)}
+li.check input:checked+*,li.check label:has(input:checked){color:var(--ink-2)}
+.post-join,.post-shop{margin:var(--sp4) 0;padding:var(--sp3);border-radius:14px;background:var(--surface)}
+.post-join h2,.post-shop h2{font:500 var(--s2)/1.2 var(--display);margin:0 0 var(--sp2)}
+.post-join form{display:flex;flex-wrap:wrap;gap:10px}
+.post-join input[type=text],.post-join input[type=email]{flex:1 1 200px;font:400 var(--s0)/1.2 var(--sans);padding:12px 14px;
+  border:1px solid var(--rule);border-radius:10px;background:var(--paper);color:var(--ink)}
+.post-join .reassure{flex-basis:100%;margin:4px 0 0;font:400 var(--s-1)/1.4 var(--sans);color:var(--ink-2)}
+.post-join form.signup-done input,.post-join form.signup-done button{display:none}
+.post-shop ul{padding-left:1.2em}.post-shop .price{color:var(--ink-2);margin-left:6px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin:var(--sp4) 0 0}
+.tag-row .tag{font:500 var(--s-1)/1 var(--sans);padding:7px 12px;border:1px solid var(--rule);border-radius:99px;color:var(--ink-2)}
+.author .avatar{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:var(--paper);
+  color:var(--gold,var(--accent));font:600 var(--s2)/1 var(--display)}
+.more-reading{margin-top:var(--sp5)}
+.more-reading h2{margin-top:0}
+.more-reading ul{list-style:none;padding:0;margin:0}
+.more-reading li{padding:var(--sp1) 0;border-top:1px solid var(--rule)}
+.more-reading li a{font:500 var(--s1)/1.3 var(--display);text-decoration:none}
+.more-reading li span{display:block;font:400 var(--s0)/1.5 var(--serif);color:var(--ink-2)}
+.buddha-eyes{position:fixed;right:11px;bottom:66px;z-index:7;opacity:.55;transition:opacity .3s;line-height:0}
+.buddha-eyes:hover{opacity:1}.buddha-eyes img{width:3.3rem;height:auto;display:block}
+.signup-only .page{padding-top:var(--sp5)}
+.signup-only .legal{margin-top:var(--sp4);font:400 var(--s-1)/1.5 var(--sans);color:var(--ink-2)}
+@media(max-width:600px){.post-join,.post-shop{padding:var(--sp2)}}
+.letterhead .authorship{font:italic 400 var(--s0)/1.4 var(--serif);color:var(--ink-2);margin:calc(-1*var(--sp2)) 0 var(--sp3)}
+.signup-only .callout.key{--wash:var(--accent-soft);--tone:var(--gold,var(--accent))}
+
+/* The New Body, the look of Ananda Purebuddha's blog on the Blog Template.
+   A block for the Ghost theme's assets\css\aesthetics.css, beside the blocks of the other blogs. The custom theme
+   setting "aesthetic" with the value newbody gives the body the class aesthetic-newbody, and this block gives the
+   template's tokens their values for it.
+   Made from what the blog is about, a body that is soft and whole. Blossom white paper, plum ink, rose for the
+   page's own structure with sage beside it, headings in Fraunces at its softest, and a flower between sections.
+   Day only, since the values are given on the body and the night values of the template are given on the root.
+   Every tone reads at 4.5 to 1 or more on the paper and on its own wash, checked by review_page_test.clj. */
+body.aesthetic-newbody{
+  --paper:#fdf9f7; --surface:#f8eff0; --ink:#2d2329; --ink-2:#6a5a62; --rule:#eedfe2;
+  --accent:#a3456a; --accent-soft:#f9e8ee;
+  --hue-1:#a3456a; --hue-1-soft:#f9e8ee;   /* rose, the physical body */
+  --hue-2:#9c5029; --hue-2-soft:#f8ece3;   /* warm clay, a caveat */
+  --hue-3:#74579f; --hue-3-soft:#f1ebf7;   /* violet, a vision */
+  --hue-4:#3b7560; --hue-4-soft:#e6f2ec;   /* sage, the spiritual body */
+  background:var(--paper); color:var(--ink);
+}
+body.aesthetic-newbody h1{font-weight:400;font-variation-settings:"opsz" 144,"SOFT" 100}
+body.aesthetic-newbody h2{font-weight:400;font-variation-settings:"opsz" 72,"SOFT" 100}
+body.aesthetic-newbody .drop::first-letter{font-weight:400;font-variation-settings:"opsz" 144,"SOFT" 100}
+body.aesthetic-newbody hr.ornament::before{content:"❀"}
+body.aesthetic-newbody .progress{background:linear-gradient(90deg,var(--hue-1),var(--hue-4))}
+
+.mark{display:inline-block;padding:4px 9px;border-radius:99px;background:var(--hue-4-soft);color:var(--hue-4);font:600 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;vertical-align:middle;white-space:nowrap}.callout .mark{background:var(--paper)}.mark.draft{background:var(--hue-1-soft);color:var(--hue-1)}.callout h3{margin-top:0}.callout .terms{margin-top:var(--sp2);padding-top:var(--sp2);border-top:1px solid color-mix(in srgb,var(--tone) 22%,transparent)}.callout .terms .term{white-space:normal}.post h2{margin-top:0}.post .kicker{margin-bottom:var(--sp1)}.kept{margin-top:var(--sp5);font:400 var(--s0)/1.55 var(--sans);color:var(--ink-2)}
+</style></head>
+<body class="aesthetic-newbody"><div class="page"><article>
+<header class="letterhead"><p class="kicker">Categories and first posts</p>
 <h1>The New Body</h1>
-<p class="by">with Ananda Purebuddha</p>
-<p class="lead">The categories of the blog and its three first posts, gathered on one page for reading. A name with the mark Starting Place was composed for this review, and every other name is one that was asked for.</p>
-<div class="rule"></div>
-<section class="group"><h2>The Physical Body <span class="mark">Starting Place</span></h2>
-<div class="card"><h3>EDS Insight</h3>
-<p class="blurb">Ehlers-Danlos syndrome from the inside, with joints, connective tissue and daily life.</p>
-<ul>
-<li><b>Understanding EDS</b> <span class="mark">Starting Place</span><span class="blurb">What EDS is, how it shows up, and how it is diagnosed.</span></li>
-<li><b>Joints and Movement</b> <span class="mark">Starting Place</span><span class="blurb">Hypermobility, subluxations, pain and moving safely.</span></li>
-<li><b>POTS and Dysautonomia</b> <span class="mark">Starting Place</span><span class="blurb">The nervous system companions that often travel with EDS.</span></li>
-</ul></div>
-<div class="card"><h3>Everything About MCAS</h3>
-<p class="blurb">Mast cell activation syndrome, its triggers, reactions and calm.</p>
-<ul>
-<li><b>MCAS Basics</b> <span class="mark">Starting Place</span><span class="blurb">What mast cells do and what happens when they activate too easily.</span></li>
-<li><b>Triggers and Diet</b> <span class="mark">Starting Place</span><span class="blurb">Food, histamine, environment and finding your own triggers.</span></li>
-<li><b>Medication and Treatment</b> <span class="mark">Starting Place</span><span class="blurb">Antihistamines, stabilisers and the approaches people take.</span></li>
-</ul></div>
-<div class="card"><h3>Supplements <span class="mark">Starting Place</span></h3>
-<p class="blurb">The supplement stack, and each part of it.</p>
-<ul>
-<li><b>The Stack</b> <span class="mark">Starting Place</span><span class="blurb">The Ultimate Supplement Stack, explained one part at a time.</span></li>
-<li><b>Nutrition</b> <span class="mark">Starting Place</span><span class="blurb">Eating to nourish connective tissue and calm the body.</span></li>
-</ul></div>
-</section>
-<section class="group"><h2>The Spiritual Body <span class="mark">Starting Place</span></h2>
-<div class="card"><h3>The Spiritual Body and the Physical Body</h3>
-<p class="blurb">Where the subtle body and the physical body meet.</p>
-<ul>
-<li><b>Energy and Embodiment</b> <span class="mark">Starting Place</span><span class="blurb">Prana, the subtle channels and the felt sense of the body.</span></li>
-<li><b>Meditation and the Body</b> <span class="mark">Starting Place</span><span class="blurb">Practices for resting in a body that hurts.</span></li>
-</ul></div>
-<div class="card"><h3>Living With Illness <span class="mark">Starting Place</span></h3>
-<p class="blurb">Chronic illness as a way of practice, with rest, relationships, grief and joy.</p>
-<ul>
-<li><b>Daily Life</b> <span class="mark">Starting Place</span><span class="blurb">Pacing, rest, and the small rhythms that carry a day.</span></li>
-<li><b>Heart and Mind</b> <span class="mark">Starting Place</span><span class="blurb">The emotional and spiritual life of a body that is unwell.</span></li>
-</ul></div>
-</section>
-<section class="group"><h2>First Posts</h2>
-<article class="card"><h3>What Is EDS? A Gentle Introduction <span class="mark draft">Draft</span></h3>
-<p class="blurb">Ehlers-Danlos syndrome is a family of connective tissue conditions. Here is what that means for a body, in everyday words.</p>
-<p class="tags"><span>EDS Insight</span> <span>Understanding EDS</span> <span>The Physical Body</span> <span>hypermobility</span> <span>connective tissue</span></p>
-<p>Connective tissue is the body's glue. It keeps joints, skin, vessels and organs in their places. In Ehlers-Danlos syndrome that glue is made differently, so it stretches further and gives less support.</p>
-<h4>How it shows up</h4>
+<p class="lede">With Ananda Purebuddha. The categories of the blog and its first posts, gathered on one page for reading.</p>
+<div class="byline"><span class="who">Ananda Purebuddha</span><span class="dot"></span><span>5 categories</span><span class="dot"></span><span>12 subcategories</span><span class="dot"></span><span>3 first posts</span></div></header>
+<nav class="toc" aria-label="Contents"><div class="label">Contents</div><ol><li><a href="#the-physical-body">The Physical Body</a></li><li><a href="#the-spiritual-body">The Spiritual Body</a></li><li><a href="#what-is-eds">What Is EDS? A Gentle Introduction</a></li><li><a href="#what-is-mcas">What Is MCAS? Mast Cells Explained</a></li><li><a href="#the-spiritual-body-and-the-physical-body">The Spiritual Body and the Physical Body</a></li></ol></nav>
+<div class="article-body">
+<p>A name with the mark Starting Place was composed for this review, and every other name is one that was asked for. Each first post is a draft, for Ananda's own words to follow.</p>
+<h2 id="the-physical-body">The Physical Body <span class="mark">Starting Place</span></h2>
+<div class="callout key"><h3>EDS Insight</h3>
+<p>Ehlers-Danlos syndrome from the inside, with joints, connective tissue and daily life.</p>
+<div class="terms">
+<div class="term">Understanding EDS <span class="mark">Starting Place</span></div><div>What EDS is, how it shows up, and how it is diagnosed.</div>
+<div class="term">Joints and Movement <span class="mark">Starting Place</span></div><div>Hypermobility, subluxations, pain and moving safely.</div>
+<div class="term">POTS and Dysautonomia <span class="mark">Starting Place</span></div><div>The nervous system companions that often travel with EDS.</div>
+</div></div>
+<div class="callout key"><h3>Everything About MCAS</h3>
+<p>Mast cell activation syndrome, its triggers, reactions and calm.</p>
+<div class="terms">
+<div class="term">MCAS Basics <span class="mark">Starting Place</span></div><div>What mast cells do and what happens when they activate too easily.</div>
+<div class="term">Triggers and Diet <span class="mark">Starting Place</span></div><div>Food, histamine, environment and finding your own triggers.</div>
+<div class="term">Medication and Treatment <span class="mark">Starting Place</span></div><div>Antihistamines, stabilisers and the approaches people take.</div>
+</div></div>
+<div class="callout key"><h3>Supplements <span class="mark">Starting Place</span></h3>
+<p>The supplement stack, and each part of it.</p>
+<div class="terms">
+<div class="term">The Stack <span class="mark">Starting Place</span></div><div>The Ultimate Supplement Stack, explained one part at a time.</div>
+<div class="term">Nutrition <span class="mark">Starting Place</span></div><div>Eating to nourish connective tissue and calm the body.</div>
+</div></div>
+<h2 id="the-spiritual-body">The Spiritual Body <span class="mark">Starting Place</span></h2>
+<div class="callout learn"><h3>The Spiritual Body and the Physical Body</h3>
+<p>Where the subtle body and the physical body meet.</p>
+<div class="terms">
+<div class="term">Energy and Embodiment <span class="mark">Starting Place</span></div><div>Prana, the subtle channels and the felt sense of the body.</div>
+<div class="term">Meditation and the Body <span class="mark">Starting Place</span></div><div>Practices for resting in a body that hurts.</div>
+</div></div>
+<div class="callout learn"><h3>Living With Illness <span class="mark">Starting Place</span></h3>
+<p>Chronic illness as a way of practice, with rest, relationships, grief and joy.</p>
+<div class="terms">
+<div class="term">Daily Life <span class="mark">Starting Place</span></div><div>Pacing, rest, and the small rhythms that carry a day.</div>
+<div class="term">Heart and Mind <span class="mark">Starting Place</span></div><div>The emotional and spiritual life of a body that is unwell.</div>
+</div></div>
+<hr class="ornament">
+<section class="post"><p class="kicker">EDS Insight › Understanding EDS</p>
+<h2 id="what-is-eds">What Is EDS? A Gentle Introduction <span class="mark draft">Draft</span></h2>
+<p class="lede">Ehlers-Danlos syndrome is a family of connective tissue conditions. Here is what that means for a body, in everyday words.</p>
+<p class="drop">Connective tissue is the body's glue. It keeps joints, skin, vessels and organs in their places. In Ehlers-Danlos syndrome that glue is made differently, so it stretches further and gives less support.</p>
+<h3>How it shows up</h3>
 <p>Joints that bend further than most, that slip or dislocate. Skin that is soft, stretchy or bruises easily. Fatigue, pain, and a nervous system that is often busy.</p>
-<h4>What helps</h4>
+<h3>What helps</h3>
 <p>Knowing is the first help. Strength that protects the joints, pacing, and care for the whole body follow.</p>
-</article>
-<article class="card"><h3>What Is MCAS? Mast Cells Explained <span class="mark draft">Draft</span></h3>
-<p class="blurb">Mast cell activation syndrome in everyday words, what mast cells do and why they react.</p>
-<p class="tags"><span>Everything About MCAS</span> <span>MCAS Basics</span> <span>The Physical Body</span> <span>mast cells</span> <span>histamine</span></p>
-<p>Mast cells are caretakers that live in the tissues. They send out histamine and many other messengers when they sense something that calls for a response. In MCAS they send them out too easily, and the whole body feels it as flushing, hives, stomach trouble, a racing heart and brain fog.</p>
-<h4>EDS and MCAS together</h4>
-<p>The two are often found together, alongside POTS. Learning about one often brings understanding of the others.</p>
-</article>
-<article class="card"><h3>The Spiritual Body and the Physical Body <span class="mark draft">Draft</span></h3>
-<p class="blurb">How the subtle body and the physical body meet, and what that can mean when the body is unwell.</p>
-<p class="tags"><span>The Spiritual Body and the Physical Body</span> <span>Energy and Embodiment</span> <span>The Spiritual Body</span> <span>embodiment</span> <span>meditation</span></p>
-<p>The body we can touch and the body we feel from within are one body seen two ways. When the physical body is unwell, the spiritual body is still whole, and resting in it can bring ease to the other.</p>
-<h4>A first practice</h4>
-<p>Sit or lie however is kind to your joints. Feel the breath arrive. Let attention rest in the heart, and let the body be exactly as it is.</p>
-</article>
+<p class="tag-row"><span class="tag">EDS Insight</span><span class="tag">Understanding EDS</span><span class="tag">The Physical Body</span><span class="tag">hypermobility</span><span class="tag">connective tissue</span></p>
 </section>
-<footer>These words are kept at <a href="https://github.com/DrThomasAger/drthomasager.com/tree/claude/drthomasager-blog-structure-07uvlr/sites/the-new-body">https://github.com/DrThomasAger/drthomasager.com/tree/claude/drthomasager-blog-structure-07uvlr/sites/the-new-body</a>, ready for The New Body's Ghost site.</footer>
-</main></body></html>
+<hr class="ornament">
+<section class="post"><p class="kicker">Everything About MCAS › MCAS Basics</p>
+<h2 id="what-is-mcas">What Is MCAS? Mast Cells Explained <span class="mark draft">Draft</span></h2>
+<p class="lede">Mast cell activation syndrome in everyday words, what mast cells do and why they react.</p>
+<p class="drop">Mast cells are caretakers that live in the tissues. They send out histamine and many other messengers when they sense something that calls for a response. In MCAS they send them out too easily, and the whole body feels it as flushing, hives, stomach trouble, a racing heart and brain fog.</p>
+<h3>EDS and MCAS together</h3>
+<p>The two are often found together, alongside POTS. Learning about one often brings understanding of the others.</p>
+<p class="tag-row"><span class="tag">Everything About MCAS</span><span class="tag">MCAS Basics</span><span class="tag">The Physical Body</span><span class="tag">mast cells</span><span class="tag">histamine</span></p>
+</section>
+<hr class="ornament">
+<section class="post"><p class="kicker">The Spiritual Body and the Physical Body › Energy and Embodiment</p>
+<h2 id="the-spiritual-body-and-the-physical-body">The Spiritual Body and the Physical Body <span class="mark draft">Draft</span></h2>
+<p class="lede">How the subtle body and the physical body meet, and what that can mean when the body is unwell.</p>
+<p class="drop">The body we can touch and the body we feel from within are one body seen two ways. When the physical body is unwell, the spiritual body is still whole, and resting in it can bring ease to the other.</p>
+<h3>A first practice</h3>
+<p>Sit or lie however is kind to your joints. Feel the breath arrive. Let attention rest in the heart, and let the body be exactly as it is.</p>
+<p class="tag-row"><span class="tag">The Spiritual Body and the Physical Body</span><span class="tag">Energy and Embodiment</span><span class="tag">The Spiritual Body</span><span class="tag">embodiment</span><span class="tag">meditation</span></p>
+</section>
+</div>
+<p class="kept">These words are kept at <a href="https://github.com/DrThomasAger/drthomasager.com/tree/claude/drthomasager-blog-structure-07uvlr/sites/the-new-body">https://github.com/DrThomasAger/drthomasager.com/tree/claude/drthomasager-blog-structure-07uvlr/sites/the-new-body</a>, ready for The New Body's Ghost site.</p>
+</article></div></body></html>

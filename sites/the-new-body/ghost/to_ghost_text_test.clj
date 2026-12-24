@@ -88,6 +88,45 @@
         text (ghost-text "twenty-two-seeds" m body (categories-of toml) (groups-of toml))]
     (is (not (str/includes? text "written:")))))
 
+(deftest a-post-with-windows-line-ends-reads-the-same
+  (let [[m body] (front-and-body (str/replace post "\n" "\r\n"))]
+    (is (= "Twenty Two Seeds" (m "title")))
+    (is (= "2026-11-11" (m "date")))
+    (is (not (str/includes? body "\r")))
+    (is (str/starts-with? body "Eleven seeds rose"))))
+
+(deftest a-byte-order-mark-at-the-start-is-left-out
+  (let [[m _] (front-and-body (str "\uFEFF" post))]
+    (is (= "Twenty Two Seeds" (m "title")))))
+
+(deftest a-text-with-no-front-matter-gives-an-empty-map-and-its-whole-body
+  (is (= [{} "Warm water and morning light.\n"] (front-and-body "Warm water and morning light.\n"))))
+
+(deftest roots-as-the-last-table-are-still-read
+  (is (= {"Lotus Care" "The Pond"} (groups-of "[site]\nname = \"Lotus Garden\"\n\n[roots]\n\"The Pond\" = [\"Lotus Care\"]\n"))))
+
+(deftest a-site-toml-with-windows-line-ends-reads-the-same
+  (let [crlf (str/replace toml "\n" "\r\n")]
+    (is (= (groups-of toml) (groups-of crlf)))
+    (is (= (categories-of toml) (categories-of crlf)))))
+
+(deftest a-whole-site-folder-is-converted-and-a-post-with-no-title-is-named
+  (let [garden (fs/create-temp-dir {:prefix "lotus-garden-"})
+        out (fs/create-dirs (fs/path garden "ghost"))]
+    (fs/create-dirs (fs/path garden "posts"))
+    (spit (fs/file garden "site.toml") (str/replace toml "\n" "\r\n") :encoding "UTF-8")
+    (spit (fs/file garden "posts" "twenty-two-seeds.md") (str/replace post "\n" "\r\n") :encoding "UTF-8")
+    (spit (fs/file garden "posts" "a-note-with-no-title.md") "Petals open at sunrise.\n" :encoding "UTF-8")
+    (let [wrote (convert-all garden out)
+          text (slurp (fs/file out "twenty-two-seeds.md") :encoding "UTF-8")]
+      (is (= [{:slug "a-note-with-no-title" :left-out true}
+              {:slug "twenty-two-seeds" :tags ["Lotus Care" "Planting Seeds" "The Pond" "seeds" "warm water"]}]
+             wrote))
+      (is (not (fs/exists? (fs/file out "a-note-with-no-title.md"))))
+      (is (str/starts-with? text "---\ntitle: Twenty Two Seeds\nslug: twenty-two-seeds\n"))
+      (is (not (str/includes? text "\r"))))
+    (fs/delete-tree garden)))
+
 (deftest the-real-posts-of-the-new-body
   (let [wrote (convert-all)
         his-categories #{"EDS Insight" "Everything About MCAS" "The Spiritual Body and the Physical Body"}]

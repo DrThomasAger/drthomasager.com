@@ -1,5 +1,6 @@
 // The New Body's page of categories and first posts walked in a shown browser window at phone width, recorded with a caption for each part.
 //   node new-body-review-walk.mjs <folder of the page> <out folder>, where the folder is sites/the-new-body/ghost. Under Linux it runs inside xvfb-run.
+// The page wears the Blog Template with The New Body's own look, so the walk also reads the paper colour and the heading face it draws.
 import fs from 'node:fs'; import path from 'node:path'; import http from 'node:http'; import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url); const { chromium } = require('playwright');
 const [ROOT, OUT] = process.argv.slice(2);
@@ -9,27 +10,30 @@ const server = http.createServer((q, s) => { const f = path.join(ROOT, decodeURI
 await new Promise(r => server.listen(8844, '127.0.0.1', r));
 const results = []; const check = (n, ok, m) => { results.push({ ok: !!ok, n, m }); console.log(!!ok, n, m === undefined ? '' : JSON.stringify(m)); };
 const browser = await chromium.launch({ headless: false, args: ['--window-size=430,940'] });
-const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, recordVideo: { dir: OUT, size: { width: 780, height: 1688 } } });
+const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, recordVideo: { dir: OUT, size: { width: 390, height: 844 } } });
 const p = await ctx.newPage(); const errors = []; p.on('pageerror', e => errors.push(String(e.message).slice(0, 160)));
-await p.goto('http://127.0.0.1:8844/' + encodeURIComponent(PAGE)); await p.waitForTimeout(1100);
+await p.goto('http://127.0.0.1:8844/' + encodeURIComponent(PAGE)); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(1100);
 const caption = t => p.evaluate(t => { let c = document.getElementById('__cap'); if (!c) { c = document.createElement('div'); c.id = '__cap';
-  c.style.cssText = 'position:fixed;left:11px;right:11px;bottom:17px;background:rgba(63,122,99,.95);color:#fff;font:600 15px/1.4 system-ui,sans-serif;padding:10px 14px;border-radius:14px;z-index:99999;text-align:center'; document.body.appendChild(c); } c.textContent = t; }, t);
-const go = async (level, name, text, ms = 4400) => { await p.getByRole('heading', { level, name }).first().evaluate(e => window.scrollTo({ top: e.getBoundingClientRect().top + window.scrollY - 14, behavior: 'smooth' })); await caption(text); await p.waitForTimeout(ms); };
+  c.style.cssText = 'position:fixed;left:11px;right:11px;bottom:17px;background:rgba(59,117,96,.96);color:#fff;font:600 15px/1.4 Inter,system-ui,sans-serif;padding:10px 14px;border-radius:14px;z-index:99999;text-align:center'; document.body.appendChild(c); } c.textContent = t; }, t);
+const go = async (level, name, text, ms = 4400) => { await caption(text); await p.waitForTimeout(300); await p.getByRole('heading', { level, name }).first().evaluate(e => window.scrollTo({ top: e.getBoundingClientRect().top + window.scrollY - 22, behavior: 'smooth' })); await p.waitForTimeout(ms); };
 await caption('The New Body, with Ananda Purebuddha. Its categories and its three first posts, on one page for reading.'); await p.waitForTimeout(4400);
 const wide = await p.evaluate(() => [document.documentElement.scrollWidth, window.innerWidth]);
 check('nothing on the page is wider than the phone window', wide[0] <= wide[1], wide);
+const look = await p.evaluate(() => ({ body: document.body.className, paper: getComputedStyle(document.body).backgroundColor,
+  rose: getComputedStyle(document.querySelector('.kicker')).color, heading: document.fonts.check('400 42px Fraunces') }));
+check('the page wears The New Body look on the Blog Template', look.body === 'aesthetic-newbody' && look.paper === 'rgb(253, 249, 247)' && look.rose === 'rgb(163, 69, 106)' && look.heading, look);
 await go(2, /^The Physical Body/, 'The Physical Body gathers EDS Insight, Everything About MCAS and Supplements.');
 await p.screenshot({ path: path.join(OUT, '1 the categories.png') });
 await go(3, /^Everything About MCAS/, 'Each category has its subcategories. The mark Starting Place shows a name composed for this review.');
-await go(2, /^The Spiritual Body/, 'The Spiritual Body gathers The Spiritual Body and the Physical Body, and Living With Illness.');
-const cards = await p.locator('section.group:not(:last-of-type) .card').count();
+await go(2, /^The Spiritual Body Starting Place/, 'The Spiritual Body gathers The Spiritual Body and the Physical Body, and Living With Illness.');
+const cards = await p.locator('.callout').count();
 check('five categories are drawn', cards === 5, cards);
-const asked = await p.evaluate(() => [...document.querySelectorAll('.card > h3')].filter(h => !h.querySelector('.mark')).map(h => h.textContent.trim()));
+const asked = await p.evaluate(() => [...document.querySelectorAll('.callout > h3')].filter(h => !h.querySelector('.mark')).map(h => h.textContent.trim()));
 check('the three names asked for have no mark', asked.length === 3, asked);
-await go(2, /^First Posts/, 'Three first posts, each a draft with its tags. The first tag is the category.');
+await go(2, /^What Is EDS/, 'Three first posts, each a draft. Above each title is its category and subcategory.');
 await p.screenshot({ path: path.join(OUT, '2 the first posts.png') });
-await go(3, /^What Is MCAS/, 'What Is MCAS? Mast Cells Explained, in Everything About MCAS.', 3300);
-await go(3, /^The Spiritual Body and the Physical Body Draft/, 'The Spiritual Body and the Physical Body, with a first practice.', 3300);
+await go(2, /^What Is MCAS/, 'What Is MCAS? Mast Cells Explained, in Everything About MCAS.', 3300);
+await go(2, /^The Spiritual Body and the Physical Body Draft/, 'The Spiritual Body and the Physical Body, with a first practice.', 3300);
 const drafts = await p.locator('.mark.draft').count();
 check('three drafts are drawn', drafts === 3, drafts);
 await caption('The same three posts are written as Ghost texts beside this page, ready for The New Body\'s Ghost site.'); await p.waitForTimeout(4400);

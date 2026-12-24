@@ -40,19 +40,22 @@ video.
 
 ## The New Body, from a second cloud session
 
-Ananda's blog The New Body has its categories and its three first posts
-written and ready for its Ghost site, made between 26 November and
-24 December 2026. **Watch**
-[the-new-body-review-walk.mp4](the-new-body-review-walk.mp4), 40 s, or open
+Ananda's blog The New Body has its categories, its three first posts and
+its own look written and ready for its Ghost site, made between
+26 November and 24 December 2026. **Watch**
+[the-new-body-review-walk.mp4](the-new-body-review-walk.mp4), 43 s, or open
 the page it walks, `sites/the-new-body/ghost/categories and first posts for review.html`.
 
 | # | Feature | Where | Site | How to see it | Checked |
 |---|---|---|---|---|---|
-| 10 | The New Body's categories, two groups, five categories and twelve subcategories, with the three names Hanjo asked for kept as he wrote them | `sites/the-new-body/site.toml` | Ghost tags | the review page, where each name composed in the session has the mark Starting Place | headful walk 24 Dec, 5 of 5 true, `new-body-walk-checks.json` |
-| 11 | Three first posts as the text `Ghost Trial\publish.clj` reads, each a draft with its category, subcategory and group as tags | `sites/the-new-body/ghost/what-is-eds.md`, `what-is-mcas.md`, `the-spiritual-body-and-the-physical-body.md`, written by `to_ghost_text.clj` | Ghost | open any of the three | `bb to_ghost_text_test.clj`, 12 tests and 32 checks true, 24 Dec |
-| 12 | One page for reading all of it on a phone, day only | `sites/the-new-body/ghost/categories and first posts for review.html`, written by `review_page.clj` | records | the walk video and the pictures below | `bb review_page_test.clj`, 8 tests and 23 checks true, 24 Dec |
+| 10 | The New Body's categories, two groups, five categories and twelve subcategories, with the three names Hanjo asked for kept as he wrote them | `sites/the-new-body/site.toml` | Ghost tags | the review page, where each name composed in the session has the mark Starting Place | headful walk 24 Dec, 6 of 6 true, `new-body-walk-checks.json` |
+| 11 | Three first posts as the text `Ghost Trial\publish.clj` reads, each a draft with its category, subcategory and group as tags | `sites/the-new-body/ghost/what-is-eds.md`, `what-is-mcas.md`, `the-spiritual-body-and-the-physical-body.md`, written by `to_ghost_text.clj` | Ghost | open any of the three | `bb to_ghost_text_test.clj`, 18 tests and 45 checks true, posts with Windows line ends among them, 24 Dec |
+| 12 | The New Body's own look on the Blog Template, blossom white paper, plum ink, rose and sage, Fraunces at its softest and a flower between sections, day only | `sites/the-new-body/ghost/the-new-body-aesthetic.css`, a block for the Ghost theme's `assets\css\aesthetics.css` | Ghost theme | the pictures below | every tone measured at 4.5 to 1 or more on the paper and on its own wash, in `review_page_test.clj` |
+| 13 | One page for reading the categories and the first posts, wearing the Blog Template with that look | `sites/the-new-body/ghost/categories and first posts for review.html`, written by `review_page.clj` | records | the walk video and the pictures below | `bb review_page_test.clj`, 20 tests and 75 checks true, read at 390 and 1280 wide, 24 Dec |
 
-<img src="new-body-1-the-categories.jpg" alt="The categories of The New Body at phone width" width="300"> <img src="new-body-2-the-first-posts.jpg" alt="The first posts of The New Body at phone width" width="300">
+<img src="new-body-1-the-categories.jpg" alt="The categories of The New Body at phone width" width="300"> <img src="new-body-2-the-first-posts.jpg" alt="A first post of The New Body at phone width" width="300">
+
+![A first post of The New Body on a wide screen](new-body-3-a-first-post-on-a-wide-screen.jpg)
 
 ## What waits on the PC
 
@@ -78,6 +81,7 @@ the checks. Under Linux it runs inside `xvfb-run`.
 
 `docs/release-review/walks/new-body-review-walk.mjs <sites/the-new-body/ghost> <out folder>`
 serves the review page on port 8844 and walks it the same way at phone
-width. Its recording has the page in the top left 390 by 844 of the frame,
-and `ffmpeg -i new-body-review-walk.webm -vf "crop=390:844:0:0,scale=780:1688:flags=lanczos" -c:v libx264 -pix_fmt yuv420p -movflags +faststart the-new-body-review-walk.mp4`
-makes the video kept here.
+width, 390 by 844, and
+`ffmpeg -i new-body-review-walk.webm -vf "scale=780:1688:flags=lanczos" -c:v libx264 -pix_fmt yuv420p -movflags +faststart the-new-body-review-walk.mp4`
+makes the video kept here. Each caption is written before its scroll
+begins, so the words and the page agree in every frame.
