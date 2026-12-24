@@ -1,0 +1,147 @@
+{
+  "pillar": "society-culture-and-violence",
+  "searched": [
+    "U.G. Krishnamurti on society",
+    "U.G. Krishnamurti on violence thought is violent",
+    "U.G. Krishnamurti culture \"single mold\" unique individuals",
+    "U.G. Krishnamurti morality",
+    "\"UG Krishnamurti\" terror not love keeps us together",
+    "U.G. Krishnamurti on religion war \"love thy neighbour\"",
+    "U.G. Krishnamurti on money and control",
+    "U.G. Krishnamurti politics ideology nations",
+    "U.G. Krishnamurti \"human jungle\" believe in God preach peace",
+    "U.G. Krishnamurti on education children",
+    "U.G. Krishnamurti India and the West",
+    "U.G. Krishnamurti quotes on culture and conditioning"
+  ],
+  "phrases": [
+    {
+      "phrase": "U.G. Krishnamurti on society",
+      "demand": 3,
+      "competition": 2,
+      "intent": "What U.G. Krishnamurti said about society and what holds it together, as distinct from Jiddu Krishnamurti",
+      "evidence": "Results are dominated by Jiddu Krishnamurti pages (kfoundation.org/?p=8250 Krishnamurti on Society, kfoundation.org/?p=52080 The Individual and Society). The only U.G. result is a Goodreads quote page for the Bansal compilation (goodreads.com/work/quotes/45622919). No dedicated U.G. page answers it.",
+      "served_by": "pillars/society-culture-and-violence.md"
+    },
+    {
+      "phrase": "U.G. Krishnamurti on violence",
+      "demand": 3,
+      "competition": 2,
+      "intent": "Why U.G. Krishnamurti said human beings are violent and where he located the source of violence",
+      "evidence": "Search returns Jiddu Krishnamurti talks on violence (kfoundation.org/?p=52221 On Violence, jkrishnamurti.org). U.G. material appears only in a hindu-blog.com quote list (hindu-blog.com/2018/09/u-g-krishnamurti-quotes-and-teachings.html) and a Medium overview (medium.com/original-philosophy/who-is-ug-krishnamurti-d1f23e801be0).",
+      "served_by": "2026-12-24-blog-u-g-krishnamurti-on-violence-and-why-he-said-thought-is-violent.md"
+    },
+    {
+      "phrase": "thought is violent U.G. Krishnamurti",
+      "demand": 2,
+      "competition": 2,
+      "intent": "The source and meaning of the line that thought is violent and anything born of thought is destructive",
+      "evidence": "hindu-blog.com quote collection carries the line without a book; Medium essay summarises thought as divisive and destructive. No page sets the line beside its sources.",
+      "served_by": "2026-12-24-blog-u-g-krishnamurti-on-violence-and-why-he-said-thought-is-violent.md"
+    },
+    {
+      "phrase": "human jungle U.G. Krishnamurti",
+      "demand": 2,
+      "competition": 2,
+      "intent": "The quote about those who believe in God, preach peace and talk of love creating the human jungle",
+      "evidence": "libquotes.com/u-g-krishnamurti/quotes/peace and libquotes.com/u-g-krishnamurti/quotes/human carry it without a chapter; Mind is a Myth PDF mirrors on archive.org.",
+      "served_by": "2026-12-24-blog-u-g-krishnamurti-on-violence-and-why-he-said-thought-is-violent.md"
+    },
+    {
+      "phrase": "U.G. Krishnamurti on culture",
+      "demand": 3,
+      "competition": 2,
+      "intent": "What U.G. Krishnamurti said culture does to the individual",
+      "evidence": "libquotes.com/u-g-krishnamurti/quotes/culture, quotewise.io and quotepark.com list lines without context; a Substack essay (thevale.substack.com/p/we-have-enough-gurus) and a blog post (satoriinthegarden.blogspot.com Buddha Nature Versus the Cultural Mind) quote him. Jiddu Krishnamurti pages fill the rest.",
+      "served_by": "2026-12-24-blog-u-g-krishnamurti-on-culture-nature-s-unique-individuals-and-the-s.md"
+    },
+    {
+      "phrase": "nature creates unique individuals culture single mold",
+      "demand": 3,
+      "competition": 3,
+      "intent": "The exact wording and source of the single mold quotation",
+      "evidence": "Repeated on libquotes.com, quotewise.io/q/6zb9y9, quotepark.com/works/mind-is-a-myth-4259, citas.in and the French quotepark page, mostly without a chapter. Many pages, none with the passage in context.",
+      "served_by": "2026-12-24-blog-u-g-krishnamurti-on-culture-nature-s-unique-individuals-and-the-s.md"
+    },
+    {
+      "phrase": "U.G. Krishnamurti on morality",
+      "demand": 3,
+      "competition": 2,
+      "intent": "What U.G. Krishnamurti meant by morality and the line that unquestioned action is morality",
+      "evidence": "Goodreads quote pages (goodreads.com/quotes/984886-what-is-morality-it-is-not-the-following-of-enjoined, goodreads.com/work/quotes/52201) and a French Wikisource translation of Mind is a Myth IV. Jiddu Krishnamurti podcast and kfoundation pages on morality outrank them.",
+      "served_by": "2026-12-24-blog-u-g-krishnamurti-on-culture-nature-s-unique-individuals-and-the-s.md"
+    },
+    {
+      "phrase": "it is not love that will save mankind U.G. Krishnamurti",
+      "demand": 3,
+      "competition": 2,
+      "intent": "The source and meaning of the line that terror of extinction, not love, may save mankind",
+      "evidence": "quotewise.io/q/qijkk6 and hindu-blog.com carry the line; ugarchive.blogspot.com/2021/08/spiritual-terrorism.html discusses it. No page sets it beside his words on love as division and the cells.",
+      "served_by": "2026-12-24-blog-it-is-not-love-that-will-save-mankind-u-g-krishnamurti-on-terror-.md"
+    },
+    {
+      "phrase": "society it's terror not love that keeps us together",
+      "demand": 2,
+      "competition": 1,
+      "intent": "The Sunita Pant Bansal compilation of U.G.'s words on society and what it says",
+      "evidence": "Goodreads work page goodreads.com/work/quotes/45622919 and an Amazon listing; the search for the exact phrase returned no page that discusses the content.",
+      "served_by": "2026-12-24-blog-it-is-not-love-that-will-save-mankind-u-g-krishnamurti-on-terror-.md"
+    },
+    {
+      "phrase": "love thy neighbor millions have died U.G. Krishnamurti",
+      "demand": 2,
+      "competition": 1,
+      "intent": "The quotation on how many have died in the name of love thy neighbor as thyself",
+      "evidence": "Only hindu-blog.com/2018/09/u-g-krishnamurti-quotes-and-teachings.html carries it; the rest of the results are Jiddu Krishnamurti pages on war (kfoundation.org/?p=8577).",
+      "served_by": "2026-12-24-blog-u-g-krishnamurti-on-violence-and-why-he-said-thought-is-violent.md"
+    },
+    {
+      "phrase": "man created God out of fear U.G. Krishnamurti",
+      "demand": 3,
+      "competition": 2,
+      "intent": "The quote that man has created God out of fear and the problem is fear and not God",
+      "evidence": "libquotes.com/u-g-krishnamurti/quotes/peace and Goodreads list it; the Mind is a Myth jacket text on well.com (people.well.com/user/jct/intro.html) names God among the figments of imagination.",
+      "served_by": "2026-12-24-blog-it-is-not-love-that-will-save-mankind-u-g-krishnamurti-on-terror-.md"
+    },
+    {
+      "phrase": "U.G. Krishnamurti on money",
+      "demand": 2,
+      "competition": 1,
+      "intent": "What U.G. Krishnamurti said about money and control",
+      "evidence": "No focused page. Results are The Sage and the Housewife on en.wikisource.org (a money conversation in Bangalore, June 1989) and the Bhatt biography on people.well.com/user/jct/ugbio/ugbconv.htm.",
+      "served_by": "2026-12-24-blog-it-is-not-love-that-will-save-mankind-u-g-krishnamurti-on-terror-.md"
+    },
+    {
+      "phrase": "U.G. Krishnamurti on politics and nations",
+      "demand": 2,
+      "competition": 1,
+      "intent": "What U.G. Krishnamurti said about political institutions, ideologies and national borders",
+      "evidence": "Results are Jiddu Krishnamurti pages on nationalism (kfoundation.org/?p=51787 The Poison of Nationalism, kfoundation.org/?p=67012 Politics Is Partial). No U.G. page answers it.",
+      "served_by": "2026-12-24-book-a-single-mold.md"
+    },
+    {
+      "phrase": "U.G. Krishnamurti India and the West",
+      "demand": 2,
+      "competition": 2,
+      "intent": "What U.G. Krishnamurti said about India, the West and where a way out of the world crisis might come from",
+      "evidence": "Wikipedia (en.wikipedia.com/wiki/UG_Krishnamurti) and mirrors on his judgement that the West's answers were no better than the East's; well.com biography chapters; The Mystique of Enlightenment PDF mirrors.",
+      "served_by": "2026-12-24-book-a-single-mold.md"
+    },
+    {
+      "phrase": "U.G. Krishnamurti on education and children",
+      "demand": 1,
+      "competition": 1,
+      "intent": "What U.G. Krishnamurti said about teaching children",
+      "evidence": "Every result is Jiddu Krishnamurti on education (kfoundation.org/?p=51177 The Right Kind of Education, UNESCO profile). Nothing for U.G.",
+      "served_by": "2026-12-24-blog-u-g-krishnamurti-on-culture-nature-s-unique-individuals-and-the-s.md"
+    },
+    {
+      "phrase": "U.G. Krishnamurti quotes on culture",
+      "demand": 3,
+      "competition": 3,
+      "intent": "A list of U.G. Krishnamurti's lines on culture and conditioning, with sources",
+      "evidence": "libquotes.com/u-g-krishnamurti/quotes/culture and goodreads.com/work/quotes/45409896 list them without chapters; kfoundation.org 15 quotes on conditioning by Jiddu Krishnamurti competes for the same words.",
+      "served_by": "2026-12-24-book-a-single-mold.md"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+ "pillar": "the-body",
+ "searched": [
+  "U.G. Krishnamurti intelligence of the body",
+  "biology of enlightenment U.G. Krishnamurti",
+  "U.G. Krishnamurti on the body",
+  "U.G. Krishnamurti physical changes 1967 calamity body",
+  "U.G. Krishnamurti doctors medicine health quotes",
+  "U.G. Krishnamurti \"leave the body alone\"",
+  "U.G. Krishnamurti nature survival reproduction quote",
+  "U.G. Krishnamurti \"the body is immortal\"",
+  "U.G. Krishnamurti \"all doctors should be shot\"",
+  "U.G. Krishnamurti senses thymus gland body after natural state",
+  "U.G. Krishnamurti \"the body cannot be afraid of death\"",
+  "U.G. Krishnamurti reddit body thought conflict culture"
+ ],
+ "phrases": [
+  {
+   "phrase": "U.G. Krishnamurti on the body",
+   "demand": 3,
+   "competition": 2,
+   "intent": "A general account of what U.G. said about the body, its intelligence and its relation to thought.",
+   "evidence": "Narayana Moorty's essay https://www.well.com/~jct/thought.htm, quote lists at https://libquotes.com/u-g-krishnamurti/quotes/body, Wikipedia https://en.wikipedia.com/wiki/UG_Krishnamurti, book PDFs on archive.org. No single page gathers his verified words on the body.",
+   "served_by": "pillars/the-body.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti intelligence of the body",
+   "demand": 3,
+   "competition": 2,
+   "intent": "What he meant by the body's own intelligence, and how it differs from cleverness or learning.",
+   "evidence": "https://www.well.com/~jct/thought.htm, O.S. Reddy excerpts at https://people.well.com/user/jct/reddi.htm (chapter The Innate Intelligence of the Body), Mystique of Enlightenment PDF on archive.org. Jiddu Krishnamurti pages at https://kfoundation.org/?p=8572 compete for the same words.",
+   "served_by": "pillars/the-body.md"
+  },
+  {
+   "phrase": "biology of enlightenment",
+   "demand": 4,
+   "competition": 3,
+   "intent": "What the biology of enlightenment is, whether a book or a view, and what U.G. said happened to his body.",
+   "evidence": "Retail and library pages for Mukunda Rao's book (https://www.overdrive.com/media/3019020/biology-of-enlightenment, https://www.barnesandnoble.com/w/biology-of-enlightenment-mukunda-rao/1120326956, https://openlibrary.org/books/OL24529287M), Mystique of Enlightenment blurb at https://www.organism.earth/library/document/mystique-of-enlightenment. No page explains it from his quotations.",
+   "served_by": "2026-12-24-blog-the-biology-of-enlightenment-in-u-g-krishnamurti-s-own-words.md"
+  },
+  {
+   "phrase": "The Biology of Enlightenment U.G. Krishnamurti book",
+   "demand": 3,
+   "competition": 4,
+   "intent": "Who edited the book, when it appeared, and what the conversations in it say.",
+   "evidence": "Bookseller pages dominate: https://www.thriftbooks.com/w/the-biology-of-enlightenment-unpublished-conversations-of-u-g-krishnamurti-after-he-came-into-the-natural-state-1967-71_mukunda-rao/3172827, https://www.exoticindia.com/book/details/biology-of-enlightenment-unpublished-conversations-with-ug-krishnamurti-after-he-came-into-natural-state-1967-71-nbz166, https://philpapers.org/rec/KRITBO-5.",
+   "served_by": "2026-12-24-blog-the-biology-of-enlightenment-in-u-g-krishnamurti-s-own-words.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti physical changes 1967 calamity",
+   "demand": 3,
+   "competition": 3,
+   "intent": "What happened to his body during the seven days of 1967 and why he called it a calamity.",
+   "evidence": "Wikipedia https://en.wikipedia.org/wiki/U._G._Krishnamurti, Mahesh Bhatt's biography at https://people.well.com/user/jct/ugbio/ugbio7.htm, https://www.wikiwand.com/en/U._G._Krishnamurti.",
+   "served_by": "2026-12-24-blog-the-biology-of-enlightenment-in-u-g-krishnamurti-s-own-words.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti senses and glands after the natural state",
+   "demand": 2,
+   "competition": 2,
+   "intent": "How his senses worked after the change, and what he said about the body's functioning.",
+   "evidence": "Fan archive posts https://ugarchive.blogspot.com/2021/09/belief-and-beyond.html and https://ugarchive.blogspot.com/2022/01/ug-krishnamurti-and-natural-state.html, https://www.everand.com/book/576755173/The-Natural-State.",
+   "served_by": "2026-12-24-blog-the-biology-of-enlightenment-in-u-g-krishnamurti-s-own-words.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti all doctors should be shot",
+   "demand": 2,
+   "competition": 1,
+   "intent": "Whether he said it, where, and what he meant by it.",
+   "evidence": "No page answering the phrase was found; results were unrelated pages on violence against doctors (https://www.thequint.com/fit/violence-against-doctors) and Wikipedia mirrors. The line is in My Swan Song.",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-doctors-medicine-and-the-health-of-the-body.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti on doctors and medicine",
+   "demand": 2,
+   "competition": 1,
+   "intent": "His view of medicine, medical technology and doctors, and whether he told people to avoid them.",
+   "evidence": "Results mostly answer for Jiddu Krishnamurti (https://kfoundation.org/?p=8572, https://kfoundation.org/?p=51388); quote pages https://quotewise.io/q/s295vt/ give no source.",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-doctors-medicine-and-the-health-of-the-body.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti health",
+   "demand": 2,
+   "competition": 2,
+   "intent": "What he said about health, illness and what is good for the body.",
+   "evidence": "https://libquotes.com/u-g-krishnamurti/quotes/body, https://www.hindu-blog.com/2018/09/u-g-krishnamurti-quotes-and-teachings.html, Jiddu Krishnamurti health pages on kfoundation.org.",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-doctors-medicine-and-the-health-of-the-body.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti leave the body alone",
+   "demand": 1,
+   "competition": 1,
+   "intent": "The meaning of the No Way Out chapter title and his idea that the body needs nothing from us.",
+   "evidence": "No page carries the exact phrase; nearest are https://www.well.com/~jct/Final_Remembering.htm and https://ugarchive.blogspot.com/2021/09/belief-and-beyond.html.",
+   "served_by": "2026-12-24-blog-u-g-krishnamurti-on-doctors-medicine-and-the-health-of-the-body.md"
+  },
+  {
+   "phrase": "nature is interested in only two things to survive and to reproduce",
+   "demand": 3,
+   "competition": 2,
+   "intent": "The source and meaning of the quotation.",
+   "evidence": "Quote sites https://quotepark.com/quotes/1841598-ug-krishnamurti-nature-is-interested-in-only-two-things-to-survi/, https://libquotes.com/u-g-krishnamurti/quotes/nature, https://www.goodreads.com/work/quotes/6212984 (No Way Out quotes). None explains it.",
+   "served_by": "2026-12-24-blog-what-u-g-krishnamurti-meant-when-he-said-nature-is-interested-in-.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti nature quotes",
+   "demand": 3,
+   "competition": 3,
+   "intent": "A gathering of his lines on nature, survival and culture.",
+   "evidence": "https://libquotes.com/u-g-krishnamurti/quotes/nature, https://quotefancy.com/u-g-krishnamurti-quotes, https://www.goodreads.com/work/quotes/45622919, https://www.hindu-blog.com/2018/09/u-g-krishnamurti-quotes-and-teachings.html.",
+   "served_by": "2026-12-24-blog-what-u-g-krishnamurti-meant-when-he-said-nature-is-interested-in-.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti body thought conflict culture",
+   "demand": 2,
+   "competition": 2,
+   "intent": "How he saw the conflict between thought, culture and the functioning of the body.",
+   "evidence": "https://www.well.com/~jct/thought.htm, https://medium.com/original-philosophy/who-is-ug-krishnamurti-d1f23e801be0, https://ugarchive.blogspot.com/2021/09/belief-and-beyond.html.",
+   "served_by": "2026-12-24-blog-what-u-g-krishnamurti-meant-when-he-said-nature-is-interested-in-.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti the body is immortal",
+   "demand": 2,
+   "competition": 2,
+   "intent": "What he meant by calling the body immortal, and how it differs from the survival of a soul.",
+   "evidence": "https://www.well.com/~jct/Final_Remembering.htm, https://www.goodreads.com/user_quotes/56103651, https://quotewise.io/q/8tbu5r/, Mind is a Myth PDF on archive.org.",
+   "served_by": "2026-12-24-book-a-unique-flower.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti the body cannot be afraid of death",
+   "demand": 2,
+   "competition": 1,
+   "intent": "The source of the line and where he placed the fear of death.",
+   "evidence": "Only https://quotewise.io/q/84ism7/ answers the exact phrase, with no source given; the rest are Jiddu Krishnamurti pages on jkrishnamurti.org.",
+   "served_by": "pillars/the-body.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti books on the body",
+   "demand": 2,
+   "competition": 3,
+   "intent": "Which of his books and chapters speak of the body.",
+   "evidence": "Book PDFs on archive.org (Mind is a Myth, Thought is Your Enemy with its chapter No Mind, No Soul, Only the Body), https://people.well.com/user/jct/intro.html, https://vishvasa.github.io/english/prose/hindu/uppalUri-gopAla-kRShNamUrtiH/stand_alone.",
+   "served_by": "2026-12-24-book-a-unique-flower.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti and Jiddu Krishnamurti on the intelligence of the body",
+   "demand": 2,
+   "competition": 3,
+   "intent": "How U.G.'s account of the body differs from Jiddu Krishnamurti's talks on the body's intelligence.",
+   "evidence": "Jiddu Krishnamurti pages https://kfoundation.org/krishnamurti-yoga/ and https://kfoundation.org/?p=75389 rank for the body's intelligence; Wikipedia notes the two were unrelated.",
+   "served_by": "pillars/the-body.md"
+  }
+ ]
+}

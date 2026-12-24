@@ -143,7 +143,7 @@ for qid, ch in ((edits.get("quotes") or {}).get("update") or {}).items():
     if ch.get("text"):
         qtext.setdefault(qid, []).append(ch["text"])
 compositions_checked = 0
-for f in sorted((HERE / "compositions").glob("*.md")) if (HERE / "compositions").is_dir() else []:
+for f in [f for d in ("compositions", "pillars") if (HERE / d).is_dir() for f in sorted((HERE / d).glob("*.md"))]:  # a pillar essay quotes the same way
     raw = f.read_text(encoding="utf-8")
     m = re.match(r"(?s)---\r?\n(.*?)\r?\n---\r?\n(.*)", raw)
     fm, body = (m.group(1), m.group(2)) if m else ("", raw)
@@ -151,11 +151,15 @@ for f in sorted((HERE / "compositions").glob("*.md")) if (HERE / "compositions")
     ov = re.search(r"^overrides:\s*(\{.*\})\s*$", fm, re.M)
     pool = [norm(x) for i in ids for x in qtext.get(i, [])] + ([norm(v) for v in json.loads(ov.group(1)).values()] if ov else [])
     qverdict = {q["id"]: q.get("verdict") for q in quotes}
+    qkind = {q["id"]: q.get("kind") for q in quotes}
     for i in ids:
         if i not in qtext:
             issues["composition_unknown_quote_id"].append((f.name, i))
         elif qverdict.get(i) in ("not-ug", "disputed", "not-found"):
             issues["composition_uses_a_quote_now_ruled_out"].append((f.name, i, qverdict[i]))
+        elif qkind.get(i) == "paraphrase":
+            # a paraphrase is someone else's account of what was said, never quoted as the teacher's words
+            issues["composition_quotes_a_paraphrase"].append((f.name, i))
     lines = [l[1:].strip() for l in body.splitlines() if l.startswith(">")]
     if re.search(r"^LYRICS\s*$", body, re.M):
         lyr = re.split(r"^LYRICS\s*$", body, flags=re.M)[1]

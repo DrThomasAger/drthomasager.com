@@ -30,6 +30,9 @@
         > Make sure this is comperhensive
         > we need everything
         > make sure it has a public github also advertising it
+        > it has a website right? link me the public website
+        > Ok make it all online and link me
+        > Do all now don't talk to me..split into{ new articles and books and content pillars based on theme, rank on SEO and have forum for discussing UG
         "sino song" is a Suno song. "J" is Jiddu Krishnamurti, who is kept out of
         U.G.'s archive everywhere.
     ) End Original Prompts In Order ) Many blessings
@@ -122,6 +125,48 @@
         "clear" rhyme with fear. Six agents written in parallel each choose a
         mantra on their own, so the mantras taken are named to each agent.
     ) End The Songs ) thank you
+
+    ( Themes, Search And The Forum (
+        Written 2026-12-24. teachers/<slug>/pillars.json names a teacher's content
+        pillars, each a title and the quotation tags it gathers; U.G. has eight,
+        covering all 255 of his quotations not ruled out. Each pillar holds an
+        essay (pillars/<slug>.md, checked by integrity.py like a composition), the
+        search research behind it (seo/<slug>.json, phrases with demand and
+        competition from 1 to 5 and the piece written for each), and the
+        compositions whose front matter names it (pillar:, description:,
+        keywords:, given by recompose.py save --pillar --description --keywords).
+        build.py renders themes/ (ranked by search worth, demand times six minus
+        competition over each pillar's five best phrases), themes/<slug>/, and puts
+        on every page a description, canonical address, Open Graph tags and
+        schema.org data (Person, Quotation, BlogPosting, Book, FAQPage from a
+        "Questions people ask" section, CollectionPage, BreadcrumbList), and a
+        viewport so phones render at their width. The pillars were written by
+        eight agents at once from smile/agents/pillar-writer.smile.
+        The forum is the repository's GitHub issues labelled ug-forum, with one
+        label per theme (ug-<pillar slug>) and the thread form
+        .github/ISSUE_TEMPLATE/ug-forum.yml. forum/ reads them in the visitor's
+        browser from the GitHub API (60 reads an hour for each visitor's address)
+        and shows each thread with its replies; writing needs a GitHub account.
+        GitHub Discussions would suit it better, but repository settings cannot be
+        changed from a cloud session (403), so it waits for Hanjo to switch it on
+        in Settings, General, Features.
+        Canonical addresses use gurus_url in site.json, the github.io address
+        where the pages are served. The main site's sitemap now lists the guru
+        pages (site.toml sections.sitemap_folders), under its canonical_base.
+        The first ranking, 2026-12-24, from eight writers each running twelve
+        searches (search worth, then quotations): Fear and Death 74, Love, Sex
+        and Pleasure 67, Thought and the Mind 66, The Self and the Search 64,
+        The Natural State and the Calamity 64, Gurus, Religion and God 64,
+        Society, Culture and Violence 60, The Body and Its Intelligence 58.
+        Each theme has an essay, three articles and a book, 32 pieces in all,
+        written by the pillar-writer.smile prompt in smile/agents. Two articles
+        both aim at "U.G. Krishnamurti calamity", one on the whole week of 1967
+        and one on the death experience. integrity.py now also lists
+        composition_quotes_a_paraphrase, since a paraphrase in the archive is
+        someone else's account of his words, and recompose.py names every id
+        it leaves out of a --select. Composition front matter names the model
+        as Claude.
+    ) End Themes, Search And The Forum ) Warm thanks
 
     ( Open Items (
         YT_COOKIES for the YouTube videos; the standalone repository and its domain;

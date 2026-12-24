@@ -1,0 +1,139 @@
+{
+ "pillar": "thought-and-the-mind",
+ "searched": [
+  "U.G. Krishnamurti mind is a myth",
+  "U.G. Krishnamurti on thought",
+  "\"thought is your enemy\" U.G. Krishnamurti",
+  "U.G. Krishnamurti \"there is nothing to understand\"",
+  "U.G. Krishnamurti quotes on mind and thinking",
+  "U.G. Krishnamurti thought sphere",
+  "U.G. Krishnamurti how to stop thinking",
+  "U.G. Krishnamurti thought is a protective mechanism",
+  "U.G. Krishnamurti \"you invent your reality\"",
+  "U.G. Krishnamurti difference between thinking and thought \"mind\" reddit",
+  "U.G. Krishnamurti \"not knowing\" natural state memory",
+  "U.G. Krishnamurti unrational philosophy logic"
+ ],
+ "phrases": [
+  {
+   "phrase": "U.G. Krishnamurti mind is a myth",
+   "demand": 5,
+   "competition": 3,
+   "intent": "What the book Mind is a Myth says and what U.G. meant by the claim that the mind is a myth",
+   "evidence": "Goodreads quotes page https://www.goodreads.com/work/quotes/52202 and book page https://www.goodreads.com/book/show/53527, WELL introduction https://people.well.com/user/jct/intro.html, French Wikisource bilingual translation https://fr.wikisource.org/wiki/Wikisource:Traductions/Le_mental_est_un_mythe_(U._G._Krishnamurti)_(bilingue)/IV, Open Library https://openlibrary.org/books/OL3718889M/Mind_is_a_myth, many bookseller listings (bookbeat, skoobe, storytel, hoopla). Mostly retail and quote pages, no explanatory article.",
+   "served_by": "2026-12-24-blog-what-did-u-g-krishnamurti-mean-when-he-said-the-mind-is-a-myth.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti on thought",
+   "demand": 4,
+   "competition": 3,
+   "intent": "A summary of U.G.'s view of thought, thinking and the self",
+   "evidence": "WELL page Thought, the Natural State and the Body https://www.well.com/~jct/thought.htm, libquotes thought page https://libquotes.com/u-g-krishnamurti/quotes/thought, Medium profile https://medium.com/original-philosophy/who-is-ug-krishnamurti-d1f23e801be0, Wikipedia https://en.wikipedia.com/wiki/UG_Krishnamurti. Jiddu Krishnamurti pages from kfoundation.org rank beside them.",
+   "served_by": "pillars/thought-and-the-mind.md"
+  },
+  {
+   "phrase": "thought is your enemy U.G. Krishnamurti",
+   "demand": 4,
+   "competition": 3,
+   "intent": "What the book Thought is Your Enemy is and why U.G. called thought the enemy",
+   "evidence": "Goodreads quotes https://www.goodreads.com/work/quotes/6212994 and book pages https://www.goodreads.com/book/show/6037472, https://www.goodreads.com/book/show/22460667, archive.org PDF of the book, e-bookshelf reading sample. Search results mix in Jiddu Krishnamurti PDFs.",
+   "served_by": "2026-12-24-blog-why-did-u-g-krishnamurti-say-thought-is-your-enemy.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti quotes on thought",
+   "demand": 4,
+   "competition": 4,
+   "intent": "A list of U.G.'s sayings about thought and the mind",
+   "evidence": "Goodreads https://www.goodreads.com/work/quotes/52202, libquotes https://libquotes.com/u-g-krishnamurti/quotes/thought, quotefancy https://quotefancy.com/u-g-krishnamurti-quotes, quotlr https://quotlr.com/author/ug-krishnamurti. Strong aggregators with unchecked attributions.",
+   "served_by": "2026-12-24-book-thought-is-you.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti thought is a protective mechanism",
+   "demand": 3,
+   "competition": 2,
+   "intent": "The meaning and source of the protective mechanism passage",
+   "evidence": "quotewise https://quotewise.io/q/6vnk94/, libquotes https://libquotes.com/u-g-krishnamurti/quotes/thought, WELL https://www.well.com/~jct/thought.htm, McMaster thesis https://macsphere.mcmaster.ca/bitstream/11375/13876/1/fulltext.pdf. Quote sites with no verified source.",
+   "served_by": "2026-12-24-blog-why-did-u-g-krishnamurti-say-thought-is-your-enemy.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti there is nothing to understand",
+   "demand": 3,
+   "competition": 2,
+   "intent": "What U.G. meant by there is nothing to understand and where he said it",
+   "evidence": "Wikipedia https://en.wikipedia.com/wiki/UG_Krishnamurti, Pearltrees collection https://www.pearltrees.com/makeupthetruth/u-g-krishnamurti/id1821628, Goodreads discussion https://www.goodreads.com/topic/list_book/26722093, WELL intro https://people.well.com/user/jct/intro.html. No page explains the chapter.",
+   "served_by": "2026-12-24-blog-how-to-stop-thinking-u-g-krishnamurti-said-there-is-nothing-to-un.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti how to stop thinking",
+   "demand": 3,
+   "competition": 1,
+   "intent": "Whether U.G. taught a method for stopping thought or quieting the mind",
+   "evidence": "Results are almost all Jiddu Krishnamurti (kfoundation.org On the Stillness of the Mind https://kfoundation.org/?p=66939, The Chattering Mind https://kfoundation.org/?p=59878, jkrishnamurti.org). Only Goodreads https://www.goodreads.com/work/quotes/52202 carries U.G.'s own lines.",
+   "served_by": "2026-12-24-blog-how-to-stop-thinking-u-g-krishnamurti-said-there-is-nothing-to-un.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti thought sphere",
+   "demand": 3,
+   "competition": 2,
+   "intent": "What U.G. meant by the inherited thought sphere",
+   "evidence": "libquotes https://libquotes.com/u-g-krishnamurti/quotes/thought, Wikipedia https://en.wikipedia.com/wiki/UG_Krishnamurti, wikiwand https://wikiwand.com/EN/U._G._Krishnamurti, WELL https://www.well.com/~jct/thought.htm. No dedicated treatment.",
+   "served_by": "2026-12-24-blog-what-did-u-g-krishnamurti-mean-when-he-said-the-mind-is-a-myth.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti vs Jiddu Krishnamurti on thought",
+   "demand": 3,
+   "competition": 2,
+   "intent": "Telling the two Krishnamurtis apart on the subject of thought",
+   "evidence": "Every thought query returns kfoundation.org and jkrishnamurti.org pages beside U.G. pages (https://kfoundation.org/?p=8243, https://jkrishnamurti.org/node/267892), Wikipedia notes they were unrelated https://en.wikipedia.com/wiki/UG_Krishnamurti.",
+   "served_by": "pillars/thought-and-the-mind.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti not knowing is your natural state",
+   "demand": 2,
+   "competition": 2,
+   "intent": "What the state of not knowing means and how it relates to memory",
+   "evidence": "e-bookshelf reading sample of Mind is a Myth https://content.e-bookshelf.de/media/reading/L-18426186-ba0406a8a8.pdf, Wikipedia https://en.wikipedia.com/wiki/UG_Krishnamurti, WELL https://www.well.com/~jct/thought.htm. Results also pull in Jiddu Krishnamurti on memory.",
+   "served_by": "2026-12-24-blog-how-to-stop-thinking-u-g-krishnamurti-said-there-is-nothing-to-un.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti unrational",
+   "demand": 2,
+   "competition": 2,
+   "intent": "What U.G. meant by unrational rather than anti-rational",
+   "evidence": "WELL No Way Out chapter 1 https://people.well.com/user/jct/nwo1.htm, Tubali paper https://eprints.whiterose.ac.uk/id/eprint/182436/9/8-1-shai-tubali.pdf, spirituality-studies.org https://spirituality-studies.org/dp-volume8-issue1-spring2022/7, Wikipedia.",
+   "served_by": "2026-12-24-book-thought-is-you.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti thought and sorrow",
+   "demand": 2,
+   "competition": 1,
+   "intent": "Whether thinking can end sorrow in U.G.'s account",
+   "evidence": "Goodreads Mind is a Myth quotes https://www.goodreads.com/work/quotes/52202 and libquotes https://libquotes.com/u-g-krishnamurti/quotes/thought carry the sorrow lines without context.",
+   "served_by": "2026-12-24-blog-why-did-u-g-krishnamurti-say-thought-is-your-enemy.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti you invent your reality",
+   "demand": 2,
+   "competition": 1,
+   "intent": "U.G.'s claim that reality is invented by thought",
+   "evidence": "No exact match ranks. Goodreads note on Jiddu's Book of Life https://www.goodreads.com/notes/10813967-the-book-of-life/31639826-davide/52ece953-6ca7-4bca-a807-8093d4403f9a, vishvasa Stand alone https://vishvasa.github.io/english/prose/hindu/uppalUri-gopAla-kRShNamUrtiH/stand_alone, quotlr.",
+   "served_by": "2026-12-24-book-thought-is-you.md"
+  },
+  {
+   "phrase": "Mind is a Myth book summary",
+   "demand": 3,
+   "competition": 3,
+   "intent": "A summary of the book's contents, chapters and editions",
+   "evidence": "Bookseller blurbs (abebooks https://www.abebooks.fr/9781591810650/Mind-Myth-Disquieting-Conversations-Man-1591810655/plp, hoopla https://www.hoopladigital.com/ebook/Mind-Is-a-Myth-U-G-Krishnamurti/14839044), Goodreads https://www.goodreads.com/book/show/53527, WELL https://people.well.com/user/jct/intro.html.",
+   "served_by": "2026-12-24-blog-what-did-u-g-krishnamurti-mean-when-he-said-the-mind-is-a-myth.md"
+  },
+  {
+   "phrase": "U.G. Krishnamurti thinker and thought",
+   "demand": 2,
+   "competition": 2,
+   "intent": "Whether U.G. held there is a thinker apart from thought",
+   "evidence": "Moorty paper at UVic https://dspace.library.uvic.ca/bitstreams/a5d3984e-421f-4410-b7bd-c28cdc319345/download, kinfonet forum https://forum.kinfonet.org/t/thought-and-thinker/793 (Jiddu), tapatalk thread https://www.tapatalk.com/groups/movingintostillness/thinker-thought-t2694.html.",
+   "served_by": "2026-12-24-blog-what-did-u-g-krishnamurti-mean-when-he-said-the-mind-is-a-myth.md"
+  }
+ ]
+}
