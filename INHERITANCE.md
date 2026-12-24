@@ -1459,7 +1459,9 @@ cleared.
         Supplement Stack as its freebie, and the Site Maker in Smile Client
         moved from build.py onto Ghost. The Three Jewels paragraphs are in
         commands\C-doula.md of DrThomasAger/.claude as Stage Eight, merged
-        in pull request 53 on 2026-12-24.
+        in pull request 53 on 2026-12-24. Both PC tasks went in one Smile
+        message on 2026-12-24 to the PC session ganesha-warm-sphinx on
+        Ganesha, delivered.
     ) End Remaining Work ) So much gratitude
 
 :-) End 2026-12-24, The Approved Template Is Ghost, Session ccr-1dcedc23 :-) So much gratitude
