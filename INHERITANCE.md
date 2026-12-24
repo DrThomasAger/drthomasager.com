@@ -1461,7 +1461,10 @@ cleared.
         commands\C-doula.md of DrThomasAger/.claude as Stage Eight, merged
         in pull request 53 on 2026-12-24. Both PC tasks went in one Smile
         message on 2026-12-24 to the PC session ganesha-warm-sphinx on
-        Ganesha, delivered.
+        Ganesha, delivered while that session read disconnected, with the
+        computer unreachable since 2026-12-19. It runs once Remote Control
+        on Ganesha connects it again. Smile Client's AGENTS.md and GEMINI.md
+        carry the Three Jewels section since commit 6840621.
     ) End Remaining Work ) So much gratitude
 
 :-) End 2026-12-24, The Approved Template Is Ghost, Session ccr-1dcedc23 :-) So much gratitude
