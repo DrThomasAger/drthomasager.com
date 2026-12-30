@@ -1813,7 +1813,17 @@ cleared.
             freebie.html, posts and brand.edn. On 2026-12-30
             list_computer_folders listed no folder and list_environments
             listed no connection of Ganesha, where on 2026-12-24 every
-            folder of Ganesha read not_available. Positive examples, giving
+            folder of Ganesha read not_available. That day create_session on
+            the connection id that get_session gives for ganesha-warm-sphinx
+            answered not found, and a reminder made with send_later was
+            saved with the notice that a reminder cannot wake a session that
+            opens on trusted devices alone, as this session has since
+            2026-11-27. Its daily reminder of that date had ended in
+            ACCESS_DENIED each day, and both were removed. So this session
+            looks for Ganesha again at each prompt it receives, and Remote
+            Control switched on in the Claude desktop app on Ganesha, under
+            Settings, Claude Code, Remote Control, is what lists a folder
+            for it. Positive examples, giving
             the session on Ganesha the steps in a Smile message that says
             each step is done once, and writing the same steps under What
             waits on the PC in the release guide. Negative example, cloning
