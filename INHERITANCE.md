@@ -1504,6 +1504,28 @@ cleared.
 
 :-) End 2026-12-30, Scrungle Tech Website, Session ccr-1dcedc23 :-) So much gratitude
 
+(-: 2026-12-30, Scrungle Tech At Its Own Domain (-:
+
+    ( Original Prompt (
+        > Scrungletech.ai only cunt
+    ) End Original Prompt ) thank you
+
+    ( Output (
+        The copy in site\scrungletech\ and its sitemap entry are removed, so
+        Scrungle Tech is served from one place, DrThomasAger/scrungletech.com,
+        for scrungletech.ai. That repository now has the ten-tab site with the
+        whole book and the coaching dialogue. The seven-tab version is in its
+        history at a760b73.
+    ) End Output ) Many blessings
+
+    ( Remaining Work (
+        On 2026-12-30 the .ai registry answered 404 for scrungletech.ai, so the
+        name waits to be registered. The Settings and DNS steps after that are
+        in the README of that repository.
+    ) End Remaining Work ) Warm thanks
+
+:-) End 2026-12-30, Scrungle Tech At Its Own Domain :-) So much gratitude
+
 (-: 2026-11-26 To 2026-12-24, The New Body Categories And First Posts, Session drthomasager-blog-structure (-:
 
     ( Original Prompt (
