@@ -1558,11 +1558,11 @@ cleared.
     ) End Names Asked For And Names Composed ) Warm thanks
 
     ( File Locations (
-        All of it is on branch claude/drthomasager-blog-structure-07uvlr,
-        pull request 1 at
-        https://github.com/DrThomasAger/drthomasager.com/pull/1, open on
-        2026-12-30 with main merged into it, and main receives it when that
-        pull request merges. On Ganesha the repository's folder is
+        All of it is in main since pull request 1 at
+        https://github.com/DrThomasAger/drthomasager.com/pull/1 merged on
+        2026-12-30, from the branch
+        claude/drthomasager-blog-structure-07uvlr, which is kept on the
+        remote. On Ganesha the repository's folder is
         D:\Claude\Projects\DrThomasAger, and every location in this entry
         that begins with sites, docs or assets is inside it.
         sites\the-new-body\ghost has the three Ghost texts,
@@ -1575,9 +1575,10 @@ cleared.
         37, all true.
         The same folder keeps the words written for other sessions, "message
         to the session building the Ghost site.smile", "second message to
-        the session building the Ghost site.smile", "prompt for the Smile
-        agent that reads the second message.smile" and "status for the
-        session of the Blog Template.smile".
+        the session building the Ghost site.smile", "third message to the
+        session building the Ghost site.smile", "prompt for the Smile agent
+        that reads the second message.smile" and "status for the session of
+        the Blog Template.smile".
         The tutorial is the section From your words to the blog of
         sites\the-new-body\README.md. The posts in sites\the-new-body\posts
         are the source, so after a post or site.toml changes, bb
@@ -1872,9 +1873,11 @@ cleared.
         @3@ The post template of the Ghost theme has the kicker above the
         title, and it is read beside the instruction on titles on Ganesha,
         where the theme is.
-        @4@ Pull request 1 is open, and merging it brings
-        sites\the-new-body\ghost, rows 10 to 16 of the release guide and
-        this entry to main.
+        @4@ Pull request 1 merged on 2026-12-30, after Hanjo wrote "Finish
+        all now" and then "Finish", so main has sites\the-new-body\ghost,
+        rows 10 to 16 of the release guide and this entry. A git pull of
+        main on Ganesha gives the Weaver and the Feather every file they
+        read.
         @5@ A later prompt naming the other categories Hanjo mentioned adds
         them to site.toml, and to_ghost_text.clj then writes them as tags.
         @6@ freebie\the-ultimate-supplement-stack.md has its heading and
