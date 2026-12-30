@@ -111,8 +111,12 @@ INHERITANCE.md it lives.
 (: The New Body Categories And First Posts (:
     The categories and first posts for Ananda Purebuddha's blog The New Body
     (EDS Insight, Everything About MCAS, Supplements, The Spiritual Body and
-    the Physical Body, Living With Illness) are in sites/the-new-body. The
-    entry "The New Body Categories And First Posts" in INHERITANCE.md says
-    which names are his, where its Ghost site is and how the categories
-    become Ghost tags.
+    the Physical Body, Living With Illness) are in sites/the-new-body, with
+    its look as one block of Blog Template tokens, a tutorial in its README.md
+    and a page for reading it all in sites/the-new-body/ghost. The entry "The
+    New Body Categories And First Posts" in INHERITANCE.md says which names
+    Hanjo asked for, where its Ghost site and its theme are, how the
+    categories become Ghost tags, and how a page that uses assets/blog/blog.css
+    is measured for width. Its Helper and Editor are the Weaver and the
+    Feather Of The New Body in Smile Client's Companions.
 :) End The New Body Categories And First Posts :) Warm thanks

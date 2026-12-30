@@ -14,7 +14,7 @@
 
 ## From your words to the blog
 
-**Watch** [the walk of the categories and first posts](../../docs/release-review/the-new-body-review-walk.mp4), 43 seconds with a caption for each part.
+**Watch** [the walk of the categories and first posts](../../docs/release-review/the-new-body-review-walk.mp4), 42 seconds with a caption for each part.
 
 Everything of The New Body is in this folder. The posts are in `posts`. The
 folder `ghost` has each post as the text the Ghost site reads, the blog's own
@@ -72,7 +72,7 @@ In Smile Client, press **Companions**, then **The New Body**. The 🧵 Weaver
 Of The New Body answers any question about the blog, and the 🪶 Feather Of
 The New Body changes a post or a category when you ask, one **Apply** press
 for each change. **Watch**
-[their walk](https://github.com/DrThomasAger/smile-client/blob/claude/drthomasager-blog-structure-07uvlr/docs/companions/the-new-body-companions.mp4),
+[their walk](https://github.com/DrThomasAger/smile-client/blob/master/docs/companions/the-new-body-companions.mp4),
 34 seconds.
 
 ### The look
