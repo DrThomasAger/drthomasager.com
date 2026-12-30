@@ -38,7 +38,7 @@
 (deftest a-site-with-no-roots-gives-no-groups
   (is (= {} (groups-of "[site]\nname = \"Lotus Garden\"\n"))))
 
-(deftest subcategories-know-their-category
+(deftest each-subcategory-maps-to-its-category
   (is (= {"Planting Seeds" "Lotus Care" "First Leaves" "Lotus Care" "Sunrise" "Morning Light"} (categories-of toml))))
 
 (deftest front-matter-and-body-are-separated

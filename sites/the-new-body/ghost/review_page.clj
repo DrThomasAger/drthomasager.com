@@ -1,14 +1,16 @@
-;; (: Writes one page for reading The New Body's categories and first posts, wearing the Blog Template (:
+;; (: Writes One Page For Reading The Categories And First Posts (:
 ;;     bb review_page.clj from this folder writes "categories and first posts for review.html" here.
-;;     The page wears the approved Blog Template, assets\blog\blog.css and widgets.css of this repository, with
+;;     The page is styled by the approved Blog Template, assets\blog\blog.css and widgets.css of this repository, with
 ;;     The New Body's own look from the-new-body-aesthetic.css beside this script. All three are written into the
 ;;     page, so the one file shows the same on a phone, on GitHub and on the PC.
+;;     Each title comes first, the page's and each post's, with what it belongs to under it, then its summary,
+;;     then who wrote it, and the smallest text, where the words are kept, is at the end of the page.
 ;;     It reads ..\site.toml for the groups, categories, subcategories and their blurbs, and the Ghost texts beside
 ;;     it that to_ghost_text.clj wrote. The page is for reading only. A name that was composed in the session, where
 ;;     the three category names asked for are EDS Insight, Everything About MCAS and The Spiritual Body and the
 ;;     Physical Body, has the mark Starting Place. A post body is drawn from its headings and paragraphs, which is
 ;;     all these first posts use.
-;; :) End writes one page for reading the categories and first posts :) thank you
+;; :) End Writes One Page For Reading The Categories And First Posts :) thank you
 (require '[babashka.fs :as fs] '[clojure.string :as str])
 
 (def page-dir (fs/parent (fs/absolutize *file*)))
@@ -19,7 +21,7 @@
 (def aesthetic-file (fs/file page-dir "the-new-body-aesthetic.css"))
 (def template-dir (fs/file site ".." ".." "assets" "blog"))
 (def kept-at "https://github.com/DrThomasAger/drthomasager.com/tree/claude/drthomasager-blog-structure-07uvlr/sites/the-new-body")
-;; The washes a group's categories wear, in the order of the groups. Rose for the first and sage for the second.
+;; The wash each group's categories are drawn with, in the order of the groups. Rose for the first and sage for the second.
 (def washes ["key" "learn" "vision" "caveat"])
 ;; The fonts of the Blog Template, as build.py links them.
 (def fonts
@@ -97,8 +99,9 @@
   (str/join "\n<hr class=\"ornament\">\n"
             (for [{:keys [m body]} posts
                   :let [tags (tags-of m)]]
-              (str "<section class=\"post\"><p class=\"kicker\">" (esc (str/join " › " (take 2 tags))) "</p>\n"
+              (str "<section class=\"post\">"
                    "<h2 id=\"" (esc (m "slug")) "\">" (esc (m "title")) " <span class=\"mark draft\">Draft</span></h2>\n"
+                   "<p class=\"kicker\">" (esc (str/join " › " (take 2 tags))) "</p>\n"
                    "<p class=\"lede\">" (esc (m "excerpt")) "</p>\n"
                    (body-html body) "\n"
                    "<p class=\"tag-row\">" (str/join "" (for [t tags] (str "<span class=\"tag\">" (esc t) "</span>"))) "</p>\n</section>"))))
@@ -112,8 +115,9 @@
        ".callout h3{margin-top:0}"
        ".callout .terms{margin-top:var(--sp2);padding-top:var(--sp2);border-top:1px solid color-mix(in srgb,var(--tone) 22%,transparent)}"
        ".callout .terms .term{white-space:normal}"
-       ".post h2{margin-top:0}.post .kicker{margin-bottom:var(--sp1)}"
-       ".kept{margin-top:var(--sp5);font:400 var(--s0)/1.55 var(--sans);color:var(--ink-2)}"))
+       ".post h2{margin:0 0 var(--sp1)}"
+       ".kept{margin-top:var(--sp5);font:400 var(--s-1)/1.55 var(--sans);color:var(--ink-2)}"
+       ".kept a{overflow-wrap:anywhere}"))
 
 (defn toc-html [groups posts]
   (str "<nav class=\"toc\" aria-label=\"Contents\"><div class=\"label\">Contents</div><ol>"
@@ -122,7 +126,7 @@
        "</ol></nav>"))
 
 (defn page
-  "The whole page, given the outline, the posts and the three stylesheets it wears."
+  "The whole page, given the outline, the posts and the three stylesheets written into it."
   [groups posts {:keys [template widgets aesthetic]}]
   (let [categories (mapcat :categories groups)
         counts [(str (count categories) " categories") (str (count (mapcat :subs categories)) " subcategories") (str (count posts) " first posts")]]
@@ -131,8 +135,8 @@
          "<title>The New Body Review</title>" fonts "\n"
          "<style>\n" template "\n" widgets "\n" aesthetic "\n" page-css "\n</style></head>\n"
          "<body class=\"aesthetic-newbody\"><div class=\"page\"><article>\n"
-         "<header class=\"letterhead\"><p class=\"kicker\">Categories and first posts</p>\n"
-         "<h1>The New Body</h1>\n"
+         "<header class=\"letterhead\"><h1>The New Body</h1>\n"
+         "<p class=\"kicker\">Categories and first posts</p>\n"
          "<p class=\"lede\">With Ananda Purebuddha. The categories of the blog and its first posts, gathered on one page for reading.</p>\n"
          "<div class=\"byline\"><span class=\"who\">Ananda Purebuddha</span>"
          (str/join "" (for [c counts] (str "<span class=\"dot\"></span><span>" c "</span>")))

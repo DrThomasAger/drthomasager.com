@@ -68,18 +68,19 @@
   (is (nil? (mark "EDS Insight")))
   (is (str/includes? (mark "Lotus Care") "Starting Place")))
 
-(deftest each-group-wears-its-own-wash
+(deftest each-group-is-drawn-with-its-own-wash
   (let [html (outline-html (outline toml))]
     (is (str/includes? html "<div class=\"callout key\"><h3>Lotus Care"))
     (is (str/includes? html "<div class=\"callout learn\"><h3>Morning Light"))
     (is (not (str/includes? html "class=\"label\"")))
     (is (str/includes? html "<h2 id=\"the-pond\">The Pond"))))
 
-(deftest a-post-shows-its-category-and-subcategory-above-its-title
+(deftest a-post-shows-its-title-first-and-its-category-and-subcategory-under-it
   (let [[m body] (front-and-body ghost-text-of-a-post)
         html (posts-html [{:m m :body body}])]
     (is (str/includes? html "<p class=\"kicker\">Morning Light › Sunrise</p>"))
     (is (str/includes? html "<h2 id=\"twenty-two-seeds\">Twenty Two Seeds <span class=\"mark draft\">Draft</span></h2>"))
+    (is (< (str/index-of html "<h2 id=\"twenty-two-seeds\">") (str/index-of html "<p class=\"kicker\">") (str/index-of html "<p class=\"lede\">")))
     (is (= 4 (count (re-seq #"<span class=\"tag\">" html))))))
 
 (deftest only-ghost-texts-are-read-as-posts
@@ -134,12 +135,17 @@
 
 ;; ---- the page
 
-(deftest the-page-wears-the-template-and-the-look-and-is-day-only
+(deftest the-page-uses-the-template-and-the-look-and-is-day-only
   (let [html (page (outline toml) [] {:template ".kicker{color:var(--accent)}" :widgets ".tag-row{display:flex}" :aesthetic "body.aesthetic-newbody{--paper:#fdf9f7}"})]
     (is (str/includes? html "width=device-width"))
     (is (str/includes? html "<title>The New Body Review</title>"))
     (is (str/includes? html "<body class=\"aesthetic-newbody\">"))
     (is (< (str/index-of html ".kicker{") (str/index-of html ".tag-row{") (str/index-of html "body.aesthetic-newbody{") (str/index-of html ".mark{")))
+    (testing "the title opens the page, then what the page is, then its summary, then who wrote and how many"
+      (is (< (str/index-of html "<h1>The New Body</h1>") (str/index-of html "<p class=\"kicker\">Categories and first posts</p>")
+             (str/index-of html "<p class=\"lede\">") (str/index-of html "<div class=\"byline\">"))))
+    (testing "the last link breaks inside a narrow window"
+      (is (str/includes? html ".kept a{overflow-wrap:anywhere}")))
     (is (not (str/includes? html "id=\"theme\"")))
     (is (not (str/includes? html "<script")))))
 
@@ -155,12 +161,13 @@
       (is (every? #(str/includes? html (str "<h3>" % "</h3>")) ["EDS Insight" "Everything About MCAS" "The Spiritual Body and the Physical Body"])))
     (testing "sixteen composed names have the mark, two groups, two categories and twelve subcategories"
       (is (= 16 (count (re-seq #"Starting Place</span>" html)))))
-    (testing "the physical body wears rose and the spiritual body wears sage"
+    (testing "the physical body is drawn in rose and the spiritual body in sage"
       (is (= 3 (count (re-seq #"<div class=\"callout key\">" html))))
       (is (= 2 (count (re-seq #"<div class=\"callout learn\">" html)))))
     (testing "three drafts, in the order of their categories, each opening with a drop capital"
       (is (= 3 (count (re-seq #"class=\"mark draft\">Draft" html))))
       (is (= 3 (count (re-seq #"<p class=\"drop\">" html))))
+      (is (= 3 (count (re-seq #"</h2>\n<p class=\"kicker\">" html))) "each post title is followed by its category and subcategory")
       (is (< (str/index-of html "<h2 id=\"what-is-eds\">") (str/index-of html "<h2 id=\"what-is-mcas\">") (str/index-of html "<h2 id=\"the-spiritual-body-and-the-physical-body\">"))))
     (testing "the contents link to every group and every post"
       (is (= 5 (count (re-seq #"<li><a href=\"#" html))))
