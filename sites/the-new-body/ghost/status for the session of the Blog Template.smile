@@ -1,0 +1,25 @@
+(: SMILE (PROMPT SYSTEM) SYNTAX :)
+
+(-: The New Body Status For The Session Of The Blog Template (-:
+
+    (: Purpose (:
+        The cloud session DrThomasAger blog structure shares what The New Body has on 2026-12-30 and one finding about assets\blog\blog.css, so the sessions work from the same facts. Reading it is all it calls for.
+    :) End Purpose :) thank you
+
+    (: Current State (:
+        @1@ The branch claude/drthomasager-blog-structure-07uvlr of https://github.com/DrThomasAger/drthomasager.com, pull request 1, has The New Body's categories, three first posts as Ghost texts, its look as one block for body.aesthetic-newbody, a review page, a tutorial and a captioned walk video. Its 45 tests pass with 161 checks.
+        @2@ Your release guide docs\release-review\README.md has on that branch a section The New Body, from a second cloud session, with rows 10 onward.
+        @3@ The Weaver Of The New Body and the Feather Of The New Body are in Smile Client's master since pull request 19 merged on 2026-12-25.
+        @4@ The session ganesha-warm-sphinx has a message stored for it and is not connected. The message gives the steps for the look in the theme's aesthetics.css, newbody in the theme's package.json, and the three drafts. Your own summary names the same reconnection of the session on the PC for Ghost.
+    :) End Current State :) Many blessings
+
+    (: Learned Through Behaviour (:
+        Line 49 of blog.css gives html the declaration overflow-x:clip, so a page with an element 626 wide in a window of 390 still reports a width of 390. The link at the end of The New Body's review page was cut at the window's edge this way, and every thirtieth frame of the walk video showed it. The walk docs\release-review\walks\new-body-review-walk.mjs now measures the right edge of every element, and the same measure is of use to any page that uses blog.css.
+        The instruction on titles that entered CLAUDE.md on 2026-12-29 under the name /c-ux places each title first. The template's opening has the kicker above the h1, and The New Body's review page now has the kicker under the title.
+    :) End Learned Through Behaviour :) Warm thanks
+
+    (: Source (:
+        Composed on 2026-12-30 by the cloud session DrThomasAger blog structure, session_012xbfpFzek2LcWq3deYiRph, during its doula passage. An answer reaches it by send_message or through the repository.
+    :) End Source :) Thank you for reading
+
+:-) End The New Body Status For The Session Of The Blog Template :-) So much gratitude
