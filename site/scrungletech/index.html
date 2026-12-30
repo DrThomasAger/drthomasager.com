@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scrungle Tech</title>
+<meta name="description" content="Scrungle Tech by Dr. Hanjo Purebuddha. The story, comics, art, music, prompts and shop of an ex-pro gamer who cheesed his way to Buddhahood.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'><rect width='16' height='16' fill='%23000'/><rect x='3' y='4' width='2' height='2' fill='%2339ff14'/><rect x='11' y='4' width='2' height='2' fill='%2339ff14'/><rect x='3' y='10' width='10' height='2' fill='%23ff2bd6'/><rect x='2' y='8' width='2' height='2' fill='%23ff2bd6'/><rect x='12' y='8' width='2' height='2' fill='%23ff2bd6'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Jersey+10&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="browser">
+  <div class="brand"><span class="logo" aria-hidden="true">(:</span> <b>SCRUNGLE TECH</b></div>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <a class="tab" role="tab" href="#story" data-tab="story"><span class="ico" aria-hidden="true">☺</span>Story</a>
+    <a class="tab" role="tab" href="#comics" data-tab="comics"><span class="ico" aria-hidden="true">▤</span>Comics</a>
+    <a class="tab" role="tab" href="#art" data-tab="art"><span class="ico" aria-hidden="true">✦</span>Art</a>
+    <a class="tab" role="tab" href="#music" data-tab="music"><span class="ico" aria-hidden="true">♪</span>Music</a>
+    <a class="tab" role="tab" href="#prompts" data-tab="prompts"><span class="ico" aria-hidden="true">✎</span>Prompts</a>
+    <a class="tab" role="tab" href="#shop" data-tab="shop"><span class="ico" aria-hidden="true">◈</span>Shop</a>
+    <a class="tab join-tab" role="tab" href="#join" data-tab="join"><span class="ico" aria-hidden="true">✉</span>Join</a>
+  </nav>
+  <div class="address"><span class="lock" aria-hidden="true">▣</span> scrungletech.ai/<span id="addr">story</span></div>
+</header>
+
+<main>
+
+<!-- ============================ STORY ============================ -->
+<section class="panel" id="story" role="tabpanel">
+  <div class="hero">
+    <div class="hero-text">
+      <p class="kicker">Meet the author</p>
+      <h1>Hi, I'm Dr. Hanjo Purebuddha.</h1>
+      <p class="lede">I was a hardcore gamer, just like you. Then I cheesed my way to Buddhahood, and I wrote down every move.</p>
+      <p>I used to make the most amazing in-game websites for myself. I wore uncomfortable things that my mom bought for me and that I didn't really like, because I didn't know what liking clothes was.</p>
+      <p>I was a professional gamer coach. My doctorate is in Artificial Intelligence. I was born Thomas Ager, and I took the name Hanjo Purebuddha with my wife Ananda Purebuddha as direct instruction from spirit.</p>
+      <p class="big-quote">Reality has optimal moves.</p>
+      <p>There are moves you can do in your moment to moment experience that are always beneficial for you. In a competitive gaming tournament you need to do the optimal moves to win. Scrungle Tech is about the optimal moves for the game engine of reality.</p>
+    </div>
+    <div class="then-now">
+      <figure class="shot">
+        <div class="frame"><img src="assets/hanjo.jpg" alt="Hanjo with long hair and a beard, in a blue shirt with a Flower of Life print and a crystal necklace"></div>
+        <figcaption><span class="pill">PAST</span> Me, before</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="frame future" id="future-frame"><img src="assets/story/future.jpg" alt="Hanjo now, in his gear" onerror="this.parentNode.classList.add('empty');this.remove()"><img class="fallback" src="assets/transmission.jpg" alt="A glowing eight-fold mandala in neon green, red and violet on black"></div>
+        <figcaption><span class="pill pink">FUTURE</span> Me, in full gear</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="levels">
+    <div class="level"><span class="lv">LV 1</span><b>The character</b><p>You think you are the character of your life.</p></div>
+    <div class="level"><span class="lv">LV 2</span><b>The player</b><p>You recognize you are the player, playing a game of a character.</p></div>
+    <div class="level max"><span class="lv">MAX</span><b>The game engine</b><p>You recognize you are the game engine of reality, one with all players of all games.</p></div>
+  </div>
+
+  <div class="cta-row">
+    <a class="btn" href="#comics">Read the comic</a>
+    <a class="btn ghost" href="#prompts">Use the prompts</a>
+    <a class="btn ghost" href="#join">The 3 Scrungle Techs, free</a>
+  </div>
+</section>
+
+<!-- ============================ COMICS ============================ -->
+<section class="panel" id="comics" role="tabpanel" hidden>
+  <div class="shelf-head">
+    <h2>Comics</h2>
+    <p>Pick a book. Turn pages with the arrows, the buttons, or by swiping.</p>
+  </div>
+  <div class="shelf" id="shelf"></div>
+  <div class="reader" id="reader" hidden>
+    <div class="reader-bar">
+      <button class="btn small ghost" id="r-back" type="button">◂ Library</button>
+      <b id="r-title"></b>
+      <span id="r-count"></span>
+    </div>
+    <div class="page-wrap">
+      <button class="turn" id="r-prev" type="button" aria-label="Previous page">◂</button>
+      <article class="page" id="r-page" aria-live="polite"></article>
+      <button class="turn" id="r-next" type="button" aria-label="Next page">▸</button>
+    </div>
+    <div class="progress"><span id="r-bar"></span></div>
+  </div>
+</section>
+
+<!-- ============================ ART ============================ -->
+<section class="panel" id="art" role="tabpanel" hidden>
+  <h2>Art</h2>
+  <p>Transmissions, hearts and power sigils. Press any piece to see it large.</p>
+  <div class="gallery" id="gallery"></div>
+  <dialog id="lightbox"><button class="btn small" type="button" id="lb-close">Close</button><div id="lb-body"></div><p id="lb-cap"></p></dialog>
+</section>
+
+<!-- ============================ MUSIC ============================ -->
+<section class="panel" id="music" role="tabpanel" hidden>
+  <h2>Music</h2>
+  <p>Music and mantra act as portals into the game engine. Press play for a singing bowl drone with a mantra on screen. Say the words along with it.</p>
+  <div class="player">
+    <div class="screen">
+      <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="now" id="m-line">May all beings be filled with loving kindness.</p>
+      <p class="sub" id="m-name">Track 1 · Loving Kindness</p>
+    </div>
+    <div class="controls">
+      <button class="btn" type="button" id="m-play">▶ Play</button>
+      <button class="btn ghost" type="button" id="m-next">Next track ▸</button>
+      <label class="vol">Volume <input type="range" id="m-vol" min="0" max="100" value="55"></label>
+    </div>
+    <ol class="tracks" id="m-tracks"></ol>
+  </div>
+</section>
+
+<!-- ============================ PROMPTS ============================ -->
+<section class="panel" id="prompts" role="tabpanel" hidden>
+  <h2>The Scrungle Tech Prompts</h2>
+  <p>Prompts for talking to your spiritual thing. Say them out loud. Fill in a box where one is shown, then press Copy or Say it.</p>
+  <div class="filters" id="p-filters"></div>
+  <div class="prompts" id="p-list"></div>
+</section>
+
+<!-- ============================ SHOP ============================ -->
+<section class="panel" id="shop" role="tabpanel" hidden>
+  <h2>Shop</h2>
+  <div class="maker">
+    <div class="maker-left">
+      <h3>Power Sigil Maker</h3>
+      <p>Type what you want in your life. The maker removes the vowels and the repeated letters and draws the rest as one line around the wheel. That line is your sigil.</p>
+      <label class="field">Your intention<input id="s-text" maxlength="80" value="I am the game engine"></label>
+      <div class="swatches" id="s-colors" aria-label="Colours"></div>
+      <div class="letters">Letters used <b id="s-letters"></b></div>
+      <div class="row">
+        <button class="btn small" type="button" id="s-svg">Download SVG</button>
+        <button class="btn small" type="button" id="s-png">Download PNG</button>
+        <button class="btn small ghost" type="button" id="s-print">Print a sticker sheet</button>
+        <button class="btn small ghost" type="button" id="s-stl">Download 3D print file</button>
+        <button class="btn small ghost" type="button" id="s-paper">Print a paper statuette</button>
+      </div>
+    </div>
+    <div class="maker-right">
+      <div class="sigil-big" id="s-big"></div>
+      <div class="mockups">
+        <figure><div class="mock sticker" id="mk-sticker"></div><figcaption>Sticker</figcaption></figure>
+        <figure><div class="mock shirt" id="mk-shirt"></div><figcaption>Shirt</figcaption></figure>
+        <figure><div class="mock mug" id="mk-mug"></div><figcaption>Mug</figcaption></figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="items">
+    <article class="item">
+      <div class="item-art"><img src="assets/transmission.jpg" alt=""></div>
+      <h4>The Scrungle Tech book</h4>
+      <p>The definitive illustrated guide to gamer cheesing your way to Buddhahood in this lifetime.</p>
+      <p class="price">$17.17</p>
+      <a class="btn small" href="https://crystalculture.gumroad.com/l/scrungletech" target="_blank" rel="noopener">Buy on Gumroad</a>
+    </article>
+    <article class="item">
+      <div class="item-art" data-sigil="Remove all obstacles"></div>
+      <h4>Power sigil stickers</h4>
+      <p>Your sigil on a sheet of twelve round stickers. Print on sticker paper at home.</p>
+      <p class="price">Free</p>
+      <a class="btn small ghost" href="#shop" data-go="s-print">Make my sheet</a>
+    </article>
+    <article class="item">
+      <div class="item-art" data-sigil="Clear energy always"></div>
+      <h4>Shirts and mugs</h4>
+      <p>Download your sigil as SVG or PNG and upload it to any print-on-demand shop for a shirt, a mug, or anything else.</p>
+      <p class="price">Print file free</p>
+      <a class="btn small ghost" href="#shop" data-go="s-png">Get my print file</a>
+    </article>
+    <article class="item">
+      <div class="item-art" data-sigil="Buddhamaxxing"></div>
+      <h4>3D print patterns</h4>
+      <p>A sigil token as an STL file, 40 mm across, with the line raised. Slice it and print it on your own printer.</p>
+      <p class="price">Free pattern</p>
+      <a class="btn small ghost" href="#shop" data-go="s-stl">Download STL</a>
+    </article>
+    <article class="item">
+      <div class="item-art" data-sigil="Infinite Creator"></div>
+      <h4>Paper statuette</h4>
+      <p>A cardboard and paper cube with your sigil on every face. Print, cut, fold, glue.</p>
+      <p class="price">Free printable</p>
+      <a class="btn small ghost" href="#shop" data-go="s-paper">Print it</a>
+    </article>
+    <article class="item">
+      <div class="item-art"><img src="assets/rainbow_heart.png" alt=""></div>
+      <h4>Bracelets and collectibles</h4>
+      <p>Black tourmaline bracelets, symbols and collectibles. The first drop goes to the mailing list first.</p>
+      <p class="price">First drop soon</p>
+      <a class="btn small ghost" href="#join">Get notified</a>
+    </article>
+  </div>
+  <p class="support">Want to support Scrungle Tech with your generosity? <a href="https://patreon.com/scrungle" target="_blank" rel="noopener">Patreon</a></p>
+</section>
+
+<!-- ============================ JOIN ============================ -->
+<section class="panel" id="join" role="tabpanel" hidden>
+  <div class="join">
+    <div>
+      <h2>The 3 essential Scrungle Techs, free</h2>
+      <p>Here are the three cheeses. Join the mailing list for new comics, prompts, music and the first shop drops as they come.</p>
+      <ol class="three">
+        <li><b>Meditate 24/7.</b> Be open to entering into a meditative state literally 24/7, even while you game.</li>
+        <li><b>Resolve.</b> "I resolve to become fully enlightened as quickly as possible for the benefit of all beings."</li>
+        <li><b>Wholesome States.</b> States free from greed, aversion and ignorance.</li>
+      </ol>
+    </div>
+    <form class="signup" action="https://buttondown.com/api/emails/embed-subscribe/drthomasager" method="post" target="_blank" id="signup">
+      <label class="field">Email<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label>
+      <input type="hidden" name="tag" value="scrungletech">
+      <input type="hidden" value="1" name="embed">
+      <button class="btn" type="submit">Join the Scrungle Tech list</button>
+      <p class="fine">Buttondown sends one email to confirm your address. Every email has an unsubscribe link.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>May all beings be filled with loving kindness. May all beings be free from all suffering. May all beings be joyous and have evermore joy. All beings are the heirs of their own karma.</p>
+  <p class="small">Scrungle Tech · Dr. Hanjo Purebuddha · For the benefit of all beings in all timelines.</p>
+</footer>
+
+<div class="print-sheet" id="print-sheet" aria-hidden="true"></div>
+<script src="site.js"></script>
+</body>
+</html>
