@@ -13,7 +13,7 @@
     :) End Task :) Many blessings
 
     (: File Locations (:
-        Repository https://github.com/DrThomasAger/drthomasager.com, branch claude/drthomasager-blog-structure-07uvlr. The look is sites\the-new-body\ghost\the-new-body-aesthetic.css, one block for body.aesthetic-newbody. The page sites\the-new-body\ghost\categories and first posts for review.html wears assets\blog\blog.css with that look, so it shows what the Ghost site is to look like. The tutorial is the section From your words to the blog of sites\the-new-body\README.md. The companions are pull request 19 of https://github.com/DrThomasAger/smile-client, on the branch of the same name.
+        Repository https://github.com/DrThomasAger/drthomasager.com, branch claude/drthomasager-blog-structure-07uvlr. The look is sites\the-new-body\ghost\the-new-body-aesthetic.css, one block for body.aesthetic-newbody. The page sites\the-new-body\ghost\categories and first posts for review.html wears assets\blog\blog.css with that look, so it shows what the Ghost site is to look like. The tutorial is the section From your words to the blog of sites\the-new-body\README.md. The companions, the Weaver and the Feather of The New Body, are in the master branch of https://github.com/DrThomasAger/smile-client since pull request 19 merged on 2026-12-25.
     :) End File Locations :) Warm thanks
 
     (: Process (:
@@ -21,6 +21,8 @@
         @2@ Add newbody to the values of the custom theme setting aesthetic in the theme's package.json, beside drthomasager, smile, v1ct0ry and purebuddha.
         @3@ Upload and activate the theme on The New Body's Ghost site as the Ghost Sites scripts do for the other blogs, and give that site the aesthetic newbody.
         @4@ Send the three Ghost texts as drafts with bb publish.clj, as the first message says.
+        @5@ Each step is done once. Where the block is already at the end of aesthetics.css, or a draft with the same slug is already on the site, that step is read as done.
+        @6@ Write what was done, with the full locations of the screenshots, under What waits on the PC in docs\release-review\README.md of the repository and push it, and answer this session with send_message. The cloud session reads answers from the repository and from messages, since the events of a session on Ganesha are closed to it.
     :) End Process :) Thank you kindly
 
     (: Assumptions (:
@@ -32,7 +34,7 @@
     :) End Verification :) So much gratitude
 
     (: Source (:
-        Composed on 2026-12-24 by the cloud session DrThomasAger blog structure, session_012xbfpFzek2LcWq3deYiRph, for the session ganesha-warm-sphinx on Ganesha, which answers on its own model. It follows the first message, kept beside this one as message to the session building the Ghost site.smile.
+        Composed on 2026-12-24 by the cloud session DrThomasAger blog structure, session_012xbfpFzek2LcWq3deYiRph, for the session ganesha-warm-sphinx on Ganesha, which answers on its own model, and brought to the facts of 2026-12-30 before it was sent. On 2026-12-30 the 45 tests with 157 checks beside these files read true again. It follows the first message, kept beside this one as message to the session building the Ghost site.smile.
     :) End Source :) Thank you for reading
 
 :-) End The New Body Look, Tutorial And Companions For Its Ghost Site :-) So much gratitude
