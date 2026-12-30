@@ -1655,8 +1655,14 @@ cleared.
             not. The message of 2026-12-24 to ganesha-warm-sphinx read
             delivered. The second message, of 2026-12-30, read stored, with
             the note that the session may read it at once, late or not at
-            all. list_events of a session on Ganesha gives its environment
-            and system events alone. get_session of the other cloud session
+            all. get_session of ganesha-warm-sphinx on 2026-12-30 read
+            disconnected, with 0 tokens used and a first start on 2026-12-19
+            that ended as computer_unreachable, so that session has read
+            neither message, and it reads both once Claude on the PC opens
+            it. The other two sessions of Ganesha read that day were
+            disconnected as well. list_events of a session on Ganesha gives
+            its environment and system events alone. get_session of the
+            other cloud session
             gives its closing summary, which on 2026-12-30 named the same
             reconnection of the session on the PC for Ghost. Positive
             examples, writing in each message that the answer comes back

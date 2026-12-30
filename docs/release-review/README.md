@@ -69,7 +69,9 @@ the page it walks, `sites/the-new-body/ghost/categories and first posts for revi
   with their location went to the same PC session on 24 December and read
   delivered. A second, with the steps for the look, the theme setting and
   the three drafts, read stored on 30 December, since that session was not
-  connected at that hour. Both are kept beside the Ghost texts, as
+  connected at that hour and had used 0 tokens since its first start on
+  19 December, so it reads both once Claude on the PC opens it. Both are
+  kept beside the Ghost texts, as
   `message to the session building the Ghost site.smile` and
   `second message to the session building the Ghost site.smile`.
 - **The Site Maker on Ghost**, so one description gives a new Ghost site.
