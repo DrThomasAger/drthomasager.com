@@ -1472,3 +1472,34 @@ cleared.
     ) End Remaining Work ) So much gratitude
 
 :-) End 2026-12-24, The Approved Template Is Ghost, Session ccr-1dcedc23 :-) So much gratitude
+
+(-: 2026-12-30, Scrungle Tech Website, Session ccr-1dcedc23 (-:
+
+    ( Original Prompt (
+        > Finish and make also scrungletech.ai and get it online use transcript: I used to make the most amazing in-game websites for myself. I wore uncomfortable things that my mom bought for me and that I didn't really like, because I didn't know what liking clothes was. This is why I mentioned my mom. Yeah. We want a website called scrungletech.ai, which contains my story, comics, art, music, prompts, and a mailing list sign-up.
+    ) End Original Prompt ) thank you
+
+    ( Output (
+        The site's own repository is DrThomasAger/scrungletech.com, main at
+        a760b73, three files and assets with no build step, and a CNAME for
+        scrungletech.ai. A copy is in site\scrungletech\ here, listed in
+        sitemap_folders, so it is served at
+        https://drthomasager.github.io/drthomasager.com/scrungletech/.
+        Seven Chrome-style tabs, Story, Comics, Art, Music, Prompts, Shop and
+        Join, every quoted word from the Scrungle Tech book in Drive (the doc
+        "Scrungle Tech" of crystallizationculture, read whole on 2026-12-30)
+        and from the transcript. The Shop's Power Sigil Maker gives SVG, PNG,
+        a sticker sheet, a paper cube and an STL token. Join posts to the
+        drthomasager Buttondown list with the tag scrungletech.
+    ) End Output ) Many blessings
+
+    ( Learned Through Behaviour (
+        Pixelify Sans drew "filled" as "Alled" and its C read as O, so the
+        pixel face is Jersey 10, with ligatures off. GitHub Pages cannot be
+        switched on for the private scrungletech.com repository from a cloud
+        session, since the proxy declines the pages path, so its README holds
+        the Settings and DNS steps for scrungletech.ai. The future photo goes
+        at assets\story\future.jpg.
+    ) End Learned Through Behaviour ) Warm thanks
+
+:-) End 2026-12-30, Scrungle Tech Website, Session ccr-1dcedc23 :-) So much gratitude
