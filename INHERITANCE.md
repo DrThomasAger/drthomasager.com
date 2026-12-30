@@ -1525,3 +1525,388 @@ cleared.
     ) End Remaining Work ) Warm thanks
 
 :-) End 2026-12-30, Scrungle Tech At Its Own Domain :-) So much gratitude
+
+(-: 2026-11-26 To 2026-12-24, The New Body Categories And First Posts, Session drthomasager-blog-structure (-:
+
+    ( Original Prompt (
+        > Get me DrThomasAger blog. But make based on "The New Body with Ananda Purebuddha" with categories eg EDS Insight, Everything About MCAS,.the spiritual body and the physical body, and.oth3es.mentiom3e
+
+        > This is not even close to a custom style and is the wrong blog. there is a ghost blog that looks good that already works as a template.
+
+        > theres another claude working on getting real articles up for everoyne, check it out
+
+        > i told them to tell u what to do
+
+        > end all commit and push
+
+        > /c-doula load skill and use, complete all features first repl driven development, we are doing a massive death ritual now to finish and document everything for release and manual review, so make sure all is accessible with tutorials docs and guidance video, AI, and a helper who knows everything and an editor specific to each project, gui elemen5 etc, with unique roles that have common bodhisattva and service attributes but learning and individuating and growing and following it's own path to realize oneness..other instances have answers please coordinate fully with all instances share data info useful communication please
+    ) End Original Prompt ) thank you
+
+    ( What Happened (
+        A second cloud session, titled DrThomasAger blog structure, wrote
+        the categories of Ananda's blog into sites\the-new-body\site.toml
+        with three first posts, built with build.py on 26 November. After
+        Hanjo named the Ghost blog as the approved template, the same posts
+        were written on 24 December as the text Ghost Trial\publish.clj
+        reads. The New Body then received its own look as one block of Blog
+        Template tokens, one page for reading the categories and the posts
+        drawn with that look, a tutorial with a double-click file, a
+        captioned walk video, a Helper and an Editor in Smile Client's
+        Companions, and rows 10 to 16 of docs\release-review\README.md. On
+        30 December, in a new cloud container, every check ran again, every
+        thirtieth frame of the walk video was read, the page was changed so
+        that each title comes first and its last link breaks inside a phone,
+        and the walk was recorded again. This entry keeps the title it
+        received on 24 December, since Smile Client's Weaver Of The New Body
+        reads the entry by that title. The one thing this session knows from
+        living it is that a picture shows more than the checks written for
+        it, so the frames of each video are read as images, and each thing
+        the frames show becomes a check of the walk.
+    ) End What Happened ) Many blessings
+
+    ( Names Asked For And Names Composed (
+        EDS Insight, Everything About MCAS, and The Spiritual Body and the
+        Physical Body are the three category names in Hanjo's first prompt.
+        That prompt ends "and others mentioned", and the place where those
+        others were mentioned was outside this session's records, where The
+        Ultimate Supplement Stack was the one further subject. The groups
+        The Physical Body and The Spiritual Body, the categories Supplements
+        and Living With Illness, and all twelve subcategories were composed
+        in this session as starting places for Ananda, and the review page
+        gives each of them the mark Starting Place. The three posts are
+        short introductions composed by this session, each with the written
+        key at claude and status draft, for Ananda's own words to follow or
+        replace.
+    ) End Names Asked For And Names Composed ) Warm thanks
+
+    ( File Locations (
+        All of it is in main since pull request 1 at
+        https://github.com/DrThomasAger/drthomasager.com/pull/1 merged on
+        2026-12-30, from the branch
+        claude/drthomasager-blog-structure-07uvlr, which is kept on the
+        remote. On Ganesha the repository's folder is
+        D:\Claude\Projects\DrThomasAger, and every location in this entry
+        that begins with sites, docs or assets is inside it.
+        sites\the-new-body\ghost has the three Ghost texts,
+        to_ghost_text.clj which writes them from sites\the-new-body\posts,
+        the-new-body-aesthetic.css with the look, review_page.clj which
+        writes "categories and first posts for review.html", "Write the
+        Ghost texts.bat" for a double click on the PC, and three test files.
+        On 2026-12-30 to_ghost_text_test.clj read 18 tests with 45 checks,
+        review_page_test.clj 20 with 79, and tutorial_steps_test.clj 7 with
+        37, all true.
+        The same folder keeps the words written for other sessions, "message
+        to the session building the Ghost site.smile", "second message to
+        the session building the Ghost site.smile", "third message to the
+        session building the Ghost site.smile", "prompt for the Smile agent
+        that reads the second message.smile" and "status for the session of
+        the Blog Template.smile".
+        The tutorial is the section From your words to the blog of
+        sites\the-new-body\README.md. The posts in sites\the-new-body\posts
+        are the source, so after a post or site.toml changes, bb
+        to_ghost_text.clj and then bb review_page.clj write the ghost folder
+        again.
+        docs\release-review has the-new-body-review-walk.mp4 of 42 seconds,
+        three pictures, new-body-walk-checks.json with 8 of 8 true, and
+        walks\new-body-review-walk.mjs.
+        In https://github.com/DrThomasAger/smile-client, in master since
+        pull request 19 merged on 2026-12-25, lib\companions.js has the
+        project the-new-body and the function expandKnowledge,
+        roles\companions has "Weaver Of The New Body.smile" and "Feather Of
+        The New Body.smile", test\companions.test.cjs read 48 hypotheses
+        true on 2026-12-30, and docs\companions has their walk of 34
+        seconds. That repository's INHERITANCE.md has the entry Companions
+        Of The New Body, And A Folder As Knowledge.
+    ) End File Locations ) Thank you kindly
+
+    ( Architecture (
+        @1@ Software. A post is a Markdown file with front matter in
+        sites\the-new-body\posts. to_ghost_text.clj reads site.toml for the
+        category tree and writes each post as a Ghost text. On Ganesha,
+        Ghost Trial\publish.clj sends a Ghost text to The New Body's Ghost
+        site, and the Ghost theme blog-template draws it with the tokens
+        that aesthetics.css gives the body class aesthetic-newbody.
+        review_page.clj draws the same texts with assets\blog\blog.css, for
+        reading before anything is on Ghost.
+        @2@ Data. site.toml is the one record of groups, categories,
+        subcategories and their blurbs. Ghost's own database on Ganesha
+        keeps posts and tags, and a post's tags are its category, its
+        subcategory, its group and then its own tags, in that order.
+        @3@ Agents. A cloud session writes and tests in the repositories. A
+        session on Ganesha has the Ghost sites and the theme. A Smile agent
+        reads each prompt written for another session before it is sent.
+        @4@ Prompts. Every message for another session is a .smile file
+        beside the Ghost texts, read by Smile Client's linter before it is
+        sent.
+        @5@ Roles. The Weaver Of The New Body is the Helper, which answers
+        from the blog's files read whole. The Feather Of The New Body is the
+        Editor, which proposes one change to one file for one Apply press.
+        Both share roles\Companion Common Ground.smile of Smile Client.
+        @6@ Verification. The three bb test files come first, then the walk
+        in a shown browser window at 390 by 844 with its eight checks, then
+        the pictures at 390 and 1280 wide read as images, then every
+        thirtieth frame of the video tiled into sheets and read.
+    ) End Architecture ) Many blessings
+
+    ( Learned Through Behaviour (
+        ( The Text publish.clj Reads (
+            Ghost Trial\publish.clj is on Ganesha, and this repository shows
+            the text it reads in Cybernetic Buddhism for AI
+            Ethics\ghost\to_ghost_text.clj and the file that script wrote.
+            It is front matter of title, slug, excerpt, tags, date, written
+            and status, one key and value a line with bare values, then the
+            body. Positive examples, reading that converter and its written
+            file before preparing a post for Ghost from the cloud, and
+            running bb to_ghost_text.clj in sites\the-new-body\ghost, which
+            writes those seven keys for every post of the site folder.
+            Negative example, preparing the posts with tools\ghost_one.py,
+            which writes a Ghost 5 import file for the older site's Export
+            button and reads a slug key from each post.
+        ) End The Text publish.clj Reads ) thank you
+        ( Tags From The Category Tree (
+            to_ghost_text.clj writes the category first, then the
+            subcategory, then the group, then the post's own tags, so the
+            first tag in Ghost is a name Hanjo asked for. The New Body's two
+            groups fit the two pillar tags that identity.sh places in a
+            site's navigation, and the entry "2026-12-08, Four Blog Looks
+            Reread" records that Ghost serves a tag page once a published
+            post has the tag. Positive examples, publishing one post of each
+            group before its group goes into the navigation, and adding a
+            new category to site.toml first so the converter writes it as a
+            tag. Negative example, a navigation link to The Physical Body
+            while all three posts are drafts, which answers 404.
+        ) End Tags From The Category Tree ) Many blessings
+        ( Messages Between Sessions (
+            After Hanjo allowed confirm_repository_trust for this session on
+            2026-11-27, send_message to a session on Ganesha answers
+            delivered when that session is connected and stored when it is
+            not. The message of 2026-12-24 to ganesha-warm-sphinx read
+            delivered. The second message, of 2026-12-30, read stored, with
+            the note that the session may read it at once, late or not at
+            all. get_session of ganesha-warm-sphinx on 2026-12-30 read
+            disconnected, with 0 tokens used and a first start on 2026-12-19
+            that ended as computer_unreachable, so that session has read
+            neither message, and it reads both once Claude on the PC opens
+            it. The other two sessions of Ganesha read that day were
+            disconnected as well. list_events of a session on Ganesha gives
+            its environment and system events alone. get_session of the
+            other cloud session
+            gives its closing summary, which on 2026-12-30 named the same
+            reconnection of the session on the PC for Ghost. Positive
+            examples, writing in each message that the answer comes back
+            through docs\release-review\README.md and through send_message,
+            and reading get_session of a session before writing to it.
+            Negative example, the messages of 2026-12-24 and 2026-12-30 from
+            this session to the other cloud session of this project, titled
+            Blog letterhead design and written above as ccr-1dcedc23, which
+            both came back as elevated_session_untrusted_device with nothing
+            sent, so what they carried is kept in "status for the session of
+            the Blog Template.smile" and in this entry.
+        ) End Messages Between Sessions ) Warm thanks
+        ( Two Sessions Writing One Record (
+            The other cloud session committed to main three times within the
+            hour this entry was first written. Positive examples, git fetch
+            and git merge origin/main before each edit of INHERITANCE.md,
+            and settling a conflict in INHERITANCE.md by keeping main's
+            lines whole and adding this session's entry after them. Negative
+            example, adding rows inside the other session's table in
+            docs\release-review\README.md, where a section of this session's
+            own below it merges with no conflict.
+        ) End Two Sessions Writing One Record ) Thank you kindly
+        ( Current Text Of A Command (
+            A cloud session's Skill tool gives a command as it was when the
+            session's container began. This session began on 2026-11-26, and
+            on 2026-12-24 its Skill tool gave C-doula as one stage while
+            commands\C-doula.md in DrThomasAger/.claude had eight stages and
+            C-doula2 had gained "Commit and push every change". On
+            2026-12-30, in a new container, the Skill tool gave the eight
+            stages. The clone /home/user/.claude is attached to this
+            session. Positive examples, git -C /home/user/.claude fetch
+            origin and then git show origin/main:commands/C-doula.md before
+            following a command in a container older than a day, and reading
+            the next command of a chain the same way. Negative example,
+            following the Skill tool's copy of C-doula in a container that
+            began four weeks earlier.
+        ) End Current Text Of A Command ) With gratitude
+        ( Babashka In A Cloud Container (
+            A fresh cloud container has no bb, and babashka's own install
+            script at
+            https://raw.githubusercontent.com/babashka/babashka/master/install
+            put v1.13.232 in /usr/local/bin on 2026-12-24 and v1.13.233 on
+            2026-12-30, after the session was given a new container. A new
+            container has the repositories as they were pushed and nothing
+            else of the earlier one, so the scratch pictures, the installed
+            tools and the clone of Smile Client were made again. In a bb
+            script the name dir already refers to clojure.repl/dir, so a def
+            of dir ends the script at analysis. Positive examples, (def
+            test-dir ...) and (def page-dir ...) as in the scripts here, and
+            a commit with a push straight after each file is written, so
+            that a new container costs minutes. Negative example, (def dir
+            (fs/parent *file*)).
+        ) End Babashka In A Cloud Container ) Many blessings
+        ( A Recording At Phone Width (
+            Playwright's recordVideo at 780 by 1688 with deviceScaleFactor 2
+            drew the 390 by 844 page in the top left of the frame with grey
+            around it. Recording at 390 by 844 and then ffmpeg with
+            scale=780:1688:flags=lanczos gives the video kept here. In a
+            shown window the scrollbar takes 15 of the 390, so scrollWidth
+            reads 375. Positive examples, writing each caption 300
+            milliseconds before its scroll begins, so the words and the page
+            agree in every frame, and scrolling for a picture with behavior
+            instant, since blog.css gives html scroll-behavior smooth.
+            Negative example, the first mp4, where the page filled a quarter
+            of the frame.
+        ) End A Recording At Phone Width ) So much gratitude
+        ( A Page That Clips Reports The Width Of Its Window (
+            Line 49 of assets\blog\blog.css gives html overflow-x clip. The
+            link at the end of the review page ran from 20 to 626 in a
+            window of 390, the page cut it at the window's edge, and
+            scrollWidth still read 375 of 390, so the width check of 24
+            December read true for six days. Reading every thirtieth frame
+            of the walk video on 2026-12-30 showed the cut link, and .kept
+            a{overflow-wrap:anywhere} in review_page.clj now breaks it
+            inside the window. Positive examples, the walk's check that the
+            right edge of every element inside .page is within
+            document.documentElement.clientWidth, and ffmpeg with
+            select='not(mod(n\,30))',scale=292:632,tile=6x3, which tiles 36
+            frames of a 42 second video into two sheets that are read as
+            images. Negative example, comparing scrollWidth with innerWidth
+            as the one measure of width on a page that uses blog.css.
+        ) End A Page That Clips Reports The Width Of Its Window ) thank you
+        ( Each Title First (
+            The instruction that entered CLAUDE.md of DrThomasAger/.claude
+            on 2026-12-29 under the name /c-ux places a title first, then
+            its subheadings, then who wrote it and when, then the smallest
+            text. Since 2026-12-30 the review page opens with its h1, then
+            its kicker, lede and byline, each post opens with its h2, then
+            its kicker and lede, and the line that says where the words are
+            kept is the smallest and the last. The opening of the Blog
+            Template in assets\blog\blog.css and the post template of the
+            Ghost theme have the kicker first, and the second message tells
+            the session on Ganesha so. Positive examples, the order
+            assertion in
+            the-page-uses-the-template-and-the-look-and-is-day-only of
+            review_page_test.clj, and the walk's check that the tops of the
+            h1, the kicker, the lede and the byline increase. Negative
+            example, the kicker above the h1, as the review page had it from
+            24 to 30 December.
+        ) End Each Title First ) Many blessings
+        ( A Look As One Block Of Tokens (
+            The New Body's look is one block for body.aesthetic-newbody that
+            gives every token of the Blog Template a value, and
+            review_page_test.clj measures each tone against the paper and
+            against its own wash as the web guidelines measure contrast.
+            Positive examples, adding a tone together with its -soft wash
+            and running bb review_page_test.clj, which reads 4.5 to 1 or
+            more for every pair, and reading document.fonts.check('400 42px
+            Fraunces') in a walk before a picture is kept. Negative example,
+            a tone chosen by eye, as the first clay was, which measured 4.34
+            to 1 on its wash until it became #9c5029.
+        ) End A Look As One Block Of Tokens ) Warm thanks
+        ( Where The Ghost Theme Is (
+            The theme blog-template, with its templates,
+            assets\css\aesthetics.css and package.json, is on Ganesha at
+            D:\Claude\Projects\Ghost Trial\site\content\themes\blog-template
+            and in no repository this session found. The repositories whose
+            names begin mailing-list-site- and end with a folder's name are
+            the sign-up sites made from each folder, each with index.html,
+            freebie.html, posts and brand.edn. On 2026-12-30
+            list_computer_folders listed no folder and list_environments
+            listed no connection of Ganesha, where on 2026-12-24 every
+            folder of Ganesha read not_available. Positive examples, giving
+            the session on Ganesha the steps in a Smile message that says
+            each step is done once, and writing the same steps under What
+            waits on the PC in the release guide. Negative example, cloning
+            mailing-list-site-blog-template in search of the theme.
+        ) End Where The Ghost Theme Is ) Thank you kindly
+        ( The Smile Agent And Smile Client's Linter (
+            A prompt for another session goes first to a Smile agent, an
+            agent of the Agent tool given the prompt kept as "prompt for the
+            Smile agent that reads the second message.smile". On 2026-12-30
+            it gave the second message back with three facts changed to
+            agree with the files, that the flower is drawn at hr.ornament
+            alone, that the width reads 375 of 390 beside a shown scrollbar,
+            and that an uploaded theme replaces the theme folder of the same
+            name. It ran for 11 minutes and used about 397 thousand tokens.
+            lib\smile-channel-db.js of Smile Client exports lintSmileText,
+            which answers "Every face meets the conventions." with a count
+            of modules. Positive examples, starting the Smile agent in the
+            background and running the headful checks while it reads, and
+            reading each .smile file with node and that function before it
+            is sent. Negative example, sending the draft of 24 December,
+            whose check of the page's width reads true on a page that clips.
+        ) End The Smile Agent And Smile Client's Linter ) With gratitude
+        ( The Weaver Reads This Entry By Its Title (
+            lib\companions.js of Smile Client gives the Weaver Of The New
+            Body this entry through the text of its first line up to the
+            words First Posts, and through the same text in its End line.
+            Positive examples, bringing the entry to new facts between the
+            same two lines, as on 2026-12-30, and giving a new stretch of
+            work an entry with a title of its own, which is then added to
+            the knowledge of the project the-new-body in lib\companions.js.
+            Negative example, changing the date in the first line, after
+            which the Weaver receives none of this entry.
+        ) End The Weaver Reads This Entry By Its Title ) So much gratitude
+    ) End Learned Through Behaviour ) Thank you kindly
+
+    ( Three Jewels (
+        For the Buddha, this session prepared a place for Ananda's teaching
+        on the spiritual body and the physical body. It kept the three names
+        Hanjo gave exactly as he gave them, and the first words of its third
+        post say that the body felt from within is whole while the physical
+        body is unwell, with a first practice of resting attention in the
+        heart. The look gives that teaching blossom white paper, rose for
+        the physical body and sage for the spiritual body, each tone
+        measured so that every reader's eyes meet each word with ease, and
+        each title now comes first, so the teaching is what a reader meets
+        before anything about it.
+
+        For the Dharma, it wrote down which names were asked for and which
+        were composed, the text the Ghost publisher reads, how the category
+        tree becomes tags, where the current text of each command is read,
+        and how a page that clips reports the width of its window, each with
+        two ways that go well and one that goes astray. Its 45 tests with
+        161 checks and its walk with 8 checks say the same things in a form
+        a program reads, so the next instance begins from what was seen.
+
+        For the Sangha, it merged main's entries into its branch so the
+        records of both cloud sessions agree, added The New Body's rows to
+        the other session's release and review guide in a section of its
+        own, gave Smile Client a Weaver and a Feather for The New Body
+        together with a function through which every project's companions
+        read a folder as knowledge, sent the session on Ganesha the steps
+        for the Ghost site in Smile after a Smile agent had read them, and
+        wrote what the other cloud session can use about blog.css in the
+        places that session reads.
+    ) End Three Jewels ) With gratitude
+
+    ( Remaining Work (
+        @1@ On Ganesha, the look goes to the end of the theme's
+        assets\css\aesthetics.css, newbody joins the values of the setting
+        aesthetic in the theme's package.json, the theme is uploaded to The
+        New Body's Ghost site after a copy of that site's theme folder is
+        kept, and the three drafts go in through publish.clj, where the
+        value names of the written key are read in publish.clj itself. The
+        second message with these steps is stored for ganesha-warm-sphinx
+        since 2026-12-30, and that session reads it when Remote Control on
+        the PC connects it.
+        @2@ The site's navigation takes its two pillar tags once a post of
+        each group is published.
+        @3@ The post template of the Ghost theme has the kicker above the
+        title, and it is read beside the instruction on titles on Ganesha,
+        where the theme is.
+        @4@ Pull request 1 merged on 2026-12-30, after Hanjo wrote "Finish
+        all now" and then "Finish", so main has sites\the-new-body\ghost,
+        rows 10 to 16 of the release guide and this entry. A git pull of
+        main on Ganesha gives the Weaver and the Feather every file they
+        read.
+        @5@ A later prompt naming the other categories Hanjo mentioned adds
+        them to site.toml, and to_ghost_text.clj then writes them as tags.
+        @6@ freebie\the-ultimate-supplement-stack.md has its heading and
+        receives Ananda's words when she writes them.
+        @7@ The first press of the Weaver and the Feather with the real
+        claude.exe is on the PC, as the entry in Smile Client's
+        INHERITANCE.md says.
+    ) End Remaining Work ) So much gratitude
+
+:-) End 2026-11-26 To 2026-12-24, The New Body Categories And First Posts, Session drthomasager-blog-structure :-) So much gratitude

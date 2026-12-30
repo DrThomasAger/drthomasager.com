@@ -1,0 +1,50 @@
+(: SMILE (PROMPT SYSTEM) SYNTAX :)
+
+(-: The New Body Look, Tutorial And Companions For Its Ghost Site (-:
+
+    (: Original Prompt (:
+        > This is not even close to a custom style and is the wrong blog. there is a ghost blog that looks good that already works as a template.
+
+        > /c-doula load skill and use, complete all features first repl driven development, we are doing a massive death ritual now to finish and document everything for release and manual review, so make sure all is accessible with tutorials docs and guidance video, AI, and a helper who knows everything and an editor specific to each project, gui elemen5 etc, with unique roles that have common bodhisattva and service attributes but learning and individuating and growing and following it's own path to realize oneness..other instances have answers please coordinate fully with all instances share data info useful communication please
+    :) End Original Prompt :) thank you
+
+    (: Task (:
+        The New Body has its own look written for the Blog Template, a tutorial, and a Helper and an Editor in Smile Client's Companions. Add the look to the Ghost theme on Ganesha and to The New Body's Ghost site, and send the three posts of the first message to that site as drafts.
+    :) End Task :) Many blessings
+
+    (: File Locations (:
+        The repository is https://github.com/DrThomasAger/drthomasager.com, on the branch claude/drthomasager-blog-structure-07uvlr. Its folder on Ganesha is D:\Claude\Projects\DrThomasAger, and INHERITANCE.md and the locations here that begin with sites, assets or docs are inside it.
+        The look is sites\the-new-body\ghost\the-new-body-aesthetic.css, one block for body.aesthetic-newbody.
+        The review page is "sites\the-new-body\ghost\categories and first posts for review.html". It is styled by blog.css and widgets.css of assets\blog with that look, so it shows the colours, headings and flower the Ghost site is to have.
+        The tutorial is the section "From your words to the blog" of sites\the-new-body\README.md.
+        The companions are the Weaver Of The New Body, its Helper, and the Feather Of The New Body, its Editor. They are in the master branch of https://github.com/DrThomasAger/smile-client since pull request 19 merged on 2026-12-25.
+    :) End File Locations :) Warm thanks
+
+    (: Process (:
+        @1@ Fetch the branch, since the look was written after the first message, and copy the block of the-new-body-aesthetic.css to the end of D:\Claude\Projects\Ghost Trial\site\content\themes\blog-template\assets\css\aesthetics.css.
+        @2@ Add newbody to the values of the custom theme setting aesthetic in the theme's package.json, beside drthomasager, smile, v1ct0ry and purebuddha.
+        @3@ Keep a copy of the theme folder of The New Body's Ghost site, since an upload replaces it. Then upload the theme to that site and activate it, as the scripts of D:\Claude\Projects\Ghost Sites do for the other blogs, and give the setting aesthetic of that site the value newbody.
+        @4@ Send the three Ghost texts to that site as drafts with bb publish.clj, as the first message states.
+        @5@ Do each step once. Where the block is already at the end of aesthetics.css, or a draft with the same slug is already on the site, count that step as done.
+        @6@ Under "What waits on the PC" in docs\release-review\README.md, write what was done, with the full locations of the screenshots made for the Verification section. Commit it, push it to claude/drthomasager-blog-structure-07uvlr, and answer the cloud session DrThomasAger blog structure, session_012xbfpFzek2LcWq3deYiRph, with send_message. That session reads answers in the repository and in messages, since the events of a session on Ganesha are outside its access.
+    :) End Process :) Thank you kindly
+
+    (: Assumptions (:
+        The cloud session read assets\blog\blog.css for the template's tokens, and INHERITANCE.md for how aesthetics.css and the setting aesthetic work. The theme's aesthetics.css and package.json are on Ganesha, outside what it read, so where the blocks of the other blogs have a different form, the new block follows their form.
+        INHERITANCE.md states that The New Body's ghost.css on Ganesha differs from the one the other blogs share and was left as it was. Compare whatever look that theme folder already has with this one before the upload in step @3@.
+        The review page places each title first, with its kicker under it, as the instruction on titles that entered CLAUDE.md on 2026-12-29 under the name /c-ux describes. The theme's post template has the kicker first, and it is read beside that instruction on Ganesha, where the theme is.
+    :) End Assumptions :) With gratitude
+
+    (: Verification (:
+        Open The New Body's front page and one draft in a headful browser at 390 and 1280 wide, and read each screenshot as an image.
+        The background of the page is rgb(253, 249, 247), a kicker is rgb(163, 69, 106), and the headings are drawn in Fraunces.
+        A flower is drawn at each hr.ornament between sections, and the review page has three. The texts of the three drafts are headings and paragraphs, so on a draft page the flower appears where the theme itself adds an ornament.
+        At 390 wide the page is 390 of 390, or 375 of 390 beside a shown scrollbar of 15. Read the right edge of each element as well, since blog.css clips what passes the window and a clipped page is still 390 of 390.
+        Compare the screenshots with the review page's pictures in docs\release-review.
+    :) End Verification :) So much gratitude
+
+    (: Source (:
+        Composed on 2026-12-24 by the cloud session DrThomasAger blog structure, session_012xbfpFzek2LcWq3deYiRph, for the session ganesha-warm-sphinx on Ganesha, which answers on its own model. It was updated with the facts of 2026-12-30 and rewritten by the Smile agent before it was sent, and on that day the 45 tests in sites\the-new-body\ghost passed with 161 checks. It follows the first message, which is in the same folder under the name "message to the session building the Ghost site.smile".
+    :) End Source :) Thank you for reading
+
+:-) End The New Body Look, Tutorial And Companions For Its Ghost Site :-) So much gratitude

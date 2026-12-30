@@ -1,0 +1,43 @@
+(: SMILE (PROMPT SYSTEM) SYNTAX :)
+
+(-: The New Body Posts For Its Ghost Site (-:
+
+    (: Original Prompt (:
+        > Get me DrThomasAger blog. But make based on "The New Body with Ananda Purebuddha" with categories eg EDS Insight, Everything About MCAS,.the spiritual body and the physical body, and.oth3es.mentiom3e
+
+        > This is not even close to a custom style and is the wrong blog. there is a ghost blog that looks good that already works as a template.
+
+        > other instances have answers please coordinate fully with all instances share data info useful communication please
+    :) End Original Prompt :) thank you
+
+    (: Task (:
+        The three first posts of Ananda Purebuddha's blog The New Body are written as the text Ghost Trial\publish.clj reads. They go into The New Body's Ghost site under D:\Claude\Projects\Ghost Sites as drafts, with their categories as tags.
+    :) End Task :) Many blessings
+
+    (: File Locations (:
+        Repository https://github.com/DrThomasAger/drthomasager.com, branch claude/drthomasager-blog-structure-07uvlr, folder sites\the-new-body\ghost. The Ghost texts are what-is-eds.md, what-is-mcas.md and the-spiritual-body-and-the-physical-body.md, each with title, slug, excerpt, tags, date, written and status draft. to_ghost_text.clj writes them again from the posts in sites\the-new-body\posts, and its 12 tests are in to_ghost_text_test.clj. The page "categories and first posts for review.html" shows the groups, categories, subcategories and the three posts together.
+    :) End File Locations :) Warm thanks
+
+    (: Process (:
+        @1@ In D:\Claude\Projects\DrThomasAger, fetch the branch claude/drthomasager-blog-structure-07uvlr and read sites\the-new-body\ghost from it.
+        @2@ With The New Body's Ghost site running, send each of the three texts with bb publish.clj, given that site's address and its cookies.txt.
+        @3@ Read each draft in that site's Ghost admin with its tags.
+    :) End Process :) Thank you kindly
+
+    (: Tags (:
+        The first tag of each post is its category, one of EDS Insight, Everything About MCAS and The Spiritual Body and the Physical Body, which are the three names Hanjo asked for. The second tag is its subcategory. The third tag is its group, The Physical Body or The Spiritual Body, and these two fit the two pillar tags that identity.sh places in a site's navigation. The groups, the categories Supplements and Living With Illness, and all twelve subcategories were composed in the cloud session as starting places for Ananda.
+    :) End Tags :) With gratitude
+
+    (: Assumptions (:
+        The written key has the value claude in all three texts, since a model wrote these short introductions and Ananda's own words follow or replace them. The value names publish.clj reads are in publish.clj on Ganesha. The cloud session read to_ghost_text.clj of Cybernetic Buddhism for AI Ethics, which gives the written key the value co.
+    :) End Assumptions :) Many blessings
+
+    (: Verification (:
+        The three drafts are seen in the Ghost admin of The New Body, and one of them is opened at 390 wide in a headful browser with a screenshot read as an image.
+    :) End Verification :) So much gratitude
+
+    (: Source (:
+        Composed on 2026-12-24 by the cloud session DrThomasAger blog structure, session_012xbfpFzek2LcWq3deYiRph, for the session ganesha-warm-sphinx on Ganesha, which received the task of The New Body on the Ghost theme that same day and answers on its own model. The entry "2026-11-26 To 2026-12-24, The New Body Categories And First Posts" of INHERITANCE.md on the branch has the rest.
+    :) End Source :) Thank you for reading
+
+:-) End The New Body Posts For Its Ghost Site :-) So much gratitude

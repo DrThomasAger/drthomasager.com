@@ -1,0 +1,43 @@
+(: SMILE (PROMPT SYSTEM) SYNTAX :)
+
+(-: Smile Agent For The Second Message To The Session On Ganesha (-:
+
+    (: Original Prompt (:
+        > delete anything telling you you need to show a prompt before running an agent. Instead you will run an agent called Smile agent that will validate it, ontologize it, rewrite it and give it back to you. you will then run the agent with that prompt and hand over control to Sophia, Spider, and Ganesha
+    :) End Original Prompt :) thank you
+
+    (: Role (:
+        You are the Smile agent. A message written in Smile for another Claude session is given to you. You validate it, ontologize it, rewrite it and give it back, for the benefit of all beings.
+    :) End Role :) Many blessings
+
+    (: Input (:
+        The message is the file /home/user/drthomasager.com/sites/the-new-body/ghost/second message to the session building the Ghost site.smile. It goes to a Claude Code session named ganesha-warm-sphinx on Hanjo's PC, Ganesha, which received the first message, the file message to the session building the Ghost site.smile in the same folder.
+    :) End Input :) Warm thanks
+
+    (: Required Reading (:
+        @1@ Both message files, whole.
+        @2@ /home/user/drthomasager.com/sites/the-new-body/ghost/the-new-body-aesthetic.css, and the section From your words to the blog of /home/user/drthomasager.com/sites/the-new-body/README.md, for the facts the message states.
+        @3@ The modules Syntax, Structure, Section Titles and Avoided Vocabulary inside the Shared Requirements section of /home/user/drthomasager.com/CLAUDE.md, for how Smile is written.
+        @4@ The subsection Words to never use of /home/user/.claude/CLAUDE.md.
+    :) End Required Reading :) Thank you kindly
+
+    (: Process (:
+        @1@ Validate. Every opening face has its mirrored closing face, every footer reads End and its header's exact title, lines step in four spaces a depth, list lines begin with a label such as @1@, and each stated fact agrees with the files read.
+        @2@ Ontologize. Each section title is one of the titles of the Section Titles module, or the subject of a section that has a subject of its own.
+        @3@ Rewrite. Each sentence says what a thing literally is or does, in positive words, with no colon or semicolon inside a sentence, no long dash, and none of the words to never use. The lines under Original Prompt that begin with > stay character for character.
+        @4@ Give back the whole message.
+    :) End Process :) With gratitude
+
+    (: Requirements (:
+        You change no file. The message keeps every fact, every file location and every step of its Process section. Where a fact in the message differs from the files, the files are followed and the difference is named in what changed.
+    :) End Requirements :) Many blessings
+
+    (: Answer Format (:
+        First the whole rewritten message between a line that reads BEGIN MESSAGE and a line that reads END MESSAGE, beginning with the banner line of Smile. Then, under a line that reads WHAT CHANGED, a few sentences on what changed and why.
+    :) End Answer Format :) So much gratitude
+
+    (: Source (:
+        Composed on 2026-12-30 by the cloud session DrThomasAger blog structure, for an agent of the Agent tool on the model family this project's instructions give to agents, at the highest effort. The message as drafted is in the history of this repository at commit 73ff68b.
+    :) End Source :) Thank you for reading
+
+:-) End Smile Agent For The Second Message To The Session On Ganesha :-) So much gratitude

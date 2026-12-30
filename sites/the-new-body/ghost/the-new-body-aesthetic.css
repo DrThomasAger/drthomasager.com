@@ -1,0 +1,22 @@
+/* The New Body, the look of Ananda Purebuddha's blog on the Blog Template.
+   A block for the Ghost theme's assets\css\aesthetics.css, beside the blocks of the other blogs. The custom theme
+   setting "aesthetic" with the value newbody gives the body the class aesthetic-newbody, and this block gives the
+   template's tokens their values for it.
+   Made from what the blog is about, a body that is soft and whole. Blossom white paper, plum ink, rose for the
+   page's own structure with sage beside it, headings in Fraunces at its softest, and a flower between sections.
+   Day only, since the values are given on the body and the night values of the template are given on the root.
+   Every tone reads at 4.5 to 1 or more on the paper and on its own wash, checked by review_page_test.clj. */
+body.aesthetic-newbody{
+  --paper:#fdf9f7; --surface:#f8eff0; --ink:#2d2329; --ink-2:#6a5a62; --rule:#eedfe2;
+  --accent:#a3456a; --accent-soft:#f9e8ee;
+  --hue-1:#a3456a; --hue-1-soft:#f9e8ee;   /* rose, the physical body */
+  --hue-2:#9c5029; --hue-2-soft:#f8ece3;   /* warm clay, a caveat */
+  --hue-3:#74579f; --hue-3-soft:#f1ebf7;   /* violet, a vision */
+  --hue-4:#3b7560; --hue-4-soft:#e6f2ec;   /* sage, the spiritual body */
+  background:var(--paper); color:var(--ink);
+}
+body.aesthetic-newbody h1{font-weight:400;font-variation-settings:"opsz" 144,"SOFT" 100}
+body.aesthetic-newbody h2{font-weight:400;font-variation-settings:"opsz" 72,"SOFT" 100}
+body.aesthetic-newbody .drop::first-letter{font-weight:400;font-variation-settings:"opsz" 144,"SOFT" 100}
+body.aesthetic-newbody hr.ornament::before{content:"❀"}
+body.aesthetic-newbody .progress{background:linear-gradient(90deg,var(--hue-1),var(--hue-4))}

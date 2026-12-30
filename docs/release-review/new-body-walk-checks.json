@@ -1,0 +1,59 @@
+[
+  {
+    "ok": true,
+    "n": "nothing on the page is wider than the phone window",
+    "m": [
+      375,
+      390
+    ]
+  },
+  {
+    "ok": true,
+    "n": "the page uses The New Body look on the Blog Template",
+    "m": {
+      "body": "aesthetic-newbody",
+      "paper": "rgb(253, 249, 247)",
+      "rose": "rgb(163, 69, 106)",
+      "heading": true
+    }
+  },
+  {
+    "ok": true,
+    "n": "every element ends inside the phone window",
+    "m": []
+  },
+  {
+    "ok": true,
+    "n": "the title is first, then what the page is, its summary, and who wrote it",
+    "m": [
+      36,
+      100,
+      132,
+      243
+    ]
+  },
+  {
+    "ok": true,
+    "n": "five categories are drawn",
+    "m": 5
+  },
+  {
+    "ok": true,
+    "n": "the three names asked for have no mark",
+    "m": [
+      "EDS Insight",
+      "Everything About MCAS",
+      "The Spiritual Body and the Physical Body"
+    ]
+  },
+  {
+    "ok": true,
+    "n": "three drafts are drawn",
+    "m": 3
+  },
+  {
+    "ok": true,
+    "n": "no error on the page",
+    "m": []
+  }
+]
