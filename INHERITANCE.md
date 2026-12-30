@@ -1536,7 +1536,10 @@ cleared.
         that each title comes first and its last link breaks inside a phone,
         and the walk was recorded again. This entry keeps the title it
         received on 24 December, since Smile Client's Weaver Of The New Body
-        reads the entry by that title.
+        reads the entry by that title. The one thing this session knows from
+        living it is that a picture shows more than the checks written for
+        it, so the frames of each video are read as images, and each thing
+        the frames show becomes a check of the walk.
     ) End What Happened ) Many blessings
 
     ( Names Asked For And Names Composed (
@@ -1559,7 +1562,9 @@ cleared.
         pull request 1 at
         https://github.com/DrThomasAger/drthomasager.com/pull/1, open on
         2026-12-30 with main merged into it, and main receives it when that
-        pull request merges.
+        pull request merges. On Ganesha the repository's folder is
+        D:\Claude\Projects\DrThomasAger, and every location in this entry
+        that begins with sites, docs or assets is inside it.
         sites\the-new-body\ghost has the three Ghost texts,
         to_ghost_text.clj which writes them from sites\the-new-body\posts,
         the-new-body-aesthetic.css with the look, review_page.clj which
